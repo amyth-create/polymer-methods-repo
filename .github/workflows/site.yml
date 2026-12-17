@@ -1,5 +1,8 @@
-# Validates the data on every push and pull request, and publishes the site from the main branch.
-# Untested until the repository is on GitHub. Enable Pages with source "GitHub Actions" first.
+# Validates the data and builds the site on every push and pull request.
+# Publishing the site is off until someone turns it on, because a published site is public:
+#   1. Settings > Pages: set the source to "GitHub Actions".
+#   2. Settings > Secrets and variables > Actions > Variables: add PUBLISH_SITE with the value true.
+# After that every push to main publishes the site through GitHub Pages.
 name: validate-and-publish
 
 on:
@@ -29,7 +32,7 @@ jobs:
           path: site
 
   deploy:
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push' && vars.PUBLISH_SITE == 'true'
     needs: build
     runs-on: ubuntu-latest
     environment:
