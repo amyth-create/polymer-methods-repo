@@ -1,0 +1,72 @@
+id: MTH-0068
+title: Screening of polyether end-group separation on XBridge Amide, methanol to acetonitrile gradient
+  with ELSD
+summary: With methanol replacing water as the weak solvent on the amide column, the influence of the polyoxyethylene
+  chain on retention is suppressed further, peaks sharpen and the separation of the polyether types improves.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 0.6
+  - 1.8
+  behaviour: Sharper peaks and better separation by hydroxy number than with water.
+goals:
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: amide-hilic
+    product: XBridge Amide
+    vendor: Waters
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 3.5
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 0
+        B: 100
+    - time_min: 20
+      percent:
+        A: 20
+        B: 80
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The caption gives the gradient as 100 to 80 percent of B in 20 min; the basis of the percentages
+    is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: elsd
+  settings: The system was coupled to an ELSD 2000 ES (Alltech); no settings for this figure
+results:
+  elution_order: Polyoxyethylene isosorbide, then sorbitan, then sorbitol.
+  observations: The chromatographic peaks became sharper and separation improved relative to the water-acetonitrile
+    gradient.
+pitfalls: null
+references:
+- key: zhang2013quantitative
+  locator: Section 3.2, Fig. 9.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

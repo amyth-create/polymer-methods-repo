@@ -1,0 +1,81 @@
+id: MTH-0475
+title: Composition separation of styrene-methyl methacrylate copolymers by gradient LAC, chloroform and
+  ethanol on silica gel
+summary: Styrene copolymers with methacrylates and acrylates are separated by composition on a small silica
+  column with a linear ethanol gradient in chloroform. Copolymers with more styrene elute earlier, and
+  retention rises with column temperature. The paper shows this system as an example inside a review.
+analytes:
+- polymer: poly-styrene-co-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elution in order of falling styrene content, so styrene-rich chains leave first. Same-styrene
+    copolymers with the same ester group cannot be separated.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: null
+    vendor: null
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: ethanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 99
+        B: 1
+    - time_min: 20
+      percent:
+        A: 93
+        B: 7
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Solvent A is chloroform/ethanol 99:1 (v/v) and solvent B is chloroform/ethanol 93:7, entered
+    here as the ethanol share of chloroform. The text gives 20 min for this example, while the caption
+    of Fig. 1 (S-MMA copolymers) states 30 min, so the duration of the S-MMA runs may be 30 min. The pore
+    size is printed as "30" followed by a lost unit and is not entered. The column was in an air oven
+    at a specified temperature that the paper does not give; Fig. 1 varies it from 30 to 70 C. A second
+    example uses DCE (dichloroethane, isomer not stated) as solvent A and DCE/ethanol 93:7 as B over 30
+    min, detected at 233 nm.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Samples were dissolved in the initial mobile phase.
+detection:
+- type: uv
+  settings: 260 nm (233 nm for the DCE-ethanol system)
+results:
+  elution_order: Copolymers with lower styrene content elute later; higher column temperature or lower
+    ethanol content has the same retaining effect.
+  observations: Retention is by hydrogen bonding between silanols and the carbonyl groups of the copolymer.
+    Molar mass dependence is reported as not observed for these copolymers in the review section on LAC.
+pitfalls: null
+references:
+- key: mori1996compositional
+  locator: Section 'A silica gel/chlorinated solvent-ethanol system developed in our laboratory', parts
+    (a) to (c), p. 91 to 92, Fig. 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.length_mm
+  - dimensions.0.mobile_phase.gradient

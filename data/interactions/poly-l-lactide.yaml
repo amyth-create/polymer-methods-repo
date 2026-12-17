@@ -1,0 +1,71 @@
+polymer: poly-l-lactide
+records:
+  - id: int-poly-l-lactide-001
+    stationary_phase: bare-silica
+    column: {product: "Si-100 and Si-300, two columns", vendor: Macherey-Nagel, length_mm: null, id_mm: null, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 1-4-dioxane, percent: 56.25}, {solvent: n-hexane, percent: 43.75}]
+    temperature_C: 50
+    regime: critical
+    molar_mass_range_kg_mol: [2.3, 74]
+    observation: >-
+      Linear butyl-started poly(L-lactide)s with a hydroxyl end group and Mn from 2300 to 74000
+      showed no dependence of elution volume on molar mass. At the same conditions the elution
+      volume of star-shaped poly(L-lactide)s rises with the number of hydroxyl-terminated arms.
+      Two silica columns were used in series, named Si-100 and Si-300, at a flow rate of
+      0.5 mL/min with UV detection at 235 nm. Pore size is left empty because the two columns
+      differ, and the paper gives no column dimensions or particle size.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: "2026-11-19", extractor: "Claude, from the abstract and Section 2.5 of the full text"}
+    references:
+      - {key: biela2003characterization, locator: "Section 2.5 for column, eluent, flow, temperature and detection. Abstract and Fig. 1 for the molar mass range."}
+
+  - id: int-poly-l-lactide-002
+    stationary_phase: bare-silica
+    column: {id_mm: null, length_mm: null, particle_um: null, pore_A: null, product: 'Si-100 and Si-300, two columns', vendor: Macherey-Nagel}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 56.25, solvent: 1-4-dioxane}, {percent: 43.75, solvent: n-hexane}]
+    temperature_C: 50
+    regime: full_retention
+    observation: >-
+      Variant of the polymer, not the linear chain: a star with about 13 hydroxyl-terminated
+      poly(L-lactide) arms grown from poly(3-ethyl-3-hydroxymethyloxetane), number-average molar
+      mass 8.3 kg/mol by vapour pressure osmometry (Table 1). At the critical conditions of the
+      linear chain it gave no detectable peak and, according to the authors, left the column
+      only after a very long time. The regime is entered as full retention on that basis. Strong
+      adsorption with very late elution would be the other reading. After acetylation of the
+      hydroxyl ends the same star elutes close to the 3-arm and 6-arm stars. Stars with 2, 3, 4
+      and 6 hydroxyl-terminated arms do elute at these conditions, later the more arms they
+      carry.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: biela2003characterization, locator: "Section 3.3, Fig. 2 (lowest trace) and Fig. 5. Section 2.5 for the conditions. Table 1, entry 11, for the sample."}
+
+  - id: int-poly-l-lactide-003
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 100, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: chloroform, percent: 98.15}, {solvent: 2-propanol, percent: 1.85}]
+    temperature_C: 35
+    regime: critical
+    molar_mass_range_kg_mol: [0.93, 24.4]
+    observation: >-
+      Starting eluent of the second gradient, 81.5 vol % amylene-stabilised chloroform and 18.5
+      vol % of the same chloroform with 10 vol % 2-propanol. The percentages here are calculated
+      from that recipe (18.5 % of 10 % is 1.85 % 2-propanol). The authors call it the critical
+      point of adsorption for pristine PLA chains. Isocratically, standards from PLA 0.5 K to
+      PLA 28 K co-eluted at about 4.82 mL before the gradient started. The molar mass range is
+      the Mw values of those standards in the paper's Table 1 (0.93 to 24.40 kg/mol). The paper
+      does not say which silica surface the column has beyond "silica", and calls it Nuc-OH in
+      other places.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-03', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: eselembungu2024stereochemical, locator: "Results and Discussion, p. 4721 (second gradient, Fig. 7); Experimental, Interaction Chromatography for the column; Table 1 for molar masses."}

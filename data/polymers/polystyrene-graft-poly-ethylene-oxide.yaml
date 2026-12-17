@@ -1,0 +1,20 @@
+id: polystyrene-graft-poly-ethylene-oxide
+name: Polystyrene-graft-poly(ethylene oxide)
+abbreviations: [PS-g-PEO]
+synonyms: []
+class: styrenic
+architecture: graft_copolymer
+components: [polystyrene, poly-ethylene-oxide]
+cas: null
+repeat_unit_smiles: null
+repeat_units: [styrene, ethylene-oxide]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: true
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Polystyrene backbone with poly(ethylene oxide) side chains, made from a PEO macromonomer.
+curation_status: draft

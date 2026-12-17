@@ -1,0 +1,56 @@
+polymer: poly-tetrahydrofuran
+records:
+  - id: int-poly-tetrahydrofuran-001
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18, vendor: null, length_mm: null, id_mm: null, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 50}, {solvent: acetonitrile, percent: 50}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical adsorption point of poly(tetrahydrofuran) as stated in the abstract. It was used to
+      detect poly(tetrahydrofuran) homopolymer in a crude poly(tetrahydrofuran)-block-poly(methyl
+      methacrylate) copolymer. The abstract gives no pore size or molar mass range.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: "2026-11-18", extractor: "Claude, from the publisher abstract"}
+    references:
+      - {key: janco1997separation, locator: "Abstract. Full text not yet consulted."}
+
+  - id: int-poly-tetrahydrofuran-002
+    stationary_phase: bare-silica
+    column: {product: 'FAD minicolumn, nonporous silica (agglutinated Silpearl); which of FAD2 or FAD5 is not stated for Table 2', vendor: null, length_mm: null, id_mm: null, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: toluene, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      Toluene is the adsorbing sample solvent for PTHF on nonporous bare silica; PTHF of 6
+      kg/mol up to 283 kg/mol was reconcentrated (100-fold) and released with THF. The FAD
+      column size used for Table 2 is not given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: nguyen1998reconcentration, locator: "Experimental section; Results and Discussion, p. 5129-5131; Table 2."}
+
+  - id: int-poly-tetrahydrofuran-003
+    stationary_phase: bare-silica
+    column: {product: 'FAD minicolumn, nonporous silica (agglutinated Silpearl); which of FAD2 or FAD5 is not stated for Table 2', vendor: null, length_mm: null, id_mm: null, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: null
+    regime: not_retained
+    recovery_percent: 100
+    observation: >-
+      THF is the desorbing liquid and SEC eluent for PTHF; calibration in THF was done where the
+      polymer is not held back by the FAD column. The 100 percent recovery statement is general
+      for the polymers studied.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: nguyen1998reconcentration, locator: "Experimental section; Results and Discussion, p. 5131; Table 2."}

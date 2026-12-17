@@ -1,0 +1,107 @@
+id: MTH-0231
+title: Gradient separation of a PnBA, PtBA and two-PMMA blend, toluene to THF on bare silica
+summary: A model blend of poly(n-butyl acrylate), poly(t-butyl acrylate) and two PMMAs is separated on
+  bare silica with a multi-step toluene to THF gradient. The gradient was found by computer optimisation
+  with a polymer retention model fitted to three initial runs per component, and gave baseline separation
+  of all four components.
+analytes:
+- polymer: poly-n-butyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak molar mass 22.6 kg/mol. Elutes at very low THF content, close to PtBA.
+- polymer: poly-tert-butyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak molar mass 210 kg/mol. Elutes with PnBA in a simple 10 min gradient and is separated
+    from it only with the optimised multi-step gradient.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Two standards, 24.4 kg/mol and one labelled 263 kg/mol (Table 2 lists Mp 296000 for it, a
+    conflict inside the paper). They elute at about 29 and 36 % THF in a 10 min linear gradient and are
+    resolved by molar mass.
+goals:
+- blend_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.0
+    particle_um: 7
+    pore_A: 1000
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: toluene
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 96.6
+        B: 3.4
+    - time_min: 1
+      percent:
+        A: 96.6
+        B: 3.4
+    - time_min: 1.1
+      percent:
+        A: 95
+        B: 5
+    - time_min: 2
+      percent:
+        A: 94
+        B: 6
+    - time_min: 2.1
+      percent:
+        A: 67
+        B: 33
+    - time_min: 3.5
+      percent:
+        A: 65
+        B: 35
+    - time_min: 4
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 35
+  dwell_volume_mL: 1.05
+  notes: Gradient read from the Fig. 8 caption, where ranges such as 1.1-2 min 5-6 % are taken as linear
+    ramps between the two values. The caption gives the system delay as 1.05 mL. The gradient is the one
+    optimised with the model; the earlier Fig. 7 gradient did not resolve PnBA and PtBA.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: Sample concentrations were 1 to 2 g/L (a range, so not entered as a number).
+detection:
+- type: uv
+  settings: Variable wavelength detector (Agilent G1314A); wavelength not stated
+- type: elsd
+  settings: Polymer Laboratories ELS 1000; no settings given
+results:
+  elution_order: In the 10 min toluene to THF gradient PnBA and PtBA elute first and almost together,
+    then the PMMAs in order of molar mass. The order of the optimised gradient is not stated in words.
+  observations: Predicted and measured peak positions agree well; the largest error is up to 6 % for the
+    second peak.
+pitfalls: The model gives peak positions only, not peak widths, so the two polyacrylates stayed unresolved
+  in the first predicted gradient. Very shallow gradients (80 min) would be needed for PnBA and PtBA with
+  a linear profile.
+references:
+- key: bashir2007predicting
+  locator: Section 2.2 for the column and conditions, Section 3.2 and Fig. 8 caption for the gradient.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient

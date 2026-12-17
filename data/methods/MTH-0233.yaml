@@ -1,0 +1,149 @@
+id: MTH-0233
+title: Comprehensive SEC x RPLC of PEG-based rheology modifiers, methanol ammonium acetate SEC and water
+  acetonitrile gradient on C4
+summary: Hydrophobically end-capped PEG rheology modifiers (PEG-120 methyl glucose dioleate and trioleate,
+  PEG-150 pentaerythrityl tetrastearate) are separated by size on a two-column APC XT set in methanol
+  with ammonium acetate, then each fraction is run on a C4 column with a fast water/acetonitrile gradient
+  to resolve series with 0 to 4 hydrophobes. Several molecular weight distributions are seen in every
+  series.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: PEG backbone with 0 to 4 terminal fatty acid hydrophobes. In 1D SEC the series with more
+    hydrophobes elute later through a weak secondary interaction with the column; in 2D the series separate
+    by hydrophobe count and are weakly molar mass dependent.
+goals:
+- end_group_functionality
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: Acquity UPLC APC XT
+    vendor: Waters
+    length_mm: 30
+    id_mm: 4.6
+    particle_um: 2.5
+    pore_A: 125
+  - stationary_phase: sec-packing-unspecified
+    product: Acquity UPLC APC XT
+    vendor: Waters
+    length_mm: 30
+    id_mm: 4.6
+    particle_um: 1.7
+    pore_A: 45
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: methanol
+    additives:
+    - name: ammonium acetate
+      amount: 100 mM
+      in: A
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: null
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Flow programme rather than a single flow: 0.05 mL/min for the first 8 min, ramped to 0.01 mL/min
+    in 1 min, 0.01 mL/min for 47 min, back to 0.05 mL/min in 1 min, then 0.05 mL/min to 60 min. The slow
+    flow lets the 2D sampling cover the whole peak. Two APC XT columns in series. Other SEC columns (Acquity
+    APC Aq, protein BEH SEC guard) gave worse results or drifting elution volumes. Calibration with PEG
+    standards.'
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c4-bonded-phase
+    product: HALO protein C4
+    vendor: null
+    length_mm: 50
+    id_mm: 3.0
+    particle_um: 3.4
+    pore_A: 400
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 35
+        B: 65
+    - time_min: 0.06
+      percent:
+        A: 35
+        B: 65
+    - time_min: 0.2
+      percent:
+        A: 5
+        B: 95
+    - time_min: 0.8
+      percent:
+        A: 5
+        B: 95
+    - time_min: 0.81
+      percent:
+        A: 35
+        B: 65
+    - time_min: 1.0
+      percent:
+        A: 35
+        B: 65
+  flow_mL_min: 2.0
+  temperature_C: 60
+  dwell_volume_mL: null
+  notes: Gradient repeated every 1.00 min modulation cycle from 9 to 56 min of the run; the first 0.06
+    min at 65 % B flushes the active solvent modulation (ASM) loop, ASM factor 3.0. Idle flow 0.05 mL/min
+    at 0 to 9 min and 56 to 60 min. Percent B is stated without a composition basis. Agilent Poroshell
+    120 Aq-C18 (2.7 um, 2.1 x 50 mm, 120 A) was tried and gave incomplete elution of the high-hydrophobe
+    series and artifacts.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 40
+  cycle_time_min: 1.0
+  notes: Comprehensive SEC x RPLC as the paper's title and conclusions describe it; online with an ASM
+    valve and two multiple heart-cutting valves each carrying six 40 uL loops. Loop volume is as given
+    for the valves.
+sample:
+  solvent: methanol
+  concentration_mg_mL: null
+  injection_volume_uL: 5
+  dissolution: 1 % by weight in methanol with 100 mM ammonium acetate, filtered through 0.2 um PTFE. The
+    5 uL injection volume is stated for the one-dimensional SEC runs.
+detection:
+- type: elsd
+  settings: Agilent 1290 Infinity II; evaporator 80 C, nebulizer 50 C, 1.60 SLM gas, 80 Hz
+- type: ms
+  settings: Agilent 6545XT AdvanceBio Q-ToF, m/z 100-8000, 4 spectra/s; effluent split 10:1 with a Mott
+    splitter between ELSD and MS
+results:
+  elution_order: In 1D SEC the PEG-only series elutes first and series with more hydrophobes later; in
+    2D the series separate by hydrophobe count into a map.
+  observations: All three rheology modifiers contain series with 0 to 4 hydrophobes with different relative
+    abundances, and each series shows more than one molecular weight distribution. Mass profiler and MALDI
+    results agree.
+pitfalls: Aqueous-rich SEC conditions made some SEC columns shrink pores over weeks. Hydrophobes cause
+  secondary column interactions in SEC, so molar mass from PEG calibration is underestimated (about 2.5
+  kDa against MALDI for the trioleate).
+references:
+- key: jing2025analysis
+  locator: Section 2.2.2 for conditions; Sections 3.2.2 and 3.2.3 for development; Figs. 4 to 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.1.product
+  - modulation.type
+  - sample.injection_volume_uL

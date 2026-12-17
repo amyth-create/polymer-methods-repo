@@ -1,0 +1,93 @@
+id: MTH-0317
+title: Chemical composition separation of ethylene-propylene rubbers and polypropylene on Hypercarb, 1-decanol
+  to trichlorobenzene gradient
+summary: Polymers are dissolved in 1-decanol at 160 degrees C, injected on a porous graphite column in
+  1-decanol and desorbed by a 10 min linear gradient to 1,2,4-trichlorobenzene. Ethylene-propylene copolymers
+  elute in order of their ethylene content, and the method separates them from isotactic and atactic polypropylene
+  in blends and in a high-impact polypropylene.
+analytes:
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol:
+  - 29
+  - 165
+  behaviour: Elutes after the gradient starts; elution volume at the peak maximum is linear in average
+    ethylene content (14.2 to 56.1 wt%) and the same for single injections and blends. The range is Mw
+    from Table 1 of the six model rubbers.
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Low molar mass iPP elutes in 1-decanol before the gradient; higher molar mass iPP gives a
+    second peak in the gradient.
+- polymer: atactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes before the EP rubbers in an individual peak.
+- polymer: syndiotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Overlaps with the EP rubber peak.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Fischer Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.8
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: The gradient is stated as linear from the alcohol to TCB with a duration of 10 min. The text
+    does not say how long the isocratic 1-decanol part lasts before it starts, so the 0 min point is the
+    start of the gradient. The Fig. 2 caption gives the column as 100 x 0.45 mm, which conflicts with
+    100 x 4.6 mm in the Experimental section; the latter is used. The same method with 1-octanol as the
+    initial solvent is described for Fig. 6.
+sample:
+  solvent: 1-decanol
+  concentration_mg_mL: null
+  injection_volume_uL: 13
+  dissolution: Dissolved in 1-decanol at 160 degrees C at about 1 to 2 mg/mL for 30 to 100 min.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, gas flow 1.5 L/min, nebulizer 160 C, evaporator 260 C
+results:
+  elution_order: aPP before the EP rubbers; EP rubbers in order of ethylene content; iPP in two peaks.
+    In the hiPP the iPP peaks come first and the EP rubber last.
+  observations: The hiPP rubber phase showed a broad composition distribution, estimated at 20 to 55 wt%
+    ethylene from the calibration of elution volume against ethylene content.
+pitfalls: Behaviour of iPP changed with the batch of 1-decanol, probably because of other alcohols present;
+  small polarity differences (octanol against decanol) change iPP from partly to fully adsorbed. ELSD
+  response depends on the eluent composition, so quantification needs calibration.
+references:
+- key: macko2012separation
+  locator: Section 2.1, 2.5, Section 3, Figs. 2 to 9.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

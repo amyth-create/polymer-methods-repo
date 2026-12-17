@@ -1,0 +1,84 @@
+id: MTH-0455
+title: Oligomer distribution of PEG 400, 1000 and 1500 by methanol-water gradient on C18 silica with ELSD
+summary: Underivatised polyethylene glycols up to an average molecular mass of 1500 are separated into
+  their oligomers on an octadecyl-bonded column with a water to methanol gradient and detected by evaporative
+  light scattering. Acetonitrile gradients gave double peaks or poorer resolution on the three columns
+  tried; methanol on the Waters column gave baseline separation.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 0.4
+  - 1.5
+  behaviour: PEG 400, 1000 and 1500 (nominal grades, the range is read from the grade names) are resolved
+    into oligomer peaks. The authors report that baseline separation holds up to an average molecular
+    mass of 1500 on this column; resolution worsens for larger polymers.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: XTerra RP18
+    vendor: Waters
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 70
+        B: 30
+    - time_min: 50
+      percent:
+        A: 50
+        B: 50
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The paper says the system ran at ambient temperature, so the temperature is left empty. The gradient
+    is stated as 30 to 50 percent methanol after 50 min; water is the complement. A linear shape is implied
+    but not stated. The particle size is printed as "5 mm" in the cached text, which is a lost micro sign.
+    An earlier acetonitrile and water gradient (10 to 50 percent acetonitrile in 25 min, 1 mL/min) was
+    used to compare the Luna C18(2), Synergi MAX-RP and XTerra columns and is not staged as a method.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: Sedex LT-ELSD 85, evaporation temperature 50 C, nitrogen pressure 3.5 bar, gain 10.
+results:
+  elution_order: null
+  observations: Underivatised PEG 400, 1000 and 1500 give resolved oligomer peaks with this gradient,
+    with better repeatability of retention time and peak area than the electrophoresis method of the same
+    paper. The authors point out that the changing droplet size in a gradient complicates validation of
+    the light scattering response.
+pitfalls: The Luna C18(2) column gave double peaks and the Synergi column lost resolution as molar mass
+  rose. The ELSD response is non-linear, so quantification needs calibration. Other PEG grades (below
+  400 or above 1500) need an adapted gradient.
+references:
+- key: brinz2008analysis
+  locator: Section 2.3.1 and 2.3.2 for the columns and method, Section 3.2.1 for the column comparison,
+    Fig. 7 for the chromatograms.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um

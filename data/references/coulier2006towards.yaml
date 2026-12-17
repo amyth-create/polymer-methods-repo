@@ -1,0 +1,18 @@
+id: coulier2006towards
+type: journal_article
+title: Towards early detection of the hydrolytic degradation of poly(bisphenol A)carbonate by hyphenated
+  liquid chromatography and comprehensive two-dimensional liquid chromatography
+authors:
+- Coulier, L.
+- Kaal, E.
+- Hankemeier, T.
+year: 2006
+container: Polymer Degradation and Stability
+volume: '91'
+pages: 271-279
+doi: 10.1016/j.polymdegradstab.2005.05.015
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0046, MTH-0047, int-poly-bisphenol-a-carbonate-001. Not entered: FT-IR, MALDI-TOF-MS deposition conditions and the degradation time curves (Fig. 6) are results rather than HPLC conditions. SEC calibration is against polystyrene. A size exclusion record in chloroform was dropped by the curator: the paper does not state the elution behaviour, and plain size exclusion is out of scope."

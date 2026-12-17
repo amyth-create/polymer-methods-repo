@@ -1,0 +1,69 @@
+id: MTH-0271
+title: Separation of acetal-terminated polystyrene at critical conditions, dichloromethane and n-hexane
+  on amino-silica
+summary: Mono and bis acetal-terminated polystyrene are separated from non-functional polystyrene at the
+  critical composition of polystyrene on amino-silica, CH2Cl2/hexane 63.5:36.5 by weight, 25 degrees C.
+  The authors found this the best of the tested systems for acetal end groups.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 1
+  - 135
+  behaviour: Non-functional first; omega-acetal chains at about 5 min and alpha,omega-acetal chains at
+    about 7.5 min.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: amino-silica
+    product: Nucleosil (column 2)
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: n-hexane
+    elution: isocratic
+    isocratic:
+      A: 63.5
+      B: 36.5
+  flow_mL_min: 1
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Dichloromethane was stabilised with amylene.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Dissolved in the eluent at 0.15 to 0.3 wt.%. The 20 uL is the injection loop volume.
+detection:
+- type: uv
+  settings: 261 nm
+- type: ri
+  settings: Varian RI-4; Fig. 3 states UV or RI
+results:
+  elution_order: Non-functional polystyrene, then omega-acetal, then alpha,omega-acetal.
+  observations: Aldehyde and acid terminated polystyrene are irreversibly adsorbed on amino-silica, so
+    this column serves acetal ends only.
+pitfalls: On silica, acetal polystyrene is irreversibly adsorbed in toluene/hexane and CH2Cl2/hexane.
+references:
+- key: baran2001fractionation
+  locator: Section 3.2.1, Fig. 3, Table 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

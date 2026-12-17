@@ -1,0 +1,113 @@
+id: MTH-0300
+title: Comprehensive RP x HILIC of EO-PO (co)oligomers, C18 acetonitrile-water gradient and aminopropyl
+  silica
+summary: EO-PO block (co)oligomers (Slovanik 1010) are separated by propylene oxide unit number on a C18
+  microbore column with an acetonitrile-water gradient, and each 10 uL fraction is separated by ethylene
+  oxide unit number by HILIC on aminopropyl silica with dichloromethane, ethanol and water. The HILIC
+  mobile phase tolerates the water in the transferred fractions.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers with 5 to 25 PO units and 0 to 2 EO units. RP dimension resolves PO number, HILIC
+    dimension resolves EO number.
+goals:
+- oligomer_separation
+- chemical_composition_distribution
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Zorbax SB-C18
+    vendor: Agilent
+    length_mm: 150
+    id_mm: 1
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 50
+        B: 50
+    - time_min: 120
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.01
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Gradient of 50-100 % acetonitrile in water in 120 min, started at injection. Column hold-up volume
+    about 0.6 mL.
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: amino-silica
+    product: Polaris NH2
+    vendor: Varian
+    length_mm: 50
+    id_mm: 1
+    particle_um: 3
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: ethanol
+    - label: C
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 98.5
+      B: 1.477
+      C: 0.023
+  flow_mL_min: 0.5
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Composition is from the Fig. 6 caption. The experimental section states it as 1.2 % ethanol (+1.5
+    % water) in dichloromethane, which does not match the caption and can be read in more than one way.
+    Not stated whether the temperature of 40 C applies to this dimension separately, the text says the
+    column temperature was kept at 40 C in all experiments.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 10
+  cycle_time_min: 1
+  notes: Two-position 10-port valve with two 10 uL loops, 1 min switching cycle.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 1
+  dissolution: Text says 1 uL of 19 % Slovanik in acetonitrile-water 1:1, the Fig. 6 caption says 3 %
+    Slovanik in acetonitrile. The two statements conflict.
+detection:
+- type: elsd
+  settings: Sedex 75, 60 C, nitrogen 2.4 bar, sensitivity 3 (figure captions give 40 C)
+results:
+  elution_order: In HILIC, oligomers elute by rising EO number. In RP, by rising PO number.
+  observations: Spots for PPG homopolymer, PEG and EO-PO oligomers with 1 and 2 EO and 5-25 PO units fill
+    the contour plot. Few species with 3 or more EO units.
+pitfalls: Non-aqueous normal phase columns are deactivated by water from the RP fractions. Samples in
+  aqueous acetonitrile gave an extra artifact peak on aminopropyl silica in HILIC tests.
+references:
+- key: jandera2006two
+  locator: Sections 2.1-2.3, 3.4, Fig. 6 caption, Fig. 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.1.mobile_phase.isocratic
+  - sample

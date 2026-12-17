@@ -1,0 +1,18 @@
+id: ndiripo2020improving
+type: journal_article
+title: 'Improving chromatographic separation of polyolefins on porous graphitic carbon stationary phases:
+  effects of adsorption promoting solvent and column length'
+authors:
+- Ndiripo, A.
+- Albrecht, A.
+- Pasch, H.
+year: 2020
+container: RSC Advances
+volume: '10'
+pages: 17942-17950
+doi: 10.1039/d0ra00509f
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0514, MTH-0515, MTH-0516, int-isotactic-polypropylene-020, int-atactic-polypropylene-004. Not entered: Behaviour in the other starting solvents (not retained in 1-undecanol and 1-dodecanol for iPP and aPP, retained in decane and dodecane) is stated only for gradient runs and not entered. Peak elution volumes (Table 3) and resolution values (Tables 4 and 5) are not recorded in the schema."

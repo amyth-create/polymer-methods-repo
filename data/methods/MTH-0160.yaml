@@ -1,0 +1,86 @@
+id: MTH-0160
+title: Polystyrene from poly(methyl methacrylate) by LC under limiting conditions of insolubility on bare
+  silica, toluene/methanol 85/15 with a methanol-rich barrier
+summary: A narrow zone of toluene/methanol containing 90 wt% methanol is injected just before the sample
+  on a bare silica column. Polystyrene is insoluble in the zone and is held at its edge, while poly(methyl
+  methacrylate) of similar molar mass passes it and elutes by size exclusion.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 100
+  - 100
+  behaviour: Held back by the non-solvent barrier and eluted behind the barrier, independent of molar
+    mass.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 103
+  - 110
+  behaviour: Not held back; elutes by size exclusion ahead of polystyrene.
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Silpearl
+    vendor: Kavalier
+    length_mm: 300
+    id_mm: 7.8
+    particle_um: null
+    pore_A: 60
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: toluene
+    - label: B
+      solvent: methanol
+    elution: isocratic
+    isocratic:
+      A: 85
+      B: 15
+  flow_mL_min: null
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The barrier is a 100 volume unit zone of toluene/methanol with 90 wt% methanol; the unit is printed
+    as mL in the cached text but the micro sign has been lost, so it is probably microlitres and is not
+    entered as a number. Sample volume and concentration for Fig. 10 are not stated. The barrier valve
+    is operated first and the sample valve within 1 s, so there is no delay to set. The flow rate is not
+    stated. The column is packed in the laboratory. Columns were kept at 30 degrees apart from the temperature
+    series.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Sample volume and concentration for Fig. 10 are not given; the other figures use 1 mg/mL
+    with the volumes printed in mL (micro sign lost).
+detection:
+- type: ri
+  settings: Differential refractometer RIDK 101; the paper names either this or the ELSD without saying
+    which was used for Fig. 10
+- type: elsd
+  settings: Eurosep DDL-21; see above
+results:
+  elution_order: Poly(methyl methacrylate) first (exclusion), polystyrene behind the barrier.
+  observations: Mixtures of two PMMA samples (103 and 110 kg/mol) and of one PMMA with polystyrene of
+    100 kg/mol are separated. A barrier of pure methanol only partly slowed high molar mass PMMA, so the
+    barrier composition matters.
+pitfalls: Narrow-pore packings are needed, because wide-pore packings give skewed or split peaks. A barrier
+  that is too small or too dilute lets low molar mass polystyrene break through. Sample recovery should
+  be checked for each system.
+references:
+- key: berek2006liquidb
+  locator: Results and Discussion, Eluent and Barrier Nature and Composition, Figs. 9 and 10; Experimental
+    Part.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um

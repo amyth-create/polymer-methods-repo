@@ -1,0 +1,86 @@
+id: MTH-0043
+title: Grafting yield of polybutadiene-graft-polystyrene by LC at critical conditions of polystyrene,
+  THF and n-hexane on Nucleosil silica
+summary: Polystyrene is held at its critical point in THF and n-hexane 52.4:47.6 by weight on two Nucleosil
+  columns, so free polystyrene elutes at the total volume while polybutadiene and the graft copolymer
+  elute earlier in exclusion mode. The copolymer peak area at 254 nm, corrected for the polybutadiene
+  contribution from NMR conversion, gives the grafted polystyrene and the grafting yield.
+analytes:
+- polymer: polybutadiene-graft-polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in exclusion mode together with the polybutadiene backbone, separated from free polystyrene.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3.7
+  - 114.2
+  behaviour: Free homopolystyrene elutes at about 6.53 mL independent of molar mass up to about 114 kg/mol.
+goals:
+- block_copolymer_analysis
+- branching_topology
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 300-7
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 7
+    pore_A: 300
+  - stationary_phase: bare-silica
+    product: Nucleosil 1000-7
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 7
+    pore_A: 1000
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-hexane
+    elution: isocratic
+    isocratic:
+      A: 52.4
+      B: 47.6
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Eluent prepared by weighing HPLC grade solvents after 0.2 um PTFE filtration. Whether the two
+    columns are connected in series is not stated explicitly. The paper says the mixture must be accurate
+    to better than 0.1 %.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Reaction samples dried under vacuum at room temperature for 24 h to remove ethylbenzene
+    and styrene, then diluted to 0.5 wt% in the eluent.
+detection:
+- type: uv
+  settings: 254 nm, Waters 2487
+- type: ri
+  settings: Waters 2414
+results:
+  elution_order: Polybutadiene and graft copolymer in exclusion mode (3.50 to 5.90 mL), free polystyrene
+    at about 6.53 mL, stabilisers at 6.60 mL.
+  observations: Grafting yield rose with styrene conversion to about 2.5 percent at about 30 percent conversion
+    for both high-cis and low-cis polybutadiene.
+pitfalls: Polystyrene above about 200 kg/mol is not recovered and sticks to the columns; pure THF must
+  be injected between runs to remove it, otherwise the critical conditions drift. The critical composition
+  needs better than 0.1 % precision.
+references:
+- key: galindo2009polybutadiene
+  locator: Sections 2.4, 3.2 to 3.4 and Tables 1 to 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,78 @@
+id: MTH-0157
+title: Hydroxyl-terminated polybutadiene against unfunctionalised chains by isothermal normal-phase interaction
+  chromatography, diol silica, isooctane/THF 96/4 at 50 degrees
+summary: Polybutadienes with one primary alcohol chain end are separated from the non-functionalised chains
+  of the same sample on diol silica at 50 degrees. The area ratio of the two peaks gives the degree of
+  end-capping at molar masses up to 200 kg/mol, where NMR cannot quantify it.
+analytes:
+- polymer: polybutadiene
+  molar_mass_range_kg_mol:
+  - 29.4
+  - 203.1
+  behaviour: Non-functionalised chains elute near the solvent peak (size exclusion order up to about 160
+    kg/mol, just after it for 200 kg/mol); chains with the alcohol end group elute after the solvent peak
+    at 6.0 to 9.5 mL (30 to 140 kg/mol) and at about 9.0 and 15 mL for the 160 and 200 kg/mol samples.
+goals:
+- end_group_functionality
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: diol-silica
+    product: Nucleosil
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 96
+      B: 4
+  flow_mL_min: null
+  temperature_C: 50
+  dwell_volume_mL: null
+  notes: Flow was 0.5 mL/min for PBd160 and PBd200 (Fig. 8) and 1 mL/min for the other samples (Fig. 9).
+    Sample concentration and injection volume are stated only for the TGIC samples and are left empty.
+    Lower temperatures (38 degrees) retain the functionalised chains on the column (supporting figure).
+    Isooctane is entered as 2,2,4-trimethylpentane.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Dissolved in the eluent mixture.
+detection:
+- type: lals
+  settings: Right angle light scattering detector
+- type: ri
+  settings: Used as concentration detector for the peak areas
+- type: uv
+  settings: 215.1 nm for polybutadiene
+results:
+  elution_order: Non-functionalised chains first, functionalised chains much later; among functionalised
+    chains the higher molar mass elutes first.
+  observations: Every end-capped sample contained non-functionalised chains (functionalisation 52 to 96
+    percent by Gaussian deconvolution, Table 1). Small extra peaks in the nominally non-functionalised
+    samples and a coupled-chain shoulder in PBd70-OH are attributed to termination by impurities.
+pitfalls: Conditions are close to critical for the polybutadiene backbone but not exactly critical, so
+  a small molar mass effect remains. The functionalised chains are lost at lower temperature.
+references:
+- key: hutchings2015normal
+  locator: Section 2.1; Section 3.2, Figs. 8 and 9, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,20 @@
+id: poly-styrene-co-ethyl-acrylate
+name: Poly(styrene-co-ethyl acrylate)
+abbreviations: []
+synonyms: []
+class: styrenic
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [styrene, ethyl-acrylate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Radical copolymers at low conversion, 20, 52, 53, 70 and 93 mol percent ethyl acrylate (OCR of
+  the labels is damaged).
+curation_status: draft

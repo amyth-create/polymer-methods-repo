@@ -1,0 +1,288 @@
+polymer: poly-propylene-oxide
+records:
+  - id: int-poly-propylene-oxide-001
+    stationary_phase: polyhydroxy-silica
+    column: {product: Ascentis Express OH5, vendor: Sigma-Aldrich, length_mm: 50, id_mm: 2.1, particle_um: 2.7, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-2-4-trimethylpentane, percent: 65}, {solvent: tetrahydrofuran, percent: 35}]
+      percent_is_approximate: true
+    temperature_C: 22
+    regime: critical
+    molar_mass_range_kg_mol: [1, 8]
+    observation: >-
+      Poly(propylene glycol) diols of 1, 2 and 8 kg/mol elute before the onset of a gradient that
+      starts at this composition, with little to no effect of molar mass. The authors call the
+      conditions near-critical. They did not determine the critical composition itself.
+      Butanol-started mono-ols of 0.75 and 3 kg/mol behave the same way. Glycerol-started triols
+      are retained more strongly and show a molar mass effect.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: "2026-11-18", extractor: "Claude, from the full text"}
+    references:
+      - {key: groeneveld2021fast, locator: "Section 3.1 with Fig. 2a, and Section 3.2 with Fig. 4."}
+
+  - id: int-poly-propylene-oxide-002
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 100, product: Prodigy ODS3, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 33, solvent: acetonitrile}, {percent: 67, solvent: water}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      At the critical point of PEO, PPO is retained and elutes after the void volume as resolved
+      oligomers. Retention grows steeply with each PO unit. On the 100 Å column a PO block of
+      about nine units is baseline separated, and longer blocks are said to interact too
+      strongly to elute. More acetonitrile (40 to 59 %) weakens the retention. The statement is
+      made for PPO and for the PO block of EO-PO block copolymers.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2020critical, locator: "Section 3.2.1, Section 3.2.2, Fig. 3A and Fig. 4A."}
+
+  - id: int-poly-propylene-oxide-003
+    stationary_phase: c18-silica
+    column: {id_mm: null, length_mm: null, particle_um: null, pore_A: null, product: null, vendor: null}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 37, solvent: acetone}, {percent: 63, solvent: water}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      In the acetone and water eluent that is critical for PEO, PPO is so strongly retained that
+      only the lowest oligomers elute. Higher oligomers would count as fully retained, but the
+      paper gives no limit. The column used is not identified.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2020critical, locator: "Section 3.2.4."}
+
+  - id: int-poly-propylene-oxide-004
+    stationary_phase: c18-silica
+    column: {id_mm: null, length_mm: null, particle_um: null, pore_A: null, product: null, vendor: null}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 87, solvent: methanol}, {percent: 13, solvent: water}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      In methanol and water 87:13, critical for PEO, the oligomers of a PPG of nominal 1 K are
+      separated within fifteen minutes, so PPO is weakly retained in adsorption order. The same
+      eluent does not resolve the PO oligomers of the poloxamer EO11-PO16-EO11 well. The column
+      used is not identified, only that it is the same as for the acetone and water eluent.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2020critical, locator: "Section 3.2.4 and Fig. 6."}
+
+  - id: int-poly-propylene-oxide-005
+    stationary_phase: poly-divinylbenzene
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 500, product: Jordi Gel DVB 500 RP, vendor: Jordi}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 92.42, solvent: acetone}, {percent: 7.58, solvent: water}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical point of adsorption of the propylene oxide unit, found from elution volumes of
+      poly(propylene glycol)s of different molar mass in acetone-water of varying composition
+      (Fig. 1). The running text places it at about 90 % acetone, the captions of Figs. 2 and 3
+      give 92.42 wt% acetone as the critical composition, and the abstract rounds it to 92:8 by
+      weight. Water is the remainder. All poly(propylene glycol)s elute clearly behind the
+      solvent peak although they are at the critical point. The molar masses of the
+      poly(propylene glycol)s are shown only in the figures. Mobile phases were mixed by mass
+      and checked by density measurement.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2005characterization, locator: "Section 3 for the column and temperature. Section 4 with Figs. 1 and 2 (captions) for the composition. Abstract for the rounded ratio."}
+
+  - id: int-poly-propylene-oxide-006
+    stationary_phase: peg-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 120, product: Discovery HS-PEG, vendor: Supelco}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 45.58, solvent: acetone}, {percent: 54.42, solvent: water}]
+      percent_is_approximate: true
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical point of adsorption of the propylene oxide unit in acetone-water. The text says
+      about 45 % (w/w) acetone, which settles that the 45:55 ratio of the abstract is acetone to
+      water. The paper never singles out one exact critical value for this column: the
+      chromatograms of the homopolymers (Fig. 5) were run at 45.58 wt% acetone, entered here,
+      and those of the block copolymers (Figs. 6 and 7, Table 4) at 44.52 wt%. Water is the
+      remainder. The poly(propylene glycol)s elute roughly at the void volume, almost together
+      with the water peak. Higher poly(propylene glycol)s are no longer soluble in an eluent of
+      this composition, which limits the system to short propylene oxide blocks. No molar mass
+      limit is given for that.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2005characterization, locator: "Section 3 for the column and temperature. Section 4 with Figs. 4 and 5 (captions) for the composition."}
+
+  - id: int-poly-propylene-oxide-007
+    stationary_phase: diol-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 100, product: Nucleosil 100-5 OH, vendor: Macherey-Nagel}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 78.54, solvent: acetone}, {percent: 21.46, solvent: water}]
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      At the critical composition of the ethylene oxide unit on the diol phase poly(propylene
+      glycol)s elute in size exclusion mode. Their molar masses are shown only in Fig. 9.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2005characterization, locator: "Section 4 and Fig. 9 (caption). Section 3 for the column and temperature."}
+
+  - id: int-poly-propylene-oxide-008
+    stationary_phase: bare-silica
+    column: {product: Ascentis Express HILIC, vendor: Merck Sigma-Aldrich, length_mm: 150, id_mm: 4.6, particle_um: 2.7, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: acetonitrile, percent: 93.75}, {solvent: water, percent: 6.25}]
+    temperature_C: 40
+    regime: critical
+    observation: >-
+      Critical conditions for the PPG backbone of dGE-PPG and its by-products, found from
+      extracted ion chromatograms of single oligomers. At 97 % acetonitrile the oligomer elution
+      order is the reverse of that at 92 %, so the critical point lies between them and was
+      fixed at 93.75 %. The analytes carry different polar end groups (diglycidyl ether,
+      monoglycidyl ether, hydrolysed, plain PPG), so the sample elutes by end group. The basis
+      of the percentages is not stated. The column is described as a core-shell bare silica
+      column in the introduction.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: hagenhoff2026high, locator: "Section 2.2 for column and temperature, Section 3 and Figs. 3 and 4 for the critical composition."}
+
+  - id: int-poly-propylene-oxide-009
+    stationary_phase: c18-silica
+    column: {product: Spherisorb S5 ODS2, vendor: Phase Separations, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 80}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 60}, {solvent: water, percent: 40}]
+    temperature_C: 25
+    regime: adsorption
+    observation: >-
+      Polypropylene glycol shows adsorption order (retention rising with chain length) across 20
+      to 90 % acetone in water; the 60 % point is the one with an explicit figure caption. The
+      authors conclude that critical conditions cannot be reached in acetone/water on these C18
+      phases at the studied temperature. The caption names the column as S5W ODS2, taken to be
+      the same S5 ODS2 column. The acetone percentage is read as mass percent because mobile
+      phases were mixed by mass.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: gorbunov1998reversed, locator: "Section 4 and Fig. 6b caption; Section 2 for the column."}
+
+  - id: int-poly-propylene-oxide-010
+    stationary_phase: c18-silica
+    column: {product: Prodigy ODS3, vendor: Phenomenex, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 85}, {solvent: water, percent: 15}]
+      percent_is_approximate: true
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      From the interaction-parameter plot of PPG on this column (Fig. 5), the critical
+      adsorption point is reached only in THF-water, at roughly 85 wt.% THF; acetone-water and
+      methanol-water do not reach it in the range measured. The authors hedge the value with
+      "approximately". The water share is the remainder. The basis is wt.% because eluents were
+      mixed by mass. Temperature is the thermostat setting stated for all measurements.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2007data, locator: "Section 2 for the column, mixing by mass and 25.0 C; Section 3 and Fig. 5 for the critical composition."}
+
+  - id: int-poly-propylene-oxide-011
+    stationary_phase: c18-silica
+    column: {product: Chromolith Performance RP-18e 100-4.6, vendor: Merck, length_mm: 100, id_mm: 4.6, particle_um: null, pore_A: 130}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 60.22}, {solvent: water, percent: 39.78}]
+    temperature_C: 25
+    regime: adsorption
+    observation: >-
+      PPG 725 oligomers were separated by isocratic LAC on a silica monolith and their elution
+      volumes were compared with values predicted from interaction parameters measured on the
+      Prodigy column (Fig. 11). The water share is the remainder to 100.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2007data, locator: "Section 2 for the column, Section 3 and Fig. 11 for the run."}
+
+  - id: int-poly-propylene-oxide-012
+    stationary_phase: poly-divinylbenzene
+    column: {product: Jordi Gel DVB 500 RP, vendor: Jordi, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 500}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 91.73}, {solvent: water, percent: 8.27}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical adsorption point for the PO unit on the polymer column, used so that EO blocks
+      elute in size exclusion mode and poloxamers separate by EO block length. The text gives
+      the point as about 90 % acetone and the Fig. 4 chromatograms (PPG 1000 and two poloxamers)
+      use 91.73 wt-%. The box temperature of all measurements is printed as 25.08C and is read
+      as 25.0 °C.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2006characterization, locator: "Results and Discussion pp. 22-23, Fig. 3, Fig. 4 caption; Experimental p. 20-21 for column and temperature."}
+
+  - id: int-poly-propylene-oxide-013
+    stationary_phase: c18-silica
+    column: {product: Novapak C18, vendor: Waters, length_mm: 300, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: methanol, percent: 80}, {solvent: water, percent: 20}]
+    temperature_C: 25
+    regime: adsorption
+    observation: >-
+      In the eluent that is critical for EO, PPG oligomers (average molar mass up to about 1000
+      g/mol) are separated almost to baseline in adsorption mode, with oligomers of equal PO
+      number eluting together whatever the EO content of triblock copolymers.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2006characterization, locator: "p. 25 text and Conclusions p. 26."}
+
+  - id: int-poly-propylene-oxide-014
+    stationary_phase: ps-dvb
+    column: {product: PLRP-S, vendor: Agilent Technologies, length_mm: 150, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 15.6}, {solvent: acetonitrile, percent: 84.4}]
+    temperature_C: 25
+    regime: full_retention
+    observation: >-
+      At the critical composition of poly(propylene phthalate), the poly(propylene oxide)
+      homopolymer of Mn 33.5 kg/mol (PPO-2) stayed on the column. A lower molar mass one (PPO-1,
+      Mn 17.3 kg/mol) was eluted at the largest elution volume, but the paper does not name its
+      regime, so it has no record. The authors read the contrast as a strong molar mass effect
+      for PPO.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-03', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: zdovc2022influence, locator: "Section LCCC on the PS-DVB Reverse Stationary Phase, p. 7846 (paragraph after Table S1 reference)."}

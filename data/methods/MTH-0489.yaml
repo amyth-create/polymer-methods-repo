@@ -1,0 +1,106 @@
+id: MTH-0489
+title: Reversed-phase gradient HPLC of polysorbate 80 for lot-to-lot comparison, water to acetonitrile/methanol
+  with trifluoroacetic acid on a C18 column (vendor note)
+summary: 'A card in a vendor applications notebook, headed material characterization of polysorbates.
+  A 32 minute gradient from mostly water to mostly acetonitrile/methanol spreads polysorbate 80 into a
+  profile that is compared between four commercial products. A second card in the same notebook, not
+  entered, elutes polysorbate 80 as one peak for quantitation.'
+analytes:
+- polymer: polysorbate
+  molar_mass_range_kg_mol: null
+  behaviour: Polysorbate 80, four commercial products. Elutes as a profile with low molar mass components
+    shown in an inset. Individual species are not named.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Acclaim 300 C18
+    vendor: Thermo Scientific
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 3
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    - label: C
+      solvent: methanol
+    additives:
+    - {name: trifluoroacetic acid, amount: 0.1 parts per 100 parts of solvent, in: null}
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 90
+        B: 8
+        C: 2
+    - time_min: 1
+      percent:
+        A: 90
+        B: 8
+        C: 2
+    - time_min: 33
+      percent:
+        A: 10
+        B: 72
+        C: 18
+    - time_min: 57
+      percent:
+        A: 10
+        B: 72
+        C: 18
+    - time_min: 59
+      percent:
+        A: 10
+        B: 72
+        C: 18
+    - time_min: 64
+      percent:
+        A: 90
+        B: 8
+        C: 2
+  flow_mL_min: 0.4
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The card uses two premixed lines, A acetonitrile/methanol/water/trifluoroacetic acid (8/2/90/0.1)
+    and B the same solvents (72/18/10/0.1), with the table (min, % A, % B) 0 100 0, 1 100 0, 33 0 100,
+    57 0 100, 59 0 100, 64 100 0. The three-solvent percentages entered here are calculated from that
+    table. The basis of the mixing ratios is not stated. The pore size is not stated; 300 is part of the
+    product name.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 2
+  dissolution: Sample solvent and concentration are not stated.
+detection:
+- type: cad
+  settings: null
+results:
+  elution_order: null
+  observations: The card shows a stacked plot of four commercially available polysorbate 80 products
+    to show lot-to-lot variability. It points to a vendor poster on characterization and quantification
+    of polysorbates, which was not read.
+pitfalls: null
+references:
+- key: thermofisher2019surfactants
+  locator: Card "Polysorbates - Material Characterization", nonionic surfactants section.
+evidence: vendor_note
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-24'
+  extractor: Claude, from the text of the vendor's notebook PDF, read without the quote-checking script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - goals
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.columns.0.stationary_phase

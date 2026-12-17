@@ -1,0 +1,19 @@
+id: poly-2-vinylpyridine
+name: Poly(2-vinylpyridine)
+abbreviations: [P2VP]
+synonyms: []
+class: vinyl
+architecture: homopolymer
+cas: 25014-15-7
+repeat_unit_smiles: "*CC(*)c1ccccn1"
+repeat_units: [2-vinylpyridine]
+bigsmiles: "{[$]CC(c1ccccn1)[$]}"
+crystallinity: amorphous
+hansen: null
+detection:
+  uv_chromophore: true
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: null
+curation_status: draft

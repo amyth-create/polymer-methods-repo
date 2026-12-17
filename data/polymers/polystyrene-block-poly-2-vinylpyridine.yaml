@@ -1,0 +1,19 @@
+id: polystyrene-block-poly-2-vinylpyridine
+name: Polystyrene-block-poly(2-vinylpyridine)
+abbreviations: []
+synonyms: []
+class: styrenic
+architecture: block_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [styrene, 2-vinylpyridine]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Home-synthesised anionic diblocks, samples A (about 51 wt % PS) and B (about 79 wt % PS).
+curation_status: draft

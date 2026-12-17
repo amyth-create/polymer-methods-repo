@@ -1,0 +1,80 @@
+id: MTH-0063
+title: Critical adsorption point of polystyrene, THF and n-hexane on two bare silica columns in series,
+  recovery check by ELS and THF injection
+summary: Polystyrene standards are run isocratically in THF/n-hexane 52.4/47.6 wt% at 30 C on 30 nm and
+  100 nm Nucleosil silica columns in series. The UV peaks look critical for all standards, but ELS detection
+  and THF injections show that standards above about 100 kg/mol stay on the columns.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3.7
+  - 935.0
+  behaviour: Standards up to 44 kg/mol are eluted at the critical volume. Standards of 212 kg/mol and
+    above are not eluted and are released by pure THF.
+goals:
+- molar_mass_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 300-7
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 7
+    pore_A: null
+  - stationary_phase: bare-silica
+    product: Nucleosil 1000-7
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 7
+    pore_A: null
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-hexane
+    elution: isocratic
+    isocratic:
+      A: 52.4
+      B: 47.6
+  flow_mL_min: null
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Flow rate is not stated. The column pair was fitted in a 30 C oven on a Waters Alliance 2495
+    system. Pore sizes are 30 nm and 100 nm, given in nm only. After the critical run, 100 uL of pure
+    THF was injected once or several times to displace trapped polymer.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Dissolved in the eluent mixture at 0.5 percent w/w, unless otherwise specified.
+detection:
+- type: uv
+  settings: Waters 2487 at 254 nm. Its peaks at high molar mass come from impurities, not polymer.
+- type: elsd
+  settings: Polymer Laboratories ELS 2100, which shows that PS6 to PS9 are not eluted. No settings given.
+results:
+  elution_order: null
+  observations: Same elution volume for all nine standards by UV, but UV peak areas fall above 100 kg/mol;
+    ELS gave no signal for 212 kg/mol and above. Repeated THF injections recovered all trapped material
+    (Table 2).
+pitfalls: Critical conditions in a theta-solvent mixture do not hold for high molar mass chains, which
+  are trapped on the column. A UV trace alone looks fine and misleads, since the peaks come from impurities.
+references:
+- key: beaudoin2008reduced
+  locator: Sections 2.1, 2.2, 3.1, 3.2 and 4, Figs. 1 to 4, Tables 1 and 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

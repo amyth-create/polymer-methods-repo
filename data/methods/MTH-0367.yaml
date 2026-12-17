@@ -1,0 +1,87 @@
+id: MTH-0367
+title: Gradient elution of polystyrene on a 120 A C18 column with dichloromethane and methanol (uBondapak)
+summary: Polystyrene standards are injected into a methanol-rich eluent in which they are expected to
+  precipitate, and eluted by a linear gradient to pure dichloromethane. On this small-pore column polymer
+  up to 50 kg/mol elutes later than its solubility composition (adsorption), 110 kg/mol elutes at the
+  solubility composition, and larger polymer elutes before it (pre-elution).
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3.6
+  - 929
+  behaviour: Up to 50 kg/mol the peak composition lies above the solubility composition, so adsorption
+    contributes. At 110 kg/mol elution coincides with the solubility composition. At 410 and 929 kg/mol
+    the main peak elutes below it with a tailing profile, because the polymer is excluded from the pores
+    (exclusion limit about 35 kg/mol).
+goals:
+- molar_mass_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: uBondapak C18
+    vendor: Waters
+    length_mm: 300
+    id_mm: 3.9
+    particle_um: 10
+    pore_A: 120
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 50
+        B: 50
+    - time_min: 25
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 0.5
+  temperature_C: 25.0
+  dwell_volume_mL: null
+  notes: The gradient is linear at 2 % per minute from the initial dichloromethane fraction to 100 % dichloromethane.
+    The initial fraction was varied from 10 to 60 % (Table I) and the 50 % start is the one common to
+    all three columns, so the steps above are calculated from the stated rate for a 50 % start (25 min).
+    The column was re-equilibrated by a reverse gradient in 5 min and flushed for 20 min. The degree sign
+    is lost in the cached text for the temperature (printed 25.0).
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: Sample load 0.5 ug per injection. The 200 mg/l stock solutions in 100 % dichloromethane
+    were used for the solubility measurements.
+detection:
+- type: uv
+  settings: 262 nm variable-wavelength UV-VIS
+results:
+  elution_order: Elution composition rises with molar mass up to 50 kg/mol, is level at 110 kg/mol relative
+    to the solubility composition, and falls below it for 410 and 929 kg/mol.
+  observations: The 410 and 929 kg/mol standards give broad tailing peaks, with a small fraction near
+    the solubility composition. The elution composition was independent of the initial composition unless
+    that exceeded the elution composition. Plate number of the column was 8000.
+pitfalls: Polymer excluded from the pores is eluted early and broadly, so selectivity between high molar
+  masses is lost. The authors conclude that dichloromethane-methanol on C18 is unsuitable for such separations.
+  Sample load matters, pre-elution fades at loads of several micrograms.
+references:
+- key: shalliker1991reversed
+  locator: Experimental p. 159, Results Fig. 2a and Table I, Fig. 3, discussion pp. 160 to 163.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

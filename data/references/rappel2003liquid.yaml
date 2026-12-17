@@ -1,0 +1,18 @@
+id: rappel2003liquid
+type: journal_article
+title: 'Liquid chromatography of polyethylene glycol mono- and diesters: functional macromolecules or
+  block copolymers?'
+authors:
+- Rappel, C.
+- Trathnigg, B.
+- Gorbunov, A.
+year: 2003
+container: Journal of Chromatography A
+volume: '984'
+pages: 29-43
+doi: 10.1016/s0021-9673(02)01740-5
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0259, MTH-0260, int-poly-ethylene-oxide-059, int-poly-ethylene-oxide-060, int-poly-ethylene-oxide-061, int-poly-ethylene-oxide-062, int-poly-ethylene-oxide-063, int-poly-ethylene-oxide-064, int-poly-ethylene-oxide-065, int-poly-ethylene-oxide-066. Not entered: Step-gradient method (Fig. 12, System B, ELSD) not staged because no step times are given and the text says 60 to 90 wt.% acetone while the Fig. 12 caption says 60 to 85. Methanol-water on Prodigy ODS(3) gave only a plateau of near-critical behaviour at 80 to 100 wt.% methanol, not a single composition. Theory sections omitted. Curator: dropped an exclusion record with no stated eluent composition."

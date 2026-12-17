@@ -1,0 +1,40 @@
+polymer: poly-styrene-co-acrylonitrile
+records:
+  - id: int-poly-styrene-co-acrylonitrile-001
+    stationary_phase: c18-silica
+    column: {product: Develosil ODS, vendor: Nomura Chemical, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: chloroform, percent: 100}]
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      With chloroform (containing 1 % ethanol as stabiliser) as the mobile phase all four
+      copolymers (14.8, 19.6, 26.2 and 32.3 wt% acrylonitrile) elute at 2.0 mL, the interstitial
+      volume, which the authors equate with the exclusion limit of size exclusion
+      chromatography. Small molecules elute at 3.0 mL. Up to 20 % n-hexane in chloroform gives
+      the same result. The temperature is printed as 25 C, read as 25 degrees Celsius.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mori1993elution, locator: "Experimental; Isocratic elution, first paragraph."}
+
+  - id: int-poly-styrene-co-acrylonitrile-002
+    stationary_phase: c18-silica
+    column: {product: Develosil ODS, vendor: Nomura Chemical, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: n-hexane, percent: 100}]
+    temperature_C: 25
+    regime: precipitation
+    observation: >-
+      With n-hexane alone the copolymer with 32.3 wt% acrylonitrile, injected in chloroform,
+      precipitates on the column immediately. The 26.2 % copolymer mostly precipitates, while
+      the 19.6 and 15 % ones still show a peak at 3.0 mL because chloroform around the molecules
+      delays contact with hexane.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mori1993elution, locator: "Isocratic elution, Figs. 1 to 4 and discussion."}

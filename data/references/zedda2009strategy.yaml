@@ -1,0 +1,21 @@
+id: zedda2009strategy
+type: journal_article
+title: A strategy for the systematic development of a liquid chromatographic mass spectrometric screening
+  method for polymer electrolyte membrane degradation products using isocratic and gradient phase optimized
+  liquid chromatography
+authors:
+- Zedda, M.
+- Tuerk, J.
+- Teutenberg, T.
+- Peil, S.
+- Schmidt, T.
+year: 2009
+container: Journal of Chromatography A
+volume: '1216'
+pages: 8910-8917
+doi: 10.1016/j.chroma.2009.10.052
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives no records. Not entered: The paper separates small-molecule membrane degradation products, not polymers, so there are no polymer conditions to stage."

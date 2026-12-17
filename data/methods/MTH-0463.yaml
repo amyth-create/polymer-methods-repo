@@ -1,0 +1,74 @@
+id: MTH-0463
+title: Cyclic oligomers of polyamide 6 by isocratic RP-HPLC, aqueous acetic acid and methanol on C18 silica
+summary: A methanol extract of polyamide 6 is injected directly on a LiChrosorb RP-18 column and eluted
+  with aqueous acetic acid and methanol 70:30. Caprolactam and the cyclic oligomers up to the heptamer
+  are resolved and quantified by UV at 210 nm.
+analytes:
+- polymer: polyamide-6
+  molar_mass_range_kg_mol: null
+  behaviour: Caprolactam and cyclic dimer to heptamer are resolved; the pentamer, hexamer and heptamer
+    elute at 27, 37 and 45 min. Peaks were identified with oligomers collected by GPC.
+goals:
+- oligomer_separation
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: LiChrosorb RP-18
+    vendor: Merck
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: methanol
+    additives:
+    - name: acetic acid
+      amount: 5 mmol (concentration unit garbled in the cached text)
+      in: A
+    elution: isocratic
+    isocratic:
+      A: 70
+      B: 30
+  flow_mL_min: 0.64
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Column dimensions and temperature are not stated. The flow rate is printed "0_64 ml;imin_" in
+    the cached text and read as 0.64 mL/min. The acetic acid concentration is printed "(:5 mmol)" and
+    is kept as printed.
+sample:
+  solvent: methanol
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Polyamide 6 turnings extracted in methanol (125:1 w/w) under reflux for 1 h; the extract
+    was injected directly. Injection volume is garbled in the text ("7-M").
+detection:
+- type: uv
+  settings: 210 nm, Spectra-Physics SP 8400
+results:
+  elution_order: Caprolactam, then cyclic dimer, trimer, tetramer and higher cyclic oligomers (peaks numbered
+    in order in Fig. 1).
+  observations: Table I gives monomer and cyclic oligomer contents for polyamide 6 made at 260, 270 and
+    280 C and for an industrial extract.
+pitfalls: null
+references:
+- key: krajnik1982high
+  locator: Experimental, Equipment; Fig. 1; Results and Discussion.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.flow_mL_min
+  - dimensions.0.mobile_phase.additives

@@ -1,0 +1,71 @@
+id: MTH-0493
+title: Alkyl chain separation of octylphenol and nonylphenol ethoxylates (IGEPAL CA-630, CO-630) in reversed-phase
+  mode, 55/45 acetonitrile/water on a mixed-mode silica column
+summary: Two alkylphenol ethoxylates with the same average EO number but C8 and C9 alkyl groups are separated
+  on the mixed-mode column in reversed-phase mode with 55/45 acetonitrile/water. Each surfactant gives
+  one baseline-resolved peak because the EO oligomers collapse together, whereas a C8 column at 70/30
+  resolved both alkyl chain and EO number.
+analytes:
+- polymer: ethoxylated-octylphenol
+  molar_mass_range_kg_mol: null
+  behaviour: IGEPAL CA-630 (C8 alkyl), one peak with EO oligomers not resolved.
+- polymer: oligoethylene-glycol-nonylphenyl-ether
+  molar_mass_range_kg_mol: null
+  behaviour: IGEPAL CO-630 (C9 alkyl), one peak with EO oligomers not resolved.
+goals:
+- end_group_functionality
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: mixed-mode-hilic-rp
+    product: Acclaim Mixed-Mode HILIC-1
+    vendor: Dionex
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 125
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 55
+      B: 45
+  flow_mL_min: 1.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The caption gives acetonitrile/D.I. water 55/45 for the new phase (70/30 for the Acclaim 120
+    C8 comparison column). Reversed-phase mode with no buffer. The paper presents the IGEPAL CA-630 sample
+    as octylphenol (C8) and CO-630 as nonylphenol (C9) ethoxylate.
+sample:
+  solvent: null
+  concentration_mg_mL: 0.1
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: uv
+  settings: 225 nm
+results:
+  elution_order: null
+  observations: Two baseline-resolved single peaks, one per surfactant, based on alkyl chain hydrophobicity.
+    The paper does not say which elutes first in the text.
+pitfalls: Separation of EO oligomers is suppressed in reversed-phase mode, so the method gives alkyl chain
+  information, not the EO distribution.
+references:
+- key: liu2008hydrophilic
+  locator: Fig. 7 caption, Section 3.4.1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-24'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

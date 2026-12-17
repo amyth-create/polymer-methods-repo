@@ -1,0 +1,93 @@
+id: MTH-0119
+title: Solvent gradient HPLC of propylene-ethylene copolymer and TREF fractions on porous graphitic carbon,
+  1-decanol to 1,2,4-trichlorobenzene at 160 C
+summary: Propylene-ethylene random copolymer and its TREF fractions are injected on a Hypercarb column
+  and eluted by a 10 min linear gradient from 1-decanol to TCB. Copolymers with more ethylene are adsorbed
+  more strongly and elute later, while low molar mass isotactic PP elutes in 1-decanol before the gradient.
+analytes:
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: Retained on Hypercarb and eluted in the gradient, later with higher ethylene content (2.1
+    to 22.0 mol% in the TREF fractions).
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Partly unretained in 1-decanol (low molar mass chains) and partly eluted just after the gradient
+    starts.
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Strongly retained, average retention volume 5.80 mL for a 260 kg/mol sample.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+    count: 1
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+    - time_min: 30
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.5
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: The text says both ovens, one for the column and one for the injector, were kept at 160 C. The
+    gradient is linear to 100 percent TCB within 10 min after injection, held for 20 min, then returned
+    to 100 percent 1-decanol. The basis v/v is read from the phrase volume fraction of TCB. Fig. 3 puts
+    the start of the gradient at 2.8 mL. A slower gradient of 20 min (10 mL) with 50 uL of a 1.2 mg/mL
+    solution was used for the 40 C TREF fraction (Fig. 6b), without a stated hold time. Solvents were
+    used as received.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 1000, gas flow 1.5 SLM, nebuliser 160 C, evaporator 270 C
+results:
+  elution_order: Low molar mass isotactic PP elutes in 1-decanol (peak at 1.34 mL for the bulk sample).
+    Copolymers elute after the start of the gradient, from about 2.94 mL for the bulk sample, with later
+    elution at higher ethylene content (for example 3.01, 3.11 and 3.24 mL for the 90, 80 and 60 C fractions).
+  observations: The bulk sample behaves like isotactic PP, and the high-ethylene copolymers are hardly
+    visible in it because of their low weight fraction and low ELSD response. They can be seen only after
+    TREF enrichment. The injected concentration is given as 1.0 to 1.2 mg/mL, so no single value is entered.
+pitfalls: The ELSD response factor differs between the TREF fractions, so peak areas are not directly
+  comparable. A broad composition distribution and low weight fraction hide the high-ethylene copolymers
+  in the bulk sample.
+references:
+- key: liu2017chemical
+  locator: Section 2.3, Section 3, Figs. 1, 3, 4 and 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

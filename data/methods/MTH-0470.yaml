@@ -1,0 +1,83 @@
+id: MTH-0470
+title: Gradient adsorption chromatography of polystyrene-block-poly(methyl methacrylate) with chloroform
+  and ethanol on 30 Å silica
+summary: 'Block copolymers made with a polymeric peroxide are separated on a small silica gel column with
+  a linear chloroform and ethanol gradient. Three peaks appear: the first with PS homopolymer and copolymer,
+  the second a copolymer, the third copolymer with PMMA homopolymer. Fractions were analysed by IR for
+  composition and by SEC for molar mass.'
+analytes:
+- polymer: polystyrene-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Three peaks irrespective of the monomer feed. Peak 1 eluted at the interstitial volume and
+    did not adsorb, peak 3 moved to higher retention volume at higher column temperature, peak 2 kept
+    its position. Fractions of sample MS-50B differed in MMA content and molar mass.
+goals:
+- block_copolymer_analysis
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Nomura Chemical silica gel (Setoh 489)
+    vendor: Nomura Chemical
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 30
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: ethanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 99.0
+        B: 1.0
+    - time_min: 15
+      percent:
+        A: 95.5
+        B: 4.5
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Linear change from chloroform/ethanol 99.0/1.0 to 95.5/4.5 in 15 min, then held at the final
+    composition until the end of the run (end time not stated). The sample was injected 1 min after the
+    gradient started. The column was also run at 35 and 40 °C (Fig. 2). Chloroform was freed of its ethanol
+    stabiliser. A second gradient starts from pure chloroform (Fig. 3); it is described in the text but
+    not staged. The particle size is printed as 5 pm (µm read) and not entered.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 100
+  dissolution: Samples dissolved in the initial mobile phase at 0.1 % (unit basis not stated, not converted);
+    injection volume 0.1 mL.
+detection:
+- type: uv
+  settings: 254 nm (Jasco WIDEC-100 VI)
+- type: ri
+  settings: Jasco RID-300, connected in series for the SEC runs
+results:
+  elution_order: Peak 1 (PS homopolymer with copolymer), peak 2 (copolymer), peak 3 (copolymer with PMMA
+    homopolymer at its rear end).
+  observations: Chromatograms were similar for samples MS-9, MS-7 and MS-5 of different monomer feed,
+    so composition differences are not resolved by retention alone.
+pitfalls: Block copolymers of different composition can appear at the same retention volume, and peak
+  1 contains polystyrene homopolymer together with copolymer.
+references:
+- key: mori1989separation
+  locator: Experimental (p. 96); Results and Discussion pp. 97-101, Figs. 1-3, Table II.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

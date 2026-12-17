@@ -1,0 +1,18 @@
+id: kramer2000line
+type: journal_article
+title: On-line coupling of gradient-HPLC and1H NMR for the analysis of random poly[(styrene)-co-(ethyl
+  acrylate)]s
+authors:
+- Krämer, I.
+- Hiller, W.
+- Pasch, H.
+year: 2000
+container: Macromolecular Chemistry and Physics
+volume: '201'
+pages: 1662-1666
+doi: 10.1002/1521-3935(20000901)201:14<1662::aid-macp1662>3.0.co;2-j
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0478. Not entered: The NMR acquisition parameters are not HPLC conditions and are only mentioned in the notes. No behaviour records because no isocratic regime is stated."

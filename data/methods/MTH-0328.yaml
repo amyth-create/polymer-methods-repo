@@ -1,0 +1,101 @@
+id: MTH-0328
+title: LCCC at critical conditions of d-PS by SEC two-dimensional LC of protonated and deuterated polystyrene
+  blends on silica
+summary: First dimension at the critical point of d-PS on Nucleosil Si with THF/cyclohexane, second dimension
+  SEC in THF. Only the higher molar mass blend (sample 6) gave a clear improvement over one-dimensional
+  LCCC.
+analytes:
+- polymer: deuterated-polystyrene
+  molar_mass_range_kg_mol:
+  - 28.4
+  - 49
+  behaviour: Critical in the first dimension, later.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 38.64
+  - 72.45
+  behaviour: SEC order in the first dimension, earlier.
+goals:
+- blend_separation
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil Si 300Å
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: cyclohexane
+    elution: isocratic
+    isocratic:
+      A: 23
+      B: 77
+  flow_mL_min: 0.04
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Instrument 1. Column and composition taken from the d-PS critical conditions named in Section
+    3.6; the 30 C of those conditions is not entered because Section 2.4 does not repeat it.
+- mode: sec
+  columns:
+  - stationary_phase: ps-dvb
+    product: PSS Linear M SDV
+    vendor: PSS
+    length_mm: 50
+    id_mm: 20
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 4.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The text prints 50 mm x 20 mm i.d., entered as printed.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 100
+  cycle_time_min: null
+  notes: Two 100 uL loops. Cycle time is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: 10
+  injection_volume_uL: 100
+  dissolution: 10 mg/mL of each component, 100 uL injected in the first dimension.
+detection:
+- type: elsd
+  settings: in the second dimension
+results:
+  elution_order: null
+  observations: Sample 5 shows no improvement over LCCC; sample 6 allows both components to be identified,
+    quantified and their molar masses determined.
+pitfalls: null
+references:
+- key: sinha2012comprehensive
+  locator: Sections 2.4 and 3.6, Figs. 5 and 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.1.columns.0.id_mm
+  - dimensions.0.columns.0

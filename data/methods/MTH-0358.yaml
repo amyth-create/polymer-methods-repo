@@ -1,0 +1,68 @@
+id: MTH-0358
+title: HT-TGIC of bimodal HDPE in o-dichlorobenzene on Hypercarb graphite with IR detection
+summary: Chains are adsorbed on three coupled 100 mm Hypercarb columns while cooling and desorbed on heating
+  in ODCB. The three resins eluted at similar volumes with broad distributions, so this mode gave little
+  separation of the components.
+analytes:
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Broad, similar distributions for the three resins, with late elution reflecting strong interaction
+    with graphite.
+goals:
+- chemical_composition_distribution
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 300
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+    count: 1
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-dichlorobenzene
+    elution: temperature_gradient
+    isocratic:
+      A: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Flow was 0.02 mL/min during cooling and 0.5 mL/min during elution. The cooling and heating rates
+    are printed as "10 and 4 C" without a time unit, and the start and end temperatures of the one-dimensional
+    runs are not given, so no temperature programme is staged. Elution volumes were corrected to start
+    at 0 mL by excluding the cooling phase. The column is described as 300 mm made of 3 x 100 mm columns.
+sample:
+  solvent: null
+  concentration_mg_mL: 1.2
+  injection_volume_uL: 200
+  dissolution: null
+detection:
+- type: ir
+  settings: IR detector; branching distribution from the CH3/CH2 absorbance ratio. The authors judge the
+    sensitivity low (IR3 in the text).
+results:
+  elution_order: null
+  observations: The three resins elute at similar volumes with broad distributions, so the method does
+    not resolve the components.
+pitfalls: PE adsorbs at about 130 to 140 C, well above its crystallisation temperature, so the sample
+  sticks rapidly on cooling and the components are not resolved. The desorption window is narrow.
+references:
+- key: ndiripo2022reverse
+  locator: Section 2 (Fig. 5a, Fig. 6) and Section 4, Temperature Gradient Interaction Chromatography.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_program

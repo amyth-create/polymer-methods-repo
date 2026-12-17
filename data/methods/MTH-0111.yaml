@@ -1,0 +1,102 @@
+id: MTH-0111
+title: PMMA on narrow-pore bare silica by liquid chromatography under limiting conditions of adsorption,
+  THF/toluene 35:65 eluent, sample in THF
+summary: PMMA is dissolved and injected in THF, which desorbs it, into a THF/toluene eluent that promotes
+  adsorption on bare silica. The macromolecules stay in the moving zone of THF and elute near the column
+  volume in a narrow peak independent of molar mass, while polystyrene is not held back and elutes in
+  the size exclusion mode. The paper tests pore size, injected volume, temperature and concentration and
+  finds the effect small.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 0.67
+  - 16000
+  behaviour: Elutes within the THF zone near the volume of mobile phase, independent of molar mass. Peaks
+    broaden somewhat for very high molar mass; peak area fell for samples above 65 kg/mol on the 6 nm
+    packing, so recovery is reduced.
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: 233 kg/mol sample elutes in the size exclusion mode, in the column dead volume, without interference
+    from PMMA, also at 100 mg/mL PMMA.
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Silpearl 7 um
+    vendor: Glasswork
+    length_mm: 250
+    id_mm: 4
+    particle_um: 7
+    pore_A: 60
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: toluene
+    additives:
+    - name: 4-tert-butylphenol
+      amount: 0.02 wt% in THF, added after distillation
+      in: A
+    elution: isocratic
+    isocratic:
+      A: 35
+      B: 65
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Barrier: the injected sample solution itself, a zone of pure THF (the desorption-promoting liquid)
+    carrying the dissolved PMMA, so there is no separate barrier injection and no injection delay. Injected
+    volumes 20 to 1000 uL, mostly 50 or 100 uL. The maximum usable volume is limited by the difference
+    between the volume of the small molecules (about the volume of mobile phase) and the excluded volume;
+    1000 uL was still narrow-peaked on column 4. A minimum volume of THF is needed to keep the zone strong
+    enough (Table 1 lists 700 uL for column 4 to reach 100 % THF at the outlet, 900 uL for column 2).
+    The column is column 4 of Table 1 (Silpearl 7 um, 6 nm pores, mobile phase volume 2.92 mL, 11 800
+    plates per m). Its length and inner diameter are garbled in the cached text (read as 250 x 4 mm).
+    Pump flow was checked with a burette and retention volumes corrected. Eluents were prepared by weighing,
+    better than 0.1 %. Flow was 0.5 mL/min for the 100 mg/mL sample. Temperature of 10 to 50 C changed
+    retention only slightly (461 kg/mol: 2.972, 2.969, 3.030, 3.005 mL at 10, 30, 40, 50 C) and peaks
+    were narrower when warmer. Other columns tested: 10, 30, 60 and 100 nm bare silica (Biospher, Separon
+    SGX); narrow pores gave the narrowest peaks. Pore diameter of the Silpearl packing is 6 nm, from Section
+    2.1.'
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 1
+  injection_volume_uL: 100
+  dissolution: Samples dissolved and injected in THF. Concentration generally 1 mg/mL, studied from 0.25
+    to 100 mg/mL.
+detection:
+- type: elsd
+  settings: Polymer Laboratories PL 1000; no settings given. Refractive index not usable because PMMA
+    elutes in the sample solvent zone.
+results:
+  elution_order: PMMA of all molar masses together near the volume of mobile phase, PS earlier in the
+    size exclusion mode.
+  observations: Retention volumes of PMMA 169 and 294 kg/mol varied only between 2.95 and 2.99 mL over
+    0.25 to 4 mg/mL. At 100 mg/mL PMMA (108 kg/mol) with 1 mg/mL PS (233 kg/mol), 100 uL injected, PMMA
+    stayed in the THF zone and PS eluted in the size exclusion mode.
+pitfalls: Peaks broaden and recovery drops for PMMA above 65 kg/mol on the 6 nm packing. Too small an
+  injected volume lets the THF zone dilute below the strength needed to elute PMMA, which then stays on
+  the column. Injected volume above the maximum gives tailing. Wide-pore packings give broader peaks through
+  exclusion within the THF zone. Eluent with more than 35 wt% THF approaches critical conditions, and
+  less than 5 wt% THF is too strong an adsorption promoter (both statements refer to the author's earlier
+  work).
+references:
+- key: snauko2005liquidb
+  locator: Section 2.1 to 2.3, Section 3.1 to 3.4, Table 1 column 4, Figs. 1, 2, 4, 6 and 9.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.length_mm
+  - dimensions.0.columns.0.id_mm

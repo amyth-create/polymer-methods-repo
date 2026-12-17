@@ -1,0 +1,70 @@
+id: MTH-0431
+title: Isocratic normal-phase separation of nonylphenyl ethoxylate oligomers on bare silica in acetonitrile
+summary: Tergitol NP samples with average chain lengths of 4, 8 and 13 ethylene oxide units are separated
+  oligomer by oligomer on underivatised silica with pure acetonitrile. Retention rises with ethoxylate
+  chain length. Water or sodium iodide in the eluent reduces retention and oligomer resolution.
+analytes:
+- polymer: oligoethylene-glycol-nonylphenyl-ether
+  molar_mass_range_kg_mol:
+  - 0.396
+  - 0.792
+  behaviour: Oligomers elute in order of increasing ethoxylate chain length, resolved on silica in 100
+    % acetonitrile.
+goals:
+- oligomer_separation
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: LiChrosphere Si 100
+    vendor: E. Merck
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 2
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: The 2.0 mL/min is from the Fig. 1 caption. The text gives 0.5 mL/min as the default for these
+    normal-phase runs unless stated otherwise (0.5 mL/min in Figs. 2 to 4). A pre-column of the same packing
+    was placed between pump and injector. The packing was uncapped LiChrosphere Si 100, column A.
+sample:
+  solvent: acetonitrile
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Samples were dissolved in the organic solvent of the mobile phase and filtered. The concentration
+    was 2 mg/mL for NP-4 and 10 mg/mL for NP-8 and NP-13 in Fig. 1.
+detection:
+- type: uv
+  settings: 275 nm
+results:
+  elution_order: Oligomers with shorter ethoxylate chains first, then longer chains.
+  observations: Methanol gave similar oligomer separations but shorter retention. Adding 5 to 10 % water
+    or 0.01 M sodium iodide reduced retention and resolution, and the two together removed almost all
+    resolution.
+pitfalls: Salt in the eluent can hide later oligomers or collapse the pattern into one peak. C18 columns
+  with high carbon load gave poor oligomer resolution, and the same authors could not elute PEG from C18
+  in the low acetonitrile percentages of an earlier report.
+references:
+- key: alexander1985liquid
+  locator: Experimental, Results (Normal phase HPLC), Fig. 1 to Fig. 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C

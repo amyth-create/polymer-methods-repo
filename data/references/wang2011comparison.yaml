@@ -1,0 +1,18 @@
+id: wang2011comparison
+type: journal_article
+title: Comparison of void volume, mobile phase volume and accessible volume determined from retention
+  data for oligomers in reversed-phase liquid chromatographic systems
+authors:
+- Wang, M.
+- Mallette, J.
+- Parcher, J. F.
+year: 2011
+container: Journal of Chromatography A
+volume: '1218'
+pages: 2995-3001
+doi: 10.1016/j.chroma.2011.03.037
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives no records. Not entered: Column dead-volume study on oligomers (PEG 300 to 600, polystyrene 820) with no stated elution regime at a defined eluent composition and temperature, and no separation method of a polymer, so nothing was staged."

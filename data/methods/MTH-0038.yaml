@@ -1,0 +1,83 @@
+id: MTH-0038
+title: Ethylene oxide block length of poloxamers at critical conditions of the propylene oxide block,
+  acetone-water on a poly(divinylbenzene) column
+summary: At the critical point of the propylene oxide unit on a wide-pore poly(divinylbenzene) reversed-phase
+  column, the propylene oxide block does not contribute to retention and the triblock copolymers elute
+  in size exclusion order by their ethylene oxide blocks. Poly(propylene glycol) homopolymer elutes behind
+  the solvent peak and is separated from copolymers with large enough ethylene oxide blocks. The paper
+  recommends this column for samples with long propylene oxide blocks.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in size exclusion order according to the ethylene oxide blocks, before the solvent
+    peak.
+- polymer: poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolymer at its critical point. All molar masses elute together, clearly behind the solvent
+    peak.
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolymer elutes in size exclusion mode. The lower ones merge with the solvent peak.
+goals:
+- block_copolymer_analysis
+- blend_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: poly-divinylbenzene
+    product: Jordi Gel DVB 500 RP
+    vendor: Jordi
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 500
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 92.42
+      B: 7.58
+  flow_mL_min: 0.5
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: 'Mobile phases were mixed by mass, vacuum degassed and checked by density measurement. Two systems
+    were used: one with manual injection through a 50 µL loop and a refractive index detector, one with
+    an autosampler with a 20 µL loop and an evaporative light scattering detector. Both carried the DDS70
+    density detector, for which the vocabulary has no term.'
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: ri
+  settings: Bischoff 8110, coupled to the DDS70 density detection system. The published chromatograms
+    on this column use RI.
+results:
+  elution_order: Block copolymers by falling size of the ethylene oxide blocks, then the solvent peak,
+    then poly(propylene glycol).
+  observations: The molar mass distribution of the ethylene oxide blocks obtained on this column agrees
+    well with the one obtained on the poly(ethylene glycol) phase (Figs. 14 and 16).
+pitfalls: Because of the large pores the column has poor selectivity for ethylene oxide blocks of low
+  molar mass. The critical homopolymer does not elute at the solvent peak but behind it. The sample concentration
+  of 3.0 to 10.0 g/L is stated in the paragraph on the size exclusion measurements and is not clearly
+  extended to these runs. The sample solvent is not stated.
+references:
+- key: trathnigg2005characterization
+  locator: Section 3 for system, column, flow and temperature. Section 4 with Figs. 1 to 3 for the separation.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

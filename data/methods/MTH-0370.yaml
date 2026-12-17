@@ -1,0 +1,80 @@
+id: MTH-0370
+title: LCCC-NMR of polystyrene-b-polyisoprene at the critical point of polystyrene, THF and cyclohexane
+  on bare silica
+summary: At the critical composition of polystyrene on bare silica the polystyrene block is invisible
+  and the copolymer is separated by its polyisoprene block, which allows its molar mass, the composition
+  along the peak and the isoprene microstructure to be read by on-flow 1H-NMR. Free polystyrene homopolymer
+  elutes later at the critical retention time.
+analytes:
+- polymer: polystyrene-block-polyisoprene
+  molar_mass_range_kg_mol:
+  - 99.5
+  - 108.1
+  behaviour: Copolymer elutes first and polystyrene homopolymer later, at the critical retention time
+    of polystyrene. Four copolymers were studied. The range is the peak molar mass by SEC in Table 1.
+goals:
+- block_copolymer_analysis
+- chemical_composition_distribution
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil Si 300
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+    count: 2
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: cyclohexane
+    elution: isocratic
+    isocratic:
+      A: 17.8
+      B: 82.2
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Protonated solvents were used and their NMR signals suppressed with the WET pulse technique.
+    The micro sign and degree sign are lost in the cached text, so particle size and temperature are read,
+    not printed.
+sample:
+  solvent: null
+  concentration_mg_mL: 20
+  injection_volume_uL: 50
+  dissolution: 20 mg/mL and 50 uL for the HPLC-NMR runs. Calibration runs used 0.5 mg/mL and 10 uL.
+detection:
+- type: uv
+  settings: Agilent 1100 variable wavelength detector, wavelength not stated
+- type: elsd
+  settings: Polymer Laboratories ELS 1000. On-line 1H-NMR (Bruker 400 MHz, 60 uL flow cell) is the main
+    detector but has no vocabulary term.
+results:
+  elution_order: Copolymer first, polystyrene homopolymer later.
+  observations: Polyisoprene block molar mass came from a calibration with polyisoprene standards of 1.09
+    to 58.8 kg/mol (size exclusion mode for that block). Small amounts of polyisoprene homopolymer and
+    coupling by-products were seen as shoulders.
+pitfalls: Molar masses from LCCC-NMR are lower than from off-line SEC with NMR, which the authors attribute
+  to errors in setting the critical conditions and homopolymer in the SEC samples.
+references:
+- key: sinha2012analysis
+  locator: Sections 2.2, 2.4, 3.1, 3.2, Fig. 1A, Fig. 2, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

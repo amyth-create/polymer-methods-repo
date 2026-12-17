@@ -1,0 +1,88 @@
+id: MTH-0051
+title: Blend analysis of PMMA with PnBMA and PtBMA at PMMA critical conditions on silica, MEK and cyclohexane
+  with viscometer detection
+summary: Technical and model blends of PMMA with PnBMA, PtBMA or a PnBMA-MMA random copolymer are run
+  on two silica columns with MEK/cyclohexane 72:28 by volume. The PMMA is at its critical point and the
+  second component elutes by size exclusion. A capillary viscometer shows both peaks without the negative
+  solvent peak that disturbs the refractometer, and gives molar masses through Mark-Houwink diagrams.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Eluted near the dead volume, independent of molar mass.
+- polymer: poly-n-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Size exclusion mode, before PMMA.
+- polymer: poly-tert-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Size exclusion mode in the blends of Fig. 7 and Table 3.
+goals:
+- blend_separation
+- molar_mass_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: LiChrospher Si-300
+    vendor: Merck
+    length_mm: 200
+    id_mm: 4
+    particle_um: 10
+    pore_A: 300
+  - stationary_phase: bare-silica
+    product: LiChrospher Si-1000
+    vendor: Merck
+    length_mm: 200
+    id_mm: 4
+    particle_um: 10
+    pore_A: 1000
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-butanone
+    - label: B
+      solvent: cyclohexane
+    elution: isocratic
+    isocratic:
+      A: 72
+      B: 28
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Self-packed columns, pore sizes 300 and 1000 Å from the figure captions. Flow rate and column
+    temperature are not stated although a column oven was used.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Samples were dissolved in the eluent. The peak area measured with the viscometer did not
+    change with dissolving times from 1.5 to 50 h (Table 2), whereas the refractometer solvent peak grew
+    with time. Blends were technical products or were made by film casting from a common solvent.
+detection:
+- type: viscometer
+  settings: Viscotek 200 dual refractive index-viscosity detector, capillary viscometer channel.
+- type: ri
+  settings: Same Viscotek 200 unit. A negative solvent peak at the dead volume overlaps the PMMA peak.
+results:
+  elution_order: PMMA near the dead volume, the less polar methacrylate at smaller retention volume (size
+    exclusion).
+  observations: A blend with a PnBMA-MMA random copolymer shows two viscometer peaks, copolymer and PMMA,
+    but the RI trace is disturbed by the solvent peak (Fig. 4). Molar masses from Mark-Houwink agreed
+    with nominal values for PtBMA/PMMA blends (Table 3, which is garbled in the cached text).
+pitfalls: With RI detection the solvent peak from preferential adsorption can hide the PMMA peak, and
+  its size depends on the dissolving time and molar mass. A concentration detector insensitive to the
+  eluent such as ELSD is suggested for the critical component.
+references:
+- key: pasch1996chromatographicb
+  locator: Experimental p. 2692. Results pp. 2693 to 2700, Figs. 2 to 8, Tables 1 to 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,100 @@
+id: MTH-0316
+title: Chemical composition distribution of ethylene-vinyl acetate copolymers by high-temperature gradient
+  HPLC, decalin to cyclohexanone on bare silica
+summary: EVA copolymers are adsorbed on bare silica from decalin at 140 degrees C and desorbed by a short
+  gradient of cyclohexanone in decalin, so that retention follows the polar vinyl acetate content. The
+  method resolves a 0.5 wt% difference in average vinyl acetate content between two samples and was coupled
+  to FT-IR through the LC-Transform interface.
+analytes:
+- polymer: poly-ethylene-co-vinyl-acetate
+  molar_mass_range_kg_mol: null
+  behaviour: Each sample gives a small early peak (2.5 to 3.4 mL) of weakly or non-adsorbed material and
+    a main peak (9.2 to 11.6 mL) that is bimodal or trimodal. With FT-IR detection the vinyl acetate content
+    rises with elution volume. Samples of Mw 150 to 444 kg/mol (EVA 1 to 3, by SEC) and a 12 wt% reference
+    EVA 4 were used.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Perfectsil 300
+    vendor: MZ Analysentechnik
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 10
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: decalin
+    - label: B
+      solvent: cyclohexanone
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 2
+      percent:
+        A: 100
+        B: 0
+    - time_min: 5
+      percent:
+        A: 98
+        B: 2
+    - time_min: 7
+      percent:
+        A: 80
+        B: 20
+    - time_min: 9
+      percent:
+        A: 80
+        B: 20
+  flow_mL_min: 1
+  temperature_C: 140
+  dwell_volume_mL: 3.04
+  notes: 'Times are calculated from the stated steps: 2 min of pure decalin, 3 min to 2 vol% cyclohexanone,
+    2 min to 20 vol%, 2 min hold. After the hold the initial conditions are re-established, with no time
+    stated. Void volume of the column 3.21 mL; the gradient reaches the detector after 8.3 min. Sample
+    block, injection needle, injection port and transfer line were also at 140 degrees C. The column size
+    is printed with the multiplication sign lost in the cached text (25 and 0.46 cm).'
+sample:
+  solvent: decalin
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: Dissolved for 2 h in decalin at 140 degrees C at 1 to 1.2 mg/mL.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebulisation 160 C, evaporation 270 C, air 1.5 L/min
+- type: ir
+  settings: LC-Transform FT-IR interface, stage 150 C, nozzle 129 C, germanium disc rotation 10 deg/min;
+    decalin and cyclohexanone vacuum distilled for this work
+results:
+  elution_order: Vinyl acetate content rises with elution volume. A first fraction at 4.4 to 7.0 mL has
+    0 to 4 wt% and the second fraction at 11 to 16 mL has 5 to 13 wt% (FT-IR detection).
+  observations: Polyethylene-like material with no vinyl acetate elutes first without interaction. Fractions
+    of different vinyl acetate content from TREF co-elute in the main peak, partly because of molar mass
+    dependence below about 20 kg/mol.
+pitfalls: Retention depends on molar mass for chains below about 20 kg/mol, so low molar mass material
+  can co-elute with chains of different composition. ELSD response depends on composition of the eluent
+  along the gradient.
+references:
+- key: albrecht2009comparison
+  locator: Experimental Part (High-Temperature Chromatograph PL XT-220, Stationary Phases, Mobile Phases),
+    HT-HPLC section on p. 1322, Fig. 2 and its caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

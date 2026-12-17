@@ -1,0 +1,20 @@
+id: poly-butylene-dodecanedioate
+name: Poly(butylene dodecanedioate)
+abbreviations: []
+synonyms: []
+class: polyester
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*OCCCCOC(=O)CCCCCCCCCCC(=O)*"
+repeat_units: [butylene-dodecanedioate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Sample CP1, dodecanedioic acid with butanediol, laboratory-made, alcohol-terminated, PS-equivalent
+  Mn 6900 and Mw 16000 g/mol (Table 1).
+curation_status: draft

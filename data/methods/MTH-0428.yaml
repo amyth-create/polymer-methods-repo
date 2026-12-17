@@ -1,0 +1,93 @@
+id: MTH-0428
+title: Composition gradient of SMMA copolymers on bare silica, isooctane to THF and methanol
+summary: Three styrene-methyl methacrylate copolymers (about 25 to 77 mol % MMA) are resolved on a small
+  silica cartridge with an isooctane to THF then THF-methanol gradient, whereas the same gradient on a
+  C18 cartridge gives retention but no resolution. The authors attribute the silica result to an extra
+  adsorption contribution within the solution region.
+analytes:
+- polymer: poly-styrene-co-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 185
+  - 250
+  behaviour: Samples II, IV and VI of mixture C separate on silica. Molar mass by light scattering read
+    from the table order as 220, 185 and 250 kg/mol.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 50
+    vendor: null
+    length_mm: 60
+    id_mm: 4
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    - label: C
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 95
+        B: 5
+        C: 0
+    - time_min: 9.5
+      percent:
+        A: 0
+        B: 100
+        C: 0
+    - time_min: 11.5
+      percent:
+        A: 0
+        B: 100
+        C: 0
+    - time_min: 13
+      percent:
+        A: 0
+        B: 60
+        C: 40
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Gradient programme 04/85. The time 11.5 min is read from garbled text and the basis is not stated.
+    The column temperature is printed as 50 without a unit, so it is left null. The 60 x 4.0 mm cartridge
+    is column 7 in the paper.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: 9
+  dissolution: Mixture C with 2.0, 3.3 and 5.8 micrograms of the three copolymers in 9 microlitre.
+detection:
+- type: uv
+  settings: 259 nm
+results:
+  elution_order: null
+  observations: Retention is longer on silica than on C18 under the same gradient, and the C18 column
+    gave no resolution.
+pitfalls: On reversed-phase columns the SMMA copolymers elute as broad bands near the solubility boundary,
+  so a normal-phase gradient needs a normal-phase column.
+references:
+- key: glockner1987copolymer
+  locator: Experimental (columns), Table II (04/85), Fig. 9, p. 143.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.columns.0.id_mm
+  - dimensions.0.columns.0.particle_um

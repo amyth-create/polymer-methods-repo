@@ -1,0 +1,88 @@
+id: MTH-0244
+title: Chemical composition distribution of the diol fraction of copolyesters by NP-GPEC, DCM THF gradient
+  on amino silica
+summary: The diol-terminated fraction of copolyesters is separated by backbone composition on an amino
+  column with a shallow dichloromethane to THF gradient at 45 degrees C. SEC fractions of narrow molar
+  mass are redissolved in DCM and injected so that molar mass has little effect. The adipate and isophthalate
+  homopolyesters bracket the copolyester.
+analytes:
+- polymer: poly-adipate-isophthalate-bisphenol-a-dipropoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: Diol fraction elutes between the two homopolyesters, with retention rising with adipic acid
+    content and wider peaks than for homopolyesters.
+- polymer: poly-bisphenol-a-dipropoxylate-adipate
+  molar_mass_range_kg_mol: null
+  behaviour: Eluted later than the isophthalate homopolyester diol fraction.
+- polymer: poly-bisphenol-a-dipropoxylate-isophthalate
+  molar_mass_range_kg_mol: null
+  behaviour: Eluted earlier than the adipate homopolyester diol fraction.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: amino-silica
+    product: Nucleosil-100-5-NH2
+    vendor: Macherey-Nagel
+    length_mm: 200
+    id_mm: 4.0
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 15
+      percent:
+        A: 94
+        B: 6
+  flow_mL_min: 1.5
+  temperature_C: 45
+  dwell_volume_mL: null
+  notes: Solvents dried over molecular sieve and sparged with helium, mixed by the pump with no premixes.
+    Gradient steepness of 0.4 percent THF per minute is stated as a compromise between resolution and
+    time. In this separation only the diol fraction elutes, as the di-acid fraction is not eluted from
+    this column.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: 2.0
+  injection_volume_uL: 10
+  dissolution: SEC fractions of low dispersity were redissolved in DCM to exactly 2.0 mg/mL, since concentration
+    changed retention time. The paper calls the whole scheme a three-dimensional separation of molar mass,
+    end groups and composition.
+detection:
+- type: uv
+  settings: 277 nm
+results:
+  elution_order: Isophthalate homopolyester diol fraction before the copolyesters, then the adipate homopolyester.
+    Copolyester retention rises steadily with the adipic acid fraction.
+  observations: Peaks of copolyesters are wider than those of homopolyesters, which the authors read as
+    proof of a chemical composition distribution in a step-reaction copolyester.
+pitfalls: Only the diol fraction is usable for composition, because acid end groups also affect retention.
+  Molar mass cannot be suppressed fully, so SEC prefractionation is needed.
+references:
+- key: philipsen1999microstructural
+  locator: Experimental (p. 186); Results, MMCCD section (pp. 193-196); Fig. 9B caption (p. 192); Fig.
+    12.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

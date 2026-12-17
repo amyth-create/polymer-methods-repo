@@ -1,0 +1,72 @@
+id: MTH-0225
+title: Isocratic reversed-phase separation of EO/PO block oligomers on C18 in acetonitrile-water with
+  APCI-MS
+summary: EO/PO/EO and PO/EO/PO block (co)oligomer surfactants are separated on a C18 column in isocratic
+  acetonitrile-water. Oligomers elute mainly by number of PO units; EO units are barely resolved, so ion
+  chromatograms from APCI mass spectrometry are reconstructed to assign each oligomer.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Retention rises with the number of PO units. In 90 % acetonitrile or less the oligomers elute
+    in the order of decreasing EO units (EO/PO/EO 2000), in 100 % acetonitrile the order reverses.
+goals:
+- oligomer_separation
+- chemical_composition_distribution
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Zorbax SB-C18
+    vendor: Agilent Technologies
+    length_mm: 150
+    id_mm: 2.1
+    particle_um: 5
+    pore_A: 80
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 80
+      B: 20
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The study covers 70 to 100 % acetonitrile and 30, 40, 50 and 60 degrees C; 80 % acetonitrile
+    at 30 degrees C is the Fig. 1 condition. The percentages are as printed ("80% acetonitrile"); water
+    as the balance and the basis are not stated. Column hold-up volume 0.29 mL.
+sample:
+  solvent: null
+  concentration_mg_mL: 5
+  injection_volume_uL: 5
+  dissolution: Dissolved in the mobile phase.
+detection:
+- type: ms
+  settings: Bruker Esquire 3000 ion trap, APCI positive ion mode, ammonium adducts [M+NH4]+ used for reconstructed
+    ion chromatograms
+results:
+  elution_order: Increasing number of PO units; for EO units the order depends on the acetonitrile content.
+  observations: Retention factors were measured at 30 to 60 degrees C to obtain enthalpy and entropy contributions
+    of EO and PO units. Polystyrene and toluene in THF eluted at the hold-up volume, so size exclusion
+    does not contribute on this column.
+pitfalls: Oligomers with different numbers of EO units largely co-elute, and the dual distribution of
+  EO and PO units complicates assignment from retention alone, so mass spectrometric detection is needed.
+references:
+- key: ceslova2012study
+  locator: Section 2.2 and 2.3 for conditions, Fig. 1 caption for the 80 % acetonitrile, 30 degrees C
+    separation.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

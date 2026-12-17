@@ -1,0 +1,90 @@
+id: MTH-0032
+title: Temperature gradient interaction chromatography of linear polyethylene by molar mass, 1-decanol
+  and 1,2,4-trichlorobenzene near the critical composition on porous graphitic carbon
+summary: Linear polyethylene is adsorbed on porous graphitic carbon at 80 C from a 1-decanol and 1,2,4-trichlorobenzene
+  mixture slightly richer in 1-decanol than the critical composition reported for 160 C, and is then desorbed
+  by heating the column to 170 C at fixed eluent composition. Chains of higher molar mass need a higher
+  temperature to desorb, so elution volume rises with molar mass, the reverse of size exclusion order.
+analytes:
+- polymer: polyethylene
+  molar_mass_range_kg_mol:
+  - 1.03
+  - 1050
+  behaviour: Elution volume and elution temperature rise with molar mass. The samples elute between 3
+    and 70 mL, with a nearly linear relation between elution volume and the logarithm of molar mass. The
+    range is the weight average molar mass of the ten samples in Table 1.
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Fisher Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: temperature_gradient
+    isocratic:
+      A: 47.5
+      B: 52.5
+  flow_mL_min: 0.8
+  temperature_C: null
+  temperature_program:
+  - {time_min: 0, temperature_C: 80}
+  - {time_min: 1.43, temperature_C: 90}
+  - {time_min: 5.43, temperature_C: 110}
+  - {time_min: 9.6, temperature_C: 120}
+  - {time_min: 19.6, temperature_C: 135}
+  - {time_min: 39.6, temperature_C: 150}
+  - {time_min: 79.6, temperature_C: 170}
+  dwell_volume_mL: null
+  notes: 'Temperature programme as given in Table 2. Adsorption step: cool at 8 C/min to 80 C and hold
+    15 min at a flow of 0.02 mL/min. Elution step at 0.8 mL/min with heating segments of 7.00 C/min to
+    90 C, 5.00 C/min to 110 C, 2.40 C/min to 120 C, 1.50 C/min to 135 C, 0.75 C/min to 150 C and 0.50
+    C/min to 170 C, each with zero hold. The paper gives rates and target temperatures, not times, so the time table is calculated from them, with time zero at the start of the elution step at 80 C. The starting temperature before cooling is shown only in Fig. 1. The column
+    was wrapped in aluminium foil to smooth the temperature steps of the oven. The pore size of the column
+    is not stated. Instrument from Polymer Char.'
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 200
+  dissolution: Dissolved and injected in 1-decanol/1,2,4-trichlorobenzene 50/50 v/v at 0.4 to 2.0 mg/mL,
+    2 to 4 h at 160 C. Automated filtration through a 10 um metal frit. The oven of the sample loop was
+    kept at 170 C.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebuliser 160 C, evaporator 260 C, nitrogen 1.5 L/min
+results:
+  elution_order: Increasing molar mass, the reverse of size exclusion order.
+  observations: All samples eluted before the column reached 170 C, which the authors take as full recovery.
+    Samples of 2 to 27 kg/mol gave broader peaks than the highest molar mass samples. The slope of elution
+    volume against molar mass is steepest at low molar mass. The elution window of about 3 to 70 mL compares
+    with a column dead volume of about 1 mL.
+pitfalls: Stepwise temperature changes of the oven can deform peaks, which is why the column was wrapped
+  in foil. Very high molar mass samples sometimes blocked the sample loop or the inlet frit, even at low
+  concentration and after long dissolution. Elution volume depends strongly on the temperature programme.
+  Most peaks are asymmetric, so the weight average molar mass does not sit at the peak top.
+references:
+- key: macko2021temperature
+  locator: Section 2.1 for the samples, Section 2.2 for the eluent, Section 2.3 with Table 2 and Fig.
+    1 for the instrument and programme, Section 3 with Figs. 3, 5 and 7 for the results.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

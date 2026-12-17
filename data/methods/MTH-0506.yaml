@@ -1,0 +1,76 @@
+id: MTH-0506
+title: Microstructure of PPO/P(POPA) gradient copolymers by LCCC at the critical point of P(POPA) on a
+  PS-DVB column in THF and acetonitrile
+summary: Gradient and block copolymers are separated isocratically on a PS-DVB column at the critical
+  composition of the poly(propylene phthalate) part, so retention reflects the poly(propylene oxide) part
+  and its segment length. The copolymers elute in order of increasing gradient strength, and low molar
+  mass species appear as shoulders or small early peaks.
+analytes:
+- polymer: poly-propylene-phthalate-co-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: All copolymers elute before the PPO-1 homopolymer, in order of increasing gradient strength
+    G1, G2, then B and G3 close together, with G3 slightly after B because of its higher PPO molar mass.
+- polymer: poly-propylene-phthalate
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolymers of different molar mass co-elute at the critical composition.
+goals:
+- block_copolymer_analysis
+- chemical_composition_distribution
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: ps-dvb
+    product: PLRP-S
+    vendor: Agilent Technologies
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: isocratic
+    isocratic:
+      A: 15.6
+      B: 84.4
+  flow_mL_min: null
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: The flow rate of the one-dimensional LCCC runs is not stated. The 0.04 mL/min given belongs to
+    the first dimension of the two-dimensional runs.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Dissolved in the critical THF/acetonitrile mixture and stirred overnight. Injected mass
+    10 ug of copolymers and P(POPA), 20 ug of PPO-1.
+detection:
+- type: uv
+  settings: 283 nm, VWD
+- type: elsd
+  settings: Agilent 1260 Infinity
+results:
+  elution_order: Low molar mass species first, then G1, G2, B and G3 close together, then PPO-1 homopolymer.
+  observations: Coupling to MALS and RI showed that the late elution of B and G3 is not caused by aggregation.
+    Fractions collected at the column outlet were analysed by NMR and SEC-MALS.
+pitfalls: The solvent peak partly overlaps the copolymer peaks in the RI chromatograms. PPO homopolymers
+  of high molar mass (33.5 kg/mol) are retained at this composition.
+references:
+- key: zdovc2022influence
+  locator: Experimental, Liquid Adsorption Chromatography under Critical Conditions; Results, LCCC on
+    the PS-DVB Reverse Stationary Phase; Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

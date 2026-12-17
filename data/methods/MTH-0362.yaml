@@ -1,0 +1,100 @@
+id: MTH-0362
+title: Polysorbate 20 and 80 ester species by reversed-phase gradient on C8, water and 2-propanol with
+  formic acid
+summary: Polyoxyethylene sorbitan esters of polysorbate are separated by the chain length and number of
+  their fatty acid esters on a Zorbax SB C8 column with a linear water to 2-propanol gradient, both containing
+  formic acid. Longer ester tails elute later and di- and tri-esters form a broad late peak. Peaks were
+  identified by ESI-QTOF mass spectrometry.
+analytes:
+- polymer: polysorbate
+  molar_mass_range_kg_mol: null
+  behaviour: Non-esterified POE sorbitan, isosorbide ethoxylate and PEG elute together in an early peak,
+    monoesters follow in order of increasing acyl chain length, di- and tri-esters elute last as a broad
+    peak.
+goals:
+- oligomer_separation
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c8-silica
+    product: Zorbax SB C8
+    vendor: Agilent
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: 2-propanol
+    additives:
+    - name: formic acid
+      amount: 2%
+      in: A
+    - name: formic acid
+      amount: 2%
+      in: B
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 90
+        B: 10
+    - time_min: 1
+      percent:
+        A: 80
+        B: 20
+    - time_min: 3.4
+      percent:
+        A: 80
+        B: 20
+    - time_min: 23.0
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.9
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Times are calculated from the text: 10 to 20 percent B in the first minute, a hold stated as
+    2.4 min (read as ending at 3.4 min, which is not certain), then 20 to 100 percent B over 19.6 min.
+    Re-equilibration at 10 percent B for 5 min. Solvent A is stated as 2% formic acid (the diluent is
+    presumably water, not stated explicitly); solvent B as 2% formic acid in isopropyl alcohol. The abstract
+    names the column Zorbax SB-300 C8, the experimental section Zorbax SB C8. A companion mixed-mode method
+    on Oasis MAX (20 x 2.1 mm) is also described but is not staged.'
+sample:
+  solvent: water
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Stock of 30 mg/mL polysorbate in Milli-Q water, serially diluted; the working concentration
+    for the chromatograms is not stated.
+detection:
+- type: elsd
+  settings: Varian 380-LS, gas flow 1.0 SLM, nebulizer 45 C, evaporation tube 100 C
+- type: ms
+  settings: Micromass QTOF-1, ESI positive ion
+results:
+  elution_order: Early peak at 2.4 min (POE sorbitan, isosorbide polyethoxylate, PEG), then C8 to C18
+    monoesters by increasing chain length, then di- and tri-esters.
+  observations: Only 18 to 23 percent of polysorbate 20 was the nominal monolaurate. Di- and tri-esters
+    made up about 26 to 40 percent. The method was also used to follow base hydrolysis of each ester.
+pitfalls: No true standards for the individual esters; quantitation used a calibration from the mixed-mode
+  ester peak. Resolution of di- and tri-esters larger than C12/C12 was not achieved.
+references:
+- key: hewitt2011mixed
+  locator: Sections 2.2, 2.4, 3.2; Fig. 6; Tables 2 and 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient

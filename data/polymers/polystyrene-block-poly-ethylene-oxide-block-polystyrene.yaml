@@ -1,0 +1,21 @@
+id: polystyrene-block-poly-ethylene-oxide-block-polystyrene
+name: Polystyrene-block-poly(ethylene oxide)-block-polystyrene
+abbreviations: []
+synonyms: []
+class: styrenic
+architecture: block_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [styrene, ethylene-oxide]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: PS-b-PEO-b-PS triblock made by nitroxide-mediated polymerisation, PS23K-b-PEO35K-b-PS23K, 56.5
+  wt% PS, Mn 80.5 kg/mol by SEC (Table 1). The paper calls it both a triblock and a diblock in one sentence
+  of Section 2.2.
+curation_status: draft

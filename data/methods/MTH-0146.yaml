@@ -1,0 +1,80 @@
+id: MTH-0146
+title: Poly(methyl methacrylate) molar mass separation by precipitation/redissolution, two-step THF in
+  methanol gradient on a monolithic PS-DVB column
+summary: Six PMMA standards are separated in about 1.2 min at 1 mL/min with a simple two-step gradient
+  that linearises the calibration curve. Two isotactic PMMA samples were then characterised and compared
+  with SEC.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 5.75
+  - 910
+  behaviour: Elutes in order of increasing molar mass; Mw and Mn of two isotactic PMMA samples are close
+    to SEC values (Table III).
+goals:
+- molar_mass_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: ps-dvb
+    product: Macroporous poly(styrene-co-divinylbenzene) monolith
+    vendor: null
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 0
+        B: 100
+    - time_min: 1
+      percent:
+        A: 35
+        B: 65
+    - time_min: 2
+      percent:
+        A: 50
+        B: 50
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Gradient 0 to 35 percent THF in 1 min and 35 to 50 percent in 1 min (2 min total); cumulative
+    times computed from these durations. Basis and temperature not stated.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 30
+  injection_volume_uL: 10
+  dissolution: Overall concentration 30 mg/mL in THF. The volume is printed as 10 mL with the micro sign
+    lost; entered as 10 µL.
+detection:
+- type: uv
+  settings: 220 nm
+results:
+  elution_order: Increasing molar mass; standards 5.75, 21.65, 50, 100, 254 and 910 kg/mol.
+  observations: Separation completed within 1.2 min.
+pitfalls: Cloud point titration, gradient optimisation and calibration with PMMA standards are needed
+  before use; PMMA is more polar than polystyrene.
+references:
+- key: jano2000rapid
+  locator: Results and Discussion, Poly(methyl methacrylate); Fig. 9 and Table III.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.injection_volume_uL

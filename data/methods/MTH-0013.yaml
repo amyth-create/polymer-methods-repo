@@ -1,0 +1,82 @@
+id: MTH-0013
+title: Polystyrene block length in polystyrene-block-poly(tert-butyl methacrylate) at critical conditions
+  of the methacrylate block, acetonitrile and dichloromethane on bare silica
+summary: Block copolymers of styrene and tert-butyl methacrylate are run on wide-pore bare silica in acetonitrile
+  and dichloromethane 9.3:90.7 by volume at 25 °C, the critical conditions of the poly(tert-butyl methacrylate)
+  block. That block becomes chromatographically invisible and the copolymer elutes like its polystyrene
+  block in size exclusion mode, so the molar mass of the polystyrene block can be read from a polystyrene
+  calibration.
+analytes:
+- polymer: polystyrene-block-poly-tert-butyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 70
+  - 130
+  behaviour: Elutes at the retention time of its polystyrene precursor. Four samples with 2.5 to 50 wt%
+    polystyrene.
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Precursor of the polystyrene block, taken from the reactor after the first stage. Elutes
+    in size exclusion mode.
+goals:
+- block_copolymer_analysis
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: SSX silica gel
+    vendor: Phase Separations
+    length_mm: 250
+    id_mm: 2
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: dichloromethane
+    elution: isocratic
+    isocratic:
+      A: 9.3
+      B: 90.7
+  flow_mL_min: null
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: 'The flow rate is not stated. Column length doubtful: 250 x 2 mm in the Experimental section,
+    350 x 2 mm in the caption of Fig. 2, which says this column was used in all experiments unless noted.
+    The pore diameter lost its unit in the cached text and is entered as ångström. The composition was
+    set with two pumps and a solvent mixer, the column was in a column heater.'
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 1
+  dissolution: Dissolved in the mobile phase at about 0.1 % (w/v). The percent sign and the unit of the
+    injected 1 µL aliquot are garbled in the cached text.
+detection:
+- type: uv
+  settings: LDC Analytical Model 3000 spectrophotometer. The wavelength is not given in the text, a garbled
+    axis label of Fig. 8 reads like absorbance at 260 nm.
+results:
+  elution_order: null
+  observations: The retention times of the block copolymers and of their polystyrene precursors coincide.
+    The theory predicts only the peak position, not the peak shape.
+pitfalls: The critical composition depends on the water content of the solvent and on the state of the
+  silica. A poly(tert-butyl methacrylate) of 200 kg/mol splits into a size exclusion zone and a critical
+  zone near the critical point, and the authors limit the confirmed range to molar masses up to 100 kg/mol.
+  The visible block probably has to exceed a minimum size.
+references:
+- key: zimina1992analysis
+  locator: Experimental, pp. 235 to 236. Chromatography of block copolymers under critical conditions,
+    pp. 239 to 240, Fig. 8 and Table I.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

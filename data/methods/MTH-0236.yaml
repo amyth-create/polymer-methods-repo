@@ -1,0 +1,109 @@
+id: MTH-0236
+title: LC x SEC of hydroxy-functional PMMA, near-critical acetonitrile and dichloromethane on bare silica,
+  THF size exclusion
+summary: A mixture of non-functional, mono-hydroxy and di-hydroxy PMMA is separated by functionality in
+  the first dimension at a near-critical composition of 48 percent acetonitrile in dichloromethane on
+  two micro-bore bare silica columns. Each fraction is then analysed by fast size exclusion in THF, giving
+  molar mass and functionality distributions together.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 0.62
+  - 13.95
+  behaviour: Non- and mono-functional PMMA eluted slightly later with rising molar mass, di-functional
+    PMMA slightly earlier, at this composition. The range is the peak molar mass of the samples in the
+    mixture in Table 1.
+goals:
+- end_group_functionality
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Hypersil bare silica, home-packed
+    vendor: ThermoQuest
+    length_mm: 150
+    id_mm: 1.0
+    particle_um: 3
+    pore_A: 100
+    count: 2
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: dichloromethane
+    elution: isocratic
+    isocratic:
+      A: 48
+      B: 52
+  flow_mL_min: 0.008
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Column temperature is given as room temperature only. Injection loop of 1 or 10 uL. Samples were
+    injected in dichloromethane to avoid breakthrough peaks.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PLgel 5 um 100 A
+    vendor: Polymer Laboratories
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  - stationary_phase: sec-packing-unspecified
+    product: oligoPore 100 A
+    vendor: Polymer Laboratories
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: 6
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 0.9
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Fresh non-stabilized THF. The two 50 mm columns were used in series.
+modulation:
+  type: comprehensive
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: Ten-port valve with two equal loops, sizes between 4 and 40 uL; the loop used for this run is
+    not stated.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: uv
+  settings: 220 nm
+- type: elsd
+  settings: 62 C, N2 pressure 2.2 bar
+results:
+  elution_order: null
+  observations: Non-, mono- and di-functional PMMA gave clearly separated peaks in the first dimension.
+    A one-dimensional projection overlaps peaks that the two-dimensional plot resolves.
+pitfalls: The critical composition differs between end-group series, so a single composition cannot be
+  exactly critical for all; the authors say near-critical conditions are sufficient here.
+references:
+- key: jiang2005comprehensive
+  locator: Section 2.2, Section 3.2, Fig. 2 and Fig. 3 captions.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

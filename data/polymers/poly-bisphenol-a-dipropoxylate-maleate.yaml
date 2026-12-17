@@ -1,0 +1,20 @@
+id: poly-bisphenol-a-dipropoxylate-maleate
+name: Poly(dipropoxylated bisphenol-A maleate)
+abbreviations: []
+synonyms: []
+class: polyester
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*OC(C)COc1ccc(cc1)C(C)(C)c1ccc(cc1)OCC(C)OC(=O)C=CC(=O)*"
+repeat_units: [bisphenol-a-dipropoxylate-maleate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Sample PE5, amorphous polyester of maleic acid and dipropoxylated bisphenol-A, PS-equivalent Mn
+  3900 and Mw 13700 g/mol (Table 1).
+curation_status: draft

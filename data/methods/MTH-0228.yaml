@@ -1,0 +1,85 @@
+id: MTH-0228
+title: Reversed-phase water/acetonitrile gradient of lactide-glycolide diacrylate oligomers on ODS with
+  DAD and ESI-MS
+summary: Soluble degradation products of a cross-linked lactide/glycolide/diethylene glycol diacrylate
+  film are separated on an ODS-3 column with a linear water to acetonitrile gradient. Oligomer series
+  differing in lactide and glycolide units are identified from ESI mass spectra, and the residual photo-initiator
+  Irgacure 2959 is determined in the same run.
+analytes:
+- polymer: poly-lactide-co-glycolide
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomer series of different glycolide and lactide numbers elute as broad peaks because of
+    the growing number of isomers with chain length. The paper gives no retention regime. The uncured
+    diacrylate has a number-average molar mass of 1619 Da from NMR.
+goals:
+- oligomer_separation
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: ODS-3
+    vendor: Inertsil, Varian Inc
+    length_mm: 250
+    id_mm: 3
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 5
+      percent:
+        A: 100
+        B: 0
+    - time_min: 45
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.5
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: The gradient is held at 100 % water for 5 min, then linear to 100 % acetonitrile at 45 min. The
+    ODS-3 phase is entered as c18-silica on the basis of the name only; particle and pore size are not
+    stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 5
+  dissolution: Soluble degradation products collected in phosphate buffer (pH 7.4) at 37 degrees C; the
+    uncured diacrylate was also run.
+detection:
+- type: dad
+  settings: 10 mm cell, signals at 195, 200, 220, 250 and 280 nm collected; chromatogram shown at 200
+    nm
+- type: ms
+  settings: Single quadrupole, ESI positive mode, m/z 100 to 1500, fragmentor 70 V
+results:
+  elution_order: null
+  observations: Mass resolution failed for oligomers with more than 10 glycolide and lactide units. Irgacure
+    2959 is released first, then oligomers of gradually changing composition.
+pitfalls: Peaks broaden with chain length because of isomers, and the mass spectrometer cannot resolve
+  the higher oligomers.
+references:
+- key: peters2011hydrolytic
+  locator: Section 2 for the LC-DAD-MS conditions, Section 3.1 and Fig. 2 for the uncured sample.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

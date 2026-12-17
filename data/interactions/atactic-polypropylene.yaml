@@ -1,0 +1,75 @@
+polymer: atactic-polypropylene
+records:
+  - id: int-atactic-polypropylene-001
+    stationary_phase: porous-graphitic-carbon
+    column: null
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: full_retention
+    observation: >-
+      Atactic polypropylene is fully adsorbed on the porous carbon-based stationary phase from 1-decanol at 160 C.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: "2026-11-18", extractor: "Claude, from the publisher abstract"}
+    references:
+      - {key: macko2009separation, locator: "Abstract. Full text not yet consulted."}
+
+  - id: int-atactic-polypropylene-002
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Seen at every column temperature tested from 120 to 150 C (4 runs), so no single
+      temperature is entered. Atactic PP injected from 1-decanol in a 1-decanol to TCB gradient.
+      In the 120 to 150 C range the sample elutes mainly in the size exclusion region, below the
+      start of the gradient, before the TCB front reaches the detector at 2.8 mL. Table 2 gives
+      about 94 to 97 percent of the area in this unretained fraction at this temperature. The
+      record describes the unretained fraction at the head of a gradient run, not a separate
+      isocratic run in pure 1-decanol, and the molar mass of the sample is 200.3 kg/mol (Mw,
+      polystyrene equivalent).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ndiripo2020retention, locator: "Section 2.2 for column and temperature range, Section 3.1 with Fig. 7 and Tables 2 and 3."}
+
+  - id: int-atactic-polypropylene-003
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: full_retention
+    observation: >-
+      Atactic polypropylene (Mw 211 kg/mol) is held in 1-decanol and desorbed only by the
+      gradient with trichlorobenzene. It is resolved from the other polyolefins in a blend.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ginzburg2011characterization, locator: "Section 3, Fig. 2 and Fig. 3."}
+
+  - id: int-atactic-polypropylene-004
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: null, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: n-tetradecane, percent: 100}]
+    temperature_C: 160
+    regime: exclusion
+    observation: >-
+      In the gradient run that starts in n-tetradecane the aPP is not retained and elutes in
+      size exclusion mode before the gradient begins. Same remarks on column length and on the
+      gradient run as for iPP.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-03', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ndiripo2020improving, locator: "Results, Polypropylene stereoisomers, Fig. 2b; column and temperature in Experimental and the same section."}

@@ -1,0 +1,100 @@
+id: MTH-0124
+title: Separation of parent homopolymers from PS-b-PBD and PS-b-PI by LC under limiting conditions on
+  C18 silica, THF/n-hexane 60/40 w/w with two n-hexane barriers
+summary: Two liquid barriers, neat n-hexane and THF/n-hexane 10/90 w/w, are injected ahead of the sample
+  in a THF/n-hexane 60/40 w/w eluent on a wide C18 silica column. Polybutadiene or polyisoprene homopolymer
+  breaks through first, the block copolymer follows, and polystyrene homopolymer elutes last.
+analytes:
+- polymer: polystyrene-block-polybutadiene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes between the diene homopolymer and polystyrene.
+- polymer: polystyrene-block-polyisoprene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes between the diene homopolymer and polystyrene.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 97
+  - 97
+  behaviour: Most retained peak, confirmed by spiking.
+- polymer: polybutadiene
+  molar_mass_range_kg_mol:
+  - 9
+  - 9
+  behaviour: Lowest retention volume peak, confirmed by spiking.
+- polymer: polyisoprene
+  molar_mass_range_kg_mol:
+  - 6
+  - 6
+  behaviour: Lowest retention volume peak, confirmed by spiking sample 3.
+goals:
+- block_copolymer_analysis
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: c18-silica
+    product: Kromasil C18
+    vendor: Eka Chemicals
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: 10
+    pore_A: null
+    count: 1
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-hexane
+    additives:
+    - name: "2,6-di-tert-butyl-4-methylphenol (BHT), printed in the paper as 2,6-di-terc-butyl-4-methyl phenol"
+      amount: 0.2 g/L
+      in: A
+    elution: isocratic
+    isocratic:
+      A: 60
+      B: 40
+  flow_mL_min: 1
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: 'Barrier #1 is neat n-hexane and barrier #2 is THF plus n-hexane 10/90 wt/wt. Time delays: barrier
+    #1 at 0 min, barrier #2 at 1:30 min and sample at 3 min, so the sample is injected 3 min after barrier
+    #1. The barriers were applied from a 1000 uL loop of a second six-port valve between sample injector
+    and column; the barrier volumes themselves are not stated. Column home-packed. The eluent and barrier
+    compositions and delays were not optimised. The author calls the mechanism enthalpic partition and
+    apparent precipitation (LC LCU/LC LCI) for the separation; the pore size of the packing is not stated.
+    The lowest retention volume peak is read as the diene homopolymer.'
+sample:
+  solvent: null
+  concentration_mg_mL: 10
+  injection_volume_uL: 20
+  dissolution: 'Copolymer solutions of 10 mg/mL, filtered through a 0.2 um filter. Spiking: about 10 mg
+    of PS or polybutadiene or about 15 mg of polyisoprene added to 1 mL of the copolymer solution.'
+detection:
+- type: elsd
+  settings: Model 1000, PL-Agilent; nebuliser 40 C, evaporator 80 C, air flow 1.0 mL/min
+results:
+  elution_order: Diene homopolymer first (lowest retention volume), then block copolymer, then polystyrene
+    homopolymer. Peaks fall between about 5 and 8 mL (axes of Figs. 1 to 7).
+  observations: Baseline separation of the constituents of four Kraton samples. Samples 1, 2 and 4 contain
+    much polybutadiene (1, 2) or polyisoprene (4), sample 3 no polyisoprene, and polystyrene homopolymer
+    is in all samples. Spiking with the homopolymers enlarged the corresponding peak only. UV detection
+    was not usable because the barriers change the mixed eluent composition.
+pitfalls: A block copolymer with a very short block of one constituent may behave like the homopolymer
+  of the other. Photometric detectors respond to the barrier zones and system peaks, so only the ELSD
+  was used.
+references:
+- key: berek2017separation
+  locator: Sections 2.1 to 2.3, Section 3, Figs. 1 to 7, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.injection_volume_uL

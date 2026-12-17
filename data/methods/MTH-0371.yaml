@@ -1,0 +1,76 @@
+id: MTH-0371
+title: LCCC-NMR of polystyrene-b-polyisoprene at the critical point of polyisoprene, MEK and cyclohexane
+  on C18 silica
+summary: At the critical composition of polyisoprene on C18 silica the polyisoprene block is invisible,
+  so the copolymer is separated by its polystyrene block and polyisoprene homopolymer elutes later. The
+  on-flow NMR gives the polystyrene block molar mass and the copolymer composition.
+analytes:
+- polymer: polystyrene-block-polyisoprene
+  molar_mass_range_kg_mol:
+  - 99.5
+  - 108.1
+  behaviour: Copolymer elutes earlier and polyisoprene homopolymer later, at the critical retention time
+    of polyisoprene. The range is the peak molar mass by SEC in Table 1.
+goals:
+- block_copolymer_analysis
+- chemical_composition_distribution
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18 300
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: 5
+    pore_A: 300
+    count: 2
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-butanone
+    - label: B
+      solvent: cyclohexane
+    elution: isocratic
+    isocratic:
+      A: 91.5
+      B: 8.5
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The paper says the other experimental conditions were the same as for polystyrene, which gives
+    0.5 mL/min and 30 degrees C. Polystyrene block molar mass was read from a calibration with polystyrene
+    standards of 3.4 to 130 kg/mol. Solvent signals suppressed with WET.
+sample:
+  solvent: null
+  concentration_mg_mL: 20
+  injection_volume_uL: 50
+  dissolution: Taken from the polystyrene section, which states 20 mg/mL and 50 uL for the HPLC-NMR runs.
+detection:
+- type: uv
+  settings: Agilent 1100 variable wavelength detector, wavelength not stated
+- type: elsd
+  settings: Polymer Laboratories ELS 1000
+results:
+  elution_order: Copolymer first, polyisoprene homopolymer later.
+  observations: Samples made by coupling of living blocks showed polyisoprene homopolymer. One sequentially
+    made sample showed tailing attributed to chain transfer and a shoulder from coupled chains.
+pitfalls: null
+references:
+- key: sinha2012analysis
+  locator: Sections 2.2, 3.3, 3.4, Fig. 1B, Fig. 5, Fig. 6, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

@@ -1,0 +1,74 @@
+id: MTH-0065
+title: Critical adsorption point of polystyrene, CH2Cl2 and n-hexane on two bare silica columns in series,
+  ELS detection
+summary: Replacing THF by dichloromethane, a good solvent for PS, as the strong component of the critical
+  eluent at 30 C pushes the limit of full recovery from about 100 to about 400 kg/mol. The heaviest standard
+  still detected shows adsorption behaviour.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 114.2
+  - 679.0
+  behaviour: Standards PS5 to PS8 were shown by ELS. PS7 (382 kg/mol) is the highest detected and elutes
+    in adsorption mode.
+goals:
+- molar_mass_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 300-7
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 7
+    pore_A: null
+  - stationary_phase: bare-silica
+    product: Nucleosil 1000-7
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 7
+    pore_A: null
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: n-hexane
+    elution: isocratic
+    isocratic:
+      A: 56.1
+      B: 43.9
+  flow_mL_min: null
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The Experimental section gives 58.1 to 41.9 wt% for this eluent; Results and the Fig. 9 caption
+    give 56.1 to 43.9 wt%. Flow rate is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Dissolved in the eluent mixture at 0.5 percent w/w unless otherwise specified.
+detection:
+- type: elsd
+  settings: Polymer Laboratories ELS 2100; response is non-linear in molar mass, so intensities are unreliable
+results:
+  elution_order: null
+  observations: Recovery begins to fall at the 400 kg/mol standard, instead of 100 kg/mol in THF/n-hexane.
+pitfalls: The ELS response is non-linear, so peak intensities should not be read quantitatively.
+references:
+- key: beaudoin2008reduced
+  locator: Section 2.1 and Section 4, Fig. 9.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,19 @@
+id: poly-caprolactone
+name: Poly(epsilon-caprolactone)
+abbreviations: []
+synonyms: []
+class: polyester
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*OCCCCCC(=O)*"
+repeat_units: [caprolactone]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Methyl ester (PCL-ME) and carboxylic acid (PCL-A) end-group variants appear in this paper.
+curation_status: draft

@@ -1,0 +1,170 @@
+id: MTH-0208
+title: HILIC x RPLC-HRMS of glycerol ethoxylate, propoxylate and EO/PO copolymer blend, buffer-acetonitrile
+  then C18 methanol-water
+summary: An artificial blend of glycerol ethoxylate, glycerol propoxylate and glycerol ethoxylate-random-propoxylate
+  is separated by degree of ethoxylation in a cooled HILIC first dimension and by degree of propoxylation
+  on a short C18 column in the second dimension. The three polymers fall into separate regions of the
+  plane and the random copolymer is resolved in both EO and PO number, with Q-TOF mass spectra giving
+  the composition.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Glycerol ethoxylate, retained and resolved by EO number in HILIC. Partial breakthrough in
+    the second dimension.
+- polymer: poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Glycerol propoxylate, nearly unretained in HILIC, resolved by PO number in the second dimension.
+    Low PO numbers (5 to 9) partly broke through.
+- polymer: glycerol-ethoxylate-random-propoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: Resolved by EO number in the first and by PO number in the second dimension; sample molar
+    mass up to 2000 Da.
+goals:
+- chemical_composition_distribution
+- oligomer_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: hilic-core-shell-unspecified
+    product: Kinetex HILIC
+    vendor: Phenomenex
+    length_mm: 150
+    id_mm: 2.1
+    particle_um: 2.6
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: ammonium formate
+      amount: 10 mM, buffered to pH 3 with formic acid
+      in: A
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 10
+        B: 90
+    - time_min: 4
+      percent:
+        A: 10
+        B: 90
+    - time_min: 140
+      percent:
+        A: 35
+        B: 65
+    - time_min: 160
+      percent:
+        A: 35
+        B: 65
+    - time_min: 160.01
+      percent:
+        A: 10
+        B: 90
+    - time_min: 200
+      percent:
+        A: 10
+        B: 90
+  flow_mL_min: 0.027
+  temperature_C: 10
+  dwell_volume_mL: null
+  notes: Solvent A is the aqueous buffer, solvent B acetonitrile. The table lists the percentage of A.
+    The Table 2 column order is blended polyol, COE-20, COE-40; the first column is assigned to the blend.
+    Cooling to 10 C isothermal was needed to resolve the high molar mass part of the EO/PO copolymer by
+    EO number.
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Zorbax RRHD Eclipse Plus C18
+    vendor: null
+    length_mm: 50
+    id_mm: 2.1
+    particle_um: 1.8
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: methanol
+    additives:
+    - name: ammonium formate
+      amount: 0.1 %
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 50
+        B: 50
+    - time_min: 0.05
+      percent:
+        A: 50
+        B: 50
+    - time_min: 0.06
+      percent:
+        A: 30
+        B: 70
+    - time_min: 0.65
+      percent:
+        A: 10
+        B: 90
+    - time_min: 0.66
+      percent:
+        A: 50
+        B: 50
+    - time_min: 0.8
+      percent:
+        A: 50
+        B: 50
+  flow_mL_min: 1.0
+  temperature_C: 50
+  dwell_volume_mL: null
+  notes: The gradient is entered as printed in Table 2. The text instead describes the start as 50 % to
+    70 % B in 0.01 min followed by a linear 70 to 90 % methanol ramp in 0.60 min, which differs slightly
+    from the table. The vendors of the Zorbax and Acquity columns are not stated in the paper.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 40
+  cycle_time_min: 0.8
+  notes: Two-position four-port duo valve with two 40 uL loops. Modulation volume 21.6 uL, about 20 %
+    of the second dimension void volume; this caused partial breakthrough of Gly-PO and Gly-EO.
+sample:
+  solvent: acetonitrile
+  concentration_mg_mL: null
+  injection_volume_uL: 1
+  dissolution: Concentration 0.1 mg/mL for runs A-1 and A-2 and 0.5 mg/mL for A-3, in acetonitrile.
+detection:
+- type: ms
+  settings: Agilent G6540B Q-TOF, dual-jet electrospray, positive mode, scan range 100 to 3000 m/z; negative
+    mode with 0.03 mL/min of 12.5 % aqueous ammonium hydroxide post-column.
+results:
+  elution_order: Group-type separation. Gly-PO near the first-dimension dead time, Gly-EO along the first
+    dimension by EO number, EO/PO copolymer occupying most of the plane.
+  observations: Peak capacity about 550 for Gly-EO6/PO9. Orthogonality between EO and PO number is high.
+    Higher EO numbers could be reached by running to more aqueous buffer, higher PO numbers by a stronger
+    organic modifier in the second dimension.
+pitfalls: Large volumes of acetonitrile-rich first-dimension effluent injected on the methanol-water second
+  dimension caused breakthrough of low molar mass Gly-PO and of Gly-EO; lowering the first-dimension flow
+  did not cure it. Active solvent modulation is suggested but was not tried.
+references:
+- key: groeneveld2018characterization
+  locator: Section 2.2, Section 3.2.1, Table 2 (first column) and Fig. 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.1.mobile_phase.gradient
+  - dimensions.0.mobile_phase.gradient

@@ -1,0 +1,24 @@
+polymer: poly-butylene-dodecanedioate
+records:
+  - id: int-poly-butylene-dodecanedioate-001
+    stationary_phase: c18-silica
+    column: {product: Novapak C18, vendor: Waters, length_mm: 150, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 30}, {solvent: water, percent: 70}]
+    temperature_C: null
+    regime: precipitation
+    observation: >-
+      The crystalline polyester CP1 is injected as a THF solution into the starting eluent of
+      the gradient, THF/water 30:70, where it demixes and then crystallises on the column. The
+      paper shows this with polarisation microscopy and DSC of CP1 precipitated off-line in the
+      same THF/water ratio at room temperature (no number given), and attributes the
+      irreproducible elution to it. The same solution is not a solid-forming case for the
+      amorphous polyester PE5. The 25 C is the column temperature of the gradient runs in Fig.
+      2A, not of the off-line precipitation. Above about 35 C the crystalline phase no longer
+      forms and elution becomes normal. The paper says room temperature and gives no number.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: philipsen1997characterization, locator: "Section 2.3 for the column, Fig. 2 caption for eluent and 25 C, Section 3 (Figs. 5 and 6 and the paragraph on L-L demixing) for the precipitation."}

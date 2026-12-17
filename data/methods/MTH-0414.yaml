@@ -1,0 +1,82 @@
+id: MTH-0414
+title: Styrene-MMA copolymer composition by liquid CO2 to chloroform/ethanol flow gradient on bare silica
+summary: Four statistical styrene-methyl methacrylate copolymers (16 to 67 mol % styrene) are eluted from
+  a bare silica column with a constant CO2 flow while the flow of chloroform containing 3.5 % ethanol
+  rises linearly over 30 minutes at 60 °C and 20 MPa. Retention increases with methyl methacrylate content
+  (normal-phase adsorption), and baseline separation is almost reached.
+analytes:
+- polymer: poly-styrene-co-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Copolymers with higher styrene content elute earlier. Elution is practically independent
+    of molar mass between 25 and 1600 kg/mol (Fig. 5). Resolution of neighbouring samples is 2.1 to 2.4.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: SFC pak SIL-5
+    vendor: Jasco
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: carbon-dioxide
+    - label: B
+      solvent: chloroform
+    additives:
+    - name: ethanol
+      amount: 3.5 % (v/v) in the chloroform
+      in: B
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 66.7
+        B: 33.3
+    - time_min: 30
+      percent:
+        A: 16.7
+        B: 83.3
+  flow_mL_min: null
+  temperature_C: 60
+  dwell_volume_mL: null
+  notes: 'The gradient is a programmed flow of the organic pump: CO2 is held at 0.5 mL/min and the chloroform/ethanol
+    flow rises linearly from 0.25 to 2.5 mL/min in 30 min. The percentages are calculated here from those
+    flow rates (0.5/0.75 and 0.5/3.0), so they are volumetric flow fractions and not stated by the paper.
+    Total flow therefore rises from 0.75 to 3.0 mL/min, so a single flow is left null. Outlet pressure
+    20 MPa. 60 °C is the temperature of Fig. 1; the paper also ran 40 to 70 °C (Fig. 6). Particle size
+    not stated.'
+sample:
+  solvent: chloroform
+  concentration_mg_mL: 10
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: uv
+  settings: 254 nm, high-pressure cell
+results:
+  elution_order: Higher styrene content elutes first; retention increases with MMA content.
+  observations: More ethanol (2 to 5 %) shortens retention; at 2 % ethanol samples with high MMA content
+    adsorbed irreversibly. Higher column temperature increases retention. Samples eluted 10 to 20 % chloroform
+    above their cloud point. With hexane instead of CO2 less chloroform was needed to elute.
+pitfalls: An unexplained small peak at about 9 min appears in chloroform runs for every injected sample.
+references:
+- key: kawai2003chemical
+  locator: Section 2.2, Section 3.1, Fig. 1 and caption, Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient

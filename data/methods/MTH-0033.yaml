@@ -1,0 +1,91 @@
+id: MTH-0033
+title: Temperature gradient interaction chromatography of isotactic polypropylene by molar mass, 2-ethyl-1-hexanol
+  and 1,2,4-trichlorobenzene near the critical composition on porous graphitic carbon
+summary: Isotactic polypropylene is adsorbed on porous graphitic carbon at 80 C from a 2-ethyl-1-hexanol
+  and 1,2,4-trichlorobenzene mixture richer in the alcohol than the critical composition the authors cite
+  for 160 C, and is desorbed by heating the column to 170 C at fixed eluent composition. Elution volume
+  rises with molar mass, but the separation is poorer than for polyethylene because isotactic polypropylene
+  adsorbs more weakly on graphite.
+analytes:
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol:
+  - 1.22
+  - 801
+  behaviour: Elution volume rises with molar mass. The samples elute between 3 and 25 mL, a much narrower
+    window than polyethylene under the same programme. Low molar mass samples elute earlier than the trend
+    of the higher ones predicts and are described as eluting in size exclusion mode. Several peaks are
+    split. The range is the weight average molar mass of the seven samples in Table 1, with dispersities
+    of 1.42 to 6.30.
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Fisher Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-ethyl-1-hexanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: temperature_gradient
+    isocratic:
+      A: 90
+      B: 10
+  flow_mL_min: 0.8
+  temperature_C: null
+  temperature_program:
+  - {time_min: 0, temperature_C: 80}
+  - {time_min: 1.43, temperature_C: 90}
+  - {time_min: 5.43, temperature_C: 110}
+  - {time_min: 9.6, temperature_C: 120}
+  - {time_min: 19.6, temperature_C: 135}
+  - {time_min: 39.6, temperature_C: 150}
+  - {time_min: 79.6, temperature_C: 170}
+  dwell_volume_mL: null
+  notes: 'Temperature programme as given in Table 2, the same as for polyethylene. Adsorption step: cool
+    at 8 C/min to 80 C and hold 15 min at a flow of 0.02 mL/min. Elution step at 0.8 mL/min with heating
+    segments of 7.00 C/min to 90 C, 5.00 C/min to 110 C, 2.40 C/min to 120 C, 1.50 C/min to 135 C, 0.75
+    C/min to 150 C and 0.50 C/min to 170 C, each with zero hold. The paper gives rates and target temperatures,
+    not times, so the time table is calculated from them, with time zero at the start of the elution step at 80 C. The starting temperature before cooling is shown only in Fig.
+    1. The column was wrapped in aluminium foil. The pore size of the column is not stated. Instrument
+    from Polymer Char.'
+sample:
+  solvent: 2-ethyl-1-hexanol
+  concentration_mg_mL: null
+  injection_volume_uL: 200
+  dissolution: Dissolved and injected in pure 2-ethyl-1-hexanol at 0.4 to 2.0 mg/mL, 2 to 4 h at 160 C.
+    Automated filtration through a 10 um metal frit. The oven of the sample loop was kept at 170 C.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebuliser 160 C, evaporator 260 C, nitrogen 1.5 L/min
+results:
+  elution_order: Increasing molar mass for the higher molar mass samples.
+  observations: All samples eluted before the column reached 170 C, which the authors take as full recovery.
+    Isotactic polypropylene desorbs at lower temperature than polyethylene and its elution responds less
+    to temperature in this eluent.
+pitfalls: Split and multiple peaks for several samples. Chromatograms of samples of different molar mass
+  lie close together. Low molar mass material is not retained in line with the rest. The authors chose
+  2-ethyl-1-hexanol because isotactic polypropylene is not retained from 1-decanol.
+references:
+- key: macko2021temperature
+  locator: Section 2.1 for the samples, Section 2.2 for the eluent, Section 2.3 with Table 2 and Fig.
+    1 for the instrument and programme, Section 3 with Figs. 4, 6 and 7 for the results.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

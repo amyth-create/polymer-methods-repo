@@ -1,0 +1,80 @@
+id: MTH-0416
+title: Statistical styrene/t-butyl methacrylate copolymers by isooctane/THF gradient on a bare silica
+  column
+summary: Four statistical copolymers (23.9 to 86.0 mass % TBMA) are run on a silica cartridge column with
+  a 5 % per minute gradient from isooctane to THF. Retention falls as the TBMA content rises, the opposite
+  of styrene/methyl methacrylate copolymers, but the separation is poor.
+analytes:
+- polymer: poly-styrene-co-tert-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Retention time decreases with increasing TBMA content (Fig. 2); selectivity is much lower
+    than for styrene/MMA copolymers.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 50
+    vendor: Knauer
+    length_mm: 60
+    id_mm: 4
+    particle_um: 5
+    pore_A: 50
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 20
+      percent:
+        A: 0
+        B: 100
+    - time_min: 21
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.5
+  temperature_C: 50
+  dwell_volume_mL: null
+  notes: Gradient no. 2 of Table II. The text gives a gradient dwell time of 2.3 min, not a volume. Return
+    to the start included rinsing with THF at 2 mL/min. Basis is given in Table II as vol %. Knauer is
+    named as the supplier of the cartridge columns; the packing is Nucleosil. Pore size is stated as 5
+    nm.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 0.4
+  injection_volume_uL: 20
+  dissolution: null
+detection:
+- type: dad
+  settings: 259 nm
+results:
+  elution_order: Higher TBMA content elutes earlier.
+  observations: Peak widths suggest the 23.9 % sample has a broader composition distribution than the
+    others (Fig. 1).
+pitfalls: Impurities in the starting eluent collect on the column and elute as small peaks between 3 and
+  6 min; 2 % methanol in isooctane suppresses them but lowers separating efficiency.
+references:
+- key: glockner1989gradient
+  locator: Experimental (p. 1764), Table II (p. 1765), Figs. 1 and 2 (pp. 1766 to 1767).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.injection_volume_uL

@@ -1,0 +1,19 @@
+id: poly-lactide-co-glycolide
+name: Poly(lactide-co-glycolide)
+abbreviations: [PLGA]
+synonyms: []
+class: polyester
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [lactic-acid, glycolic-acid]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Occurs with ester, carboxylic acid or no end groups (cyclic), depending on the initiator.
+curation_status: draft

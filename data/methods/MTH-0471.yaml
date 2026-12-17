@@ -1,0 +1,92 @@
+id: MTH-0471
+title: Oligocarbonate and chloroformate oligomer analysis of bisphenol A polycarbonate by water and THF
+  gradient on a C18 column
+summary: Oligomers of polycarbonate phosgenation samples, with hydroxy, chloroformate or cyclic structures,
+  are resolved on a 3 µm C18 column with a water and THF gradient. Chloroformate end groups are derivatised
+  in THF with 4-(p-nitrobenzyl)pyridine and detected at 430 nm, the other oligomers at 254 or 280 nm.
+analytes:
+- polymer: poly-bisphenol-a-carbonate
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers of different end groups (H, chloroformate-derivative N, and cyclic) elute as series
+    with retention rising with the number of bisphenol A units; the plot in Fig. 9 shows this against
+    retention time. The paper calls the hydroxy oligomer separation one by molecular weight and structural
+    inhomogeneity.
+goals:
+- oligomer_separation
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Spherisorb ODS 2
+    vendor: Scientific Glass Engineering
+    length_mm: 150
+    id_mm: 4
+    particle_um: 3
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 40
+        B: 60
+    - time_min: 45
+      percent:
+        A: 20
+        B: 80
+    - time_min: 55
+      percent:
+        A: 0
+        B: 100
+    - time_min: 65
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.5
+  temperature_C: 20
+  dwell_volume_mL: null
+  notes: 'Table I is scrambled in the cached text: the twelve numbers are 0 40 60 65 45 20 0 0 55 80 100
+    100. The gradient is reconstructed as times 0, 45, 55 and 65 min against 40/60, 20/80, 0/100 and 0/100
+    (water/THF), which is the only monotone reading, but the pairing of times with compositions is not
+    certain. Particle size printed as 3 pm in the text and 3 Fm in the table footnote.'
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Polycarbonate film dissolved in THF, or THF with 1% NPB (4-(p-nitrobenzyl)pyridine) for
+    chloroformate detection; reactor samples 0.05 % (wt) in THF; analyse freshly prepared solutions.
+detection:
+- type: uv
+  settings: 254 nm fixed wavelength for oligocarbonates; 280 nm to identify cyclic oligomers; 430 nm for
+    the NPB derivatives of chloroformates
+results:
+  elution_order: Individual oligomer peaks of the H-Bn-H, N-Bn-N, N-Bn-H and cyclic series; the numbering
+    by bisphenol units is in Fig. 9.
+  observations: Chloroformate ends hydrolyse before or during column separation in samples without NPB.
+    Chloroformate wt % by this method agreed with colorimetry (1.281 % calculated and 1.211 % by colorimetry
+    in the example).
+pitfalls: Chloroformate end groups hydrolyse in water-containing eluent unless derivatised with NPB first;
+  samples must be analysed freshly.
+references:
+- key: gu1990hplc
+  locator: Experimental, LC Conditions (p. 556), Table I; Results and Discussion pp. 557-565.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.columns.0.particle_um

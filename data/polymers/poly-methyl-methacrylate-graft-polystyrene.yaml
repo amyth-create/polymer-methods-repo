@@ -1,0 +1,20 @@
+id: poly-methyl-methacrylate-graft-polystyrene
+name: Poly(methyl methacrylate)-graft-polystyrene
+abbreviations: []
+synonyms: []
+class: acrylic
+architecture: graft_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [methyl-methacrylate, styrene]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Grafts of polystyrene macromonomers (methacryloyl or p-vinylbenzyl end group) on a PMMA backbone,
+  made by radical copolymerisation with MMA
+curation_status: draft

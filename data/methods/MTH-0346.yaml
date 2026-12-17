@@ -1,0 +1,85 @@
+id: MTH-0346
+title: HT-TGIC of polyethylene and ethylene-1-octene copolymers in o-dichlorobenzene on porous graphitic
+  carbon
+summary: Polyethylene and ethylene-1-octene copolymers (and binary blends) are loaded at 155 C onto a
+  Hypercarb column, adsorbed during a cooling cycle and desorbed during a heating cycle in a single solvent,
+  o-dichlorobenzene. Elution peak temperature falls with rising 1-octene content, so the copolymers separate
+  by comonomer content. Peaks are narrower than in trichlorobenzene.
+analytes:
+- polymer: polyethylene
+  molar_mass_range_kg_mol:
+  - 19
+  - 46.6
+  behaviour: Homopolymer elutes at the highest peak temperature of the series, as a narrow peak in o-dichlorobenzene.
+- polymer: poly-ethylene-co-1-octene
+  molar_mass_range_kg_mol:
+  - 15
+  - 55.6
+  behaviour: Peak temperature falls as the 1-octene fraction rises (0.16 to 8.5 mol%); low-molar-mass
+    samples show broader peaks with a low-temperature tail.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-dichlorobenzene
+    additives:
+    - name: Irganox 1010
+      amount: 0.25 g/L
+      in: null
+    elution: temperature_gradient
+    isocratic:
+      A: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The flow rate of 0.5 mL/min is the elution flow during heating; the flow during cooling was 0.02
+    mL/min (0.01 mL/min in the experiments cooled to 35 C). The temperature programme is not given as
+    a table. The text states loading at 155 C, cooling at 5 C/min to a chosen lower temperature (90 C
+    in most figures, written [155-90 C]) and heating at 1 C/min; the upper limit of the heating ramp is
+    stated only for some experiments (160 C), so no step list is entered. Particle and pore size are not
+    stated.
+sample:
+  solvent: 1-2-dichlorobenzene
+  concentration_mg_mL: 1
+  injection_volume_uL: 100
+  dissolution: Sample loaded onto the column at 155 C. 2 mg/mL when two resins were blended.
+detection:
+- type: ir
+  settings: IR4 infrared detector, Polymer Char; CEF instrument with the original column replaced by the
+    Hypercarb column
+results:
+  elution_order: Higher 1-octene content elutes at lower temperature; linear polyethylene elutes last.
+  observations: Peak temperatures in o-dichlorobenzene are significantly higher than in trichlorobenzene
+    or chloronaphthalene, and profiles are narrower. Binary blends show better peak separation than in
+    trichlorobenzene but still differ from the profiles calculated from the components.
+pitfalls: Blend peaks deviate from the sum of the component profiles (probable co-adsorption). For low
+  comonomer samples, stopping the cooling at 90 C can distort the peak (chain crystallisation on the carbon);
+  a higher end temperature of cooling narrowed the peak in trichlorobenzene.
+references:
+- key: alghyamah2014effect
+  locator: Section 2 for column and conditions; Sections 3.1 to 3.3; figure captions of Figs. 1 to 6 for
+    volumes, rates and temperature ranges.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,78 @@
+id: MTH-0310
+title: Stereoisomer separation of polystyrene oligomers on C18 silica, gradient from acetonitrile to acetonitrile
+  and dichloromethane
+summary: Polystyrene of nominal molar mass 800 is separated into oligomers and, within each oligomer,
+  into tacticity isomers on an end-capped C18 column. The eluent goes linearly from acetonitrile to acetonitrile
+  and methylene chloride 50:50. Resolution of the isomers is poor without water.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers from trimer to pentamer each split into several peaks. The first trimer peak was
+    assigned by 13C NMR to the syndiotactic (atactic) pair and the second to the isotactic pair, the isotactic
+    isomer being retained longer.
+goals:
+- oligomer_separation
+- tacticity_microstructure
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: IBM C18
+    vendor: IBM Instruments
+    length_mm: 250
+    id_mm: 4.5
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: dichloromethane
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 30
+      percent:
+        A: 50
+        B: 50
+  flow_mL_min: 1.0
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The gradient was started at the time of injection. The paper gives no column temperature for
+    this gradient; temperature was varied only in the isocratic acetonitrile study. Column dimensions
+    are given as 25 cm x 4.5 mm i.d.
+sample:
+  solvent: null
+  concentration_mg_mL: 20
+  injection_volume_uL: 10
+  dissolution: Dissolved in methylene chloride and acetonitrile 1:19 for UV detection. The 10 uL is the
+    size of the injection loop.
+detection:
+- type: uv
+  settings: DuPont variable-wavelength detector, wavelength not stated
+results:
+  elution_order: Syndiotactic (atactic) trimer isomers before the isotactic trimer isomers.
+  observations: Peak separation of the trimer pair was 0.88, and the chromatographic response function
+    -13.3 (Table II, gradient A).
+pitfalls: Isomer resolution is poor in this gradient. Adding water in the second gradient improved it
+  at the cost of longer retention.
+references:
+- key: lewis1983solvent
+  locator: Experimental, Procedures (p. 343), Fig. 1A, Table II and the Structural assignments section
+    (pp. 345-346).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

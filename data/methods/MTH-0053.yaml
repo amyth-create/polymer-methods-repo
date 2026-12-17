@@ -1,0 +1,78 @@
+id: MTH-0053
+title: Separation of PnBMA and PDMA blends from PtBMA at the PtBMA critical point on silica, MEK and cyclohexane
+summary: Blends of PtBMA with PnBMA or PDMA are separated on two silica columns with MEK/cyclohexane 18.8:81.2
+  by volume, the critical point of PtBMA. PnBMA is resolved even at similar molar mass. Components are
+  detected with a viscometer.
+analytes:
+- polymer: poly-tert-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Critical elution.
+- polymer: poly-n-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Separated from PtBMA in the blend of Fig. 1.
+- polymer: poly-decyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Second blend partner in Fig. 1.
+goals:
+- blend_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: LiChrospher Si-300
+    vendor: Merck
+    length_mm: 200
+    id_mm: 4
+    particle_um: 10
+    pore_A: null
+  - stationary_phase: bare-silica
+    product: LiChrospher Si-1000
+    vendor: Merck
+    length_mm: 200
+    id_mm: 4
+    particle_um: 10
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-butanone
+    - label: B
+      solvent: cyclohexane
+    elution: isocratic
+    isocratic:
+      A: 18.8
+      B: 81.2
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Flow rate and temperature are not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: viscometer
+  settings: Viscotek 200 dual refractive index-viscosity detector.
+- type: ri
+  settings: Same Viscotek 200 unit.
+results:
+  elution_order: null
+  observations: PnBMA is completely separated from PtBMA even when their molar masses are similar. The
+    order is read from Fig. 1 only.
+pitfalls: null
+references:
+- key: pasch1998chromatographic
+  locator: Section 3, Fig. 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

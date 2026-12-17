@@ -1,0 +1,76 @@
+id: MTH-0133
+title: Poly(vinyl acetate) from polystyrene by LC LCS on silica monoliths, toluene/methanol 50:50 eluent,
+  sample in toluene
+summary: Poly(vinyl acetate) and polystyrene dissolved in toluene are injected into a tandem of three
+  silica monoliths with a toluene/methanol 50:50 eluent. The eluent is a precipitant for the polystyrene,
+  which is held back, while the poly(vinyl acetate) elutes in exclusion mode.
+analytes:
+- polymer: poly-vinyl-acetate
+  molar_mass_range_kg_mol: null
+  behaviour: Broad PVAC (Mw 260, Mn 95 kg/mol) elutes in exclusion mode; its peak is split for unknown
+    reasons.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 233
+  - 498
+  behaviour: PS of 233 and 498 kg/mol is held back by the nonsolvent-rich eluent and elutes after the
+    PVAC.
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Chromolith Performance SI / Chromolith SI
+    vendor: Merck
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: null
+    count: 3
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: toluene
+    - label: B
+      solvent: methanol
+    elution: isocratic
+    isocratic:
+      A: 50
+      B: 50
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: No barrier pulse; the eluent itself is the barrier (LC LCS). Flow of 1 mL/min is the default
+    of the paper, not restated for Fig. 13. Fig. 12 shows how eluents with 80 to 54 wt% toluene move polystyrene
+    from exclusion towards LC LCS; only the figure gives the elution volumes.
+sample:
+  solvent: toluene
+  concentration_mg_mL: 1
+  injection_volume_uL: 50
+  dissolution: Dissolved and injected in pure toluene.
+detection:
+- type: ri
+  settings: Erma ERC 7515A differential refractometer, or
+- type: elsd
+  settings: Eurosep DDL-21; the paper does not say which detector was used for this figure
+results:
+  elution_order: Broad PVAC first (exclusion), PS later.
+  observations: Efficient separation of PVAC from PS of 233 and 498 kg/mol (Fig. 13).
+pitfalls: The PVAC peak is split, with no explanation given in the paper.
+references:
+- key: berek2007liquid
+  locator: Section on LC LCS, Figs. 12 and 13 and captions; Experimental Part.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.injection_volume_uL

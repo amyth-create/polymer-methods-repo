@@ -1,0 +1,80 @@
+id: MTH-0383
+title: Combined methanol gradient and slow temperature programme for Slovanik EO-PO-EO surfactant on Zr-PS
+summary: Slovanik is separated into a group of unreacted PO homo-oligomers and a group of EO-PO (co)oligomers
+  on a zirconia polystyrene column, using a 10 to 50% methanol gradient over 120 min with a 0.5 degrees
+  C/min temperature ramp from 40 to 80 degrees C.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide-block-poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Two peak groups, PO homo-oligomers first and then (co)oligomers with 1 to 2 EO units, partly
+    resolved by PO number.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: zirconia-polystyrene
+    product: Discovery Zr-PS
+    vendor: Supelco
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 90
+        B: 10
+    - time_min: 120
+      percent:
+        A: 50
+        B: 50
+  flow_mL_min: 0.75
+  temperature_C: null
+  temperature_program:
+  - time_min: 0
+    temperature_C: 40
+  - time_min: 80
+    temperature_C: 80
+  dwell_volume_mL: null
+  notes: The 80 min end time of the temperature ramp is calculated from 0.5 degrees C/min over 40 to 80
+    degrees C. The isothermal 10 to 60% gradient in 60 min at 40 degrees C (Fig. 3A) gave poor resolution
+    of the second group and is not entered separately.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: Sedex 75, 70 C.
+results:
+  elution_order: PO homo-oligomers first, then block (co)oligomers with 1 to 2 EO units.
+  observations: Less steep gradient with simultaneous temperature programming gave partial separation
+    of the less retained (co)oligomers with one and two EO units.
+pitfalls: PEG 1000 gave only a broad hump on this column.
+references:
+- key: welerowicz2006solvent
+  locator: Section 3.2, Fig. 3 and its caption, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.length_mm
+  - dimensions.0.columns.0.id_mm
+  - dimensions.0.columns.0.particle_um

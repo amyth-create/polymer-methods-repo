@@ -1,0 +1,78 @@
+id: MTH-0048
+title: Separation of PMMA blends with PnBMA at the PMMA critical point on silica, MEK and cyclohexane
+summary: A blend of PnBMA and PMMA is separated on two silica columns with methyl ethyl ketone and cyclohexane
+  at 68/32 by volume, just inside the adsorption side of the PMMA critical point. PnBMA elutes in size
+  exclusion mode and PMMA slightly retained, with the negative solvent peak in between. In pure MEK the
+  two polymers co-elute.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Slightly retained, adsorption mode, at 68/32. Critical at 70/30 (Table 1).
+- polymer: poly-n-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Size exclusion mode, elutes before the solvent peak.
+goals:
+- blend_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: LiChrospher Si-300
+    vendor: Merck
+    length_mm: 200
+    id_mm: 4
+    particle_um: 10
+    pore_A: 300
+  - stationary_phase: bare-silica
+    product: LiChrospher Si-1000
+    vendor: Merck
+    length_mm: 200
+    id_mm: 4
+    particle_um: 10
+    pore_A: 1000
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-butanone
+    - label: B
+      solvent: cyclohexane
+    elution: isocratic
+    isocratic:
+      A: 68
+      B: 32
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Self-packed columns. The pore sizes 300 and 1000 Å are those the paper gives for the two-column
+    set (Fig. 3 caption). Flow rate and temperature are not stated. A column oven was used.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Blends were technical products or were made by dissolving the components in a common solvent
+    and evaporating it to a film. Not further described.
+detection:
+- type: ri
+  settings: Waters differential refractometer R 401. A negative solvent peak appears because of preferential
+    adsorption of MEK.
+results:
+  elution_order: PnBMA (size exclusion) first, solvent peak, then PMMA.
+  observations: The example blend was PnBMA 83.8 kg/mol with PMMA 96 kg/mol (manufacturer values). At
+    70/30 the PMMA peak partly overlaps the solvent peak, at 68/32 it does not.
+pitfalls: The solvent peak from preferential adsorption can overlap a component peak and hides it. Moving
+  the composition by 2 per cent separates it.
+references:
+- key: pasch1996chromatographic
+  locator: Results pp. 4080 to 4081, Figs. 3 and 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

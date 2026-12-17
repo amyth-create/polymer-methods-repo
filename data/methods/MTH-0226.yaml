@@ -1,0 +1,74 @@
+id: MTH-0226
+title: End-group separation of bisphenol A polycarbonate at critical conditions, chloroform/trichlorobenzene
+  on porous graphitic carbon
+summary: Polycarbonate is separated by hydroxyl end groups at the critical point of adsorption on a Hypercarb
+  column in chloroform/trichlorobenzene 95.5/4.5 by volume at 25 degrees C. Chains with hydroxyl end groups
+  are retained more strongly and elute later. Fractions were identified by MALDI-TOF-MS.
+analytes:
+- polymer: poly-bisphenol-a-carbonate
+  molar_mass_range_kg_mol:
+  - 7.4
+  - 57.7
+  behaviour: 'Peaks split by end group: fully end-capped, cyclic and methoxy-capped chains elute first,
+    chains with one hydroxyl end later, chains with two hydroxyl ends last.'
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: ThermoFisher Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 95.5
+      B: 4.5
+  flow_mL_min: 0.7
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Eluent mixed by the quaternary pump. The critical composition drifted with column age; small
+    adjustments were needed, and purging with DCB and using DCB as desorption-promoting solvent stopped
+    the drift. Fractions were cut by a valve after 1.4, 1.75 and 2.3 mL. The fractions that were analysed
+    by MALDI-TOF-MS are described in the text for the CHCl3/DCB eluent, while the Fig. 2 caption gives
+    the chromatogram at the TCB critical conditions.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebulizer 160 degrees C, evaporation 260 degrees C, nitrogen 1.5 L/min
+- type: ir
+  settings: On-line FTIR flow cell for recovery tests, carbonyl band at 1770 cm-1
+results:
+  elution_order: Chains with polar hydroxyl end groups elute later than those with non-polar end groups.
+  observations: PC1 to PC5 show at least three peaks, PC6 (almost fully end-capped) only shoulders. No
+    baseline separation. Recovery near 100 % for PC1, PC3 and PC5.
+pitfalls: Retention volume increased with column use (peak shifting), probably from adsorbed PC or TCB
+  impurities. Recovery tests did not show losses. Hold-up volume changes with temperature.
+references:
+- key: apel2017selective
+  locator: Sections 2.2, 3.1 to 3.3, Figs. 1, 2, 7 and Table 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

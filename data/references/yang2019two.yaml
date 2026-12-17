@@ -1,0 +1,23 @@
+id: yang2019two
+type: journal_article
+title: Two‐dimensional liquid chromatography with active solvent modulation for studying monomer incorporation
+  in copolymer dispersants
+authors:
+- Yang, P.
+- Gao, W.
+- Zhang, T.
+- Pursch, M.
+- Luong, J.
+- Sattler, W.
+- Singh, A.
+- Backer, S.
+year: 2019
+container: Journal of Separation Science
+volume: '42'
+pages: 2805-2815
+doi: 10.1002/jssc.201900283
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0305. Not entered: No behaviour records; the paper reports 2D elution of polymers but does not state a regime on a defined column and eluent."

@@ -1,0 +1,93 @@
+id: MTH-0205
+title: Gradient RPLC of semi-crystalline polyamides PA46 and PAX on C18 with a water/HFIP gradient
+summary: Polyamides dissolved in pure HFIP are injected on a C18 column and eluted by a 30 min gradient
+  from 50:50 water/HFIP to pure HFIP. PA46 gives one broad band, whereas PAX shows early and late eluting
+  portions that the authors link to amorphous and crystalline-rich phases formed on injection.
+analytes:
+- polymer: polyamide-4-6
+  molar_mass_range_kg_mol: null
+  behaviour: Single broad band reflecting the molar mass distribution; little dependence on start composition,
+    injected mass or temperature.
+- polymer: partly-aromatic-polyamide-x
+  molar_mass_range_kg_mol: null
+  behaviour: Early and late eluting portions whose ratio depends on gradient start, injection and column
+    temperature; one broad band at 5 degrees C.
+goals:
+- molar_mass_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Zorbax StableBond 300 C18
+    vendor: Agilent Technologies
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 3.5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: hexafluoroisopropanol
+    additives:
+    - name: formic acid
+      amount: 0.1 %
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 50
+        B: 50
+    - time_min: 30
+      percent:
+        A: 0
+        B: 100
+    - time_min: 31
+      percent:
+        A: 0
+        B: 100
+    - time_min: 31.5
+      percent:
+        A: 50
+        B: 50
+    - time_min: 40
+      percent:
+        A: 50
+        B: 50
+  flow_mL_min: null
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: Component A is 50:50 (v/v) water/HFIP with 0.1 % formic acid and B is 100 % HFIP, so the gradient
+    is entered as water and HFIP percentages (start 50/50, end 0/100); formic acid is in A only. The gradient
+    is 30 min linear, 1 min at 100 % B, 0.5 min back to 50 % A, held 8.5 min. The 35 degrees C is the
+    typical column temperature; 5, 60 and 80 degrees C were also run. Flow was 0.5 or 1.0 mL/min depending
+    on the experiment (1.0 in the figure captions), so it is left null.
+sample:
+  solvent: null
+  concentration_mg_mL: 5.0
+  injection_volume_uL: 1
+  dissolution: Dissolved in HFIP at 5.0 mg/mL.
+detection:
+- type: dad
+  settings: UV 210 nm
+results:
+  elution_order: null
+  observations: null
+pitfalls: null
+references:
+- key: kruijswijk2025study
+  locator: Section 2.1 and 2.2, Figs. 1 to 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

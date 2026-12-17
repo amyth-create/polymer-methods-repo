@@ -1,0 +1,80 @@
+id: MTH-0054
+title: Separation of PtBMA and PS blends from PnBMA at the PnBMA critical point on Nucleosil C18, tetrahydrofuran
+  and acetonitrile
+summary: Blends of PnBMA with PtBMA or with polystyrene are run on two C18 columns at THF/ACN 53.1:46.9
+  by volume, the critical point of PnBMA. Resolution is said to be as good as in the silica system at
+  the PtBMA critical point. PS and PtBMA cannot be separated from each other because their critical compositions
+  differ by only 0.2 per cent THF.
+analytes:
+- polymer: poly-n-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Critical elution.
+- polymer: poly-tert-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Blend partner in Fig. 5. Elution mode not stated in the text.
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Blend partner in Fig. 5. Elution mode not stated in the text.
+goals:
+- blend_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil 5C18
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: null
+    pore_A: 300
+  - stationary_phase: c18-silica
+    product: Nucleosil 5C18
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: null
+    pore_A: 1000
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: isocratic
+    isocratic:
+      A: 53.1
+      B: 46.9
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Flow rate and temperature are not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: viscometer
+  settings: Viscotek 200 dual refractive index-viscosity detector.
+- type: ri
+  settings: Same Viscotek 200 unit.
+results:
+  elution_order: null
+  observations: Only the caption of Fig. 5 states the blends and the composition.
+pitfalls: PS and PtBMA cannot be separated by LCCC because their critical eluent compositions differ too
+  little.
+references:
+- key: pasch1998chromatographic
+  locator: Section 3, Fig. 5 and Table 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

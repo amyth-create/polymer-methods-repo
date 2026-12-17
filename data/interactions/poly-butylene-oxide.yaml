@@ -1,0 +1,20 @@
+polymer: poly-butylene-oxide
+records:
+  - id: int-poly-butylene-oxide-001
+    stationary_phase: c18-silica
+    column: {product: Spherisorb ODS2 (semipreparative), vendor: PhaseSep, length_mm: 250, id_mm: 10, particle_um: 5, pore_A: 80}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 88}, {solvent: water, percent: 12}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical adsorption point of poly(butylene oxide) used to separate the diblock copolymer
+      (which elutes ahead) from the homopolymer. The experimental section gives 88 wt% THF, the
+      Fig. 3 caption 88.23 wt%; the experimental value is entered. Water is computed as the
+      complement. Mobile phases were mixed by mass.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2010characterization, locator: "Section 2 (semipreparative LCCC, temperature), Section 3.3, Fig. 3 caption."}

@@ -1,0 +1,16 @@
+id: berek2002evaluation
+type: journal_article
+title: Evaluation of high-performance liquid chromatography column retentivity using macromolecular probes
+authors:
+- Berek, D.
+- Tarbajovská, J.
+year: 2002
+container: Journal of Chromatography A
+volume: '976'
+pages: 27-37
+doi: 10.1016/s0021-9673(02)01150-0
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives int-poly-2-vinylpyridine-006, int-poly-ethylene-oxide-076, int-poly-ethylene-oxide-077, int-poly-2-vinylpyridine-007. Not entered: Column ranking by DMF demand (TSK gel ODS about 15 %, Aquasil 15 to 30 %, Kromasil more than 30 %) is hedged and not entered as records; the paper is a column evaluation by size exclusion probes, so no separation method was staged. Column dimensions are given only as ranges."

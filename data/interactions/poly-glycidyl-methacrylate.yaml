@@ -1,0 +1,20 @@
+polymer: poly-glycidyl-methacrylate
+records:
+  - id: int-poly-glycidyl-methacrylate-001
+    stationary_phase: bare-silica
+    column: {product: 'non-porous silica, FAD column', vendor: null, length_mm: 30, id_mm: 3.3, particle_um: 8, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: dichloroethane, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      PGMA is more strongly adsorbed than PMMA; larger chains need more THF in the displacer to
+      desorb. Retention of the injected polymer in pure dichloroethane is stated generally for
+      the polymers studied. The same applies to the di- and tri-block copolymers, which are not
+      entered as separate records. Temperature is not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2000molecular, locator: "Section 3, Section 2.3, Figs. 3 and 5."}

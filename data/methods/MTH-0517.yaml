@@ -1,0 +1,75 @@
+id: MTH-0517
+title: Liquid chromatography at critical conditions for polystyrene, polystyrene-block-poly(tert-butyl
+  methacrylate) on bare silica, n-hexane and THF 60/40 at 55 C
+summary: A mixture of three PS-b-PtBMA copolymers with similar PS blocks (about 29.5 kg/mol) and PtBMA
+  blocks of 3, 7 and 32 kg/mol is run at the critical composition for polystyrene on bare silica. Retention
+  then depends on the PtBMA block only, which elutes in exclusion mode. The separation was less efficient
+  than gradient LC on reversed phase.
+analytes:
+- polymer: polystyrene-block-poly-tert-butyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 31.0
+  - 60.4
+  behaviour: PS block invisible at critical conditions, the PtBMA block elutes in exclusion mode. The
+    range is Mn of the three copolymers by SEC-MALS (Table 1).
+goals:
+- block_copolymer_analysis
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil-Si (300 A)
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: null
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: n-hexane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 60
+      B: 40
+  flow_mL_min: 0.5
+  temperature_C: 55
+  dwell_volume_mL: null
+  notes: Column dimensions are those of the Nucleosil-Si column in Section 2.4.1; the critical-conditions
+    text names a Nucleosil Si 300 A column, assumed to be the same. The 2D LCCC x SEC setup in the Experimental
+    section (0.1 mL/min first dimension, 4.0 mL/min THF second dimension) has no results in the paper
+    and is not staged.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 2
+  injection_volume_uL: null
+  dissolution: Block copolymer stock solutions at 2 mg/mL in THF mixed 1:1:1 by volume (stated for the
+    gradient experiments).
+detection:
+- type: elsd
+  settings: ELSD for the copolymer mixture; UV at 254 nm for the PS standards used to find the critical
+    point.
+results:
+  elution_order: Copolymers elute by PtBMA block length (exclusion order), the longest block earliest.
+  observations: The separation of the copolymer mixture was less efficient than gradient LC on C18 or
+    C8. The authors relate this to the critical conditions for PtBMA (60/40 versus 57/43 n-hexane/THF
+    reported by others) lying close to those for PS.
+pitfalls: Elution order of the three copolymers is not spelled out in the text; it is shown in Fig. 9
+  only.
+references:
+- key: smigovecljubic2012separation
+  locator: Sections 2.4.2 and 3.5, Figs. 8 and 9.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

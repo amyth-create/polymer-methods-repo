@@ -1,0 +1,105 @@
+id: MTH-0008
+title: Normal-phase ternary gradient separation of poly(lactide-co-glycolide) by end group and composition on a diol column with triethylamine and formic acid additives
+summary: >-
+  Poly(lactide-co-glycolide) dissolved in ethyl acetate is injected into a hexane-rich eluent on a
+  diol column and eluted by a steep step to ethyl acetate containing triethylamine, followed by a
+  step to tetrahydrofuran containing formic acid. The base deprotonates carboxylic acid end
+  groups, so acid-terminated chains stay on the column while ester-terminated and cyclic chains
+  elute in ethyl acetate. The acid in the tetrahydrofuran step then releases the acid-terminated
+  chains. The authors describe the mechanism as interactive gradient polymer elution
+  chromatography. Ester-terminated chains are also separated by lactide to glycolide ratio.
+analytes:
+  - polymer: poly-lactide-co-glycolide
+    molar_mass_range_kg_mol: [18.5, 183]
+    behaviour: >-
+      Ester-terminated samples up to a weight-average molar mass of 183 kg/mol and acid-terminated
+      samples up to 52 kg/mol, relative to polystyrene. Ester-terminated and cyclic chains elute in
+      the ethyl acetate step, acid-terminated chains in the tetrahydrofuran step.
+goals: [end_group_functionality, chemical_composition_distribution]
+mode: gradient_adsorption
+dimensions:
+  - mode: gradient_adsorption
+    columns:
+      - stationary_phase: diol-silica
+        product: Luna HILIC
+        vendor: Phenomenex
+        length_mm: 150
+        id_mm: 2.0
+        particle_um: 3.0
+        pore_A: null
+        count: 1
+    mobile_phase:
+      basis: null
+      components:
+        - {label: A, solvent: n-hexane}
+        - {label: B, solvent: ethyl-acetate}
+        - {label: C, solvent: tetrahydrofuran}
+      additives:
+        - {name: triethylamine, amount: 0.1 % v/v, in: B}
+        - {name: formic acid, amount: 0.1 % v/v, in: C}
+      elution: solvent_gradient
+      gradient:
+        - {time_min: 0, percent: {A: 70, B: 30, C: 0}}
+        - {time_min: 0.5, percent: {A: 70, B: 30, C: 0}}
+        - {time_min: 1.0, percent: {A: 0, B: 100, C: 0}}
+        - {time_min: 5.0, percent: {A: 0, B: 100, C: 0}}
+        - {time_min: 6.0, percent: {A: 0, B: 0, C: 100}}
+        - {time_min: 8.0, percent: {A: 0, B: 0, C: 100}}
+        - {time_min: 9.0, percent: {A: 70, B: 30, C: 0}}
+        - {time_min: 15.0, percent: {A: 70, B: 30, C: 0}}
+    flow_mL_min: 0.2
+    temperature_C: 55
+    dwell_volume_mL: null
+    notes: >-
+      This is ternary gradient method 3 of the paper. The flow is raised to 0.4 mL/min between 12
+      and 15 min for re-equilibration. The method was run at 23 C and at 55 C. The authors use
+      55 C for the broad application, because the sample of 183 kg/mol is not fully eluted by
+      ethyl acetate at 23 C. Tetrahydrofuran is unstabilised. The pore size of the column and the
+      basis of the gradient percentages are not stated. A slower variant, ternary gradient
+      method 2, reaches 100 % B at 4.0 min, holds to 8.0 min, reaches 100 % C at 11.0 min and
+      holds to 15.0 min.
+sample:
+  solvent: ethyl-acetate
+  concentration_mg_mL: 1.0
+  injection_volume_uL: 6.0
+  dissolution: Dissolved in ethyl acetate. No temperature or time stated.
+detection:
+  - type: elsd
+    settings: Waters Acquity ELS detector. 10 Hz, gain 150, nitrogen 40 psi, nebuliser set to cooling, drift tube 70 C.
+results:
+  elution_order: >-
+    Ester-terminated and cyclic poly(lactide-co-glycolide) in the ethyl acetate step, then
+    acid-terminated poly(lactide-co-glycolide) after the change to tetrahydrofuran with formic
+    acid. Among ester-terminated samples of similar molar mass, retention rises with the
+    glycolide content.
+  observations: >-
+    A fraction collected between 4.5 and 6.0 min from an acid-terminated sample was identified
+    as cyclic poly(lactide-co-glycolide) by size exclusion chromatography with mass spectrometry.
+    Ester-terminated samples with lactide to glycolide ratios of 100/0, 75/25 and 50/50 and
+    weight-average molar masses of 23 to 25 kg/mol eluted at 6.2, 6.6 and 7.1 min in Fig. 5(a).
+    The text assigns that figure to gradient method 2 and its caption to the conditions of
+    Fig. 4, so the conditions of these three times need checking. A reversed-phase gradient from
+    methanol to tetrahydrofuran on a C18 column did not separate the end groups, because molar
+    mass dominated. With formic acid in both ethyl acetate and tetrahydrofuran, acid- and
+    ester-terminated samples co-eluted.
+pitfalls: >-
+  With triethylamine in both ethyl acetate and tetrahydrofuran the acid-terminated polymer is
+  not eluted at all. The change from base to acid is needed for elution and, according to the
+  authors, for the stability of the diol column. The 183 kg/mol sample has a low solubility in
+  ethyl acetate and at 23 C part of it elutes only in the tetrahydrofuran step, where it would be
+  mistaken for acid-terminated material. A residual molar mass effect remains for the largest
+  sample. The lactide to glycolide ratio of acid-terminated samples is not resolved. Cyclic and
+  ester-terminated chains co-elute. Forty percent hexane in ethyl acetate precipitates the
+  polymer. Dichloromethane was rejected as strong solvent because of poor solubility of high
+  molar mass samples.
+references:
+  - {key: serizawa2024functionality, locator: "Section 2.3.1 and Table 4 for conditions, Table 1 for samples, Sections 3.1.2, 3.2 and 3.3 and Figs. 3 to 7 for results. Supporting information not consulted."}
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: "2026-11-18"
+  extractor: Claude, from the full text (published version in the University of Amsterdam repository; Table 4 checked against the page image)
+  reviewed_by: null
+  reviewed_on: null
+  unverified_fields: [results.observations]

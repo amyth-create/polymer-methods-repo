@@ -1,0 +1,222 @@
+polymer: poly-tert-butyl-methacrylate
+records:
+  - id: int-poly-tert-butyl-methacrylate-001
+    stationary_phase: bare-silica
+    column: {id_mm: 0.5, length_mm: 350, particle_um: 5, pore_A: 300, product: LiChrospher Si-300, vendor: Merck}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 9.3, solvent: acetonitrile}, {percent: 90.7, solvent: dichloromethane}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical composition for a poly(tert-butyl methacrylate) of 80 kg/mol on the microbore
+      LiChrospher column, read from the caption of Fig. 3B. Only one molar mass is shown.
+      Compositions between 9.0 and 10.6 % acetonitrile are called near-critical. No temperature
+      is given in the caption. For a 200 kg/mol sample the paper reports splitting into a size
+      exclusion zone and a critical zone near these conditions.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: zimina1992analysis, locator: "Caption of Fig. 3B, p. 237. Experimental, Columns, p. 235."}
+
+  - id: int-poly-tert-butyl-methacrylate-002
+    stationary_phase: bare-silica
+    column: {id_mm: 0.5, length_mm: 350, particle_um: 5, pore_A: 300, product: LiChrospher Si-300, vendor: Merck}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 11.2, solvent: acetonitrile}, {percent: 88.8, solvent: dichloromethane}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      At 11.2 % acetonitrile the 80 kg/mol poly(tert-butyl methacrylate) elutes under size
+      exclusion conditions (labelled GPC in the caption of Fig. 3B). No temperature is given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: zimina1992analysis, locator: "Caption of Fig. 3B, p. 237."}
+
+  - id: int-poly-tert-butyl-methacrylate-003
+    stationary_phase: bare-silica
+    column: {id_mm: 2, length_mm: 250, particle_um: 5, pore_A: 300, product: SSX silica gel, vendor: Phase Separations}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 9.3, solvent: acetonitrile}, {percent: 90.7, solvent: dichloromethane}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical conditions for the poly(tert-butyl methacrylate) block, with the temperature
+      stated. They were confirmed on block copolymers with polystyrene, whose retention times
+      coincide with those of their polystyrene precursors, not on a homopolymer series. The
+      column length is doubtful: the Experimental section gives 250 x 2 mm for the SSX column,
+      the caption of Fig. 2 gives 350 x 2 mm and says this column was used in all experiments
+      unless noted. The cached text lost the unit of the pore diameter, 300 is entered as
+      ångström.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: zimina1992analysis, locator: "Chromatography of block copolymers under critical conditions, p. 240, and Fig. 8. Experimental, Columns, p. 235. Caption of Fig. 2 for the statement on the column used."}
+
+  - id: int-poly-tert-butyl-methacrylate-004
+    stationary_phase: bare-silica
+    column: {id_mm: 2, length_mm: 250, particle_um: 5, pore_A: 300, product: SSX silica gel, vendor: Phase Separations}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 5.5, solvent: tetrahydrofuran}, {percent: 94.5, solvent: dichloromethane}]
+    temperature_C: 28
+    regime: critical
+    observation: >-
+      Critical conditions for the poly(tert-butyl methacrylate) block in tetrahydrofuran and
+      dichloromethane, confirmed by the coincidence of block copolymer and polystyrene precursor
+      chromatograms. The authors warn that the absolute composition can vary within 5 to 10 %
+      with the water content of the solvent and the state of the silica. A 200 kg/mol
+      homopolymer splits into a size exclusion zone and a critical zone between 5.0 and 9.0 %
+      tetrahydrofuran (Fig. 4B), both without tailing. Column length doubtful, 250 mm in the
+      Experimental section and 350 mm in the caption of Fig. 2.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: zimina1992analysis, locator: "Chromatography of block copolymers under critical conditions, p. 240, and Fig. 9. Experimental, Columns, p. 235."}
+
+  - id: int-poly-tert-butyl-methacrylate-005
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: null
+      components: [{percent: 100, solvent: dichloromethane}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      In pure dichloromethane poly(tert-butyl methacrylate) is totally adsorbed on silica. Less
+      than 10 % acetonitrile is enough to desorb it. No column, temperature or molar mass range
+      is tied to the statement.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: zimina1992analysis, locator: "Chromatography of polymers under critical conditions, pp. 236 to 237."}
+
+  - id: int-poly-tert-butyl-methacrylate-006
+    stationary_phase: bare-silica
+    column: {product: Chromolith Si, vendor: Merck, length_mm: 100, id_mm: 4.6, particle_um: null, pore_A: 130}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-butanone, percent: 18.6}, {solvent: cyclohexane, percent: 81.4}]
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      Critical composition by isocratic runs, 18.60 % MEK; the gradient estimate from Mp 618
+      kg/mol was 16.95 %.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bashir2005fast, locator: "Table 1, Table 2."}
+
+  - id: int-poly-tert-butyl-methacrylate-007
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 18.8}, {solvent: cyclohexane, percent: 81.2}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical point of adsorption of PtBMA, shown in the critical diagram of Fig. 2 where 50 %,
+      18.8 % and 18.5 % MEK curves are compared. Blends with PtBMA are separated close to this
+      point, with the actual runs at 18.6/81.4. No temperature or flow rate is stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographic, locator: "Results p. 4080, Table 1, Fig. 2."}
+
+  - id: int-poly-tert-butyl-methacrylate-008
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-butanone, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      PtBMA elutes in size exclusion mode in pure MEK on the silica set. About 100 kg/mol would
+      elute near 3.21 mL according to the paper.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographic, locator: "Results p. 4080, Fig. 1."}
+
+  - id: int-poly-tert-butyl-methacrylate-009
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 70}, {solvent: cyclohexane, percent: 30}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      At the critical composition of PMMA the PtBMA calibration curve is stated to be unchanged
+      from the pure MEK curve, so it still elutes by size exclusion.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographic, locator: "Results p. 4080."}
+
+  - id: int-poly-tert-butyl-methacrylate-010
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 18.6}, {solvent: cyclohexane, percent: 81.4}]
+    temperature_C: null
+    regime: adsorption
+    observation: >-
+      PtBMA blends are run slightly on the adsorption side of its critical point, at 18.6/81.4,
+      to keep the solvent peak away from the component peaks. The text calls this a slight
+      adsorption mode.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographic, locator: "Results p. 4081, Fig. 5."}
+
+  - id: int-poly-tert-butyl-methacrylate-011
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 72}, {solvent: cyclohexane, percent: 28}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      PtBMA is one of the polymethacrylates stated to elute in ideal size exclusion mode under
+      the PMMA critical conditions (Fig. 6 and PtBMA/PMMA blends of Fig. 7).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographicb, locator: "Results p. 2698, Fig. 6 and Fig. 7."}
+
+  - id: int-poly-tert-butyl-methacrylate-012
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 18.8}, {solvent: cyclohexane, percent: 81.2}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical point of PtBMA on self-packed silica, used to separate PnBMA and PDMA from PtBMA
+      even at similar molar masses. The paper refers to earlier work for how the point was
+      found. Temperature and flow rate are not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1998chromatographic, locator: "Experimental, Section 2. Section 3 and Fig. 1."}

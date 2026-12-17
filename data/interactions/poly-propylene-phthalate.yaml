@@ -1,0 +1,20 @@
+polymer: poly-propylene-phthalate
+records:
+  - id: int-poly-propylene-phthalate-001
+    stationary_phase: ps-dvb
+    column: {product: PLRP-S, vendor: Agilent Technologies, length_mm: 150, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 15.6}, {solvent: acetonitrile, percent: 84.4}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical conditions of poly(propylene phthalate) homopolymers of different molar mass,
+      which co-elute at this composition. The molar masses of the homopolymers are in a
+      supporting table that is not in the cached text. The critical composition was then used to
+      study the copolymers through their propylene oxide segments.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-03', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: zdovc2022influence, locator: "Section LCCC on the PS-DVB Reverse Stationary Phase; Experimental, Liquid Adsorption Chromatography under Critical Conditions."}

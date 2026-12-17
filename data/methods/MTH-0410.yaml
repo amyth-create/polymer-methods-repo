@@ -1,0 +1,80 @@
+id: MTH-0410
+title: SP250 prepreg extract (DGEBA and epoxy cresol novolac resins) by gradient THF/water on a C18 column
+summary: A THF extract of the SP250 glass-epoxy prepreg is run on a C18 bonded-phase column with a 50
+  minute gradient from 40 % to 80 % THF in water. The chromatogram is the fingerprint used to quantify
+  the EPON 828 and ECN 1273 resin components and a group peak of higher oligomers.
+analytes:
+- polymer: bisphenol-a-epoxy-resin
+  molar_mass_range_kg_mol: null
+  behaviour: The p,p' DGEBA (n = 0) peak is used to calculate the EPON 828 content.
+- polymer: epoxy-novolac
+  molar_mass_range_kg_mol: null
+  behaviour: Epoxy cresol novolac resin (ECN 1273); the n = 2 peak is used to calculate its content. Mapped
+    to the repository novolac epoxy id, which may not be the cresol type.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: µBondapak C18
+    vendor: Waters
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 40
+        B: 60
+    - time_min: 50
+      percent:
+        A: 80
+        B: 20
+  flow_mL_min: 2
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The paper calls the gradient shape "gradient 8 (concave)", so it is not linear; the two end points
+    are entered and the curvature is not modelled. Temperature is stated only as ambient. Column dimensions
+    are not stated. Composition basis is not stated.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 10
+  injection_volume_uL: 20
+  dissolution: Weighed prepreg sections were extracted with THF and filtered through 0.2 µm membrane filters.
+detection:
+- type: uv
+  settings: 280 nm
+results:
+  elution_order: null
+  observations: The higher oligomer region shows several peaks from an epoxy flexibilizer additive and
+    from products formed in prepreg staging. The ratio R of that group peak area to the ECN (n = 2) peak
+    area is used as a measure of staging.
+pitfalls: null
+references:
+- key: hagnauer1980quality
+  locator: Experimental (p. 82), Quality Assurance of SP250 Glass-Epoxy Prepregs (pp. 84 to 85), Fig.
+    4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.concentration_mg_mL
+  - sample.injection_volume_uL
+  - dimensions.0.columns.0.product

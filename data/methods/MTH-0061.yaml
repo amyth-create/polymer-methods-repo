@@ -1,0 +1,76 @@
+id: MTH-0061
+title: Caprolactone homopolymers and EO-CL block copolymers at the critical point of caprolactone, THF-water
+  on poly(divinylbenzene) with ELSD
+summary: At 80.98 wt% THF in water on a Jordi DVB column, the caprolactone unit is critical, so PCL homopolymers
+  of any length elute at one volume and PEG elutes in size exclusion order. The block copolymer elutes
+  with the PEG initiator, and PCL methyl ester, PCL acid and cyclic by-products appear as later peaks.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-caprolactone
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes with the PEG-MME initiator; side products elute later.
+- polymer: poly-caprolactone
+  molar_mass_range_kg_mol: null
+  behaviour: PCL-ME critical at 2.8 mL. PCL-A and cyclic oligomers appear roughly at the void volume,
+    near 2.4 mL.
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Size exclusion order, higher molar mass first.
+goals:
+- block_copolymer_analysis
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: poly-divinylbenzene
+    product: Jordi Gel DVB 500 RP
+    vendor: Jordi
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 500
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 80.98
+      B: 19.02
+  flow_mL_min: 0.5
+  temperature_C: 25.0
+  dwell_volume_mL: null
+  notes: Some figures give 80.92 or 80.920 percent THF for the same column. Residual monomer is visible
+    only with density detection, at 3.1 mL. The solvent peak is at 2.3 mL.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: null
+detection:
+- type: elsd
+  settings: SEDEX 45, evaporator 30 C, nitrogen 1.0 bar. A density detector (DDS 70) was also in line
+    and shows the monomer.
+results:
+  elution_order: PEG-MME and the block copolymer first (size exclusion), the solvent peak at 2.3 mL, PCL-ME
+    at 2.8 mL, monomer at 3.1 mL (density detection).
+  observations: Products made with sodium hydride or BF3 etherate show extra peaks of PCL acid and probably
+    cyclic PCL. Tin octoate gave the cleanest block copolymers.
+pitfalls: PCL-ME at the critical point elutes later than the solvent peak, and the extra by-product peak
+  sits near the void volume.
+references:
+- key: ahmed2009characterization
+  locator: Sections 3.4, 4 and 5; Figs. 5 to 11 and 17 to 19.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

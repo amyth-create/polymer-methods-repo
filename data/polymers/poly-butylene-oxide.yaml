@@ -1,0 +1,19 @@
+id: poly-butylene-oxide
+name: Poly(butylene oxide)
+abbreviations: []
+synonyms: []
+class: polyether
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*CC(CC)O*"
+repeat_units: [butylene-oxide]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Called poly(butene oxide) (PBO) in the paper; formed as a homopolymer side product.
+curation_status: draft

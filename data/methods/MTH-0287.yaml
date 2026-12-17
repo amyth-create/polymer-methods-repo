@@ -1,0 +1,114 @@
+id: MTH-0287
+title: High-temperature HPLC x SEC of EP, EPDM and polyolefin blends, 1-decanol to TCB on porous graphite,
+  then TCB SEC
+summary: The first dimension separates by chemical composition on a Hypercarb column with a slow 1-decanol
+  to TCB gradient, and fractions go to a SEC column in TCB for molar mass, all at 160 C with ELSD. Blends
+  of EP copolymers, and of EPDM with iPP, PE and EP, were resolved in the contour plots.
+analytes:
+- polymer: poly-ethylene-co-propylene-co-enb
+  molar_mass_range_kg_mol: null
+  behaviour: Separated by ethylene and ENB content in the first dimension.
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: Separated by ethylene content; calibration of the first dimension was with EP copolymers.
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Isotactic PP of Mw 0.8 kg/mol was part of one blend.
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Linear PE of 66 kg/mol was part of one blend; the second dimension was calibrated with linear
+    PE standards.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 40
+      percent:
+        A: 100
+        B: 0
+    - time_min: 120
+      percent:
+        A: 0
+        B: 100
+    - time_min: 200
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.1
+  temperature_C: 160
+  dwell_volume_mL: 1.44
+  notes: Flow from the Fig. 11 caption. Gradient times are cumulative, calculated from the stated 40 min
+    hold, 80 min ramp and 80 min hold; the gradient reached the detector with a delay of 48.4 min. Void
+    volume of the system 3.4 mL. The 100 uL injection loop; an eight-port valve with two 200 uL loops
+    was switched every 2 min to inject 200 uL of effluent into the SEC column.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PL Rapide H
+    vendor: Polymer Laboratories
+    length_mm: 150
+    id_mm: 7.5
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-4-trichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 2.5
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: Calibrated for molar mass with linear PE standards.
+sample:
+  solvent: 1-decanol
+  concentration_mg_mL: null
+  injection_volume_uL: 100
+  dissolution: null
+detection:
+- type: elsd
+  settings: Monitors the SEC effluent; settings not given separately for the 2D system
+results:
+  elution_order: null
+  observations: All components of the blends were baseline separated. The first-dimension calibration
+    with ethylene content was linear, and its extrapolation to 100 mol% ethylene coincided with linear
+    PE of Mw above 20 kg/mol.
+pitfalls: null
+references:
+- key: chitta2011separating
+  locator: Sections 2.3, 2.5 and 2.6, Section 3.6, Figs. 1, 11 to 13.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

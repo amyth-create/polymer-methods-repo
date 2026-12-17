@@ -1,0 +1,80 @@
+id: MTH-0353
+title: Composition distribution of styrene-methyl methacrylate copolymers by gradient HPLC on polystyrene
+  gel, dichloromethane/acetonitrile
+summary: Styrene-methyl methacrylate copolymers of 24 to 87 mol% styrene (as stated in the text) are separated
+  on a cross-linked polystyrene gel column with a linear gradient that raises the dichloromethane share
+  in acetonitrile from 20 to 80 vol% in 25 min. Elution is in order of decreasing styrene content. Molar
+  mass affects retention only below a number-average mass of about 4.8 x 10^4.
+analytes:
+- polymer: poly-styrene-co-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in order of decreasing styrene content; above Mn 48 kg/mol the peak position is constant
+    (14.1 min), below it elution is earlier.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: ps-dvb
+    product: home-made styrene-divinylbenzene gel
+    vendor: null
+    length_mm: 250
+    id_mm: 4.5
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 20
+        B: 80
+    - time_min: 25
+      percent:
+        A: 80
+        B: 20
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Two pumps, one for each solvent, mixed after the pumps. Column beads 5 to 10 um in diameter (a
+    range, so particle size is not entered); exclusion limit about 6 x 10^5 for polystyrene in chloroform.
+    The paper says ambient temperature, stated as ca. 20 C, which is left as null here.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: 10
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: uv
+  settings: 254 nm, Jasco Uvidec 254
+results:
+  elution_order: Decreasing styrene content, opposite to normal-phase HPLC on acrylonitrile gel.
+  observations: The dichloromethane share at elution was 20 to 30% above the cloud point, taken by the
+    authors as showing an adsorption or partition mechanism rather than fractional dissolution. Samples
+    with Mn above 4.8 x 10^4 and about 49 mol% styrene eluted at 14.1 +/- 0.1 min. Peaks broadened sharply
+    below Mn 2.1 x 10^4.
+pitfalls: Low-molar-mass samples elute earlier and give broader peaks, so composition and molar mass are
+  mixed below roughly Mn 5 x 10^4. The text gives the copolymer styrene range as 24 to 87 mol%, while
+  Table I lists 24.0 to 78.3 mol%.
+references:
+- key: sato1988determination
+  locator: Experimental; Results and Discussion, Figs. 1 to 3, Table I.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.injection_volume_uL
+  - dimensions.0.columns.0.id_mm

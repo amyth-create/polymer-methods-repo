@@ -1,0 +1,18 @@
+polymer: poly-propylene-co-1-hexene
+records:
+  - id: int-poly-propylene-co-1-hexene-001
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: exclusion
+    observation: >-
+      Samples with 1.4, 5.9 and 8.6 mol% 1-hexene eluted before the start of the gradient and
+      were not adsorbed. The abstract describes size exclusion mode.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2009separationb, locator: "Abstract, Section 3 and Fig. 2b; Table 2."}

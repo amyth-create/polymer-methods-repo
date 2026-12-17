@@ -1,0 +1,126 @@
+id: MTH-0467
+title: Two-dimensional gradient HPLC by chloroform and cyclohexane on cyanopropyl silica with SEC for
+  polybutadiene-graft-PMMA reaction products
+summary: Graft products of MMA on polybutadiene are separated by chemical composition with a chloroform-cyclohexane
+  gradient on cyano-modified silica, mainly by precipitation and redissolution. Fractions are transferred
+  automatically through storage loops to an SEC column in THF for molar mass. Nongrafted PB, graft copolymer
+  and PMMA homopolymer elute in that order.
+analytes:
+- polymer: polybutadiene
+  molar_mass_range_kg_mol: null
+  behaviour: Nonpolar, first to elute; its peak is bimodal, ascribed by the authors to a sweep-through
+    effect.
+- polymer: polybutadiene-graft-poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes second, between ungrafted PB and PMMA homopolymer; Mw 493 600 and 613 100 g/mol for
+    samples 3 and 5 by 2D.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Most polar component, elutes last; Mw about 31 kg/mol.
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: cyano-silica
+    product: Nucleosil CN
+    vendor: Polymer Standards Service
+    length_mm: 50
+    id_mm: 8
+    particle_um: null
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: cyclohexane
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 0
+        B: 100
+    - time_min: 1
+      percent:
+        A: 0
+        B: 100
+    - time_min: 3
+      percent:
+        A: 74
+        B: 26
+    - time_min: 7
+      percent:
+        A: 74
+        B: 26
+    - time_min: 9
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 1
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Gradient times are accumulated from the stated hold and ramp durations (1 min hold, 2 min ramp,
+    4 min hold, 2 min ramp). The paper says precipitation and adsorption are combined, but later that
+    separation is mainly driven by solubility, so the mode is gradient_precipitation. The experimental
+    section calls the packing cyanopropyl-modified silica from PSS, the results section Nucleosil CN.
+    Particle size is not stated.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PSS SDV lin XL
+    vendor: Polymer Standards Service
+    length_mm: 50
+    id_mm: 20
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The average particle size is printed as 10 m in the cached text (10 µm probably) and is not entered.
+    Flow rate and temperature of the SEC dimension are not stated. Molar mass calibration is based on
+    PMMA.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Graft product precipitated with methanol; samples taken after 60, 120, 240 and 480 min
+    of reaction.
+detection:
+- type: elsd
+  settings: Alltech model 500; used for the HPLC and 2D work
+- type: uv
+  settings: Waters 486 at 239 or 254 nm; not used in the HPLC work
+- type: ri
+  settings: Waters 410; used for the SEC chromatograms
+results:
+  elution_order: Ungrafted polybutadiene, then graft copolymer, then PMMA homopolymer.
+  observations: 'Mass fractions by 2D: sample 3 (120 min) 56 % PB, 42 % graft, 2 % PMMA; sample 5 (480
+    min) 11 % PB, 77 % graft, 12 % PMMA. The paper does not say comprehensive or heart-cut, so modulation
+    is null; two storage loops of about 200 µL (printed as L) connect the dimensions.'
+pitfalls: The first PB peak is split in two, which the authors attribute to a sweep-through effect of
+  the solvent peak.
+references:
+- key: siewing2003two
+  locator: Experimental (p. 3144), Results and Discussion (pp. 3145-3147), Figs. 2 and 3, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

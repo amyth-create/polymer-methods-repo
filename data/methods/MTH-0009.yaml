@@ -1,0 +1,77 @@
+id: MTH-0009
+title: Normal-phase gradient separation of propoxylates by number of hydroxyl end groups, isooctane to tetrahydrofuran on a polyhydroxy column
+summary: >-
+  Poly(propylene oxide) polyols started from butanol, water, glycerol and sorbitol are separated
+  by their number of terminal hydroxyl groups with a gradient from 35 % tetrahydrofuran in
+  isooctane to tetrahydrofuran. Species with more hydroxyl groups elute later. Mono-ols and diols
+  elute at near-critical conditions, with little effect of molar mass.
+analytes:
+  - polymer: poly-propylene-oxide
+    molar_mass_range_kg_mol: [0.45, 10]
+    behaviour: >-
+      Mono-ol, diol, triol and hexol propoxylates elute in that order. Diols of 1 and 2 kg/mol
+      elute at nearly the same time. The glycerol-started triol of 0.45 kg/mol elutes later than
+      the one of 1 kg/mol. The range is the nominal average molar mass of the samples.
+goals: [end_group_functionality]
+mode: gradient_adsorption
+dimensions:
+  - mode: gradient_adsorption
+    columns:
+      - stationary_phase: polyhydroxy-silica
+        product: Ascentis Express OH5
+        vendor: Sigma-Aldrich
+        length_mm: 50
+        id_mm: 2.1
+        particle_um: 2.7
+        pore_A: null
+        count: 1
+    mobile_phase:
+      basis: v/v
+      components:
+        - {label: A, solvent: 2-2-4-trimethylpentane}
+        - {label: B, solvent: tetrahydrofuran}
+      elution: solvent_gradient
+      gradient:
+        - {time_min: 0, percent: {A: 65, B: 35}}
+        - {time_min: 1.0, percent: {A: 65, B: 35}}
+        - {time_min: 5.0, percent: {A: 3.25, B: 96.75}}
+        - {time_min: 6.0, percent: {A: 3.25, B: 96.75}}
+        - {time_min: 6.01, percent: {A: 65, B: 35}}
+        - {time_min: 8.0, percent: {A: 65, B: 35}}
+    flow_mL_min: 0.2
+    temperature_C: 22
+    dwell_volume_mL: null
+    notes: >-
+      The paper programs the pump with a premixed channel of 35 % v/v tetrahydrofuran in isooctane
+      and a channel of tetrahydrofuran, from 0 to 95 % of the second channel. The percentages
+      here are converted to the neat solvents: 0 % is 65/35 and 95 % is 3.25/96.75 isooctane to
+      tetrahydrofuran. Tetrahydrofuran is unstabilised. Mobile phases were not filtered.
+sample:
+  solvent: null
+  concentration_mg_mL: 5.0
+  injection_volume_uL: 2.0
+  dissolution: Dissolved in 35 % v/v tetrahydrofuran in isooctane, the starting eluent. Each sample injected separately.
+detection:
+  - type: elsd
+    settings: Agilent G7102A. Evaporator 60 C, nebuliser 60 C, gas flow 1.60 SLM, 40 Hz, smoothing 0.1.
+results:
+  elution_order: Mono-ol, diol, triol, hexol. Retention rises with the number of terminal hydroxyl groups.
+  observations: >-
+    Diols of 1 and 2 kg/mol have nearly identical elution times, which the authors take as
+    elution at near-critical conditions. Glycerol-started triols do show a molar mass effect, with
+    the lower molar mass eluting later. The authors attribute this to the growing weight of the
+    hydroxyl end groups in the interaction with the stationary phase.
+pitfalls: >-
+  Gradient elution alone does not separate sorbitol-started from sucrose-started propoxylates.
+  The two distributions overlap completely and need the size exclusion dimension of MTH-0010.
+references:
+  - {key: groeneveld2021fast, locator: "Sections 2.2 and 2.3 for conditions, Table 1 for samples, Section 3.1 and Fig. 2a for results."}
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: "2026-11-18"
+  extractor: Claude, from the full text (published version in the University of Amsterdam repository)
+  reviewed_by: null
+  reviewed_on: null
+  unverified_fields: []

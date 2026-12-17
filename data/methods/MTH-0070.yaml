@@ -1,0 +1,71 @@
+id: MTH-0070
+title: Fatty acid polyglycol esters and PEG at the critical point of the oxyethylene unit, acetone-water
+  on narrow-pore C18 silica
+summary: At about 90 wt% acetone in water on a narrow-pore C18 silica column, PEG is critical at 11.0
+  C, and fatty acid diesters of PEG are resolved with 1 to 10 oxyethylene units. The system is more sensitive
+  to temperature than methanol-water, so temperature can be used for the final adjustment.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: PEG is critical. Lauric acid diesters of PEG are separated by the number of oxyethylene units,
+    with retention falling as the PEG block gets longer.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Prodigy ODS3
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 89.6
+      B: 10.4
+  flow_mL_min: 0.5
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Critical temperature of PEG in this mobile phase is 11.0 C from the van't Hoff plot; the study
+    ran from 15 to 35 C with parameters reported at 25.0 C. Which of the two set-ups (50 or 20 uL loop)
+    was used for this column is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: SEDEX 45, evaporator 30 C, nebulizer nitrogen 1.0 bar, coupled to a DDS 70 density detector
+- type: ri
+  settings: Bischoff 8110 in system A
+results:
+  elution_order: PEG at the void volume; diesters of PEG later, with the longer PEG chain eluting earlier.
+  observations: Baseline-resolved peaks of diesters with 1 to 10 oxyethylene units were obtained on this
+    column. A second critical point of acetone-water lies near 27 wt% acetone but is unsuitable for alkyl
+    groups of 12 or more carbons.
+pitfalls: Lower oligomers are not seen by the ELSD at higher evaporator temperatures. The same evaporation
+  drift as in methanol-water applies.
+references:
+- key: trathnigg2005liquid
+  locator: Sections 3, 4.1, 4.3, 4.4 and 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

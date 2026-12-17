@@ -1,0 +1,72 @@
+id: MTH-0405
+title: Isocratic oligomer separation of Synperonic NP8 nonylphenol ethoxylate on amino silica, acetonitrile
+  and water 96.5:3.5
+summary: Technical nonylphenol ethoxylate with an average of 8 EO units is resolved into its oligomers
+  on a Spherisorb NH2 column with acetonitrile containing 3.5 percent water. The authors state that isocratic
+  conditions suit products with an average EO number below 10, and that the water content sets resolution
+  and retention.
+analytes:
+- polymer: oligoethylene-glycol-nonylphenyl-ether
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers elute in order of increasing EO number; oligomers 0 to 16 EO resolved with suitable
+    water content, with short chains eluting fast and long ones broad.
+goals:
+- oligomer_separation
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: amino-silica
+    product: Spherisorb NH2
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 96.5
+      B: 3.5
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The column temperature is not stated; the paper only remarks that raising it shortens retention
+    without improving resolution. The basis of the composition is not stated. Particle size is printed
+    as "5-pm" in the cached text and read as 5 micrometre.
+sample:
+  solvent: acetonitrile
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Samples dissolved in acetonitrile.
+detection:
+- type: uv
+  settings: 276 nm, Waters Model 455
+results:
+  elution_order: Lower EO number first, retention rising with EO number; log of the capacity factor is
+    linear in the water content (Fig. 2).
+  observations: Methanol-water and other aqueous organic mixtures gave no satisfactory result. The authors
+    say the order of peaks rules out reversed-phase behaviour and ascribe retention to partition and hydrogen
+    bonding.
+pitfalls: Short chains elute too quickly and long ones are too difficult to elute isocratically, so broad
+  distributions need a gradient.
+references:
+- key: sun1996separation
+  locator: Section 3.1, Fig. 1 and Fig. 2; Section 2 for the column.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um

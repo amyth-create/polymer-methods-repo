@@ -1,0 +1,122 @@
+id: MTH-0512
+title: Two-dimensional LC of polylactides, gradient adsorption on Nucleosil silica in chloroform, hexane
+  and THF with SEC on a polarSil column
+summary: Polylactide standards with multimodal profiles are separated in the first dimension with the
+  hexane, ethanol-modified chloroform and THF gradient and sent to size exclusion in the second dimension.
+  The plots show that species separated by the interaction column have similar molar mass, so the separation
+  reflects stereochemistry and end groups.
+analytes:
+- polymer: poly-l-lactide
+  molar_mass_range_kg_mol: null
+  behaviour: PLA 18 K and PLA 28 K split into two groups in the first dimension but co-elute in SEC, showing
+    the split is not due to molar mass.
+goals:
+- tacticity_microstructure
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 100
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: n-hexane
+    - label: B
+      solvent: chloroform
+    - label: C
+      solvent: tetrahydrofuran
+    additives:
+    - name: ethanol
+      amount: 1 vol % in the chloroform
+      in: B
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 70
+        B: 30
+        C: 0
+    - time_min: 5
+      percent:
+        A: 0
+        B: 100
+        C: 0
+    - time_min: 6
+      percent:
+        A: 0
+        B: 100
+        C: 0
+    - time_min: 11
+      percent:
+        A: 0
+        B: 0
+        C: 100
+  flow_mL_min: 0.1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Gradient as in the one-dimensional method (time zero is the start of the first ramp, the initial
+    isocratic hold is not stated). The 2D protocol is in the supporting information, which is not in the
+    cached text, so the temperature is null.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: polarSil
+    vendor: PSS Polymer Standards Service
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: methanol
+    elution: isocratic
+    isocratic:
+      A: 95
+      B: 5
+  flow_mL_min: 1.75
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The vendor attribution of polarSil to PSS is inferred from the authors' affiliation and is not
+    stated in the text. Column dimensions are not given in the cached text.
+sample:
+  solvent: chloroform
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: null
+results:
+  elution_order: null
+  observations: Eight peaks of PLA 0.5 K between 6 and 10 mL in the first dimension show falling SEC elution
+    volume with rising HPLC retention. PLA 18 K and 28 K peaks co-elute in SEC at 1.246 and 1.207 mL.
+pitfalls: null
+references:
+- key: eselembungu2024stereochemical
+  locator: Results and Discussion, 2D-LC paragraph and Fig. 6 caption, p. 4722; protocol in Supporting
+    Information S1.2 (not available).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.columns.0.stationary_phase
+  - dimensions.1.columns.0.product

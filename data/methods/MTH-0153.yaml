@@ -1,0 +1,75 @@
+id: MTH-0153
+title: Low molar mass polystyrene by TGIC on C18 silica, CH2Cl2/CH3CN 50:50 with 0.5 degrees C per min
+  temperature ramp after a 5 min hold at 0 degrees C
+summary: A poorer eluent than 57:43 spreads the retention of low molar mass polystyrene over the temperature
+  ramp. Four standards of 1.25 to 11.6 kg/mol are still not fully resolved, but fractions collected from
+  PS 5 show that the overlap comes from the molar mass distributions of the standards.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 1.25
+  - 11.6
+  behaviour: PS 3, 5, 6 and 7 (Mp 1250, 3200, 7000, 11600) elute by molar mass; PS 3 shows partial splitting
+    into oligomeric species (inset of Fig. 3(d)).
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil
+    vendor: Alltech
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: temperature_gradient
+    isocratic:
+      A: 50
+      B: 50
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Fig. 3(d). The column is kept at 0 degrees C until the injection solvent peak starts to elute
+    (tR 5 min), then the temperature is raised linearly at 0.5 degrees C/min. The end temperature of the
+    ramp is not stated in the text and the temperature programme is shown only as a plot in Fig. 3, so
+    no temperature_program is entered. Variants (a) 57:43 at 1.0, (b) 57:43 at 0.5 and (c) 50:50 at 1.0
+    degrees C/min were also run (Fig. 3). The 50:50 mixture is so poor a solvent that PS above 100 kg/mol
+    does not dissolve completely at low temperature; the cloud temperature of PS Mw 100.7 kg/mol is about
+    11 degrees C.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Dissolved in a small portion of the eluent; 50 µL sample loop, injected volume not stated;
+    concentration not stated.
+detection:
+- type: uv
+  settings: 260 nm
+results:
+  elution_order: Increasing molar mass.
+  observations: Fractions of PS 5 collected at VR 6.3 and 8.3 mL and re-run gave Mw/Mn 1.001 against 1.08
+    for the whole standard, showing that the TGIC resolving power is higher than the peaks suggest.
+pitfalls: Large improvement of retention control does not by itself improve resolution of low molar mass
+  standards; the eluent must be poorer still (methanol-rich) for oligomers.
+references:
+- key: lee1999temperature
+  locator: Section 3, Figs. 2, 3 and 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

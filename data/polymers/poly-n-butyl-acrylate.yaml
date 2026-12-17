@@ -1,0 +1,19 @@
+id: poly-n-butyl-acrylate
+name: Poly(n-butyl acrylate)
+abbreviations: []
+synonyms: []
+class: acrylic
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*CC(*)C(=O)OCCCC"
+repeat_units: [n-butyl-acrylate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: null
+curation_status: draft

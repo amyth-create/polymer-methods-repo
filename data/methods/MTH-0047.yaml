@@ -1,0 +1,96 @@
+id: MTH-0047
+title: Comprehensive LC-CC x SEC of aged poly(bisphenol A carbonate), chloroform and diethyl ether on
+  silica then chloroform SEC
+summary: LC at critical conditions in the first dimension separates PC by end-group functionality and
+  fast SEC in the second dimension gives molar mass, so the OH-terminated chains are seen over the whole
+  molar mass range. Fractions of 50 uL are transferred every 5 min through a two-loop valve.
+analytes:
+- polymer: poly-bisphenol-a-carbonate
+  molar_mass_range_kg_mol: null
+  behaviour: Aged PC shows a second first-dimension peak of OH-terminated chains and a falling molar mass
+    with ageing time.
+goals:
+- end_group_functionality
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Inertsil platinum silica
+    vendor: Chrompack
+    length_mm: 150
+    id_mm: 3.2
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: diethyl-ether
+    elution: isocratic
+    isocratic:
+      A: 98.5
+      B: 1.5
+  flow_mL_min: 0.01
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Same columns and eluents as the 1D LC-CC; flow 10 ul/min. The paper gives 30 C for the compartment
+    in the 2D paragraph.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: HSPgel-RT MB-L/M
+    vendor: Waters
+    length_mm: 150
+    id_mm: 6.0
+    particle_um: 3
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: chloroform
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 0.8
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Second pump (Dionex P580) delivers a constant 0.8 ml/min.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 200
+  cycle_time_min: 5
+  notes: Two 200 uL loops on a two-position 10-port valve switched every 5 min, 50 uL injected into the
+    second dimension.
+sample:
+  solvent: chloroform
+  concentration_mg_mL: 20
+  injection_volume_uL: 2
+  dissolution: About 20 mg/ml of PC containing 0.08 wt% Irganox 1076 and 0.02 wt% Tinuvin 770, chloroform
+    stated for the PC samples in general.
+detection:
+- type: uv
+  settings: Waters PDA 996; wavelength for 2D not stated
+results:
+  elution_order: 'First dimension: virgin PC peak first, OH-end peak later. Second dimension: molar mass
+    order.'
+  observations: Molar mass fell and its distribution widened with hydrolysis time up to 7 days, and the
+    OH-terminated peak grew across the molar mass range.
+pitfalls: null
+references:
+- key: coulier2006towards
+  locator: Section 2.2.3, Section 3.3.3, Fig. 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

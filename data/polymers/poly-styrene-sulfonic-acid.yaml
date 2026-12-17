@@ -1,0 +1,20 @@
+id: poly-styrene-sulfonic-acid
+name: Poly(styrene sulfonic acid)
+abbreviations: []
+synonyms: []
+class: styrenic
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*CC(*)c1ccc(cc1)S(=O)(=O)O"
+repeat_units: [4-styrenesulfonic-acid]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Water-soluble; sample of average molecular weight about 70 000 (Scientific Polymer Products), supplied
+  as 20% solids in water.
+curation_status: draft

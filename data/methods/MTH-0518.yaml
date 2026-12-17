@@ -1,0 +1,171 @@
+id: MTH-0518
+title: Step-gradient adsorption chromatography of vinyl chloride-N-cyclohexylmaleimide copolymer by composition
+  on silica gel, chlorobenzene to THF at 90 C
+summary: A PVC-maleimide product (17 wt% CHMI overall) is dissolved hot in chlorobenzene and injected
+  on a self-packed silica gel column at 90 C. Chlorobenzene alone elutes PVC, which has no CHMI units.
+  The copolymer is then eluted in 100 mL steps of chlorobenzene/THF from 99/1 to 90/10 and finally THF,
+  in order of rising CHMI content. About 60 wt% of the sample was PVC.
+analytes:
+- polymer: poly-vinyl-chloride
+  molar_mass_range_kg_mol: null
+  behaviour: Eluted by chlorobenzene alone, without CHMI units.
+- polymer: poly-vinyl-chloride-co-n-cyclohexylmaleimide
+  molar_mass_range_kg_mol: null
+  behaviour: Adsorbed in chlorobenzene and eluted as THF content rises, low CHMI content first. Molar
+    mass distributions of the fractions by GPC were about the same (data not shown).
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Silica gel 60G (self-packed)
+    vendor: Merck
+    length_mm: 300
+    id_mm: 21.4
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: chlorobenzene
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 100
+      percent:
+        A: 100
+        B: 0
+    - time_min: 100
+      percent:
+        A: 99
+        B: 1
+    - time_min: 133.33
+      percent:
+        A: 99
+        B: 1
+    - time_min: 133.33
+      percent:
+        A: 98
+        B: 2
+    - time_min: 166.67
+      percent:
+        A: 98
+        B: 2
+    - time_min: 166.67
+      percent:
+        A: 97
+        B: 3
+    - time_min: 200
+      percent:
+        A: 97
+        B: 3
+    - time_min: 200
+      percent:
+        A: 96
+        B: 4
+    - time_min: 233.33
+      percent:
+        A: 96
+        B: 4
+    - time_min: 233.33
+      percent:
+        A: 95
+        B: 5
+    - time_min: 266.67
+      percent:
+        A: 95
+        B: 5
+    - time_min: 266.67
+      percent:
+        A: 94
+        B: 6
+    - time_min: 300
+      percent:
+        A: 94
+        B: 6
+    - time_min: 300
+      percent:
+        A: 93
+        B: 7
+    - time_min: 333.33
+      percent:
+        A: 93
+        B: 7
+    - time_min: 333.33
+      percent:
+        A: 92
+        B: 8
+    - time_min: 366.67
+      percent:
+        A: 92
+        B: 8
+    - time_min: 366.67
+      percent:
+        A: 91
+        B: 9
+    - time_min: 400
+      percent:
+        A: 91
+        B: 9
+    - time_min: 400
+      percent:
+        A: 90
+        B: 10
+    - time_min: 433.33
+      percent:
+        A: 90
+        B: 10
+    - time_min: 433.33
+      percent:
+        A: 0
+        B: 100
+    - time_min: 533.33
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 3
+  temperature_C: 90
+  dwell_volume_mL: null
+  notes: 'Step gradient given in volumes, not times: 300 mL chlorobenzene (fraction 1, PVC), then 100
+    mL each of CB/THF 99/1 to 90/10 in 1 vol% steps (fractions 2 to 11), then 300 mL THF (fraction 12).
+    The times in the table are calculated from the stated flow of 3 mL/min (100 mL = 33.33 min), and each
+    step is written as two points with the same composition. The column is packed by the authors from
+    Merck silica gel 60G; particle and pore size are not stated. The pressure is given as about 10 kg/cm2.
+    The column is stabilised in chlorobenzene before injection.'
+sample:
+  solvent: chlorobenzene
+  concentration_mg_mL: 10
+  injection_volume_uL: null
+  dissolution: 2 g sample heated and stirred in 200 mL chlorobenzene, injected while hot. The concentration
+    is given as 1 w/v%.
+detection: []
+results:
+  elution_order: PVC first in chlorobenzene, then the copolymer in order of rising CHMI content.
+  observations: Each fraction was collected, reprecipitated in methanol, weighed and analysed for nitrogen
+    to get its CHMI content, and by IR. The sample held about 60 wt% PVC.
+pitfalls: Fractions are collected and weighed, there is no online detector, so the result is a stepwise
+  distribution. The sample injection volume printed in the cached text has lost its unit.
+references:
+- key: okamura1994separation
+  locator: Section 2.3 and 2.4 for the conditions, Section 3 with Fig. 2 and Fig. 3, Section 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - sample.injection_volume_uL

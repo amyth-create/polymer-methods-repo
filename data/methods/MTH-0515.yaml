@@ -1,0 +1,80 @@
+id: MTH-0515
+title: Solvent gradient interaction chromatography of ethylene-co-1-octene copolymers, 1-decanol to 1,2,4-trichlorobenzene
+  on a 100 mm porous graphitic carbon column at 160 C
+summary: Linear low density polyethylenes with 0.6 to 14.0 mol% 1-octene are eluted with a 30 min linear
+  gradient from 1-decanol to 1,2,4-trichlorobenzene on a 100 mm Hypercarb column. Peak elution volume
+  falls with rising comonomer content. The same gradient was run with 1-octanol, 1-undecanol, 1-dodecanol
+  and the alkanes decane, dodecane and tetradecane as starting solvents, and with 10 to 300 mm columns.
+analytes:
+- polymer: poly-ethylene-co-1-octene
+  molar_mass_range_kg_mol: null
+  behaviour: Elution volume decreases linearly with 1-octene content (0.6 to 14.0 mol%). Longer columns
+    raise elution volume and resolution, but the slope against comonomer content stays the same.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 30
+      percent:
+        A: 0
+        B: 100
+    - time_min: 40
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.5
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: 'The 100 mm column is the one the paper calls typical and used for the solvent comparison. Column
+    length 10, 50, 150, 200 and 300 mm (stacked 100 mm columns) were also run with this gradient. Peak
+    elution volumes in 1-decanol are in Table 3. Injector and valves at 160 C. Fig. 8 blends: LLDPE 1
+    with 3.1 mol% sample 2, and sample 4 with sample 7.'
+sample:
+  solvent: null
+  concentration_mg_mL: 1.2
+  injection_volume_uL: 200
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 1000, gas flow 1.5 L/min, nebuliser 160 C, evaporator 270 C
+results:
+  elution_order: Higher 1-octene content elutes earlier.
+  observations: Slope of elution volume against comonomer content rises in the order 1-octanol, 1-decanol,
+    1-undecanol, 1-dodecanol. LLDPE 1 to 3 (0.6 to 4.4 mol%) did not dissolve in 1-octanol.
+pitfalls: Higher comonomer content gives broader peaks that are harder to resolve.
+references:
+- key: ndiripo2020improving
+  locator: Experimental, Solvent gradient interaction chromatography; Results, Effect of the adsorption
+    promoting solvent, Table 3 and Fig. 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

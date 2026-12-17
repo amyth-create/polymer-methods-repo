@@ -1,0 +1,67 @@
+id: MTH-0238
+title: PEO-b-PCL analysis at the critical conditions of PCL, acetonitrile, THF and triethylamine on a
+  C18 column
+summary: PEO-b-PCL di- and triblock copolymers are run at the critical point of PCL on a wide-pore C18
+  column, so the PCL block is invisible and the PEO block elutes in size exclusion mode. This gives the
+  PEO block length from a PEG calibration and exposes PCL homopolymer in the sample.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-caprolactone
+  molar_mass_range_kg_mol: null
+  behaviour: The block copolymers elute at the volume of their PEO macro-initiator regardless of PCL length,
+    with PCL homopolymer appearing at the critical elution volume.
+goals:
+- block_copolymer_analysis
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Jupitor RP octadecyl
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    additives:
+    - name: triethylamine
+      amount: 1 part in ACN/THF/TEA 85:15:1 v/v, stated as 1.0 %
+    elution: isocratic
+    isocratic:
+      A: 85
+      B: 15
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Flow rate and temperature are in the Supporting Information, which was not available.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: null
+results:
+  elution_order: PEG blocks in size exclusion order ahead of the critical PCL elution volume.
+  observations: Block lengths of PEO read from a PEG calibration; PCL homopolymer content in Table 1.
+pitfalls: Unreacted PEO macro-initiator cannot be told from the block copolymer at these conditions.
+references:
+- key: irfan2018chromatographic
+  locator: Results and discussion pp. 3355-3356, Figs. 2 and 3, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

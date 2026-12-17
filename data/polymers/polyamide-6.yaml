@@ -1,0 +1,19 @@
+id: polyamide-6
+name: Polyamide-6 (nylon-6)
+abbreviations: []
+synonyms: []
+class: polyamide
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*NCCCCCC(=O)*"
+repeat_units: [caprolactam]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Linear chains and cyclic oligomers; the cyclic oligomers are the minor species being quantified.
+curation_status: draft

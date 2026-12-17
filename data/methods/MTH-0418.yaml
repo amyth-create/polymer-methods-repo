@@ -1,0 +1,87 @@
+id: MTH-0418
+title: Styrene/MMA copolymers and S/MMA block copolymer by isooctane/THF gradient on a bare silica column
+summary: A mixture of seven statistical styrene/methyl methacrylate copolymers (11.4 to 88.5 mass % MMA)
+  is separated on silica by a 5 % per minute gradient from isooctane with 2 % methanol to THF. A block
+  copolymer obtained from the S/TBMA block copolymer by transesterification elutes at the position expected
+  from its MMA content.
+analytes:
+- polymer: poly-styrene-co-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Retention rises with MMA content (normal phase adsorption).
+- polymer: polystyrene-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Block copolymer with 73.8 mass % MMA elutes where the statistical copolymers of that composition
+    elute.
+goals:
+- chemical_composition_distribution
+- block_copolymer_analysis
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 50
+    vendor: Knauer
+    length_mm: 60
+    id_mm: 4
+    particle_um: 5
+    pore_A: 50
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    - label: C
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 80
+        B: 18
+        C: 2
+    - time_min: 12
+      percent:
+        A: 20
+        B: 78
+        C: 2
+    - time_min: 13
+      percent:
+        A: 0
+        B: 98
+        C: 2
+  flow_mL_min: 0.5
+  temperature_C: 50
+  dwell_volume_mL: null
+  notes: Gradient no. 7 of Table II, 5 % per minute. The cached table is scrambled; the row assignment
+    follows the stated slope of 5 %/min and Fig. 11. Dwell time 2.3 min, not a volume.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 0.4
+  injection_volume_uL: 20
+  dissolution: null
+detection:
+- type: dad
+  settings: 259 nm
+results:
+  elution_order: Increasing MMA content.
+  observations: The converted block copolymer elutes as expected from the elution characteristics of the
+    statistical S/MMA copolymers (Figs. 2 and 11).
+pitfalls: null
+references:
+- key: glockner1989gradient
+  locator: Table II, Fig. 11 and caption (p. 1773), Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - sample.injection_volume_uL

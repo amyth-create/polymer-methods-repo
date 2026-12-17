@@ -1,0 +1,68 @@
+id: MTH-0275
+title: PS-b-PEO block copolymers by PEO block length at the critical point of polystyrene, THF and water
+  on octadecyl-silica
+summary: PS-b-PEO copolymers are run at the critical composition of the PS block, THF/water 87.0:13.0
+  by weight on 500 A Nucleosil octadecyl-silica at 25 degrees C, so retention follows the PEO block length.
+  Works for PEO blocks up to about 50 kg/mol.
+analytes:
+- polymer: polystyrene-block-poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Adsorption order by PEO length; two copolymers differing only in PS length elute together.
+    PEO homopolymer shows as a separate early peak.
+goals:
+- block_copolymer_analysis
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil (column 9)
+    vendor: null
+    length_mm: 125
+    id_mm: 4
+    particle_um: 7
+    pore_A: 500
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 87.0
+      B: 13.0
+  flow_mL_min: 1
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Detection UV 261 nm in Fig. 8; RI in Fig. 9 and Fig. 10.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Dissolved in the eluent at 0.2 to 1 wt.%; Fig. 8 gives 0.2 wt.%. The 20 uL is the injection
+    loop volume.
+detection:
+- type: uv
+  settings: 261 nm (Fig. 8)
+- type: ri
+  settings: Figs. 9 and 10
+results:
+  elution_order: Retention rises with PEO block length on Nucleosil 300 and 500 A.
+  observations: Pore size and silica make strongly alter the elution mode (exclusion on Prontosil and
+    on 100 A Nucleosil for short PEO).
+pitfalls: PEO above about 50 kg/mol or 1000 A pores give irreversible adsorption.
+references:
+- key: baran2001fractionation
+  locator: Section 3.4, Fig. 8 to Fig. 10, Table 4 and Table 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

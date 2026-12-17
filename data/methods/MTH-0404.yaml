@@ -1,0 +1,77 @@
+id: MTH-0404
+title: Composition gradient of poly(styrene-co-butyl acrylate) on silica, n-heptane to dichloromethane
+  with 1.2% methanol
+summary: Styrene-butyl acrylate copolymers are separated by composition on the same silica column and
+  gradient as the methyl acrylate copolymers, with less methanol in the dichloromethane. The relation
+  between styrene content and retention time is similar but resolution is lower, since the two monomers
+  differ less in polarity.
+analytes:
+- polymer: poly-styrene-co-butyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Retention time rises as the styrene fraction falls; separation efficiency is lower than for
+    the methyl acrylate copolymers.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Chromspher silica
+    vendor: Chrompack
+    length_mm: 100
+    id_mm: 3
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: n-heptane
+    - label: B
+      solvent: dichloromethane
+    additives:
+    - name: methanol
+      amount: 1.2% in dichloromethane
+      in: B
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 90
+        B: 10
+    - time_min: 18
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.4
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Fig. 3 and Fig. 6 give ambient temperature, so no value is entered. The percentages are not stated
+    as v/v or w/w. Particle size is read from the cartridge column description.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: uv
+  settings: 235 and 260 nm
+results:
+  elution_order: Styrene-rich copolymers first, butyl acrylate rich copolymers later.
+  observations: Eight PSBA copolymers of 12 to 78 percent styrene and PBA were run (Fig. 3).
+pitfalls: Lower separation efficiency than for the methyl acrylate copolymers.
+references:
+- key: sparidans1990analysis
+  locator: Results and Discussion, Fig. 3 and Fig. 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um

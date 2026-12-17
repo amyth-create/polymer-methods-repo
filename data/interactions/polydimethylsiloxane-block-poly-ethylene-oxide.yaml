@@ -1,0 +1,20 @@
+polymer: polydimethylsiloxane-block-poly-ethylene-oxide
+records:
+  - id: int-polydimethylsiloxane-block-poly-ethylene-oxide-001
+    stationary_phase: bare-silica
+    column: {product: Nova-Pak Si guard column, vendor: Waters, length_mm: 20, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-2-4-trimethylpentane, percent: 100}]
+    temperature_C: null
+    regime: precipitation
+    observation: >-
+      The block copolymer is precipitated on the silica guard column in trimethylpentane and
+      eluted by a gradient to THF/methanol 80:20. Retention time lies between residual PDMS
+      (earlier) and polyglycol (later), and decreases when the PDMS DP rises; at DP 25 it nearly
+      coincides with the polyglycol.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: verhelst2000analysis, locator: "Section 3.3, p. 273, Figs. 4 and 5."}

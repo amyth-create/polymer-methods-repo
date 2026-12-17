@@ -1,0 +1,95 @@
+id: MTH-0213
+title: Chemical composition separation of impact polypropylene copolymer by 1-decanol to TCB gradient
+  on Hypercarb at 160 C with FTIR
+summary: Impact polypropylene copolymers and their TREF fractions are separated by chemical composition
+  on porous graphitic carbon with a linear gradient from 1-decanol to 1,2,4-trichlorobenzene at 160 C.
+  Isotactic polypropylene elutes early, ethylene-propylene copolymers by ethylene sequence content, and
+  polyethylene last. Fractions were collected on a germanium disc through an LC-Transform interface and
+  analysed offline by FTIR.
+analytes:
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Low molar mass chains elute in 1-decanol before the gradient; higher molar mass chains elute
+    just after the gradient starts.
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: Retained and eluted later in the gradient with rising ethylene content and ethylene sequence
+    length.
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Strongly retained, eluting last in the gradient.
+goals:
+- chemical_composition_distribution
+- tacticity_microstructure
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+    - time_min: 30
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.5
+  temperature_C: 160
+  dwell_volume_mL: 1.7
+  notes: The paper says the TCB volume fraction rises linearly to 100% within 10 min after injection and
+    is then held for 20 min; the hold ends at 30 min by addition. The dwell volume of 1.7 mL means an
+    isocratic stretch in 1-decanol before the gradient reaches the column; the void volume is 1.1 mL.
+    Initial conditions of 100% 1-decanol were re-established afterwards. The composition basis is not
+    stated, though the text says volume fraction of TCB.
+sample:
+  solvent: 1-decanol
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Dissolved at 160 C in 1-decanol (concentration 1 to 1.2 mg/mL; 110 uL injected for the
+    LC-Transform collection runs).
+detection:
+- type: elsd
+  settings: PL-ELS 1000; gas flow 1.5 L/min, nebuliser 160 C, evaporator 270 C
+- type: ir
+  settings: Offline FTIR of fractions deposited on a germanium disc (LC-Transform), 8 cm-1 resolution,
+    16 scans
+results:
+  elution_order: Low molar mass iPP in 1-decanol, then higher molar mass iPP, then propylene-rich ethylene-propylene
+    copolymer, then ethylene-rich copolymer and polyethylene.
+  observations: All TREF fractions of both samples were separated by composition. Ethylene-rich copolymer
+    and polyethylene elute at about 5 to 6.3 mL. Molar mass matters for low molar mass material.
+pitfalls: Molar mass plays a role for low molar mass components, so retention is not purely by composition.
+  An ELSD gives no composition, which is why FTIR was added.
+references:
+- key: cheruthazhekatt2013comprehensive
+  locator: Section 2.5.1, 2.5.2, 2.5.3 and Section 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

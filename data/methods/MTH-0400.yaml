@@ -1,0 +1,106 @@
+id: MTH-0400
+title: Comprehensive 2D critical chromatography of PS-PMMA block copolymer, C18 in ACN/THF then bare silica
+  in THF/hexane
+summary: The block copolymer is separated first on C18 at the PS critical composition (PMMA excluded)
+  and then on bare silica at the PMMA critical composition (PS excluded), with fractions transferred by
+  a ten-port valve. The copolymer eluted in exclusion mode in both dimensions, but block sizes could not
+  be obtained from homopolymer calibration.
+analytes:
+- polymer: polystyrene-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Exclusion in both dimensions; blocks of 62 kg/mol styrene and 62 kg/mol MMA from the supplier.
+goals:
+- block_copolymer_analysis
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Supelco C18
+    vendor: Supelco
+    length_mm: 150
+    id_mm: 2.1
+    particle_um: 5
+    pore_A: 120
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 51.5
+      B: 48.5
+  flow_mL_min: 0.01
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: The 2.1 mm Supelco C18 at 0.01 mL/min is the column listed first for RP separations; the text
+    does not say explicitly that it was used for PS-PMMA, so the pairing is inferred from the order of
+    the column sets. Particle size printed as 5 mm, read as micrometres.
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Hypersil
+    vendor: Supelco
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 3
+    pore_A: 120
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-hexane
+    elution: isocratic
+    isocratic:
+      A: 76.5
+      B: 23.5
+  flow_mL_min: 1.0
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Particle size printed as 3 mm, read as micrometres.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 80
+  cycle_time_min: 4
+  notes: Ten-port two-position valve with two loops; loop volume printed as 80 mL, read as microlitres;
+    switching time typically 4 min.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Samples and standards dissolved in chloroform or dichloromethane to avoid breakthrough;
+    the block copolymer was injected together with PS and PMMA homopolymer standards.
+detection:
+- type: uv
+  settings: Waters 484 UV detector, wavelength not stated
+- type: elsd
+  settings: Sedex 55
+results:
+  elution_order: null
+  observations: The PS block size is strongly overestimated against supplier data, so absolute block sizes
+    cannot be read from homopolymer calibration.
+pitfalls: Critical conditions are very sensitive to eluent composition and hard to hold in two dimensions
+  at once; the first dimension contains THF, which raises breakthrough risk if the order is reversed.
+references:
+- key: vanhulst2010comprehensive
+  locator: Sections 2.2, 3.1 and 3.2, Figs. 2 and 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.product
+  - dimensions.0.flow_mL_min
+  - dimensions.0.columns.0.particle_um
+  - dimensions.1.columns.0.particle_um
+  - modulation.loop_volume_uL

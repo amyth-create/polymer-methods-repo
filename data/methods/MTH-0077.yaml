@@ -1,0 +1,66 @@
+id: MTH-0077
+title: Polystyrene from air-terminated polystyryllithium by reversed-phase temperature gradient interaction
+  chromatography, dichloromethane and acetonitrile on C18
+summary: The same air-terminated polystyrene is run by RP-TGIC on a C18 column. It resolves molar mass
+  better than SEC (monomer and coupled dimer) but cannot separate chains by end group.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Main product and the coupled product with twice the molar mass are separated, but not by
+    functional group.
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Platinum EPS C18
+    vendor: Alltech
+    length_mm: 53
+    id_mm: 7.0
+    particle_um: null
+    pore_A: 100
+    count: 1
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: temperature_gradient
+    isocratic:
+      A: 57
+      B: 43
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The paper gives no temperature programme for the RP-TGIC run (the plot of Fig. 5 belongs to the
+    normal-phase run), so no steps are entered. The system is stated to be the same as NP-TGIC except
+    column and eluent. Flow rate and detector wavelength not given.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 100
+  dissolution: null
+detection:
+- type: uv
+  settings: Same variable-wavelength detector as in NP-TGIC; wavelength not stated.
+results:
+  elution_order: null
+  observations: Higher resolution than SEC by molar mass (Fig. 1B), but not by end group.
+pitfalls: null
+references:
+- key: park2002temperature
+  locator: Section 2.1 and Section 3, Fig. 1B.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

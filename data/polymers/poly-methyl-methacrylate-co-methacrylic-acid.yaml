@@ -1,0 +1,19 @@
+id: poly-methyl-methacrylate-co-methacrylic-acid
+name: Poly(methyl methacrylate-co-methacrylic acid)
+abbreviations: []
+synonyms: []
+class: acrylic
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [methyl-methacrylate, methacrylic-acid]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Free-radical copolymers of 4 to 85 mol% methacrylic acid (PMMA-MAA).
+curation_status: draft

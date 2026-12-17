@@ -1,0 +1,19 @@
+id: poly-2-ethyl-2-oxazoline
+name: Poly(2-ethyl-2-oxazoline)
+abbreviations: []
+synonyms: []
+class: other
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*N(C(=O)CC)CC*"
+repeat_units: [2-ethyl-2-oxazoline]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: PEtOx; standards had acetate ester, hydroxy or other ester end groups
+curation_status: draft

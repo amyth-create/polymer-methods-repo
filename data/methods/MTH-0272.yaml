@@ -1,0 +1,67 @@
+id: MTH-0272
+title: Separation of aldehyde and acid terminated polystyrene at critical conditions, ethyl acetate and
+  n-hexane on silica
+summary: Mono and bis aldehyde or acid terminated polystyrenes are separated from non-functional polystyrene
+  at the critical composition of polystyrene on silica, ethyl acetate/hexane 38.0:62.0 by weight, 25 degrees
+  C. The method is limited to chains below 50 kg/mol.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 1
+  - 50
+  behaviour: Non-functional chains elute first, mono-functional next, alpha,omega-functional last; retention
+    is longer than for acetal ends.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil (column 1)
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: ethyl-acetate
+    - label: B
+      solvent: n-hexane
+    elution: isocratic
+    isocratic:
+      A: 38.0
+      B: 62.0
+  flow_mL_min: 1
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: The 50 kg/mol limit is the authors' statement for functional polystyrene in this poor solvent.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Dissolved in the eluent at 0.15 to 0.3 wt.%. The 20 uL is the injection loop volume.
+detection:
+- type: uv
+  settings: 261 nm
+results:
+  elution_order: Non-functional, mono-functional, then alpha,omega-functional polystyrene.
+  observations: Traces of mono-aldehyde polystyrene show in the bis-aldehyde sample and in both acid samples;
+    bis-acid polystyrene gives large peaks and incomplete recovery.
+pitfalls: Strong silanol interaction of carboxylic acid ends causes broad peaks and incomplete recovery.
+references:
+- key: baran2001fractionation
+  locator: Section 3.2.2, Fig. 4 and Fig. 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,81 @@
+id: MTH-0445
+title: Composition separation of poly(styrene-co-methyl methacrylate) on acrylonitrile gel, dichloromethane/n-hexane
+  gradient, ELSD
+summary: Copolymers of different styrene content are separated on a crosslinked acrylonitrile-ethylene
+  dimethacrylate gel with a linear gradient from n-hexane-rich to dichloromethane-rich eluent. The polar
+  gel with a non-polar eluent is the normal-phase mode; retention rises as styrene content falls and molar
+  mass has only a small effect.
+analytes:
+- polymer: poly-styrene-co-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Five copolymers of 31 to 78 mol % styrene elute in order of decreasing styrene content, with
+    almost baseline separation on this column. The authors describe the mechanism as adsorption on the
+    gel.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: acrylonitrile-ethylene-dimethacrylate-gel
+    product: AN gel (acrylonitrile/ethylene dimethacrylate 67/33, exclusion limit 5 x 10^5), prepared
+      in house
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: n-hexane
+    - label: B
+      solvent: dichloromethane
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 80
+        B: 20
+    - time_min: 25
+      percent:
+        A: 20
+        B: 80
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Gradient limits from the Fig. 1a and Fig. 5a captions, dichloromethane/n-hexane 20/80 to 80/20,
+    run linearly over 25 min. The paper says column temperature was room temperature (ca. 25 °C), so the
+    field is left null. Bead diameter was 3 to 10 µm (a range). Packing ratio 67/33 and the exclusion
+    limit are from Table II.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: 10
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: elsd
+  settings: Applied Chromatography Systems evaporative mass detector Model 750/14, no settings given
+results:
+  elution_order: Copolymers elute from high to low styrene content.
+  observations: Dichloromethane content at the peak maximum was 20 to 25 vol % above the cloud point composition
+    on the AN gel, which the authors take as adsorption. A small pore gel (exclusion limit 3 x 10^3) gave
+    broader peaks and worse resolution. Poly(styrene-co-n-butyl methacrylate) is also separated on this
+    column (Fig. 6a, dichloromethane/n-hexane 30/70 to 80/20), higher styrene eluting first, whereas poly(styrene-co-tert-butyl
+    methacrylate) gave only two overlapping peaks.
+pitfalls: Molar mass still shifts elution, more strongly for the AN column than the styrene column, and
+  a small-pore gel increases that effect.
+references:
+- key: sato1991separation
+  locator: HPLC section (p. 1075), Fig. 1a, Fig. 5a, Fig. 6a, Table II.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

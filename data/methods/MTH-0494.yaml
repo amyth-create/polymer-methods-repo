@@ -1,0 +1,75 @@
+id: MTH-0494
+title: Alkyl chain separation of Brij 35 fatty alcohol ethoxylate and free PEG in reversed-phase mode,
+  70/30 acetonitrile/ammonium acetate buffer on a mixed-mode silica column
+summary: Brij 35 (lauryl alcohol with 23 mol ethylene oxide) is separated in reversed-phase mode on the
+  mixed-mode column into four single peaks, one for unreacted PEG and three for alkyl chain lengths. The
+  EO oligomers of each alkyl chain collapse into one peak. Detection is by evaporative light scattering.
+analytes:
+- polymer: fatty-alcohol-ethoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: Three single peaks by alkyl chain length, EO oligomers collapsed.
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Unreacted PEG elutes as an early peak.
+goals:
+- end_group_functionality
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: mixed-mode-hilic-rp
+    product: Acclaim Mixed-Mode HILIC-1
+    vendor: Dionex
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 125
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    additives:
+    - name: ammonium acetate
+      amount: 0.1 M, pH 5, in the aqueous component
+      in: B
+    elution: isocratic
+    isocratic:
+      A: 70
+      B: 30
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The caption gives 70/30 acetonitrile to 0.1 M ammonium acetate, pH 5 for the reversed-phase trace
+    and 90/10 for the HILIC trace (staged as a separate method). The paper names the sample Brij 35 and
+    describes it as C12 alcohol with 23 mol EO; the existing polymer entry fatty-alcohol-ethoxylate describes
+    a Brij 30 and is used here as the class.
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 5
+  dissolution: null
+detection:
+- type: elsd
+  settings: Sedex 85, evaporation temperature 50 °C, gain between 6 and 10 depending on the application
+    (Section 2.3)
+results:
+  elution_order: Unreacted PEG first (early peak), then three alkyl chain length peaks.
+  observations: Four single peaks, as stated in the text. Which alkyl chain lengths the three ethoxylate
+    peaks correspond to is not stated.
+pitfalls: null
+references:
+- key: liu2008hydrophilic
+  locator: Fig. 8 caption, Section 3.4.2, Section 2.3 for the detector.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-24'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

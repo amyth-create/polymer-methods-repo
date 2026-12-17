@@ -1,0 +1,74 @@
+id: MTH-0156
+title: End-group transformation of polystyrene by isothermal normal-phase interaction chromatography on
+  diol silica, isooctane/THF 55/45
+summary: Polystyrene of about 90 kg/mol with a silyl-protected alcohol, a free alcohol or a bromide chain
+  end is analysed at constant 22 degrees on diol silica. The polarity of the end group sets the retention
+  volume, so each transformation step can be followed and found quantitative from the disappearance of
+  the precursor peak.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes after the solvent peak; retention volume is 7.7 mL (silyl ether), 8.3 mL (bromide)
+    and 11.8 mL (alcohol). Mn about 90 kg/mol.
+goals:
+- end_group_functionality
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: diol-silica
+    product: Nucleosil
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: 2-2-4-trimethylpentane
+    elution: isocratic
+    isocratic:
+      A: 45
+      B: 55
+  flow_mL_min: null
+  temperature_C: 22
+  dwell_volume_mL: null
+  notes: The paper gives the flow rate as 0.5 or 1 mL/min as required, without saying which was used for
+    the polystyrene runs. The sample concentration (about 2.5 mg/mL) and injection volume (100 microlitres)
+    are stated for the TGIC samples and are left empty here. Lowering the temperature to 10 degrees increased
+    the peak separation of the silyl ether and bromide polymers but broadened the peaks. Isooctane is
+    entered as 2,2,4-trimethylpentane.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Dissolved in the eluent mixture.
+detection:
+- type: lals
+  settings: Right angle light scattering detector, 690 nm
+- type: uv
+  settings: 260 nm
+results:
+  elution_order: Silyl-protected alcohol, then bromide, then alcohol.
+  observations: The silyl ether and bromide polymers overlap in a mixture while the alcohol polymer is
+    resolved to baseline from both. The alcohol sample showed no residual silyl ether, and the bromide
+    sample no residual alcohol, so both transformations were quantitative.
+pitfalls: The silyl ether and bromide polymers are not baseline resolved at 22 degrees. A temperature
+  gradient did not improve this, and 10 degrees gave broader peaks and a poorer signal to noise ratio.
+references:
+- key: hutchings2015normal
+  locator: Section 2.1; Section 3.1, Figs. 3, 4 and 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

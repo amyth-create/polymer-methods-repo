@@ -1,0 +1,17 @@
+id: preussler1987use
+type: journal_article
+title: The use of micro‐HPLC with gradient elution for the characterization of phenol‐formaldehyde resins
+authors:
+- Preussler, V.
+- Šlais, K.
+- Hanuš, J.
+year: 1987
+container: Die Angewandte Makromolekulare Chemie
+volume: '150'
+pages: 179-187
+doi: 10.1002/apmc.1987.051500115
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives no records. Not entered: The gradient runs from 10 to 90 % methanol in a 1.5 mL tubular mixer, but the paper gives no time-based gradient programme (it is shown only in the figures) and the flow rate is garbled in the text (\"1 PUS\", probably 1 microlitre per second). A complete gradient method could not be entered without reading values from a figure. No behaviour regime is stated."

@@ -1,0 +1,119 @@
+id: MTH-0434
+title: Two-dimensional SEC and gradient precipitation HPLC of poly(styrene-co-acrylonitrile), isooctane
+  to THF on RP-18
+summary: SAN copolymers are first fractionated by molar mass on five Styragel columns in THF. The effluent
+  fractions are injected unchanged into a precipitation gradient from isooctane to THF containing methanol
+  on LiChrosorb RP-18 at 50 degrees, which separates each slice by acrylonitrile content. Retention is
+  corrected for the molar mass dependence of the precipitation threshold.
+analytes:
+- polymer: poly-styrene-co-acrylonitrile
+  molar_mass_range_kg_mol: null
+  behaviour: Two model copolymers (23 and 30 wt.% acrylonitrile) and a commercial SAN (24 wt.%) were studied.
+    The copolymer with 23 % AN elutes earlier (12 to 16 min) than the one with 30 % AN (16 to 20 min)
+    in the gradient, so composition dominates retention and molar mass has a minor effect.
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: Styragel
+    vendor: Waters
+    length_mm: 300
+    id_mm: 7.8
+    particle_um: 10
+    pore_A: null
+    count: 5
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    additives:
+    - name: butylhydroxytoluene
+      amount: 0.025 %
+      in: A
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Bank of five columns with nominal pore sizes of 5 x 10^2, 10^3, 10^4, 10^5 and 10^6 A, so pore_A
+    is left null. The paper names the packing only as Styragel, so the generic SEC packing id is used.
+    Column temperature is not stated. Injection loop 0.5 mL. Effluent fractions were collected at the
+    intervals marked in the figures without interrupting the flow.
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: LiChrosorb RP-18
+    vendor: Merck
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 10
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    additives:
+    - name: toluene
+      amount: trace amount
+      in: A
+    - name: methanol
+      amount: 10 % (v/v)
+      in: B
+    elution: solvent_gradient
+  flow_mL_min: null
+  temperature_C: 50
+  dwell_volume_mL: null
+  notes: 'The gradient table (Table I) is garbled in the cached text: 16 time points are listed against
+    only 12 percentages of solvent B, and the flow rates (1 and 2 mL/min) change within the programme,
+    so no gradient steps and no single flow rate are entered. The starting eluent is stated as A with
+    10 % B and the end as 90 % B in the text of the table. Column temperature printed as 50 without the
+    degree sign. Injections were made 2 min after the start of the programme, 100 uL (175 uL for dilute
+    fractions) of each SEC fraction. Gradient breakthrough time 5.6 min, dead time about 2 min.'
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 2
+  injection_volume_uL: null
+  dissolution: SEC feed 0.2 % (w/v) in THF, 0.5 mL loop; about 1 mg polymer for one cross-fractionation.
+    Collected SEC fractions go into the second dimension without any treatment.
+detection:
+- type: ri
+  settings: First dimension, Waters Model R 401 differential refractometer
+- type: uv
+  settings: First dimension, 254 nm, Waters Model 440
+- type: uv
+  settings: Second dimension, 259 nm, Schoeffel SF 770 variable-wavelength photometer, reference cell
+    filled with isooctane
+results:
+  elution_order: In the gradient the 23 % AN copolymer elutes before the 30 % AN copolymer; low acrylonitrile
+    elutes first.
+  observations: A composition difference of 7 % AN is resolved in spite of a molar mass ratio of 1:4.
+    A molar mass correction of the retention (volume fraction of non-solvent at elution against M^-0.5,
+    slope 25.1) was applied to estimate the acrylonitrile distribution of the SEC slices of the commercial
+    sample, which showed AN falling with rising molar mass.
+pitfalls: Commercial SAN that was not prefractionated gave patterns that changed between consecutive injections
+  for an unknown reason, whereas prefractionated slices were reproducible. The sample solvent causes pseudo-peaks
+  and the stabiliser appears before the gradient. Peak areas of the slices are not proportional to the
+  polymer amount because injected amounts differ.
+references:
+- key: glockner1984two
+  locator: Summary; Experimental, SEC and HPPLC; Tables I and II; Figs. 1 to 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.1.temperature_C

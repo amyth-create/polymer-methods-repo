@@ -1,0 +1,19 @@
+id: poly-2-ethyl-2-oxazoline-block-poly-2-2-6-difluorophenyl-2-oxazoline
+name: Poly(2-ethyl-2-oxazoline)-block-poly(2-(2,6-difluorophenyl)-2-oxazoline)
+abbreviations: []
+synonyms: []
+class: other
+architecture: block_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [2-ethyl-2-oxazoline, 2-difluorophenyl-2-oxazoline]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: P(EtOx-b-oDFOx)
+curation_status: draft

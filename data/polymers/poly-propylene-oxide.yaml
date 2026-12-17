@@ -1,0 +1,19 @@
+id: poly-propylene-oxide
+name: Poly(propylene oxide)
+abbreviations: [PPO, PPG]
+synonyms: []
+class: polyether
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*CC(C)O*"
+repeat_units: [propylene-oxide]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Covers poly(propylene glycol) and propoxylates started from mono- and polyfunctional alcohols.
+curation_status: draft

@@ -1,0 +1,55 @@
+polymer: polydimethylsiloxane
+records:
+  - id: int-polydimethylsiloxane-001
+    stationary_phase: bare-silica
+    column: {product: Nova-Pak Si guard column, vendor: Waters, length_mm: 20, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-2-4-trimethylpentane, percent: 100}]
+    temperature_C: null
+    regime: not_retained
+    observation: >-
+      At the start of the gradient in trimethylpentane (TMP) the silicone homopolymer is soluble
+      and passes through the silica guard column with the dead volume. The paper does not say
+      whether this is exclusion or critical behaviour. Temperature is not given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: verhelst2000analysis, locator: "Section 3.3, p. 273; column in Section 2.1."}
+
+  - id: int-polydimethylsiloxane-002
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Si 300, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: n-hexane, percent: 55}, {solvent: tetrahydrofuran, percent: 45}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      At the critical composition of polystyrene, PDMS homopolymers show no enthalpic
+      interaction and elute in size exclusion mode with a molar mass dependence.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2011characterization, locator: "Results and Discussion, p. 1224, Fig. 3b and Fig. 4."}
+
+  - id: int-polydimethylsiloxane-003
+    stationary_phase: c18-silica
+    column: {product: Jupiter Octadecyl, vendor: Phenomenex, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: methanol, percent: 41}, {solvent: tetrahydrofuran, percent: 59}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical point of PDMS on the octadecyl column. PDMS homopolymers elute at the same volume
+      regardless of molar mass (void volume given as 3.7 mL, 3.5 mL for the standards). The
+      homopolymer in the copolymer samples elutes slightly later than the standards, which the
+      authors attribute to a hydrophobic end group.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2011characterization, locator: "Results and Discussion, p. 1225, Fig. 7a. Experimental p. 1223."}

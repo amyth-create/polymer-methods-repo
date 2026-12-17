@@ -1,0 +1,99 @@
+id: MTH-0214
+title: Comprehensive HT 2D-LC of impact polypropylene copolymer fractions, 1-decanol to TCB gradient on
+  Hypercarb by SEC
+summary: The first dimension is the Hypercarb gradient separation by chemical composition; the second
+  is high-temperature SEC in TCB on a PL Rapide H column. The result is a contour map of composition versus
+  molar mass for each TREF fraction of two impact copolymers.
+analytes:
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Low and high molar mass components resolved by the second dimension.
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: Resolved from iPP and PE by composition, with molar mass from the SEC axis.
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Late eluting in the first dimension.
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+  flow_mL_min: 0.05
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: The paper says the same gradient as in one dimension was used, adjusted for the longer analysis
+    time, but gives no adjusted times, so no gradient steps are entered. The column is not restated for
+    the 2D set-up; the one-dimensional Hypercarb column is entered on the assumption stated in Section
+    2.5.4 that the same conditions apply, which the curator should confirm.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PL Rapide H
+    vendor: Polymer Laboratories
+    length_mm: 100
+    id_mm: 10
+    particle_um: 6
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-4-trichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 2.75
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: Column held in the top heated oven at 160 C. The cycle time is not stated.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 100
+  cycle_time_min: null
+  notes: Eight-port valve with two 100 uL sample loops. The cycle time is not stated.
+sample:
+  solvent: 1-decanol
+  concentration_mg_mL: 2.5
+  injection_volume_uL: 110
+  dissolution: null
+detection:
+- type: elsd
+  settings: Same settings as for the one-dimensional HPLC separation.
+results:
+  elution_order: null
+  observations: Low molar mass iPP eluting in 1-decanol was separated from higher molar mass ethylene-propylene
+    rubber in the 30 C TREF fraction; mid-temperature fractions separate iPP, EPC of differing sequence
+    lengths, and PE homopolymer by composition and molar mass.
+pitfalls: null
+references:
+- key: cheruthazhekatt2013comprehensive
+  locator: Section 2.5.4 and Section 3, Figs. 10 and 14.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0

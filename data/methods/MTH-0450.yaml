@@ -1,0 +1,97 @@
+id: MTH-0450
+title: Reversed-phase gradient analysis of DGEBA epoxy resin monomer and oligomer peaks on C18 with water
+  and acetonitrile
+summary: Diglycidyl ether of bisphenol A (Epikote 828) in methanol is separated on a Symmetry C18 column
+  by a 15 min water-acetonitrile gradient with UV detection at 228 nm. The monomer peak (n = 0) at 6.23
+  min is used to follow the loss of monomer during cure; the standard shows five peaks with similar spectra,
+  two impurities more polar and two less polar than the monomer.
+analytes:
+- polymer: bisphenol-a-epoxy-resin
+  molar_mass_range_kg_mol: null
+  behaviour: The DGEBA monomer (n = 0) elutes at 6.23 min; four related peaks elute at 2.13, 3.73, 10.7
+    and 13.6 min. The paper uses only the monomer peak area, so higher oligomers and cured network material
+    are not resolved.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Symmetry C18
+    vendor: Waters
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 40
+        B: 60
+    - time_min: 10
+      percent:
+        A: 20
+        B: 80
+    - time_min: 12
+      percent:
+        A: 20
+        B: 80
+    - time_min: 13
+      percent:
+        A: 40
+        B: 60
+    - time_min: 15
+      percent:
+        A: 40
+        B: 60
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'The paper gives the gradient as steps: 10 min linear from water-acetonitrile 40:60 to 80 % acetonitrile,
+    2 min at 80 %, 1 min linear to 60 %, 2 min at 60 %. Cumulative times are calculated. A Symmetry C18
+    guard column (3.9 x 20 mm) was used. The column temperature is not stated. The percentages carry no
+    stated basis. Column dimensions and particle size are read from text with lost symbols (see unverified_fields).'
+sample:
+  solvent: methanol
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: About 1.0 mg of cured sample in 10 mL methanol, then 1 mL of that diluted to 10 mL. After
+    gelation the sample was stirred in an ultrasonic bath for 120 min at 20 C to dissolve residual monomer.
+    Standards were DGEBA in methanol, 0.856 to 9.36 mg/L.
+detection:
+- type: dad
+  settings: Waters 996 diode array, 228 nm selected (spectrum maxima at 193, 228 and 276 nm)
+results:
+  elution_order: Two polar impurities (2.13 and 3.73 min), DGEBA monomer n = 0 (6.23 min), two less polar
+    peaks (10.7 and 13.6 min).
+  observations: The method reached a quantitation limit of 0.131 mg/L in the lower range and followed
+    monomer disappearance until the last steps of cure. Peak-area repeatability was 2.99 % (7.49 mg/L).
+pitfalls: Monomer in the cured network dissolved only after at least 120 min of ultrasonic stirring in
+  methanol; shorter stirring gave a relative standard deviation near 20 %.
+references:
+- key: dopicogarcia2003kinetic
+  locator: Experimental, HPLC analysis (p. 500) and Kinetic study; Fig. 1 and Fig. 2; Results, Monomer
+    dissolution (pp. 501-503).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - dimensions.0.columns.0.length_mm
+  - dimensions.0.columns.0.id_mm
+  - sample.injection_volume_uL

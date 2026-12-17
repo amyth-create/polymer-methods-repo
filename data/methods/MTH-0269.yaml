@@ -1,0 +1,85 @@
+id: MTH-0269
+title: Gradient elution of polystyrene and PMMA standards on C18 silica, THF in acetonitrile, 5 to 95
+  percent
+summary: Narrow polystyrene and PMMA standards are eluted with linear gradients of THF in acetonitrile
+  on a C18 column at 25 degrees C. Gradients of four different lengths give the retention parameters S
+  and ln k0 for each standard, which the paper then uses to predict calibration curves, the critical composition
+  of polystyrene and the elution of PS/PMMA copolymers.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3.25
+  - 325
+  behaviour: Retention rises with molar mass in the gradient; the 160 and 325 kg/mol standards co-elute
+    and resolution is poor above about 76 kg/mol.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Less retained than polystyrene of equal mass in this system. The PMMA mass range is not stated
+    in the cached text apart from one simulated 350 kg/mol peak.
+goals:
+- molar_mass_separation
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Discovery C18
+    vendor: Supelco
+    length_mm: 150
+    id_mm: 2.1
+    particle_um: 5
+    pore_A: 180
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 95
+        B: 5
+    - time_min: 90
+      percent:
+        A: 5
+        B: 95
+  flow_mL_min: 0.2
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: The gradient shown is the 90 min run (Fig. 4 and Table 1); 20, 45 and 60 min runs of the same
+    5 to 95 % THF range were also made to fit the model. Weak solvent acetonitrile is balance. A dwell
+    time was measured but its value is not in the cached text. A 10 to 60 % THF in 45 min gradient appears
+    only in a simulation (Fig. 8).
+sample:
+  solvent: null
+  concentration_mg_mL: 1.5
+  injection_volume_uL: 5
+  dissolution: null
+detection:
+- type: dad
+  settings: Waters PDA 996, wavelength not stated
+- type: elsd
+  settings: Sedex 55, settings not stated
+results:
+  elution_order: Polystyrene retention increases with molar mass.
+  observations: Predicted and experimental retention times agree within a few seconds for polystyrene
+    standards (Table 1). No gradient-rate dependence of S and ln k0 was found over 1 to 4.5 %/min.
+pitfalls: Model parameters for the highest masses deviate from the linear correlations, so values are
+  not unique there; the two largest standards co-elute.
+references:
+- key: fitzpatrick2003application
+  locator: Section 3 (Experimental); Section 4.3; Fig. 4 and Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

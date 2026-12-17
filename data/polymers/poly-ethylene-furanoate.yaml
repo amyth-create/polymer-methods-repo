@@ -1,0 +1,20 @@
+id: poly-ethylene-furanoate
+name: Poly(ethylene furanoate) (PEF)
+abbreviations: []
+synonyms: []
+class: polyester
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*OCCOC(=O)c1ccc(o1)C(=O)*"
+repeat_units: [ethylene-furanoate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: PEF granulate of intrinsic viscosity 0.85 dL/g; 20 oligomers in four groups (cyclic EG, cyclic
+  with one DEG, cyclic with two DEG, linear).
+curation_status: draft

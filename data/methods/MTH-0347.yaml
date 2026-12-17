@@ -1,0 +1,80 @@
+id: MTH-0347
+title: HT-TGIC of polyethylene and ethylene-1-octene copolymers in 1,2,4-trichlorobenzene on porous graphitic
+  carbon
+summary: The same temperature gradient interaction experiment on a Hypercarb column, with 1,2,4-trichlorobenzene
+  as the single solvent. Copolymers separate by 1-octene content, but peaks are broader and elute at lower
+  temperature than in o-dichlorobenzene, and blend resolution is poorer.
+analytes:
+- polymer: polyethylene
+  molar_mass_range_kg_mol:
+  - 19
+  - 46.6
+  behaviour: Broad, non-symmetric peak with a low-temperature tail (122 to 130 C) in this solvent.
+- polymer: poly-ethylene-co-1-octene
+  molar_mass_range_kg_mol:
+  - 15
+  - 55.6
+  behaviour: Peak temperature falls with rising 1-octene content; low-molar-mass samples are broader with
+    a low-temperature tail.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-4-trichlorobenzene
+    additives:
+    - name: Irganox 1010
+      amount: 0.25 g/L
+      in: null
+    elution: temperature_gradient
+    isocratic:
+      A: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'Elution flow 0.5 mL/min; cooling flow 0.02 mL/min (0.01 mL/min when cooled to 35 C). The temperature
+    programme is described in words only: load at 155 C, cool at 5 C/min to a lower limit (90 C in most
+    figures), heat at 1 C/min; the end of the heating ramp is stated only for some experiments (160 C),
+    so no step list is entered. A 60:40 (v/v) mixture of this solvent with o-dichlorobenzene was also
+    tested and behaved like trichlorobenzene alone, shifted to higher temperature.'
+sample:
+  solvent: 1-2-4-trichlorobenzene
+  concentration_mg_mL: 1
+  injection_volume_uL: 100
+  dissolution: Sample loaded onto the column at 155 C. 2 mg/mL when two resins were blended.
+detection:
+- type: ir
+  settings: IR4 infrared detector, Polymer Char
+results:
+  elution_order: Higher 1-octene content elutes at lower temperature.
+  observations: Elution peak temperatures are lower than in o-dichlorobenzene (the two calibration curves
+    are almost parallel) and nearly equal to those in chloronaphthalene. Raising the final cooling temperature
+    to 110 or 115 C narrowed the polyethylene peak.
+pitfalls: Co-adsorption distorts blend profiles more than in o-dichlorobenzene. Low-molar-mass chains
+  desorb earlier, giving broad peaks with low-temperature tails.
+references:
+- key: alghyamah2014effect
+  locator: Section 2; Sections 3.1 to 3.3; captions of Figs. 7, 11, 13 to 15, 22 to 25.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

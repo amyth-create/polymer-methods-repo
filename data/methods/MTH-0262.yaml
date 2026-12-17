@@ -1,0 +1,106 @@
+id: MTH-0262
+title: Single-step 2D LC-LCD/SEC of PS/PMMA blends, THF/toluene barrier on bare silica then SEC columns
+summary: A solvent barrier of THF/toluene 30/70 is injected 2 min ahead of the sample so that PMMA is
+  slowed on a bare silica column while polystyrene passes freely in the THF/toluene 70/30 carrier. Both
+  peaks then go directly to two size exclusion columns, and each homopolymer molar mass distribution is
+  calculated after correcting band broadening of the first column.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 37
+  - 100
+  behaviour: Passes the LC-LCD column pore-excluded and unretained by the barrier, elutes first. The range
+    is the peak molar masses of the PS standards used in the two blends (PS2 and PS3).
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 31
+  - 103
+  behaviour: Decelerated by the adsorption-promoting barrier, elutes later than PS. The range is the peak
+    molar masses of PMMA2 and PMMA3 in the blends.
+goals:
+- blend_separation
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil 60 A
+    vendor: Eka Chemical
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: null
+    pore_A: 60
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: toluene
+    elution: isocratic
+    isocratic:
+      A: 70
+      B: 30
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'Limiting conditions of desorption. Barrier: 1 mL of THF/toluene 30/70 wt% injected through a
+    separate valve 2 min before the sample (the review section says around 1 or 2 min). The barrier slows
+    PMMA and leaves PS unaffected. Column temperature not stated.'
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: AM PLgel
+    vendor: American Polymer Standards
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: null
+    pore_A: null
+    count: 2
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: toluene
+    elution: isocratic
+    isocratic:
+      A: 70
+      B: 30
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Two columns in series. The paper gives 'pore size 10 um', which is probably the particle size;
+    not entered. Flow rate 1 mL/min is stated for the carrier eluent in general. A second pump supplies
+    the SEC column when the LC-LCD column is bypassed.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Blends B1 and B2 were 50:50 wt% mixtures of PS2/PMMA2 and PS3/PMMA3.
+detection:
+- type: elsd
+  settings: Model 1000, PL-Agilent Technologies
+results:
+  elution_order: PS first, PMMA later, baseline separated in the LC-LCD/SEC chromatogram.
+  observations: Weight-average molar masses of the blend components agree with direct SEC (Table 2). PMMA2
+    29 556 and PS2 33 048 g/mol, PMMA3 100 800 and PS3 87 834 g/mol by the new technique.
+pitfalls: The LC-LCD column broadens peaks non-uniformly and the lowest PS standard shows some retention
+  by molar mass, so calibration and band-broadening correction are needed. The method works only when
+  a barrier can be found that slows one component.
+references:
+- key: clementi2016molar
+  locator: Section 2 and Fig. 1 for the setup, Section 3 for the conditions, Table 1 for the standards
+    and Table 2 for the results.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

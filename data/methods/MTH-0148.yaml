@@ -1,0 +1,94 @@
+id: MTH-0148
+title: Polybutadiene molar mass separation by precipitation/redissolution, five-step dichloromethane in
+  methanol gradient on a monolithic PS-DVB column
+summary: Five polybutadiene standards are eluted by molar mass with a five-step gradient of dichloromethane
+  into methanol, because THF/methanol did not perform well. The run takes about 6 min at 1 mL/min, and
+  about 3 min at 2 mL/min with half the gradient time.
+analytes:
+- polymer: polybutadiene
+  molar_mass_range_kg_mol:
+  - 0.52
+  - 215.8
+  behaviour: Five standards elute in order of increasing molar mass; the optimised gradient gives a linear
+    calibration curve.
+goals:
+- molar_mass_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: ps-dvb
+    product: Macroporous poly(styrene-co-divinylbenzene) monolith
+    vendor: null
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 0
+        B: 100
+    - time_min: 3
+      percent:
+        A: 75
+        B: 25
+    - time_min: 3.5
+      percent:
+        A: 79
+        B: 21
+    - time_min: 4
+      percent:
+        A: 81
+        B: 19
+    - time_min: 5
+      percent:
+        A: 84
+        B: 16
+    - time_min: 5.5
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'This is gradient (a) of Fig. 11: 0 to 75 percent dichloromethane in 3 min, 75 to 79 in 0.5,
+    79 to 81 in 0.5, 81 to 84 in 1 and 84 to 100 in 0.5 min (5.5 min); cumulative times computed from
+    the durations. Variants (b) and (c) of Fig. 11 halve and quarter the gradient times at 2 mL/min and
+    are not staged separately. Basis and temperature not stated.'
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 25
+  injection_volume_uL: 10
+  dissolution: Overall 25 mg/mL (5 mg/mL of each standard) in THF. The volume is printed as 10 mL with
+    the micro sign lost; entered as 10 µL.
+detection:
+- type: elsd
+  settings: Polymer Laboratories 950 EMD
+results:
+  elution_order: Increasing molar mass; standards 0.52, 2.82, 6.0, 24.8 and 215.8 kg/mol.
+  observations: Run time about 6 min at 1 mL/min; separation within 3 min at 2 mL/min; within 1 min with
+    a 1.25 min gradient, with slightly lower resolution of peaks 2 and 3.
+pitfalls: THF/methanol did not give a molar mass dependent separation of polybutadiene.
+references:
+- key: jano2000rapid
+  locator: Results and Discussion, Polybutadiene; Fig. 11(a).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.injection_volume_uL

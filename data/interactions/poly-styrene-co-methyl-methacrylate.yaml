@@ -1,0 +1,57 @@
+polymer: poly-styrene-co-methyl-methacrylate
+records:
+  - id: int-poly-styrene-co-methyl-methacrylate-001
+    stationary_phase: c18-silica
+    column: {product: TSKgel ODS-100V, vendor: Tosoh, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 18.3}, {solvent: acetonitrile, percent: 81.7}]
+    temperature_C: 40
+    regime: critical
+    observation: >-
+      Random copolymer with 12 mol% styrene and a weight-average molar mass of 110 kg/mol. The
+      composition is the eluent composition at which the copolymer elutes in a linear gradient
+      from acetonitrile to tetrahydrofuran in 10 min at 1.0 mL/min (MTH-0003). The author takes
+      it to be the critical adsorption point, on the strength of an earlier study of
+      ethylene-vinyl acetate copolymers. It was not confirmed isocratically with a molar mass
+      series in this paper.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: "2026-11-18", extractor: "Claude, from the full text"}
+    references:
+      - {key: kagawa2013characterization, locator: "Section 3.1, p. 328, and Fig. 4. Paper is in Japanese."}
+
+  - id: int-poly-styrene-co-methyl-methacrylate-002
+    stationary_phase: bare-silica
+    column: {product: Nova-Pak, vendor: Waters, length_mm: 150, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 53.5}, {solvent: n-hexane, percent: 46.5}]
+      percent_is_approximate: true
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Statistical styrene-MMA copolymer (about 52 mol% styrene by NMR) elutes at its own
+      critical composition between those of the two homopolymers.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: brun2010characterization, locator: "Table 1, Section 3.3."}
+
+  - id: int-poly-styrene-co-methyl-methacrylate-003
+    stationary_phase: c18-silica
+    column: {product: Nova-Pak, vendor: Waters, length_mm: 300, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 35.1}, {solvent: acetonitrile, percent: 64.9}]
+      percent_is_approximate: true
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Statistical copolymer critical composition on C18 silica, between PMMA and PS.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: brun2010characterization, locator: "Table 1, Fig. 5."}

@@ -1,0 +1,19 @@
+polymer: polystyrene-block-polybutadiene
+records:
+  - id: int-polystyrene-block-polybutadiene-001
+    stationary_phase: c18-silica
+    column: {product: Kromasil C18, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 60}, {solvent: n-hexane, percent: 40}]
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      Kraton PS-block-polybutadiene samples (33 and 30 percent PS) eluted in size exclusion mode
+      in the barrier-free introductory test. Molar masses of the block copolymers are not given
+      in the paper.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2017separation, locator: "Section 2.2 with Table 1, Section 2.3, Section 3 (p. 3, introductory chromatographic tests)."}

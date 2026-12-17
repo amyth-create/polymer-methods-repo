@@ -1,0 +1,104 @@
+id: MTH-0327
+title: LCCC at critical conditions of h-PS by SEC two-dimensional LC of protonated and deuterated polystyrene
+  blends
+summary: Blends are separated in the first dimension at the critical point of h-PS on C18 and fractions
+  are transferred online to an SEC column in THF, giving a map of isotope content against hydrodynamic
+  volume. The first dimension separates by isotope only; the second gives molar mass.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 10.21
+  - 38.64
+  behaviour: Critical in the first dimension, later.
+- polymer: deuterated-polystyrene
+  molar_mass_range_kg_mol:
+  - 15.9
+  - 49
+  behaviour: SEC order in the first dimension, earlier.
+goals:
+- blend_separation
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18 300Å
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: isocratic
+    isocratic:
+      A: 49.5
+      B: 50.5
+  flow_mL_min: 0.04
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Instrument 1. Section 2.4 gives no column or temperature for the first dimension; column and
+    composition are taken from the h-PS critical conditions named in Section 3.3, and the 31.5 C of those
+    conditions is not entered.
+- mode: sec
+  columns:
+  - stationary_phase: ps-dvb
+    product: PSS Linear M SDV
+    vendor: PSS
+    length_mm: 50
+    id_mm: 20
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 4.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The text prints 50 mm x 20 mm i.d., entered as printed. Waters 515 pump; ELSD evaporator 110
+    C, nebuliser 70 C, nitrogen 1.5 SLM.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 100
+  cycle_time_min: null
+  notes: Eight-port VICI valve with two 100 uL loops. Cycle time is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: 10
+  injection_volume_uL: 100
+  dissolution: 10 mg/mL of each component dissolved in the mobile phase composition; 100 uL injected in
+    the first dimension.
+detection:
+- type: elsd
+  settings: in the second dimension
+results:
+  elution_order: null
+  observations: Blend 4 (d-PS 49 kg/mol with h-PS 38.64 kg/mol) is completely separated and both molar
+    mass distributions can be read; blends 1 and 2 are not resolved enough.
+pitfalls: null
+references:
+- key: sinha2012comprehensive
+  locator: Section 2.4 and 3.3, Fig. 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.1.columns.0.id_mm
+  - dimensions.0.columns.0

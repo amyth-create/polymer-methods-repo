@@ -1,0 +1,98 @@
+id: MTH-0243
+title: End-group functionality of copolyesters by NP-GPEC, heptane DCM THF methanol gradient on polyamine
+  DVB column
+summary: Copolyesters are separated into cyclic, diol-terminated, and mono- and di-acid-terminated chains
+  on a polyamine-bonded polymer column by a four-solvent gradient from heptane to methanol. The weight
+  fraction with two alcoholic end groups was read from UV peak areas at 277 nm, and fractions were characterised
+  by SEC.
+analytes:
+- polymer: poly-adipate-isophthalate-bisphenol-a-dipropoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: Separated into cyclics, chains with two alcoholic end groups, and chains with one or two
+    acidic end groups, with molar mass playing a smaller part than in reversed phase.
+goals:
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: dvb-polyamine
+    product: Jordi Gel DVB Polyamine
+    vendor: Jordi
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 500
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: n-heptane
+    - label: B
+      solvent: dichloromethane
+    - label: C
+      solvent: tetrahydrofuran
+    - label: D
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 70
+        B: 30
+        C: 0
+        D: 0
+    - time_min: 23.3
+      percent:
+        A: 0
+        B: 100
+        C: 0
+        D: 0
+    - time_min: 56.6
+      percent:
+        A: 0
+        B: 0
+        C: 100
+        D: 0
+    - time_min: 80
+      percent:
+        A: 0
+        B: 0
+        C: 0
+        D: 100
+  flow_mL_min: 1.32
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: Gradient from the Experimental section, followed by an equilibration described in an earlier
+    paper and not repeated here. The Fig. 9A caption gives a different gradient, heptane to DCM in 0 to
+    33.3 min, then THF to 66.6 min, then methanol to 100 min, with 100 percent heptane at the start. Both
+    are the same system at 1.32 mL/min.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: 10
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: uv
+  settings: 277 nm, the absorption maximum of the diol, so the signal comes mainly from the diol parts
+results:
+  elution_order: Cyclics, then chains with two alcoholic end groups, then chains with one acidic end group,
+    then two acidic end groups. Mono and di acid fractions were not baseline separated.
+  observations: Weight fraction with two alcoholic end groups was 0.30 for PE2 and 0.40 for PE3, a difference
+    the acid numbers by titration did not show.
+pitfalls: Mono-acid and di-acid fractions overlap.
+references:
+- key: philipsen1999microstructural
+  locator: Experimental, Chromatography Experiments (p. 186); Fig. 9A caption (p. 192); Table II.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

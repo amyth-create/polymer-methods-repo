@@ -1,0 +1,124 @@
+id: MTH-0304
+title: LC x SEC of styrene-methyl acrylate copolymers by normal-phase solvent gradient on silica with
+  FTIR and UV detection
+summary: Styrene-methyl acrylate copolymers of similar molar mass but different styrene content are separated
+  by composition in the first dimension, a very slow n-heptane, dichloromethane, methanol gradient on
+  a silica column, and by size in the second dimension on a fast SEC column with chloroform. On-line FTIR
+  through a flow cell gives separate contour plots for the carbonyl band of methyl acrylate and the aromatic
+  band of styrene, checked against UV.
+analytes:
+- polymer: poly-styrene-co-methyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Copolymers with 90, 80, 60, 40 and 20 % styrene elute at different gradient times according
+    to composition and fall in a similar molar mass band in the second dimension. The ratio of the two
+    IR bands showed no composition inhomogeneity.
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: NovaPak
+    vendor: Waters
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: 4
+    pore_A: 60
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: n-heptane
+    - label: B
+      solvent: dichloromethane
+    - label: C
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 90
+        B: 10
+        C: 0
+    - time_min: 437
+      percent:
+        A: 0
+        B: 93
+        C: 7
+  flow_mL_min: 0.04
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: The paper describes the gradient for the 1.0 mL/min optimisation run as linear from 90-10 % n-heptane-DCM
+    to 93-7 % DCM-MeOH in 17.5 min; I read this as a start of 90 % heptane and 10 % DCM and an end of
+    93 % DCM and 7 % methanol. For the two-dimensional set-up the flow was cut by a factor of 25 to 40
+    uL/min and the gradient slope was reduced accordingly, to a total gradient time of 437 min, so the
+    two time points are the start and the stated total time. Intermediate gradient shape is not given.
+    The gradient started on injection. The composition basis is not stated. Sample was dissolved in DCM,
+    a weak eluent on silica. The paper gives no temperature programme.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: HSPgel-RT MB-L/M
+    vendor: Waters
+    length_mm: 150
+    id_mm: 6.0
+    particle_um: 3
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: chloroform
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 0.8
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: Chloroform was chosen as the SEC eluent for its IR transparency windows. THF was used only when
+    the three fast SEC columns were compared with polystyrene standards. Run time 5 min per fraction.
+    Molar masses are polystyrene equivalents.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 200
+  cycle_time_min: 5
+  notes: Two 200 uL loops on a ten-port valve, switched every 5 min; four or five fractions per first-dimension
+    peak.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: 75
+  injection_volume_uL: null
+  dissolution: Solution of about 75 mg/mL in DCM (stated as ca.). The paper gives injection volumes of
+    10 to 100 uL for all experiments together and about 750 ug of each copolymer on the LC column.
+detection:
+- type: uv
+  settings: Waters 996 photodiode array, 261 nm used for the contour plots
+- type: ir
+  settings: Perkin-Elmer Spectrum GX FTIR with MCT detector and a 19.6 uL CaF2 flow cell; carbonyl band
+    1748-1708 cm-1 for methyl acrylate, 1510-1482 cm-1 for styrene
+results:
+  elution_order: Fractions elute in order of composition along the first-dimension gradient time; the
+    paper gives no ordering by styrene content in the text.
+  observations: UV and IR contour plots for styrene agree. The IR plot for the carbonyl band gives the
+    non-UV-active methyl acrylate. Band ratios across the elution windows were constant, so no chemical
+    inhomogeneity was found.
+pitfalls: The 200 uL injection of first-dimension eluent produces intense solvent peaks in the contour
+  plots. The first-dimension flow must be low enough that a fraction fits the loop in the second-dimension
+  run time. Detection limits at the peak top were about 50 ug (styrene band) and 14 ug (methyl acrylate
+  band).
+references:
+- key: kok2005comprehensive
+  locator: Section 2.2 and Section 3.2, Table 1, Figs. 1 and 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient

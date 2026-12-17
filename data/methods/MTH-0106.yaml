@@ -1,0 +1,98 @@
+id: MTH-0106
+title: Vinyl alcohol content distribution of poly(vinyl butyral) by normal-phase gradient polymer elution
+  chromatography on diol silica, ethyl acetate to methanol
+summary: Poly(vinyl butyral) dissolved in a mixture containing the non-solvent acetonitrile is injected
+  into ethyl acetate on a diol column and eluted with a methanol gradient. Chains elute in order of increasing
+  vinyl alcohol content, so a calibration with PVB standards of known vinyl alcohol content turns the
+  chromatogram into a vinyl alcohol distribution. Retention does not depend on molar mass in the tests
+  reported.
+analytes:
+- polymer: poly-vinyl-butyral
+  molar_mass_range_kg_mol:
+  - 53.7
+  - 161
+  behaviour: Elutes later with higher vinyl alcohol content (12.0 to 26.9 percent in the calibration standards);
+    distributions are monomodal and narrow. Molar mass range is the Mw values of PVB1 to PVB6 in Table
+    1 (5.37 to 16.1 x 10^4).
+goals:
+- chemical_composition_distribution
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: diol-silica
+    product: LiChrosorb Diol
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 10
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: ethyl-acetate
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 4
+      percent:
+        A: 100
+        B: 0
+    - time_min: 20
+      percent:
+        A: 55
+        B: 45
+    - time_min: 30
+      percent:
+        A: 55
+        B: 45
+    - time_min: 31
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 1.0
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The column was kept at "room temperature", no value given. The paper states the end composition
+    as methanol-ethyl acetate 45:55 v/v, entered here as 45 percent methanol. Ethyl acetate alone is a
+    non-solvent or only swells PVB; methanol is a good solvent and displaces vinyl alcohol groups from
+    the diol packing. Acetonitrile in the sample solvent is a non-solvent for PVB. The paper reports that
+    peak area was linear in concentration and injected volume at the working conditions and independent
+    of flow rate from 0.2 to at least 1 mL/min. Calibration used seven PVBs of 12.0 to 26.9 percent vinyl
+    alcohol (by NIR and titration).
+sample:
+  solvent: null
+  concentration_mg_mL: 2
+  injection_volume_uL: 30
+  dissolution: 40 mg of sample dissolved in 20 mL of ethyl acetate-methanol-acetonitrile 7:7:6 (v/v) (a
+    mixed solvent, so no single sample solvent id); 30 uL of unfiltered solution injected. Standards in
+    triplicate, samples in quadruplicate.
+detection:
+- type: elsd
+  settings: PL-EMD 960 (Polymer Labs.), air flow 4.5 to 4.6 L/min, temperature 55 C
+results:
+  elution_order: Increasing vinyl alcohol content with increasing methanol content.
+  observations: Peak-average vinyl alcohol percent matches titration best. Differences between two samples
+    (PVB7 and PVB8) that look identical by titration and NIR appear in the distribution. The method is
+    independent of molar mass and its dispersity in the samples tested.
+pitfalls: The distribution is for the whole molar mass distribution and cannot be related to molar mass
+  without hyphenation with SEC. Detector response is linear only in a limited range of amount and flow.
+references:
+- key: striegel2002determining
+  locator: Section 2.2 NP-GPEC, Section 3 first paragraphs, Table 1, Figs. 2 and 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,19 @@
+id: tanaka1995determination
+type: journal_article
+title: Determination of chemical composition distribution of poly(methyl methacrylate)-graft-polystyrene
+  prepared from ω-p-vinylbenzyl polystyrene macromonomer by adsorption high-performance liquid chromatography
+authors:
+- Tanaka, S.
+- Uno, M.
+- Teramachi, S.
+- Tsukahara, Y.
+year: 1995
+container: Polymer
+volume: '36'
+pages: 2219-2225
+doi: 10.1016/0032-3861(95)95300-p
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0229, MTH-0230. Not entered: No behaviour records, because the paper gives gradient elution only and states no isocratic regime. Theoretical composition distributions are not entered."

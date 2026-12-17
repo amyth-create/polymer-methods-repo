@@ -1,0 +1,89 @@
+id: MTH-0006
+title: Reversed-phase gradient HPLC of polystyrene-graft-poly(ethylene oxide) by composition, methanol to chloroform on an octadecyl polymer gel
+summary: >-
+  Crude graft copolymers made from styrene and a poly(ethylene oxide) macromonomer are separated
+  by composition on an octadecyl-modified polymer gel with a linear gradient from methanol to
+  chloroform. Unreacted macromonomer elutes with the solvent peak and is fully separated from the
+  graft copolymer, so it does not have to be removed beforehand. The graft copolymers elute later
+  the higher their styrene content.
+analytes:
+  - polymer: polystyrene-graft-poly-ethylene-oxide
+    molar_mass_range_kg_mol: null
+    behaviour: >-
+      Six samples made from feeds with 4.6 to 32 wt% styrene. Elution later with rising styrene
+      content. The polystyrene-equivalent peak molar mass is of the order of 100 kg/mol.
+  - polymer: poly-ethylene-oxide
+    molar_mass_range_kg_mol: null
+    behaviour: >-
+      Unreacted macromonomer with a methacryloyl end group and a polystyrene-equivalent
+      weight-average molar mass of 1.1 kg/mol. Elutes first, together with the solvent peak.
+  - polymer: polystyrene
+    molar_mass_range_kg_mol: null
+    behaviour: A polystyrene standard elutes last. Its molar mass is not stated.
+goals: [chemical_composition_distribution]
+mode: gradient_adsorption
+dimensions:
+  - mode: gradient_adsorption
+    columns:
+      - stationary_phase: c18-polymer
+        product: Asahipak ODP-50
+        vendor: Shodex
+        length_mm: null
+        id_mm: null
+        particle_um: null
+        pore_A: null
+        count: 1
+    mobile_phase:
+      basis: v/v
+      components:
+        - {label: A, solvent: methanol}
+        - {label: B, solvent: chloroform}
+      elution: solvent_gradient
+      gradient:
+        - {time_min: 0, percent: {A: 100, B: 0}}
+        - {time_min: 35, percent: {A: 20, B: 80}}
+    flow_mL_min: 1.0
+    temperature_C: 45
+    dwell_volume_mL: null
+    notes: >-
+      Column dimensions are not stated. The paper gives 5 um as the pore diameter of the packing,
+      which may be meant as the particle size, so both fields are left empty.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 100
+  dissolution: >-
+    Concentration between 0.05 and 0.4 mg/mL, varied from sample to sample so that the
+    concentration of true graft copolymer in the crude product was about equal. The sample
+    solvent is not stated.
+detection:
+  - type: uv
+    settings: Agilent 1100 series UV-visible detector. The wavelength of the gradient runs is not stated. Chromatograms for the composition distribution are from this detector.
+  - type: elsd
+    settings: Alltech ELSD 2000. Settings not stated.
+results:
+  elution_order: >-
+    Poly(ethylene oxide) macromonomer with the solvent peak, then graft copolymers in order of
+    rising styrene content, then the polystyrene standard.
+  observations: >-
+    The elution volume of the peak plotted against the average styrene content from dual-detection
+    size exclusion chromatography falls close to one quadratic curve (Fig. 5). The composition
+    distribution is narrow for the sample poorest in poly(ethylene oxide), broadest around
+    25 wt% poly(ethylene oxide), and narrower again at higher contents.
+pitfalls: >-
+  The composition distributions are broad, so the peak maximum is not the component of average
+  composition and the first calibration curve cannot be used as it is. The authors refine the
+  calibration iteratively until the average composition calculated from the chromatogram matches
+  the independently measured one. The UV detector sees only the styrene units, so each height
+  must be divided by the styrene content to obtain a concentration.
+references:
+  - {key: kawai2003determination, locator: "Section 2.3.3 for conditions, Sections 3.3.1 and 3.3.2 and Figs. 4 to 6 for results. Paper is in Japanese."}
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: "2026-11-18"
+  extractor: Claude, from the full text (J-STAGE PDF, scanned with a text layer), read in Japanese
+  reviewed_by: null
+  reviewed_on: null
+  unverified_fields: []

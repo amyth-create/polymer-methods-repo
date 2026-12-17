@@ -1,0 +1,20 @@
+id: poly-dl-lactide
+name: Poly(DL-lactide) (racemic poly(lactic acid))
+abbreviations: []
+synonyms: []
+class: polyester
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*OC(C)C(=O)*"
+repeat_units: [lactic-acid]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Racemic PLA, Mw 70 kg/mol. The graphical abstract speaks of poly(l-lactic acid) while the polymer
+  section says racemate.
+curation_status: draft

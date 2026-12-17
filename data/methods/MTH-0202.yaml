@@ -1,0 +1,87 @@
+id: MTH-0202
+title: Gradient separation of polystyrene oligomers by reversed-phase HPLC, tetrahydrofuran-water on a
+  6 nm pore C18 silica column
+summary: An 800 g/mol polystyrene standard is resolved into individual oligomers by a linear tetrahydrofuran-water
+  gradient on a C18 silica column of 6 nm pore size. The same sample was also run isocratically at 72
+  percent THF, and the paper uses such runs to derive retention parameters for polystyrene of higher molar
+  mass.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 0.8
+  - 0.8
+  behaviour: Individual oligomers (2 to 12 repeat units were evaluated in the isocratic runs) are resolved.
+    Retention rises with oligomer size at the compositions used, and the slope of log k' against THF fraction
+    rises with size.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Zorbax ODS
+    vendor: DuPont
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 6
+    pore_A: 60
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 40
+        B: 60
+    - time_min: 20
+      percent:
+        A: 10
+        B: 90
+  flow_mL_min: 2
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Temperature is given only as ambient (printed as 23 with the unit lost). Flow of 2.0 ml/min is
+    the general condition unless noted. The system lag time was 2.2 min, which would correspond to about
+    4.4 mL at 2 mL/min; the volume is not stated, so it is not entered. Column length is read from the
+    printed 25 x 0.46 cm. The paper says gradients typically began at 20, 40 or 60 percent THF and ran
+    to 100 percent; this entry is the specific Fig. 3b gradient.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 3
+  injection_volume_uL: null
+  dissolution: Standards injected in THF at 3 mg/ml in most cases, using 10 or 50 uL loops.
+detection:
+- type: uv
+  settings: Fixed-wavelength photometric detector, printed as 254 om (read as 254 nm), DuPont Model 850.
+results:
+  elution_order: Oligomers elute in order of increasing number of repeat units (inferred only from the
+    retention factors rising with n).
+  observations: Partial separation into oligomers was evident for standards below 9000 g/mol. Gradient
+    retention times at several gradient times were used to derive isocratic retention parameters for higher
+    molar mass samples (2000 to 50 000 g/mol), for which isocratic runs give either total retention or
+    elution with the solvent front.
+pitfalls: For high molar mass polystyrene the useful isocratic window is narrow (about 85 +/- 1 percent
+  THF for a 50 kg/mol sample on 30 nm pores), which is why gradients are preferred. Size exclusion in
+  small pores was found to have little effect on retention here.
+references:
+- key: larmann1983separation
+  locator: Experimental (Apparatus, Columns, Procedure), Fig. 3 caption and Results, Retention of individual
+    polystyrene oligomers.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - detection.0.settings
+  - dimensions.0.columns.0.length_mm

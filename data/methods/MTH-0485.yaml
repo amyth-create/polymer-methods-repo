@@ -1,0 +1,103 @@
+id: MTH-0485
+title: Gradient polymer elution chromatography of polystyrene, poly(tert-butyl acrylate) and their block
+  copolymer, methanol to THF on a C18 column (vendor note)
+summary: 'A vendor application note. A block copolymer and its two homopolymers, all with a weight-average
+  molar mass around 10 kg/mol and not separable by size exclusion, are injected into methanol and eluted
+  by a linear gradient to tetrahydrofuran. The note describes the mechanism as precipitation on injection
+  and redissolution in the gradient.'
+analytes:
+- polymer: poly-tert-butyl-acrylate
+  molar_mass_range_kg_mol: [10, 10]
+  behaviour: Elutes first (Homopolymer-B in the note).
+- polymer: polystyrene-block-poly-tert-butyl-acrylate
+  molar_mass_range_kg_mol: [10, 10]
+  behaviour: Elutes second, resolution 3.62 from the first peak. Named Copolymer (10:11) in the note;
+    the basis of the ratio is not stated.
+- polymer: polystyrene
+  molar_mass_range_kg_mol: [10, 10]
+  behaviour: Elutes last (Homopolymer-A in the note), resolution 1.54 from the copolymer.
+goals:
+- block_copolymer_analysis
+- blend_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: Shim-pack VP-ODS (part number 228-34937-91)
+    vendor: Shimadzu
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+    - time_min: 15
+      percent:
+        A: 0
+        B: 100
+    - time_min: 15.01
+      percent:
+        A: 100
+        B: 0
+    - time_min: 30
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 1
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Tetrahydrofuran without stabiliser. The time programme is printed as B 0 % (0 min), 100 % (10
+    to 15 min), 0 % (15.01 to 30 min). The pore size of the column is not stated. These are the conditions
+    the note selects (its Table 6) after screening on a Nexera Method Scouting System.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: 2
+  dissolution: Dissolved in THF at 0.2 %. The basis of the percentage is not stated, so no concentration
+    in mg/mL is entered.
+detection:
+- type: elsd
+  settings: ELSD-LT III, gain Wide, drift tube 40 C, nebuliser gas nitrogen at 350 kPa. The table also
+    prints a line Filter 40 C.
+results:
+  elution_order: Poly(tert-butyl acrylate), then the block copolymer, then polystyrene.
+  observations: 'Six repeated injections: relative standard deviation of retention time 0.02, 0.12 and
+    0.01 %, and of peak area 1.22, 1.45 and 2.25 %, for poly(tert-butyl acrylate), copolymer and polystyrene.
+    Retention times themselves are only in the figures. Screening also covered a C8 and a diol HILIC column
+    of the same size and, as weak solvent, acetonitrile and water/methanol 30:70, with a 20 minute gradient;
+    one case on the diol column gave no elution. Flow rates of 1.2 and 1.4 mL/min gave lower resolution.'
+pitfalls: Starting the gradient at 40 % THF split the first peak into two. The note attributes this to
+  the copolymer not precipitating completely in the starting eluent.
+references:
+- key: matsuoka2026high
+  locator: Tables 1, 4, 6 and 7 and the section on flow rate and gradient conditions.
+evidence: vendor_note
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-24'
+  extractor: Claude, from the text of the vendor's web view of the note, read without the quote-checking
+    script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - analytes.0.molar_mass_range_kg_mol
+  - analytes.1.molar_mass_range_kg_mol
+  - analytes.2.molar_mass_range_kg_mol

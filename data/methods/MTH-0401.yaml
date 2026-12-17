@@ -1,0 +1,112 @@
+id: MTH-0401
+title: Comprehensive 2D critical chromatography of random and block PMMA-PBMA copolymers, C18 in THF/ACN
+  then wide-pore silica in THF/heptane
+summary: Random and block methacrylate copolymers are fractionated in a 2D system in which PMMA is critical
+  on C18 (PBMA excluded) and PBMA is critical on bare silica (PMMA excluded). The contour plots show a
+  narrow composition distribution for the one-step random copolymer and a broader one for the two-step
+  block copolymer.
+analytes:
+- polymer: poly-methyl-methacrylate-co-n-butyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 22.4
+  - 545
+  behaviour: Random copolymers elute in the window between the critical elution volumes of the homopolymers
+    and the column exclusion volumes; the highest masses sit near total exclusion.
+- polymer: poly-methyl-methacrylate-block-poly-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Block copolymer E (Mw 24.8 kg/mol) gives a narrower total molar mass but wider composition
+    distribution than random copolymer C.
+goals:
+- chemical_composition_distribution
+- block_copolymer_analysis
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Discovery C18
+    vendor: Supelco
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 180
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: isocratic
+    isocratic:
+      A: 55
+      B: 45
+  flow_mL_min: 0.1
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Particle size printed as 5 mm, read as micrometres.
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 7
+    pore_A: 300
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-heptane
+    elution: isocratic
+    isocratic:
+      A: 75
+      B: 25
+  flow_mL_min: 1.0
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Particle size printed as 7 mm, read as micrometres. Section 3.3 states PBMA is critical in the
+    first dimension, contradicting Section 3.1; the 3.1 assignment (PBMA critical on silica) is used.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 80
+  cycle_time_min: 4
+  notes: Ten-port two-position valve with two loops; loop volume printed as 80 mL, read as microlitres;
+    switching time typically 4 min.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Dissolved in chloroform or dichloromethane; copolymers injected with PMMA (15.1, 49.6,
+    518.9 kDa) and PBMA (4.0, 8.6, 14.5 kDa) standards.
+detection:
+- type: uv
+  settings: Waters 484 UV detector, wavelength not stated
+- type: elsd
+  settings: Sedex 55
+results:
+  elution_order: null
+  observations: Two random copolymers of different composition separated clearly along the PBMA direction;
+    high-mass copolymer D eluted close to the exclusion limit of both columns, so pore sizes are not ideal
+    for polymers of that size.
+pitfalls: Ideal parallel diagonal ridges are not seen at high molar mass because of exclusion-limit curvature.
+  The Hypersil 120 A column gave too little separation for the high-mass polymers.
+references:
+- key: vanhulst2010comprehensive
+  locator: Sections 2.2, 3.1 and 3.3, Figs. 4 to 6, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - dimensions.1.columns.0.particle_um
+  - modulation.loop_volume_uL

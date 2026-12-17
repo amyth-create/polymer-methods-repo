@@ -1,0 +1,91 @@
+id: MTH-0379
+title: LCCC-NMR of protonated and deuterated PMMA blends at the critical point of deuterated PMMA, C18,
+  acetonitrile/dichloromethane
+summary: The same blends are run at the critical composition of deuterated PMMA on C18 columns. The deuterated
+  chains elute independently of molar mass and the protonated chains are adsorbed. Separation is poor
+  for low molar masses and effective for larger ones.
+analytes:
+- polymer: deuterated-poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes at critical conditions independent of molar mass.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in adsorption (LAC) mode.
+goals:
+- blend_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Macherey-Nagel Nucleosil C18, pore-particle 50-5
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: 5
+    pore_A: 50
+  - stationary_phase: c18-silica
+    product: Macherey-Nagel Nucleosil C18, pore-particle 100-5
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: 5
+    pore_A: 100
+  - stationary_phase: c18-silica
+    product: Macherey-Nagel Nucleosil C18, pore-particle 300-5
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: 5
+    pore_A: 300
+  - stationary_phase: c18-silica
+    product: Macherey-Nagel Nucleosil C18, pore-particle 1000-7
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: 7
+    pore_A: 1000
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: dichloromethane
+    elution: isocratic
+    isocratic:
+      A: 89
+      B: 11
+  flow_mL_min: 0.2
+  temperature_C: 31
+  dwell_volume_mL: null
+  notes: The paper calls them a column set and does not say explicitly that the four columns are connected
+    in series. Nucleosil is named only in Section 3.3.
+sample:
+  solvent: null
+  concentration_mg_mL: 4
+  injection_volume_uL: 100
+  dissolution: 4 mg of each polymer dissolved in 1 mL of the mobile phase.
+detection:
+- type: uv
+  settings: 208 nm (from the figure captions). Onflow 1H and 2H NMR at 500 MHz also used; there is no
+    NMR detector type in the vocabulary.
+results:
+  elution_order: Deuterated PMMA at the critical point first, protonated PMMA after it in adsorption order.
+  observations: Separation of the isotopologues is poor for low molar masses and becomes effective with
+    increasing size. Full recovery was shown for the blends in the supplementary data.
+pitfalls: Sample D3 with lower syndiotacticity behaved differently, so isotope and tacticity effects must
+  be kept apart.
+references:
+- key: hehn2015onflow
+  locator: Section 2.3, Section 3.3, Figs. 5 and 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,81 @@
+id: MTH-0234
+title: Functionality separation of maleimide-terminated PEGs at critical conditions, acetonitrile and
+  water on C18
+summary: PEGs with zero, one, two or three maleimide end groups are separated at the critical composition
+  of PEG, about 40 % acetonitrile in water, on a C18 column at 25 C. Retention rises with the number of
+  maleimide end groups and does not depend on molar mass, so the method gives the functionality distribution
+  and is used to tune the feed ratio of the synthesis. Fractions were identified by MALDI-TOF MS.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 2
+  - 6
+  behaviour: Unfunctionalised, mono-, bi- and trimaleimide PEGs (2k, 4k, 5k methoxy, 6k, 3-arm 2.7k) elute
+    in order of increasing maleimide number with little molar mass effect.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: XB-C18
+    vendor: Welch Materials
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 40
+      B: 60
+  flow_mL_min: 0.5
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Composition 40:60 acetonitrile/water is the working point of Fig. 3C and Fig. 5, while the critical
+    composition is given as about 40 %. Temperature printed as 25C and particle size as 5 m in the cached
+    text (degree and micro signs lost).
+sample:
+  solvent: null
+  concentration_mg_mL: 0.2
+  injection_volume_uL: 20
+  dissolution: Samples prepared in acetonitrile/water 40:60 v/v. Injection volume printed as 20 L, micro
+    sign lost.
+detection:
+- type: uv
+  settings: 230 nm (Fig. 5 caption); LC-100 UV detector
+- type: elsd
+  settings: Softa Model 300 S; nebulizer 50 C, drift tube 80 C, air carrier gas
+results:
+  elution_order: PEG, then monomaleimide PEG, then bimaleimide PEG, then trimaleimide 3-arm PEG, regardless
+    of molar mass.
+  observations: Baseline separation by maleimide number; a tiny peak near 9 min for the 3-arm product
+    is probably bimaleimide PEG from a PEG impurity. A collected fraction was confirmed by MALDI-TOF MS
+    (end group mass 292). Chromatograms at feed ratios [COOH]/[OH] of 1 to 4 show how the product distribution
+    shifts.
+pitfalls: Retention at 37 % and 45 % acetonitrile shows adsorption or exclusion order with clear molar
+  mass effect, so the composition must be set carefully near 40 %. MPEGOH 5k elutes late among non-maleimide
+  PEGs, probably through its methyl group.
+references:
+- key: wei2016separation
+  locator: Section 2.5 for the instrument, Section 3.3 and Fig. 3C, Fig. 5 caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

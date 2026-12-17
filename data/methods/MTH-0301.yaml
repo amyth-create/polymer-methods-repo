@@ -1,0 +1,120 @@
+id: MTH-0301
+title: HT comprehensive HPLC x SEC of polyolefin blend, Hypercarb decane-TCB gradient and PS-DVB SEC
+summary: A blend of iPP, 50 wt% propylene EP copolymer and HDPE is fractionated on Hypercarb with a slow
+  linear gradient from decane to trichlorobenzene at 140 C. Fractions go on-line to a fast SEC column
+  with IR and light scattering detection, giving composition and Mw per component. Elution order was iPP,
+  EP, PE.
+analytes:
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes first, narrow peak, D1 window 1-2 mL.
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes second, narrow peak, composition rises with elution volume.
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes last as a broad peak, apex 5.22 mL.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo
+    length_mm: 100
+    id_mm: 2.1
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: n-decane
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 100
+        B: 0
+    - time_min: 807
+      percent:
+        A: 0
+        B: 100
+    - time_min: 903
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.01
+  temperature_C: 140
+  dwell_volume_mL: null
+  notes: Pore diameter stated as 25 nm. Temperature is the one given for injector, columns, valve and
+    detectors.
+- mode: sec
+  columns:
+  - stationary_phase: ps-dvb
+    product: PLRapide-H
+    vendor: Agilent
+    length_mm: 100
+    id_mm: 10
+    particle_um: 10
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-4-trichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 2.51
+  temperature_C: 140
+  dwell_volume_mL: null
+  notes: Eluent TCB with 200 ppm ionol is stated for the stand-alone SEC runs on this column. Dimensions
+    given as 10 mm x 100 mm, order not explicit.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 60
+  cycle_time_min: 3
+  notes: Ten-port valve with two 60 uL loops, 30 uL collected per cut, 301 SEC runs.
+sample:
+  solvent: n-decane
+  concentration_mg_mL: null
+  injection_volume_uL: 311
+  dissolution: Blend in 8 mL decane with 400 ppm ionol, same dissolution as for SEC experiments (shaking
+    about 2 h at 160 C).
+detection:
+- type: ir
+  settings: Polymer Char IR5, concentration (measure) band and methyl band 2959 cm-1
+- type: lals
+  settings: Varian PD2040, 15 degree angle used
+- type: ri
+  settings: Built-in GPCV2000 detector, compared with IR
+results:
+  elution_order: iPP, then EP copolymer, then PE.
+  observations: Weight fractions measured within 3-4 % of actual. Mw by 2D within 10-15 % of SEC.
+pitfalls: PE gives a broad peak, thought to be from ordered adsorption on graphite. Polydispersity from
+  2D is unreliable.
+references:
+- key: lee2011development
+  locator: Sections 2.5, 3.2, 3.3, Table 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.1.columns.0.id_mm
+  - dimensions.1.columns.0.length_mm

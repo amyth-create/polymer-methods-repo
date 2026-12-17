@@ -1,0 +1,19 @@
+id: polystyrene
+name: Polystyrene
+abbreviations: [PS]
+synonyms: [poly(1-phenylethylene)]
+class: styrenic
+architecture: homopolymer
+cas: 9003-53-6
+repeat_unit_smiles: "*CC(*)c1ccccc1"
+repeat_units: [styrene]
+bigsmiles: "{[$]CC(c1ccccc1)[$]}"
+crystallinity: amorphous
+hansen: null
+detection:
+  uv_chromophore: true
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: null
+curation_status: draft

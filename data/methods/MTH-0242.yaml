@@ -1,0 +1,84 @@
+id: MTH-0242
+title: Reversed-phase GPEC fingerprint of aromatic copolyesters, water and THF gradient on C18 silica
+summary: Copolyesters of adipic acid, isophthalic acid and dipropoxylated bisphenol A are separated into
+  oligomers and end-group variants by a water to THF gradient with acetic acid on a C18 column. The chromatograms
+  serve as qualitative fingerprints of microstructure, and showed differences between two resembling copolyesters
+  that SEC and NMR did not.
+analytes:
+- polymer: poly-adipate-isophthalate-bisphenol-a-dipropoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers resolve by degree of polymerisation, with retention rising with the number of acid
+    end groups and falling with adipic acid content.
+- polymer: poly-bisphenol-a-dipropoxylate-adipate
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolyester compared with the isophthalate one and the copolyesters.
+- polymer: poly-bisphenol-a-dipropoxylate-isophthalate
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolyester compared with the adipate one and the copolyesters.
+goals:
+- oligomer_separation
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Novapak-C18
+    vendor: Waters
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: 4
+    pore_A: 60
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: tetrahydrofuran
+    additives:
+    - name: acetic acid
+      amount: 200 uL per litre
+      in: null
+    elution: solvent_gradient
+  flow_mL_min: 1.0
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: 'The gradient is printed as water-THF (70 : 10) to (10 : 90) from 0 to 60 min, which cannot be
+    a pair of percentages summing to 100, so no gradient steps are entered. The acid is added to both
+    solvents. The paper calls the mechanism mixed (precipitation, sorption, exclusion), and the mode here
+    is a choice of the extractor.'
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 10
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: uv
+  settings: 277 nm, Jasco 975 variable wavelength detector
+results:
+  elution_order: Retention rises with degree of polymerisation, and within one oligomer with the number
+    of acidic end groups. Retention of an oligomer falls as adipic acid content rises.
+  observations: Differences between copolyesters PE2 and PE3 showed in oligomer retention times and peak
+    widths. The method separates mainly by molar mass, so it is a qualitative fingerprint for chemical
+    composition.
+pitfalls: Resolution by chemical composition is low for the higher oligomers, and end group, composition
+  and sequence effects cannot be told apart by this method alone.
+references:
+- key: philipsen1999microstructural
+  locator: Experimental, Chromatography Experiments (p. 186); Fig. 1 caption (p. 187); Results, RP-GPEC
+    (pp. 186-190).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - dimensions.0.mobile_phase.additives
+  - dimensions.0.mobile_phase.gradient
+  - sample.injection_volume_uL

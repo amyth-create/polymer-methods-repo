@@ -1,0 +1,22 @@
+id: WO-0002
+type: review
+title: Second-reader review of MTH-0001 and its four behaviour records
+status: blocked
+priority: 1
+targets:
+  methods: [MTH-0001]
+  records:
+    - int-polyethylene-001
+    - int-isotactic-polypropylene-001
+    - int-syndiotactic-polypropylene-001
+    - int-atactic-polypropylene-001
+acceptance: >-
+  A person other than the extractor has compared every value with the paper. The method and the
+  four records carry status reviewed, with reviewer and date in the provenance.
+depends_on: [WO-0001]
+blocked_by: Waits for WO-0001. A record extracted from the abstract alone is not worth reviewing yet.
+assigned_to: null
+created_on: "2026-11-18"
+closed_on: null
+outputs: {runs: [], methods: [], records: [], references: []}
+notes: null

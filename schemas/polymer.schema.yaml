@@ -1,0 +1,84 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: Polymer
+description: One file per polymer in data/polymers/<id>.yaml. The file name must equal the id.
+type: object
+additionalProperties: false
+required: [id, name, class, architecture, curation_status]
+properties:
+  id:
+    description: Stable lower-case slug. Never reuse or rename once published.
+    type: string
+    pattern: "^[a-z0-9]+(-[a-z0-9]+)*$"
+  name: {type: string, minLength: 2}
+  abbreviations: {type: array, items: {type: string}}
+  synonyms: {type: array, items: {type: string}}
+  class: {x-vocab: polymer_class}
+  architecture: {x-vocab: architecture}
+  components:
+    description: For copolymers and blends, the ids of the constituent homopolymer entries.
+    type: array
+    items: {type: string}
+  cas: {type: ["string", "null"], pattern: "^[0-9]{2,7}-[0-9]{2}-[0-9]$"}
+  repeat_unit_smiles:
+    description: SMILES of the constitutional repeat unit with * at the attachment points.
+    type: ["string", "null"]
+  repeat_units:
+    description: >-
+      Ids from data/repeat_units.yaml, one for a homopolymer, several for a copolymer. The order
+      carries no meaning. Left out when the composition of the product is not known.
+    type: array
+    minItems: 1
+    items: {type: string}
+  structure_note:
+    description: What the listed repeat units leave out or assume for this polymer.
+    type: ["string", "null"]
+  bigsmiles: {type: ["string", "null"]}
+  crystallinity:
+    oneOf:
+      - {x-vocab: crystallinity}
+      - {type: "null"}
+  hansen:
+    description: Hansen solubility parameters in MPa^0.5 and interaction radius R0.
+    type: ["object", "null"]
+    additionalProperties: false
+    required: [references]
+    properties:
+      dD: {type: ["number", "null"]}
+      dP: {type: ["number", "null"]}
+      dH: {type: ["number", "null"]}
+      R0: {type: ["number", "null"]}
+      references: {$ref: "#/$defs/citations", minItems: 1}
+  detection:
+    description: What a method developer needs to know to pick a detector.
+    type: object
+    additionalProperties: false
+    properties:
+      uv_chromophore: {type: ["boolean", "null"]}
+      uv_wavelength_nm: {type: ["number", "null"]}
+      notes: {type: ["string", "null"]}
+  solubility:
+    description: Solvent and non-solvent list. Every entry cites the publication it was taken from.
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [solvent, quality, evidence, references]
+      properties:
+        solvent: {type: string, description: "id from data/solvents.yaml"}
+        quality: {x-vocab: solubility_quality}
+        temperature_C: {type: ["number", "null"]}
+        note: {type: ["string", "null"]}
+        evidence: {x-vocab: evidence}
+        references: {$ref: "#/$defs/citations", minItems: 1}
+  notes: {type: ["string", "null"]}
+  curation_status: {x-vocab: curation_status}
+$defs:
+  citations:
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [key]
+      properties:
+        key: {type: string, description: "id from data/references/"}
+        locator: {type: ["string", "null"], description: "Page, table, figure or SI section"}

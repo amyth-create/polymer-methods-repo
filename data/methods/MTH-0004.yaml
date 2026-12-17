@@ -1,0 +1,100 @@
+id: MTH-0004
+title: Two-dimensional gradient HPLC and size exclusion chromatography of styrene-methyl methacrylate copolymers for composition against molar mass
+summary: >-
+  The reversed-phase gradient of MTH-0003 separates styrene-methyl methacrylate copolymers by
+  composition in the first dimension. Fractions are transferred through a switching valve with a
+  sample loop to a size exclusion separation in tetrahydrofuran, which gives the molar mass of
+  each composition fraction. The result is a contour plot of styrene content against
+  polystyrene-equivalent molar mass.
+analytes:
+  - polymer: poly-styrene-co-methyl-methacrylate
+    molar_mass_range_kg_mol: null
+    behaviour: Random copolymer with 12 mol% styrene and a weight-average molar mass of 110 kg/mol.
+  - polymer: polystyrene-block-poly-methyl-methacrylate
+    molar_mass_range_kg_mol: null
+    behaviour: Block copolymer with 27 mol% styrene and a weight-average molar mass of 83 kg/mol.
+goals: [chemical_composition_distribution, molar_mass_separation]
+mode: two_dimensional
+dimensions:
+  - mode: gradient_adsorption
+    columns:
+      - stationary_phase: c18-silica
+        product: TSKgel ODS-100V
+        vendor: Tosoh
+        length_mm: 150
+        id_mm: 4.6
+        particle_um: null
+        pore_A: null
+        count: 1
+    mobile_phase:
+      basis: v/v
+      components:
+        - {label: A, solvent: acetonitrile}
+        - {label: B, solvent: tetrahydrofuran}
+      elution: solvent_gradient
+      gradient:
+        - {time_min: 0, percent: {A: 100, B: 0}}
+        - {time_min: 10, percent: {A: 0, B: 100}}
+        - {time_min: 15, percent: {A: 0, B: 100}}
+    flow_mL_min: 1.0
+    temperature_C: 40
+    dwell_volume_mL: null
+    notes: Same conditions as MTH-0003. The switching valve sits at the outlet of the UV detector.
+  - mode: sec
+    columns:
+      - stationary_phase: sec-packing-unspecified
+        product: TSKgel AWM-H
+        vendor: Tosoh
+        length_mm: 150
+        id_mm: 6.0
+        particle_um: null
+        pore_A: null
+        count: 2
+    mobile_phase:
+      basis: null
+      components:
+        - {label: A, solvent: tetrahydrofuran}
+      additives:
+        - {name: butylated hydroxytoluene, amount: 250 ppm, in: A}
+      elution: isocratic
+    flow_mL_min: 0.6
+    temperature_C: 40
+    dwell_volume_mL: null
+    notes: Molar mass from a polystyrene calibration, as polystyrene equivalents.
+modulation:
+  type: heart_cut
+  loop_volume_uL: 100
+  cycle_time_min: null
+  notes: >-
+    The sample is injected repeatedly. In each run the valve transfers one loop volume, and the
+    switching time is shifted by a fixed interval from run to run until the whole first-dimension
+    peak has been analysed. The interval is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Not stated for the two-dimensional runs.
+detection:
+  - type: uv
+    settings: 220 nm, first dimension.
+  - type: ri
+    settings: Tosoh RI-8020, second dimension.
+results:
+  elution_order: null
+  observations: >-
+    Both samples show a wide spread of styrene content at every molar mass (Figs. 7 and 8). In the
+    random copolymer the average styrene content rises with molar mass. In the block copolymer it
+    is higher at low molar mass and levels off. Size exclusion chromatography with infrared
+    detection gave the same trends for the average, but not the spread at each molar mass.
+pitfalls: null
+references:
+  - {key: kagawa2013characterization, locator: "Section 2.2 and Fig. 1 for the set-up, Section 3.3 and Figs. 7 to 10 for results. Paper is in Japanese."}
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: "2026-11-18"
+  extractor: Claude, from the full text (J-STAGE PDF), read in Japanese
+  reviewed_by: null
+  reviewed_on: null
+  unverified_fields: []

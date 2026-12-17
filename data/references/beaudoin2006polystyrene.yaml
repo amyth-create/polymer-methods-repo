@@ -1,0 +1,22 @@
+id: beaudoin2006polystyrene
+type: journal_article
+title: 'Polystyrene-block-poly(ethylene oxide) from nitroxide mediated polymerization: detection of minor
+  species by coupled chromatographic techniques'
+authors:
+- Beaudoin, E.
+- Dufils, P.
+- Gigmes, D.
+- Marque, S.
+- Petit, C.
+- Tordo, P.
+- Bertin, D.
+year: 2006
+container: Polymer
+volume: '47'
+pages: 98-106
+doi: 10.1016/j.polymer.2005.11.014
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0297, MTH-0298, int-poly-ethylene-oxide-079, int-polystyrene-144, int-polystyrene-145. Not entered: PEO critical run found no by-products so no separate method was staged; modulation type is not named in the paper, so left null."

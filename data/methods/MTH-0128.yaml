@@ -1,0 +1,93 @@
+id: MTH-0128
+title: Parent PS and PMMA from PS-b-PMMA by LC LCD on Kromasil 60 bare silica, THF/toluene 70/30 eluent
+  with two barriers and injection delays
+summary: Two barriers (neat toluene, then THF/toluene 30/70) are injected before the sample with fixed
+  time delays, so that PS elutes unhindered in SEC mode, the block copolymer is held at barrier 1 and
+  PMMA at barrier 2. The delay between barrier 2 and the sample lets low molar mass admixtures be resolved
+  from PMMA, and the sample does not pass through the barrier loop.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Non-retained PS elutes first in SEC mode (peak A); 20 and 97 kg/mol standards and the PS
+    homopolymer in the sample.
+- polymer: polystyrene-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 39
+  - 140
+  behaviour: Samples 2 and 4 (total molar mass 39 and 140 kg/mol); held back by barrier 1 but passes barrier
+    2 (peak B).
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Held back by barrier 2 regardless of molar mass (16 to 613 kg/mol samples) and elutes last
+    (peak C).
+goals:
+- block_copolymer_analysis
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil 60
+    vendor: Eka Chemicals
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: null
+    pore_A: 60
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: toluene
+    elution: isocratic
+    isocratic:
+      A: 70
+      B: 30
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'Compositions are weight parts. Eluent THF/toluene 60/40 was also run with practically identical
+    results (better recovery with more THF) but only 70/30 is reported. Barrier 1 neat toluene; barrier
+    2 THF/toluene 30/70; both 1000 uL in Fig. 4 (200 to 1000 uL studied; 200 uL was too small for the
+    block copolymer). Injection delays 0-3-5 min in Figs. 5 to 8: barrier 2 injected 3 min after barrier
+    1, sample 5 min after barrier 1; Fig. 4 also shows 0-2-4, 0-4-6 and 0-2-5 min. The paper notes that
+    THF from a new supplier increased barrier efficiency, so barrier composition has to be re-checked
+    per solvent stock. Column oven 30 C (unit garbled in the PDF text). Flow rates up to 4 mL/min were
+    also shown to work. Sample loop 50 uL and barrier volumes are printed with lost micro signs (as mL).
+    The column temperature is not entered: the cached text is garbled where the paper gives it.'
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 50
+  dissolution: Samples dissolved and injected in the eluent. Sample volumes 50 to 500 uL were also tested.
+detection:
+- type: elsd
+  settings: Polymer Laboratories; evaporator 80 C (Method 1), 180 C (Method 6) when DMF displacer is injected;
+    response is not linear
+results:
+  elution_order: PS (A), block copolymer (B), PMMA (C); spiked tricresyl phosphate and poly(propylene
+    glycol) 400 markers elute after PMMA when a delay is kept between barrier 2 and the sample.
+  observations: Longer delay between barrier 1 and sample lowers the retention volume of the interacting
+    species. Passing the sample through the barrier loop broadens the PS peak. DMF displacer injections
+    after single runs gave no measurable peak, so recovery is high but not complete (polymer released
+    after more than 20 runs).
+pitfalls: Barrier volume must exceed about 200 uL for this column or the block copolymer breaks through.
+  A delay between barrier 2 and sample narrows the retention volume window, so larger columns are needed.
+  Barrier efficiency depends on solvent stock. Columns need DMF displacement after many runs.
+references:
+- key: berek2008separation
+  locator: Experimental Part (pp. 2215-2216); Fig. 4 caption (p. 2219); Figs. 5 to 8 captions (pp. 2219-2220);
+    Results and Discussion.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.injection_volume_uL
+  - dimensions.0.notes

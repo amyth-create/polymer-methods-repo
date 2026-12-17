@@ -1,0 +1,44 @@
+polymer: poly-methacrylic-acid
+records:
+  - id: int-poly-methacrylic-acid-001
+    stationary_phase: diol-hybrid-sec
+    column: {product: X-Bridge BEH SEC Column, vendor: Waters, length_mm: 300, id_mm: 7.8, particle_um: 3.5, pore_A: 200}
+    mobile_phase:
+      basis: null
+      components: [{solvent: water, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      In water with 0.1% TFA and no acetonitrile, the PMA injected alone showed little to no
+      elution on the SEC column, which the authors read as adsorption on the column. When PMA
+      was injected together with PSSA it did elute, which the authors attribute to an
+      interaction between the two polymers. Flow was 0.5 mL/min. Temperature is not stated. With
+      10% and 20% acetonitrile PMA eluted in several bands and a 100% acetonitrile wash still
+      released polymer, so these are not entered as separate records.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: wysor2023two, locator: "Section 2.2 for the column, Section 2.4.1 for the flow rate, Section 3.1.1 and Fig. 2a for the 0% ACN run."}
+
+  - id: int-poly-methacrylic-acid-002
+    stationary_phase: diol-hybrid-sec
+    column: {product: X-Bridge BEH SEC Column, vendor: Waters, length_mm: 300, id_mm: 7.8, particle_um: 3.5, pore_A: 200}
+    mobile_phase:
+      basis: null
+      components: [{solvent: water, percent: 70}, {solvent: acetonitrile, percent: 30}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      With 30% acetonitrile (both components containing 0.1% TFA) the paper reports a size-based
+      separation in which PMA elutes in two distinct peaks, taken to be two hydrodynamic sizes,
+      with the polymers eluting completely and no on-column interaction. This became the SEC
+      condition of the two-dimensional work. Flow in the stand-alone run was 0.5 mL/min;
+      temperature is not stated. In-line light scattering gave 5e4 to 2e5 g/mol for the first
+      PMA fraction and about 6e4 g/mol for the second, but the paper does not define the range
+      of the regime.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: wysor2023two, locator: "Section 3.1.1, Fig. 2d and Fig. 3a."}

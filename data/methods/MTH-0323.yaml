@@ -1,0 +1,115 @@
+id: MTH-0323
+title: Two-dimensional gradient chromatography by SEC of PMMA-graft-polystyrene on Nucleosil and PSS linear
+  M columns
+summary: The gradient separation by composition is run at a very low flow rate in the first dimension
+  and fractions are transferred every 2.5 min through a two-loop valve to a THF SEC column. The map shows
+  ungrafted polystyrene, ungrafted PMMA and graft copolymer of different grafting density.
+analytes:
+- polymer: poly-methyl-methacrylate-graft-polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Graft product separates from residual polystyrene and from ungrafted PMMA, and graft copolymer
+    shows a correlation of first and second dimension volume (sample 2).
+goals:
+- chemical_composition_distribution
+- branching_topology
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 95
+        B: 5
+    - time_min: 200
+      percent:
+        A: 0
+        B: 100
+    - time_min: 240
+      percent:
+        A: 0
+        B: 100
+    - time_min: 260
+      percent:
+        A: 100
+        B: 0
+    - time_min: 280
+      percent:
+        A: 95
+        B: 5
+  flow_mL_min: 0.05
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: Table 2. Eluent A is chloroform and eluent B is 30 percent THF in chloroform (Section 2.3), the
+    percentages are shares of eluents A and B. The row printed as 200-240 is read as a hold at 100 percent
+    B. After 280 min the table lists 95:5 at 1 mL/min from 281 to 289 min for flushing and equilibration,
+    then back to 0.05 mL/min at 290 min; these steps are left out of the gradient. The 35 C is the column
+    temperature of the gradient system of Section 2.3 and is assumed to apply here.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PSS linear M
+    vendor: PSS
+    length_mm: 300
+    id_mm: 8
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 1.6
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'A single column is used. The paper gives no temperature for the second dimension. Modulation:
+    two loops of 150 uL on a transfer valve, valve actuation every 2.5 min giving 125 uL transfer volumes;
+    the paper does not call it comprehensive, heart-cut or stop-flow, so modulation is left null.'
+sample:
+  solvent: chloroform
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: The sample preparation of the 1D gradient (1 mg/mL in chloroform) is not repeated for the
+    two-dimensional runs.
+detection:
+- type: elsd
+  settings: after the second dimension
+results:
+  elution_order: null
+  observations: Sample 1 contains residual polystyrene, nearly pure PMMA and a highly grafted product;
+    sample 2 contains residual polystyrene and a graft product of lower grafting density.
+pitfalls: null
+references:
+- key: leinweber2016characterization
+  locator: Section 2.4, Table 2, Section 3 and Fig. 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.temperature_C
+  - dimensions.0.mobile_phase.components

@@ -1,0 +1,102 @@
+id: MTH-0350
+title: Two-dimensional LC-CC x SEC of PEG-g-PVAc copolymers, THF/water critical point of PVAc on C18 then
+  THF SEC on styrene-divinylbenzene
+summary: The first dimension is LC-CC at the PVAc critical point (THF/water 71.8:28.2, 35 C) at very low
+  flow, with fractions transferred by an eight-port valve to a fast SEC column in THF. The map gives composition
+  (free PVAc vs graft copolymer) and molar mass in one run, cutting the run time from about 5 h to 70
+  min with a higher second-dimension flow.
+analytes:
+- polymer: poly-ethylene-oxide-graft-poly-vinyl-acetate
+  molar_mass_range_kg_mol: null
+  behaviour: Main spot in the 2D plot, with molar mass (Mp) falling as the PEG fraction rises; Table 6
+    gives Mp from 3.5 to 70 kg/mol.
+- polymer: poly-vinyl-acetate
+  molar_mass_range_kg_mol: null
+  behaviour: Free homopolymer appears as a separate smaller spot in samples rich in vinyl acetate.
+goals:
+- block_copolymer_analysis
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleodur C18 Pyramid
+    vendor: Macherey & Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 110
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 71.8
+      B: 28.2
+  flow_mL_min: 0.057
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: The text gives a first-dimension flow between 0.018 and 0.064 mL/min depending on the second
+    dimension; 0.057 mL/min is from the Fig. 8 and Fig. 9 captions (0.018 mL/min in Fig. 7). In a variant,
+    the composition was switched within 0.01 min from the critical eluent to 100% THF to sharpen the PVAc
+    peak for ELSD detection (Fig. 11b).
+- mode: sec
+  columns:
+  - stationary_phase: ps-dvb
+    product: PSS High Speed SDV
+    vendor: Polymer Standards Service
+    length_mm: 50
+    id_mm: 20
+    particle_um: 5
+    pore_A: 10000
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 8
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The second-dimension flow was 2.5 to 8 mL/min; 8 mL/min is from the Fig. 8 and Fig. 9 captions.
+    Transfer by an eight-port two-position valve with two loops; loop volume is garbled in the cached
+    text ("sample loops of 100 uL, respectively") and is not entered. Second-dimension temperature is
+    not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: 20
+  injection_volume_uL: 50
+  dissolution: Dissolved in the first-dimension mobile phase.
+detection:
+- type: elsd
+  settings: PL-ELS 2100 on the second dimension output; calibrated with and without a first-dimension
+    gradient (Fig. 11)
+results:
+  elution_order: null
+  observations: At 8 mL/min in the second dimension a run takes about 70 min and reproducibility was excellent
+    (Table 5). Free PVAc is detectable above about 20% w/w in a linear plot and about 3% w/w in a logarithmic
+    plot.
+pitfalls: Detection of free PVAc is limited by its low ELSD response and broad peak. A first-dimension
+  step gradient to 100% THF improves sensitivity.
+references:
+- key: knecht2006multidimensional
+  locator: Sections 2.2, 2.3, 2.5 and 3.4; Figs. 7 to 11; Tables 5 and 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.1.columns.0.pore_A
+  - dimensions.1.columns.0.id_mm

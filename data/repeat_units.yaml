@@ -1,0 +1,1012 @@
+# Repeat units of the polymers in data/polymers/. One entry per constitutional unit.
+# The SMILES were drawn from the unit's chemical name by the curator, with * at the attachment
+# points. They are structure drawings, not literature data. `formula_check` says whether the
+# formula of the drawing agrees with the PubChem formulas of the named building blocks.
+repeat_units:
+  - id: styrene
+    name: "Styrene"
+    smiles: "*CC(*)c1ccccc1"
+    formula: C8H8
+    molar_mass_g_mol: 104.15
+    building_blocks: ["styrene"]
+    pubchem_cids: [7501]
+    formula_check: matches
+    check_basis: "styrene (CID 7501) = C8H8"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: styrene-d8
+    name: "Styrene-d8 (perdeuterated)"
+    smiles: "*C([2H])([2H])C(*)([2H])c1c([2H])c([2H])c([2H])c([2H])c1[2H]"
+    formula: C8D8
+    molar_mass_g_mol: 112.2
+    building_blocks: []
+    pubchem_cids: []
+    formula_check: not_checked
+    check_basis: null
+    checked_on: null
+    note: null
+
+  - id: 4-styrenesulfonic-acid
+    name: "4-Styrenesulfonic acid"
+    smiles: "*CC(*)c1ccc(cc1)S(=O)(=O)O"
+    formula: C8H8O3S
+    molar_mass_g_mol: 184.22
+    building_blocks: ["4-styrenesulfonic acid"]
+    pubchem_cids: [75905]
+    formula_check: matches
+    check_basis: "4-styrenesulfonic acid (CID 75905) = C8H8O3S"
+    checked_on: "2026-12-17"
+    note: "Sulfonation in the para position is assumed; the polymer name does not give the position."
+
+  - id: 2-vinylpyridine
+    name: "2-Vinylpyridine"
+    smiles: "*CC(*)c1ccccn1"
+    formula: C7H7N
+    molar_mass_g_mol: 105.14
+    building_blocks: ["2-vinylpyridine"]
+    pubchem_cids: [7521]
+    formula_check: matches
+    check_basis: "2-vinylpyridine (CID 7521) = C7H7N"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: methyl-methacrylate
+    name: "Methyl methacrylate"
+    smiles: "*CC(*)(C)C(=O)OC"
+    formula: C5H8O2
+    molar_mass_g_mol: 100.12
+    building_blocks: ["methyl methacrylate"]
+    pubchem_cids: [6658]
+    formula_check: matches
+    check_basis: "methyl methacrylate (CID 6658) = C5H8O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: methyl-methacrylate-d8
+    name: "Methyl methacrylate-d8 (perdeuterated)"
+    smiles: "*C([2H])([2H])C(*)(C([2H])([2H])[2H])C(=O)OC([2H])([2H])[2H]"
+    formula: C5D8O2
+    molar_mass_g_mol: 108.17
+    building_blocks: []
+    pubchem_cids: []
+    formula_check: not_checked
+    check_basis: null
+    checked_on: null
+    note: null
+
+  - id: ethyl-methacrylate
+    name: "Ethyl methacrylate"
+    smiles: "*CC(*)(C)C(=O)OCC"
+    formula: C6H10O2
+    molar_mass_g_mol: 114.14
+    building_blocks: ["ethyl methacrylate"]
+    pubchem_cids: [7343]
+    formula_check: matches
+    check_basis: "ethyl methacrylate (CID 7343) = C6H10O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: n-butyl-methacrylate
+    name: "n-Butyl methacrylate"
+    smiles: "*CC(*)(C)C(=O)OCCCC"
+    formula: C8H14O2
+    molar_mass_g_mol: 142.2
+    building_blocks: ["butyl methacrylate"]
+    pubchem_cids: [7354]
+    formula_check: matches
+    check_basis: "butyl methacrylate (CID 7354) = C8H14O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: isobutyl-methacrylate
+    name: "Isobutyl methacrylate"
+    smiles: "*CC(*)(C)C(=O)OCC(C)C"
+    formula: C8H14O2
+    molar_mass_g_mol: 142.2
+    building_blocks: ["isobutyl methacrylate"]
+    pubchem_cids: [7352]
+    formula_check: matches
+    check_basis: "isobutyl methacrylate (CID 7352) = C8H14O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: tert-butyl-methacrylate
+    name: "tert-Butyl methacrylate"
+    smiles: "*CC(*)(C)C(=O)OC(C)(C)C"
+    formula: C8H14O2
+    molar_mass_g_mol: 142.2
+    building_blocks: ["tert-butyl methacrylate"]
+    pubchem_cids: [11448]
+    formula_check: matches
+    check_basis: "tert-butyl methacrylate (CID 11448) = C8H14O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: n-hexyl-methacrylate
+    name: "n-Hexyl methacrylate"
+    smiles: "*CC(*)(C)C(=O)OCCCCCC"
+    formula: C10H18O2
+    molar_mass_g_mol: 170.25
+    building_blocks: ["hexyl methacrylate"]
+    pubchem_cids: [8872]
+    formula_check: matches
+    check_basis: "hexyl methacrylate (CID 8872) = C10H18O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: cyclohexyl-methacrylate
+    name: "Cyclohexyl methacrylate"
+    smiles: "*CC(*)(C)C(=O)OC1CCCCC1"
+    formula: C10H16O2
+    molar_mass_g_mol: 168.24
+    building_blocks: ["cyclohexyl methacrylate"]
+    pubchem_cids: [7561]
+    formula_check: matches
+    check_basis: "cyclohexyl methacrylate (CID 7561) = C10H16O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: 2-ethylhexyl-methacrylate
+    name: "2-Ethylhexyl methacrylate"
+    smiles: "*CC(*)(C)C(=O)OCC(CC)CCCC"
+    formula: C12H22O2
+    molar_mass_g_mol: 198.31
+    building_blocks: ["2-ethylhexyl methacrylate"]
+    pubchem_cids: [12713]
+    formula_check: matches
+    check_basis: "2-ethylhexyl methacrylate (CID 12713) = C12H22O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: decyl-methacrylate
+    name: "Decyl methacrylate"
+    smiles: "*CC(*)(C)C(=O)OCCCCCCCCCC"
+    formula: C14H26O2
+    molar_mass_g_mol: 226.36
+    building_blocks: ["decyl methacrylate"]
+    pubchem_cids: [18510]
+    formula_check: matches
+    check_basis: "decyl methacrylate (CID 18510) = C14H26O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: lauryl-methacrylate
+    name: "Lauryl (dodecyl) methacrylate"
+    smiles: "*CC(*)(C)C(=O)OCCCCCCCCCCCC"
+    formula: C16H30O2
+    molar_mass_g_mol: 254.41
+    building_blocks: ["dodecyl methacrylate"]
+    pubchem_cids: [8906]
+    formula_check: matches
+    check_basis: "dodecyl methacrylate (CID 8906) = C16H30O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: 2-hydroxyethyl-methacrylate
+    name: "2-Hydroxyethyl methacrylate"
+    smiles: "*CC(*)(C)C(=O)OCCO"
+    formula: C6H10O3
+    molar_mass_g_mol: 130.14
+    building_blocks: ["2-hydroxyethyl methacrylate"]
+    pubchem_cids: [13360]
+    formula_check: matches
+    check_basis: "2-hydroxyethyl methacrylate (CID 13360) = C6H10O3"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: 2-methoxyethyl-methacrylate
+    name: "2-Methoxyethyl methacrylate"
+    smiles: "*CC(*)(C)C(=O)OCCOC"
+    formula: C7H12O3
+    molar_mass_g_mol: 144.17
+    building_blocks: ["2-methoxyethyl methacrylate"]
+    pubchem_cids: [81466]
+    formula_check: matches
+    check_basis: "2-methoxyethyl methacrylate (CID 81466) = C7H12O3"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: glycidyl-methacrylate
+    name: "Glycidyl methacrylate"
+    smiles: "*CC(*)(C)C(=O)OCC1CO1"
+    formula: C7H10O3
+    molar_mass_g_mol: 142.15
+    building_blocks: ["glycidyl methacrylate"]
+    pubchem_cids: [7837]
+    formula_check: matches
+    check_basis: "glycidyl methacrylate (CID 7837) = C7H10O3"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: methacrylic-acid
+    name: "Methacrylic acid"
+    smiles: "*CC(*)(C)C(=O)O"
+    formula: C4H6O2
+    molar_mass_g_mol: 86.09
+    building_blocks: ["methacrylic acid"]
+    pubchem_cids: [4093]
+    formula_check: matches
+    check_basis: "methacrylic acid (CID 4093) = C4H6O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: methyl-acrylate
+    name: "Methyl acrylate"
+    smiles: "*CC(*)C(=O)OC"
+    formula: C4H6O2
+    molar_mass_g_mol: 86.09
+    building_blocks: ["methyl acrylate"]
+    pubchem_cids: [7294]
+    formula_check: matches
+    check_basis: "methyl acrylate (CID 7294) = C4H6O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: ethyl-acrylate
+    name: "Ethyl acrylate"
+    smiles: "*CC(*)C(=O)OCC"
+    formula: C5H8O2
+    molar_mass_g_mol: 100.12
+    building_blocks: ["ethyl acrylate"]
+    pubchem_cids: [8821]
+    formula_check: matches
+    check_basis: "ethyl acrylate (CID 8821) = C5H8O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: n-butyl-acrylate
+    name: "n-Butyl acrylate"
+    smiles: "*CC(*)C(=O)OCCCC"
+    formula: C7H12O2
+    molar_mass_g_mol: 128.17
+    building_blocks: ["butyl acrylate"]
+    pubchem_cids: [8846]
+    formula_check: matches
+    check_basis: "butyl acrylate (CID 8846) = C7H12O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: tert-butyl-acrylate
+    name: "tert-Butyl acrylate"
+    smiles: "*CC(*)C(=O)OC(C)(C)C"
+    formula: C7H12O2
+    molar_mass_g_mol: 128.17
+    building_blocks: ["tert-butyl acrylate"]
+    pubchem_cids: [15458]
+    formula_check: matches
+    check_basis: "tert-butyl acrylate (CID 15458) = C7H12O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: 2-methoxyethyl-acrylate
+    name: "2-Methoxyethyl acrylate"
+    smiles: "*CC(*)C(=O)OCCOC"
+    formula: C6H10O3
+    molar_mass_g_mol: 130.14
+    building_blocks: ["2-methoxyethyl acrylate"]
+    pubchem_cids: [18392]
+    formula_check: matches
+    check_basis: "2-methoxyethyl acrylate (CID 18392) = C6H10O3"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: acrylic-acid
+    name: "Acrylic acid"
+    smiles: "*CC(*)C(=O)O"
+    formula: C3H4O2
+    molar_mass_g_mol: 72.06
+    building_blocks: ["acrylic acid"]
+    pubchem_cids: [6581]
+    formula_check: matches
+    check_basis: "acrylic acid (CID 6581) = C3H4O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: maleic-acid
+    name: "Maleic acid"
+    smiles: "*C(C(=O)O)C(*)C(=O)O"
+    formula: C4H4O4
+    molar_mass_g_mol: 116.07
+    building_blocks: ["maleic acid"]
+    pubchem_cids: [444266]
+    formula_check: matches
+    check_basis: "maleic acid (CID 444266) = C4H4O4"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: itaconic-acid
+    name: "Itaconic acid"
+    smiles: "*CC(*)(CC(=O)O)C(=O)O"
+    formula: C5H6O4
+    molar_mass_g_mol: 130.1
+    building_blocks: ["itaconic acid"]
+    pubchem_cids: [811]
+    formula_check: matches
+    check_basis: "itaconic acid (CID 811) = C5H6O4"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: acrylonitrile
+    name: "Acrylonitrile"
+    smiles: "*CC(*)C#N"
+    formula: C3H3N
+    molar_mass_g_mol: 53.06
+    building_blocks: ["acrylonitrile"]
+    pubchem_cids: [7855]
+    formula_check: matches
+    check_basis: "acrylonitrile (CID 7855) = C3H3N"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: vinyl-acetate
+    name: "Vinyl acetate"
+    smiles: "*CC(*)OC(C)=O"
+    formula: C4H6O2
+    molar_mass_g_mol: 86.09
+    building_blocks: ["vinyl acetate"]
+    pubchem_cids: [7904]
+    formula_check: matches
+    check_basis: "vinyl acetate (CID 7904) = C4H6O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: vinyl-alcohol
+    name: "Vinyl alcohol"
+    smiles: "*CC(*)O"
+    formula: C2H4O
+    molar_mass_g_mol: 44.05
+    building_blocks: ["vinyl alcohol"]
+    pubchem_cids: [11199]
+    formula_check: matches
+    check_basis: "vinyl alcohol (CID 11199) = C2H4O"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: vinyl-butyral
+    name: "Vinyl butyral (cyclic acetal of two vinyl alcohol units)"
+    smiles: "*CC1CC(*)OC(CCC)O1"
+    formula: C8H14O2
+    molar_mass_g_mol: 142.2
+    building_blocks: ["vinyl alcohol", "vinyl alcohol", "butyraldehyde"]
+    pubchem_cids: [11199, 11199, 261]
+    formula_check: matches
+    check_basis: "vinyl alcohol (CID 11199) + vinyl alcohol (CID 11199) + butyraldehyde (CID 261) minus H2O = C8H14O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: vinyl-chloride
+    name: "Vinyl chloride"
+    smiles: "*CC(*)Cl"
+    formula: C2H3Cl
+    molar_mass_g_mol: 62.5
+    building_blocks: ["vinyl chloride"]
+    pubchem_cids: [6338]
+    formula_check: matches
+    check_basis: "vinyl chloride (CID 6338) = C2H3Cl"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: n-vinylpyrrolidone
+    name: "N-Vinylpyrrolidone"
+    smiles: "*CC(*)N1CCCC1=O"
+    formula: C6H9NO
+    molar_mass_g_mol: 111.14
+    building_blocks: ["N-vinyl-2-pyrrolidone"]
+    pubchem_cids: [6917]
+    formula_check: matches
+    check_basis: "N-vinyl-2-pyrrolidone (CID 6917) = C6H9NO"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: n-cyclohexylmaleimide
+    name: "N-Cyclohexylmaleimide"
+    smiles: "*C1C(*)C(=O)N(C2CCCCC2)C1=O"
+    formula: C10H13NO2
+    molar_mass_g_mol: 179.22
+    building_blocks: ["N-cyclohexylmaleimide"]
+    pubchem_cids: [74203]
+    formula_check: matches
+    check_basis: "N-cyclohexylmaleimide (CID 74203) = C10H13NO2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: ethylene
+    name: "Ethylene"
+    smiles: "*CC*"
+    formula: C2H4
+    molar_mass_g_mol: 28.05
+    building_blocks: ["ethylene"]
+    pubchem_cids: [6325]
+    formula_check: matches
+    check_basis: "ethylene (CID 6325) = C2H4"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: propylene
+    name: "Propylene"
+    smiles: "*CC(*)C"
+    formula: C3H6
+    molar_mass_g_mol: 42.08
+    building_blocks: ["propylene"]
+    pubchem_cids: [8252]
+    formula_check: matches
+    check_basis: "propylene (CID 8252) = C3H6"
+    checked_on: "2026-12-17"
+    note: "Tacticity is not shown."
+
+  - id: 1-butene
+    name: "1-Butene"
+    smiles: "*CC(*)CC"
+    formula: C4H8
+    molar_mass_g_mol: 56.11
+    building_blocks: ["1-butene"]
+    pubchem_cids: [7844]
+    formula_check: matches
+    check_basis: "1-butene (CID 7844) = C4H8"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: 1-pentene
+    name: "1-Pentene"
+    smiles: "*CC(*)CCC"
+    formula: C5H10
+    molar_mass_g_mol: 70.13
+    building_blocks: ["1-pentene"]
+    pubchem_cids: [8004]
+    formula_check: matches
+    check_basis: "1-pentene (CID 8004) = C5H10"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: 1-hexene
+    name: "1-Hexene"
+    smiles: "*CC(*)CCCC"
+    formula: C6H12
+    molar_mass_g_mol: 84.16
+    building_blocks: ["1-hexene"]
+    pubchem_cids: [11597]
+    formula_check: matches
+    check_basis: "1-hexene (CID 11597) = C6H12"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: 1-octene
+    name: "1-Octene"
+    smiles: "*CC(*)CCCCCC"
+    formula: C8H16
+    molar_mass_g_mol: 112.22
+    building_blocks: ["1-octene"]
+    pubchem_cids: [8125]
+    formula_check: matches
+    check_basis: "1-octene (CID 8125) = C8H16"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: 1-tetradecene
+    name: "1-Tetradecene"
+    smiles: "*CC(*)CCCCCCCCCCCC"
+    formula: C14H28
+    molar_mass_g_mol: 196.38
+    building_blocks: ["1-tetradecene"]
+    pubchem_cids: [14260]
+    formula_check: matches
+    check_basis: "1-tetradecene (CID 14260) = C14H28"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: 1-octadecene
+    name: "1-Octadecene"
+    smiles: "*CC(*)CCCCCCCCCCCCCCCC"
+    formula: C18H36
+    molar_mass_g_mol: 252.49
+    building_blocks: ["1-octadecene"]
+    pubchem_cids: [8217]
+    formula_check: matches
+    check_basis: "1-octadecene (CID 8217) = C18H36"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: butadiene
+    name: "1,3-Butadiene (1,4 unit)"
+    smiles: "*CC=CC*"
+    formula: C4H6
+    molar_mass_g_mol: 54.09
+    building_blocks: ["1,3-butadiene"]
+    pubchem_cids: [7845]
+    formula_check: matches
+    check_basis: "1,3-butadiene (CID 7845) = C4H6"
+    checked_on: "2026-12-17"
+    note: "The 1,4 unit is drawn without cis/trans. Real polybutadiene also holds 1,2 (vinyl) units."
+
+  - id: isoprene
+    name: "Isoprene (1,4 unit)"
+    smiles: "*CC(C)=CC*"
+    formula: C5H8
+    molar_mass_g_mol: 68.12
+    building_blocks: ["isoprene"]
+    pubchem_cids: [6557]
+    formula_check: matches
+    check_basis: "isoprene (CID 6557) = C5H8"
+    checked_on: "2026-12-17"
+    note: "The 1,4 unit is drawn without cis/trans. Real polyisoprene also holds 3,4 and 1,2 units."
+
+  - id: epoxidized-isoprene
+    name: "Epoxidised isoprene (1,4 unit)"
+    smiles: "*CC1(C)OC1C*"
+    formula: C5H8O
+    molar_mass_g_mol: 84.12
+    building_blocks: []
+    pubchem_cids: []
+    formula_check: not_checked
+    check_basis: null
+    checked_on: null
+    note: null
+
+  - id: ethylidene-norbornene
+    name: "5-Ethylidene-2-norbornene"
+    smiles: "CC=C1CC2CC1C(*)C2*"
+    formula: C9H12
+    molar_mass_g_mol: 120.19
+    building_blocks: ["5-ethylidene-2-norbornene"]
+    pubchem_cids: [27756]
+    formula_check: matches
+    check_basis: "5-ethylidene-2-norbornene (CID 27756) = C9H12"
+    checked_on: "2026-12-17"
+    note: "Enchained through the ring double bond; the ethylidene group stays."
+
+  - id: 3-hexylthiophene
+    name: "3-Hexylthiophene (2,5-linked)"
+    smiles: "*c1sc(*)cc1CCCCCC"
+    formula: C10H14S
+    molar_mass_g_mol: 166.29
+    building_blocks: ["3-hexylthiophene"]
+    pubchem_cids: [566849]
+    formula_check: matches
+    check_basis: "3-hexylthiophene (CID 566849) minus H2 = C10H14S"
+    checked_on: "2026-12-17"
+    note: "Regioregularity (head-to-tail) is not shown."
+
+  - id: 2-ethyl-2-oxazoline
+    name: "2-Ethyl-2-oxazoline (ring-opened)"
+    smiles: "*N(C(=O)CC)CC*"
+    formula: C5H9NO
+    molar_mass_g_mol: 99.13
+    building_blocks: ["2-ethyl-2-oxazoline"]
+    pubchem_cids: [66412]
+    formula_check: matches
+    check_basis: "2-ethyl-2-oxazoline (CID 66412) = C5H9NO"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: 2-difluorophenyl-2-oxazoline
+    name: "2-(2,6-Difluorophenyl)-2-oxazoline (ring-opened)"
+    smiles: "*N(C(=O)c1c(F)cccc1F)CC*"
+    formula: C9H7F2NO
+    molar_mass_g_mol: 183.16
+    building_blocks: []
+    pubchem_cids: []
+    formula_check: not_checked
+    check_basis: null
+    checked_on: null
+    note: null
+
+  - id: ethylene-oxide
+    name: "Ethylene oxide"
+    smiles: "*CCO*"
+    formula: C2H4O
+    molar_mass_g_mol: 44.05
+    building_blocks: ["ethylene oxide"]
+    pubchem_cids: [6354]
+    formula_check: matches
+    check_basis: "ethylene oxide (CID 6354) = C2H4O"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: propylene-oxide
+    name: "Propylene oxide"
+    smiles: "*CC(C)O*"
+    formula: C3H6O
+    molar_mass_g_mol: 58.08
+    building_blocks: ["propylene oxide"]
+    pubchem_cids: [6378]
+    formula_check: matches
+    check_basis: "propylene oxide (CID 6378) = C3H6O"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: butylene-oxide
+    name: "1,2-Butylene oxide"
+    smiles: "*CC(CC)O*"
+    formula: C4H8O
+    molar_mass_g_mol: 72.11
+    building_blocks: ["1,2-epoxybutane"]
+    pubchem_cids: [7834]
+    formula_check: matches
+    check_basis: "1,2-epoxybutane (CID 7834) = C4H8O"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: hexene-oxide
+    name: "1,2-Hexene oxide"
+    smiles: "*CC(CCCC)O*"
+    formula: C6H12O
+    molar_mass_g_mol: 100.16
+    building_blocks: ["1,2-epoxyhexane"]
+    pubchem_cids: [15036]
+    formula_check: matches
+    check_basis: "1,2-epoxyhexane (CID 15036) = C6H12O"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: tetrahydrofuran
+    name: "Tetrahydrofuran (ring-opened)"
+    smiles: "*CCCCO*"
+    formula: C4H8O
+    molar_mass_g_mol: 72.11
+    building_blocks: ["tetrahydrofuran"]
+    pubchem_cids: [8028]
+    formula_check: matches
+    check_basis: "tetrahydrofuran (CID 8028) = C4H8O"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: glycidol
+    name: "Glycidol (linear unit)"
+    smiles: "*CC(CO)O*"
+    formula: C3H6O2
+    molar_mass_g_mol: 74.08
+    building_blocks: ["glycidol"]
+    pubchem_cids: [11164]
+    formula_check: matches
+    check_basis: "glycidol (CID 11164) = C3H6O2"
+    checked_on: "2026-12-17"
+    note: "The linear unit is drawn. Polyglycidol made from unprotected glycidol is branched."
+
+  - id: caprolactone
+    name: "epsilon-Caprolactone (ring-opened)"
+    smiles: "*OCCCCCC(=O)*"
+    formula: C6H10O2
+    molar_mass_g_mol: 114.14
+    building_blocks: ["epsilon-caprolactone"]
+    pubchem_cids: [10401]
+    formula_check: matches
+    check_basis: "epsilon-caprolactone (CID 10401) = C6H10O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: trimethylene-carbonate
+    name: "Trimethylene carbonate (ring-opened)"
+    smiles: "*OCCCOC(=O)*"
+    formula: C4H6O3
+    molar_mass_g_mol: 102.09
+    building_blocks: ["1,3-dioxan-2-one"]
+    pubchem_cids: [123834]
+    formula_check: matches
+    check_basis: "1,3-dioxan-2-one (CID 123834) = C4H6O3"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: lactic-acid
+    name: "Lactic acid unit (half a lactide)"
+    smiles: "*OC(C)C(=O)*"
+    formula: C3H4O2
+    molar_mass_g_mol: 72.06
+    building_blocks: ["lactide"]
+    pubchem_cids: [7272]
+    formula_check: matches
+    check_basis: "lactide (CID 7272) = 2 x C3H4O2"
+    checked_on: "2026-12-17"
+    note: "Stereochemistry is not shown."
+
+  - id: glycolic-acid
+    name: "Glycolic acid unit (half a glycolide)"
+    smiles: "*OCC(=O)*"
+    formula: C2H2O2
+    molar_mass_g_mol: 58.04
+    building_blocks: ["glycolide"]
+    pubchem_cids: [65432]
+    formula_check: matches
+    check_basis: "glycolide (CID 65432) = 2 x C2H2O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: 3-hydroxybutyrate
+    name: "3-Hydroxybutyrate"
+    smiles: "*OC(C)CC(=O)*"
+    formula: C4H6O2
+    molar_mass_g_mol: 86.09
+    building_blocks: ["3-hydroxybutyric acid"]
+    pubchem_cids: [441]
+    formula_check: matches
+    check_basis: "3-hydroxybutyric acid (CID 441) minus H2O = C4H6O2"
+    checked_on: "2026-12-17"
+    note: "Stereochemistry is not shown."
+
+  - id: 3-hydroxyvalerate
+    name: "3-Hydroxyvalerate"
+    smiles: "*OC(CC)CC(=O)*"
+    formula: C5H8O2
+    molar_mass_g_mol: 100.12
+    building_blocks: ["3-hydroxypentanoic acid"]
+    pubchem_cids: [107802]
+    formula_check: matches
+    check_basis: "3-hydroxypentanoic acid (CID 107802) minus H2O = C5H8O2"
+    checked_on: "2026-12-17"
+    note: "Stereochemistry is not shown."
+
+  - id: dimethylsiloxane
+    name: "Dimethylsiloxane"
+    smiles: "*[Si](C)(C)O*"
+    formula: C2H6OSi
+    molar_mass_g_mol: 74.15
+    building_blocks: ["octamethylcyclotetrasiloxane"]
+    pubchem_cids: [11169]
+    formula_check: matches
+    check_basis: "octamethylcyclotetrasiloxane (CID 11169) = 4 x C2H6OSi"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: difluoromethylene-oxide
+    name: "Difluoromethylene oxide"
+    smiles: "*C(F)(F)O*"
+    formula: CF2O
+    molar_mass_g_mol: 66.01
+    building_blocks: []
+    pubchem_cids: []
+    formula_check: not_checked
+    check_basis: null
+    checked_on: null
+    note: null
+
+  - id: tetrafluoroethylene-oxide
+    name: "Tetrafluoroethylene oxide"
+    smiles: "*C(F)(F)C(F)(F)O*"
+    formula: C2F4O
+    molar_mass_g_mol: 116.01
+    building_blocks: []
+    pubchem_cids: []
+    formula_check: not_checked
+    check_basis: null
+    checked_on: null
+    note: null
+
+  - id: caprolactam
+    name: "Caprolactam (ring-opened, polyamide 6)"
+    smiles: "*NCCCCCC(=O)*"
+    formula: C6H11NO
+    molar_mass_g_mol: 113.16
+    building_blocks: ["caprolactam"]
+    pubchem_cids: [7768]
+    formula_check: matches
+    check_basis: "caprolactam (CID 7768) = C6H11NO"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: laurolactam
+    name: "Laurolactam (ring-opened, polyamide 12)"
+    smiles: "*NCCCCCCCCCCCC(=O)*"
+    formula: C12H23NO
+    molar_mass_g_mol: 197.32
+    building_blocks: ["laurolactam"]
+    pubchem_cids: [13690]
+    formula_check: matches
+    check_basis: "laurolactam (CID 13690) = C12H23NO"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: hexamethylene-adipamide
+    name: "Hexamethylene adipamide (polyamide 6,6)"
+    smiles: "*NCCCCCCNC(=O)CCCCC(=O)*"
+    formula: C12H22N2O2
+    molar_mass_g_mol: 226.32
+    building_blocks: ["hexamethylenediamine", "adipic acid"]
+    pubchem_cids: [16402, 196]
+    formula_check: matches
+    check_basis: "hexamethylenediamine (CID 16402) + adipic acid (CID 196) minus 2 H2O = C12H22N2O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: tetramethylene-adipamide
+    name: "Tetramethylene adipamide (polyamide 4,6)"
+    smiles: "*NCCCCNC(=O)CCCCC(=O)*"
+    formula: C10H18N2O2
+    molar_mass_g_mol: 198.27
+    building_blocks: ["putrescine", "adipic acid"]
+    pubchem_cids: [1045, 196]
+    formula_check: matches
+    check_basis: "putrescine (CID 1045) + adipic acid (CID 196) minus 2 H2O = C10H18N2O2"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: ethylene-terephthalate
+    name: "Ethylene terephthalate"
+    smiles: "*OCCOC(=O)c1ccc(cc1)C(=O)*"
+    formula: C10H8O4
+    molar_mass_g_mol: 192.17
+    building_blocks: ["ethylene glycol", "terephthalic acid"]
+    pubchem_cids: [174, 7489]
+    formula_check: matches
+    check_basis: "ethylene glycol (CID 174) + terephthalic acid (CID 7489) minus 2 H2O = C10H8O4"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: butylene-terephthalate
+    name: "Butylene terephthalate"
+    smiles: "*OCCCCOC(=O)c1ccc(cc1)C(=O)*"
+    formula: C12H12O4
+    molar_mass_g_mol: 220.22
+    building_blocks: ["1,4-butanediol", "terephthalic acid"]
+    pubchem_cids: [8064, 7489]
+    formula_check: matches
+    check_basis: "1,4-butanediol (CID 8064) + terephthalic acid (CID 7489) minus 2 H2O = C12H12O4"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: ethylene-furanoate
+    name: "Ethylene 2,5-furandicarboxylate"
+    smiles: "*OCCOC(=O)c1ccc(o1)C(=O)*"
+    formula: C8H6O5
+    molar_mass_g_mol: 182.13
+    building_blocks: ["ethylene glycol", "2,5-furandicarboxylic acid"]
+    pubchem_cids: [174, 76720]
+    formula_check: matches
+    check_basis: "ethylene glycol (CID 174) + 2,5-furandicarboxylic acid (CID 76720) minus 2 H2O = C8H6O5"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: butylene-adipate
+    name: "Butylene adipate"
+    smiles: "*OCCCCOC(=O)CCCCC(=O)*"
+    formula: C10H16O4
+    molar_mass_g_mol: 200.23
+    building_blocks: ["1,4-butanediol", "adipic acid"]
+    pubchem_cids: [8064, 196]
+    formula_check: matches
+    check_basis: "1,4-butanediol (CID 8064) + adipic acid (CID 196) minus 2 H2O = C10H16O4"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: butylene-dodecanedioate
+    name: "Butylene dodecanedioate"
+    smiles: "*OCCCCOC(=O)CCCCCCCCCCC(=O)*"
+    formula: C16H28O4
+    molar_mass_g_mol: 284.4
+    building_blocks: ["1,4-butanediol", "dodecanedioic acid"]
+    pubchem_cids: [8064, 12736]
+    formula_check: matches
+    check_basis: "1,4-butanediol (CID 8064) + dodecanedioic acid (CID 12736) minus 2 H2O = C16H28O4"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: decamethylene-dodecanedioate
+    name: "Decamethylene dodecanedioate"
+    smiles: "*OCCCCCCCCCCOC(=O)CCCCCCCCCCC(=O)*"
+    formula: C22H40O4
+    molar_mass_g_mol: 368.56
+    building_blocks: ["1,10-decanediol", "dodecanedioic acid"]
+    pubchem_cids: [37153, 12736]
+    formula_check: matches
+    check_basis: "1,10-decanediol (CID 37153) + dodecanedioic acid (CID 12736) minus 2 H2O = C22H40O4"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: propylene-phthalate
+    name: "1,2-Propylene phthalate"
+    smiles: "*OCC(C)OC(=O)c1ccccc1C(=O)*"
+    formula: C11H10O4
+    molar_mass_g_mol: 206.2
+    building_blocks: ["propylene glycol", "phthalic acid"]
+    pubchem_cids: [1030, 1017]
+    formula_check: matches
+    check_basis: "propylene glycol (CID 1030) + phthalic acid (CID 1017) minus 2 H2O = C11H10O4"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: propylene-terephthalate
+    name: "1,2-Propylene terephthalate"
+    smiles: "*OCC(C)OC(=O)c1ccc(cc1)C(=O)*"
+    formula: C11H10O4
+    molar_mass_g_mol: 206.2
+    building_blocks: ["propylene glycol", "terephthalic acid"]
+    pubchem_cids: [1030, 7489]
+    formula_check: matches
+    check_basis: "propylene glycol (CID 1030) + terephthalic acid (CID 7489) minus 2 H2O = C11H10O4"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: propylene-maleate
+    name: "1,2-Propylene maleate"
+    smiles: "*OCC(C)OC(=O)C=CC(=O)*"
+    formula: C7H8O4
+    molar_mass_g_mol: 156.14
+    building_blocks: ["propylene glycol", "maleic acid"]
+    pubchem_cids: [1030, 444266]
+    formula_check: matches
+    check_basis: "propylene glycol (CID 1030) + maleic acid (CID 444266) minus 2 H2O = C7H8O4"
+    checked_on: "2026-12-17"
+    note: "Drawn without cis/trans; maleate units can isomerise to fumarate during polyesterification."
+
+  - id: bisphenol-a-carbonate
+    name: "Bisphenol A carbonate"
+    smiles: "*Oc1ccc(cc1)C(C)(C)c1ccc(cc1)OC(=O)*"
+    formula: C16H14O3
+    molar_mass_g_mol: 254.28
+    building_blocks: ["bisphenol A", "carbonic acid"]
+    pubchem_cids: [6623, 767]
+    formula_check: matches
+    check_basis: "bisphenol A (CID 6623) + carbonic acid (CID 767) minus 2 H2O = C16H14O3"
+    checked_on: "2026-12-17"
+    note: null
+
+  - id: bisphenol-a-dipropoxylate-adipate
+    name: "Dipropoxylated bisphenol A adipate"
+    smiles: "*OC(C)COc1ccc(cc1)C(C)(C)c1ccc(cc1)OCC(C)OC(=O)CCCCC(=O)*"
+    formula: C27H34O6
+    molar_mass_g_mol: 454.56
+    building_blocks: ["bisphenol A", "propylene oxide", "propylene oxide", "adipic acid"]
+    pubchem_cids: [6623, 6378, 6378, 196]
+    formula_check: matches
+    check_basis: "bisphenol A (CID 6623) + propylene oxide (CID 6378) + propylene oxide (CID 6378) + adipic acid (CID 196) minus 2 H2O = C27H34O6"
+    checked_on: "2026-12-17"
+    note: "The propoxy groups are drawn with secondary alcohol ends; the name does not give the regiochemistry."
+
+  - id: bisphenol-a-dipropoxylate-isophthalate
+    name: "Dipropoxylated bisphenol A isophthalate"
+    smiles: "*OC(C)COc1ccc(cc1)C(C)(C)c1ccc(cc1)OCC(C)OC(=O)c1cccc(c1)C(=O)*"
+    formula: C29H30O6
+    molar_mass_g_mol: 474.55
+    building_blocks: ["bisphenol A", "propylene oxide", "propylene oxide", "isophthalic acid"]
+    pubchem_cids: [6623, 6378, 6378, 8496]
+    formula_check: matches
+    check_basis: "bisphenol A (CID 6623) + propylene oxide (CID 6378) + propylene oxide (CID 6378) + isophthalic acid (CID 8496) minus 2 H2O = C29H30O6"
+    checked_on: "2026-12-17"
+    note: "The propoxy groups are drawn with secondary alcohol ends; the name does not give the regiochemistry."
+
+  - id: bisphenol-a-dipropoxylate-maleate
+    name: "Dipropoxylated bisphenol A maleate"
+    smiles: "*OC(C)COc1ccc(cc1)C(C)(C)c1ccc(cc1)OCC(C)OC(=O)C=CC(=O)*"
+    formula: C25H28O6
+    molar_mass_g_mol: 424.49
+    building_blocks: ["bisphenol A", "propylene oxide", "propylene oxide", "maleic acid"]
+    pubchem_cids: [6623, 6378, 6378, 444266]
+    formula_check: matches
+    check_basis: "bisphenol A (CID 6623) + propylene oxide (CID 6378) + propylene oxide (CID 6378) + maleic acid (CID 444266) minus 2 H2O = C25H28O6"
+    checked_on: "2026-12-17"
+    note: "The propoxy groups are drawn with secondary alcohol ends, the double bond without cis/trans."
+
+  - id: bisphenol-a-glycidyl-ether
+    name: "Bisphenol A epoxy resin unit (bisphenol A plus epichlorohydrin)"
+    smiles: "*Oc1ccc(cc1)C(C)(C)c1ccc(cc1)OCC(O)C*"
+    formula: C18H20O3
+    molar_mass_g_mol: 284.36
+    building_blocks: ["bisphenol A", "epichlorohydrin"]
+    pubchem_cids: [6623, 7835]
+    formula_check: matches
+    check_basis: "bisphenol A (CID 6623) + epichlorohydrin (CID 7835) minus HCl = C18H20O3"
+    checked_on: "2026-12-17"
+    note: "The glycidyl end groups are not drawn."
+
+  - id: phenol-formaldehyde
+    name: "Phenol-formaldehyde novolac unit"
+    smiles: "*Cc1cccc(*)c1O"
+    formula: C7H6O
+    molar_mass_g_mol: 106.12
+    building_blocks: ["phenol", "formaldehyde"]
+    pubchem_cids: [996, 712]
+    formula_check: matches
+    check_basis: "phenol (CID 996) + formaldehyde (CID 712) minus H2O = C7H6O"
+    checked_on: "2026-12-17"
+    note: "Idealised ortho-ortho linkage; novolacs hold ortho and para links."
+
+  - id: glycidyl-phenol-formaldehyde
+    name: "Epoxy novolac unit (glycidyl ether of the novolac unit)"
+    smiles: "*Cc1cccc(*)c1OCC1CO1"
+    formula: C10H10O2
+    molar_mass_g_mol: 162.19
+    building_blocks: ["phenol", "formaldehyde", "epichlorohydrin"]
+    pubchem_cids: [996, 712, 7835]
+    formula_check: matches
+    check_basis: "phenol (CID 996) + formaldehyde (CID 712) + epichlorohydrin (CID 7835) minus H2O minus HCl = C10H10O2"
+    checked_on: "2026-12-17"
+    note: "Idealised ortho-ortho linkage."

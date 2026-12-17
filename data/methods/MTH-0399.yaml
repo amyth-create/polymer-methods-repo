@@ -1,0 +1,116 @@
+id: MTH-0399
+title: Comprehensive 2D-LC of fatty alcohol ethoxylates, end group gradient on C18 by oligomer adsorption
+  on silica
+summary: A gradient on C18 silica at a very low flow separates fatty alcohol ethoxylates by end group
+  in the first dimension; 100 uL fractions are transferred to an isocratic isopropanol-water separation
+  on monolithic C18 plus silica columns that resolves ethylene oxide oligomers. The full 2D analysis takes
+  6 h.
+analytes:
+- polymer: fatty-alcohol-ethoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: Each spot is one EO oligomer with a defined end group; the two dimensions are nearly orthogonal.
+goals:
+- end_group_functionality
+- oligomer_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: X-Terra RP-18
+    vendor: Waters
+    length_mm: 30
+    id_mm: 4.6
+    particle_um: 2.5
+    pore_A: 127
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 80
+        B: 20
+    - time_min: 160
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 0.025
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The gradient of the one-dimensional method was recalculated for the lower flow; Table 2 gives
+    run times 0, 160, 200 and 360 min with 20, 0, 20, 20 % water, so the gradient ends at 160 min and
+    the remainder is return and re-equilibration (reading of the garbled table).
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Chromolith C18
+    vendor: Merck
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  - stationary_phase: bare-silica
+    product: Chromolith Si
+    vendor: Merck
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-propanol
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 88
+      B: 12
+  flow_mL_min: 1.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The C18 column ahead of the silica column holds the oligomers briefly so the methanol from the
+    first dimension elutes separately. Temperatures are not stated.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 100
+  cycle_time_min: null
+  notes: Eight-port valve with two loops, printed as 100 mL and read as microlitres. A 200 uL loop gave
+    poor oligomer separation.
+sample:
+  solvent: null
+  concentration_mg_mL: 20
+  injection_volume_uL: 25
+  dissolution: Model blend of five commercial ethoxylates in methanol/water 80/20.
+detection:
+- type: elsd
+  settings: ELSD 1000, Polymer Laboratories; no settings given.
+results:
+  elution_order: End groups ordered by hydrophobicity along the first dimension, oligomers by EO number
+    along the second.
+  observations: Oligomers up to n = 15 were found for the C12 fraction but only to n = 12 for the C14
+    fraction.
+pitfalls: Raising the second dimension flow from 1.5 to 2 mL/min gave very high back pressure.
+references:
+- key: raust2010two
+  locator: Section 2.4, Table 2, Section 3.3, Fig. 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - modulation.loop_volume_uL
+  - dimensions.0.columns.0.particle_um

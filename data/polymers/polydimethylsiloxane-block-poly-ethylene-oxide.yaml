@@ -1,0 +1,19 @@
+id: polydimethylsiloxane-block-poly-ethylene-oxide
+name: Poly(dimethylsiloxane)-block-poly(ethylene oxide) polyglycol
+abbreviations: []
+synonyms: []
+class: polysiloxane
+architecture: block_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [dimethylsiloxane, ethylene-oxide]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Hydroxyl-ended PDMS coupled with a polyglycol hydroxyl-ended at one side; PDMS DP 25 or 150.
+curation_status: draft

@@ -1,0 +1,92 @@
+id: MTH-0378
+title: LCCC-NMR of protonated and deuterated PMMA blends at the critical point of protonated PMMA, bare
+  silica, acetone/cyclohexane
+summary: Blends of protonated and deuterated PMMA are run at the critical composition of protonated PMMA.
+  The protonated chains elute independently of molar mass while the deuterated chains are adsorbed, so
+  the isotopologues separate. Onflow 1H and 2H NMR assign each peak, which UV alone cannot do.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes at critical conditions independent of molar mass.
+- polymer: deuterated-poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Adsorbed and eluted after the protonated PMMA, with retention rising with molar mass.
+goals:
+- blend_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Macherey-Nagel, pore-particle 50-5
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: 5
+    pore_A: 50
+  - stationary_phase: bare-silica
+    product: Macherey-Nagel, pore-particle 100-5
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: 5
+    pore_A: 100
+  - stationary_phase: bare-silica
+    product: Macherey-Nagel, pore-particle 300-5
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: 5
+    pore_A: 300
+  - stationary_phase: bare-silica
+    product: Macherey-Nagel, pore-particle 1000-7
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: 7
+    pore_A: 1000
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: cyclohexane
+    elution: isocratic
+    isocratic:
+      A: 62
+      B: 38
+  flow_mL_min: 0.2
+  temperature_C: 27
+  dwell_volume_mL: null
+  notes: The paper calls them a column set and does not say explicitly that the four columns are connected
+    in series. The UV detector sits before the NMR flow probe.
+sample:
+  solvent: null
+  concentration_mg_mL: 4
+  injection_volume_uL: 100
+  dissolution: 4 mg of each polymer dissolved in 1 mL of the mobile phase.
+detection:
+- type: uv
+  settings: 208 nm (from the figure captions). Onflow 1H and 2H NMR at 500 MHz also used; there is no
+    NMR detector type in the vocabulary.
+results:
+  elution_order: Protonated PMMA at the critical point first, deuterated PMMA after it in adsorption order.
+  observations: Separation is poor for the lowest molar mass pair (Mp about 3.9 kg/mol for the deuterated
+    sample) and improves with molar mass. UV gave one peak with a shoulder for blend 1, while NMR identified
+    both components.
+pitfalls: Tacticity must be matched, since the less syndiotactic deuterated sample D3 did not show the
+  adsorption behaviour. The 2H signal needs 64 scans per spectrum at 0.2 mL/min.
+references:
+- key: hehn2015onflow
+  locator: Section 2.2, Section 3.2, Figs. 3 and 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

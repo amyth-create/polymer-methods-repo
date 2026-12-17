@@ -1,0 +1,125 @@
+id: MTH-0015
+title: Ethoxylated fatty alcohols by critical chromatography of poly(ethylene oxide) in methanol and water
+  on C18 silica, with offline size exclusion of the fractions
+summary: Ethoxylated fatty alcohols are separated at the critical point of the poly(ethylene oxide) chain
+  on octadecyl silica in methanol and water 80:20 by weight, so that each peak holds one homologous series
+  with a given alkyl end group, separate from poly(ethylene glycol) and from unreacted alcohol. The collected
+  fractions are analysed by size exclusion chromatography in chloroform for their chain length distribution.
+  Density and refractive index detectors in both dimensions give the mass of each fraction and of the
+  water it adsorbs preferentially.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: The poly(ethylene oxide) chain is at its critical point and does not contribute to retention.
+    Alkyl-terminated chains (octyl ethoxylates with on average 5 and 10 ethylene oxide units, monodisperse
+    octyl tetraethylene glycol) elute as one peak per alkyl group. Poly(ethylene glycol) without alkyl
+    group elutes as a separate peak behind the system peak, and unreacted 1-octanol is resolved from the
+    ethoxylate series.
+goals:
+- end_group_functionality
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Spherisorb ODS2
+    vendor: PhaseSep
+    length_mm: 250
+    id_mm: 10
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 80
+      B: 20
+  flow_mL_min: 2.0
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Semi-preparative column and flow rate, used with a fraction collector. Analytical runs used ODS2
+    columns of 100 x 4.6 mm (3 µm) or 250 x 4.6 mm (5 µm) at 0.5 mL/min. The paper does not say which
+    column gave the published chromatograms. Temperature and pore size are not stated. The basis w/w is
+    taken from the figure captions.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: Phenogel
+    vendor: null
+    length_mm: 300
+    id_mm: null
+    particle_um: null
+    pore_A: 500
+    count: 2
+  - stationary_phase: sec-packing-unspecified
+    product: Phenogel
+    vendor: null
+    length_mm: 300
+    id_mm: null
+    particle_um: null
+    pore_A: 100
+    count: 2
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: chloroform
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 1.0
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Set of four columns, 30 cm each. The cached text lost the unit of the pore sizes 500 and 100,
+    they are entered as ångström. Injection through a 100 µL loop at 4 to 8 g/L. Calibrated with pure
+    ethylene oxide oligomers and size exclusion standards.
+modulation:
+  type: offline
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: Fractions of the semi-preparative separation are collected with a fraction collector and injected
+    into the size exclusion system.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Dissolved in the mobile phase taken from the solvent reservoir. The syringe is stored in
+    mobile phase and rinsed several times with the sample to limit adsorption. Injection loops of 50 and
+    500 µL are named for the two critical chromatography systems. Sample sizes of about 200 to 550 µg
+    are tabulated (the unit is garbled in the cached text).
+detection:
+- type: ri
+  settings: Bischoff 8110 refractive index detector in the critical dimension, Sicon LCD 201 in size exclusion.
+    In both dimensions it is coupled with the density detection system DDS70 (A. Paar), which has no term
+    in the detector vocabulary.
+results:
+  elution_order: null
+  observations: Sample masses calculated from the two detector signals agree with the injected amounts.
+    A vacancy peak from preferentially adsorbed water appears with every sample. An ethoxylated 1-octanol
+    with on average 5 ethylene oxide units shows a small poly(ethylene glycol) peak and a separate peak
+    of unreacted octanol. With 10 units the poly(ethylene glycol) peak is larger and the octanol peak
+    is gone.
+pitfalls: In the mixed eluent each peak carries preferentially adsorbed water, so a single bulk property
+  detector gives wrong fraction masses. The amount of water read from the vacancy peak is less reliable
+  than the value from dual detection, because the system peak can also contain moisture from the air.
+  The authors suggest that the separation of octanol from the ethoxylates may come from residual silanol
+  groups and that other C18 packings may behave differently.
+references:
+- key: trathnigg1994characterization
+  locator: Section 3 (Experimental) for columns, flow rates and detectors. Section 4, Fig. 1 and Table
+    2 for the critical conditions. Figs. 2 to 4 and Table 3 for the separations.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

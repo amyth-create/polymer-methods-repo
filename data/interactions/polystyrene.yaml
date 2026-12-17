@@ -1,0 +1,3401 @@
+polymer: polystyrene
+records:
+  - id: int-polystyrene-001
+    stationary_phase: bare-silica
+    column: {product: SGX-500, vendor: Tessek, length_mm: 250, id_mm: 6, particle_um: null, pore_A: 500}
+    mobile_phase:
+      basis: null
+      components: [{solvent: toluene, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Polystyrene is eluted by a size exclusion mechanism from the bare silica gel column in
+      toluene and gives a universal calibration curve (Fig. 1). The abstract-level statement is
+      confirmed and the column is now identified. Temperature is only described as ambient for
+      the PMMA experiments, so it is left empty. The pore diameter of 50 nm is given for the
+      silica gels of the preliminary experiments and for the capacity test.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: janco1995liquid, locator: "Abstract (Synopsis); Experimental p. 394; Results and Discussion p. 395 and Fig. 1."}
+
+  - id: int-polystyrene-002
+    stationary_phase: cyano-silica
+    column: {product: Nova-Pak CN, vendor: Waters, length_mm: 150, id_mm: 3.6, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: null
+      components: [{solvent: water, percent: 100}]
+    temperature_C: 30
+    regime: precipitation
+    molar_mass_range_kg_mol: [2.02, 8000]
+    observation: >-
+      Injected in undiluted styrene monomer or in tetrahydrofuran into a stream of water, a
+      non-solvent. Monomer, oligomers and polymer are held at the head of the column as a
+      suspension and are redissolved and eluted by a gradient to tetrahydrofuran (MTH-0007). The
+      inner diameter of the column is as printed in the paper.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: "2026-11-18", extractor: "Claude, from the full text"}
+    references:
+      - {key: staal1994monitoring, locator: "Introduction, p. 3192, and Experimental, p. 3193."}
+
+  - id: int-polystyrene-003
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: null
+      components: [{percent: 100, solvent: dichloromethane}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      General statement of the paper for its silica columns: dichloromethane dissolves all
+      samples and gives size exclusion conditions for polystyrene. No column, temperature or
+      molar mass range is tied to the statement.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: zimina1992analysis, locator: "Chromatography of polymers under critical conditions, p. 236."}
+
+  - id: int-polystyrene-004
+    stationary_phase: bare-silica
+    column: {id_mm: 2, length_mm: 250, particle_um: 5, pore_A: 300, product: SSX silica gel, vendor: Phase Separations}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 50, solvent: acetonitrile}, {percent: 50, solvent: dichloromethane}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Polystyrene standards give a size exclusion calibration in acetonitrile and
+      dichloromethane 1:1 (Fig. 2). The calibration differs only slightly from that in the other
+      eluents of the figure, and the authors conclude that polystyrene elutes by a size
+      exclusion mechanism. The temperature is not given. Column length doubtful: 350 x 2 mm in
+      the caption of Fig. 2, 250 x 2 mm in the Experimental section.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: zimina1992analysis, locator: "Fig. 2 and p. 237."}
+
+  - id: int-polystyrene-005
+    stationary_phase: bare-silica
+    column: {id_mm: 2, length_mm: 250, particle_um: 5, pore_A: 300, product: SSX silica gel, vendor: Phase Separations}
+    mobile_phase:
+      basis: null
+      components: [{percent: 100, solvent: tetrahydrofuran}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Polystyrene standards give a size exclusion calibration in pure tetrahydrofuran on the
+      wide-pore silica column (Fig. 2). The temperature is not given. Column length doubtful:
+      350 x 2 mm in the caption of Fig. 2, 250 x 2 mm in the Experimental section.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: zimina1992analysis, locator: "Fig. 2 and p. 237."}
+
+  - id: int-polystyrene-006
+    stationary_phase: bare-silica
+    column: {id_mm: 2, length_mm: 250, particle_um: 5, pore_A: 300, product: SSX silica gel, vendor: Phase Separations}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 47, solvent: acetonitrile}, {percent: 53, solvent: chloroform}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Polystyrene standards give a size exclusion calibration in acetonitrile and chloroform
+      47:53 (Fig. 2). The temperature is not given. Column length doubtful: 350 x 2 mm in the
+      caption of Fig. 2, 250 x 2 mm in the Experimental section.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: zimina1992analysis, locator: "Fig. 2 and p. 237."}
+
+  - id: int-polystyrene-007
+    stationary_phase: bare-silica
+    column: {id_mm: 2, length_mm: 250, particle_um: 5, pore_A: 300, product: SSX silica gel, vendor: Phase Separations}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 20, solvent: methanol}, {percent: 80, solvent: chloroform}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Polystyrene standards give a size exclusion calibration in methanol and chloroform 20:80
+      (Fig. 2). In the same eluent poly(methyl methacrylate) standards of 60 to 400 kg/mol are
+      near-critical, with zone splitting and tailing that grow with molar mass (Fig. 4A). The
+      temperature is not given. Column length doubtful: 350 x 2 mm in the caption of Fig. 2, 250
+      x 2 mm in the Experimental section.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: zimina1992analysis, locator: "Fig. 2 and p. 237. Fig. 4A for poly(methyl methacrylate) in the same eluent."}
+
+  - id: int-polystyrene-008
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 100, product: Biospher SI-100, vendor: Labio}
+    mobile_phase:
+      basis: null
+      components: [{percent: 100, solvent: tetrahydrofuran}]
+    temperature_C: 30
+    regime: exclusion
+    molar_mass_range_kg_mol: [0.7, 498]
+    observation: >-
+      Polystyrene standards in tetrahydrofuran, injected in tetrahydrofuran, serve as the
+      non-adsorbing exclusion reference curve in every log M plot. The range is that of the
+      standards used. The tetrahydrofuran was stabilised with di-t-butyl p-cresol.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "p. 137; Figs. 1, 3, 4 and 7."}
+
+  - id: int-polystyrene-009
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 300, product: Biospher SI-300, vendor: Labio}
+    mobile_phase:
+      basis: null
+      components: [{percent: 100, solvent: tetrahydrofuran}]
+    temperature_C: 30
+    regime: exclusion
+    molar_mass_range_kg_mol: [0.7, 498]
+    observation: >-
+      Polystyrene standards in tetrahydrofuran, injected in tetrahydrofuran, serve as the
+      non-adsorbing exclusion reference curve for the 30 nm silica. The range is that of the
+      standards used.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "p. 137; Figs. 2, 5, 6 and 8."}
+
+  - id: int-polystyrene-010
+    stationary_phase: c18-silica
+    column: {id_mm: 3.9, length_mm: 300, particle_um: 4, pore_A: 60, product: Nova-Pak C18, vendor: Waters}
+    mobile_phase:
+      basis: null
+      components: [{percent: 100, solvent: tetrahydrofuran}]
+    temperature_C: 35
+    regime: exclusion
+    molar_mass_range_kg_mol: [0.474, 710]
+    observation: >-
+      Narrow polystyrene standards elute in size exclusion order in unstabilised
+      tetrahydrofuran, which suppresses the reversed-phase interaction. Flow 0.5 mL/min. The
+      range is that of the peak molar masses of the eleven standards. The authors measured an
+      exclusion volume of 0.81 mL and a pore volume of 1.1 mL for this column.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: brun2002gradient, locator: "Section 2 for the column. Fig. 1 and Section 4.1."}
+
+  - id: int-polystyrene-011
+    stationary_phase: c18-silica
+    column: {id_mm: 3.9, length_mm: 300, particle_um: 4, pore_A: 60, product: Nova-Pak C18, vendor: Waters}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 52, solvent: acetonitrile}, {percent: 48, solvent: tetrahydrofuran}]
+    temperature_C: 35
+    regime: critical
+    molar_mass_range_kg_mol: [0.474, 37.9]
+    observation: >-
+      Critical point of adsorption of polystyrene, found by isocratic runs at several
+      compositions. Flow 0.25 mL/min in the published chromatogram. The range is that of the
+      standards shown, the highest being 37900 g/mol. Standards of 100000 g/mol and above could
+      not be run isocratically near this composition because they precipitate at room
+      temperature below 47 % tetrahydrofuran, and samples were dissolved in the mobile phase and
+      injected at room temperature. The solubility threshold at 35 °C is given as 44 %. The
+      authors mention strong dynamic effects near the critical point.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: brun2002gradient, locator: "Section 2 for the column. Fig. 3, Fig. 4 and Section 4.1."}
+
+  - id: int-polystyrene-012
+    stationary_phase: c18-silica
+    column: {id_mm: 3.9, length_mm: 300, particle_um: 4, pore_A: 60, product: Nova-Pak C18, vendor: Waters}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 55, solvent: acetonitrile}, {percent: 45, solvent: tetrahydrofuran}]
+    temperature_C: 35
+    regime: adsorption
+    molar_mass_range_kg_mol: [0.474, 18]
+    observation: >-
+      With more than 52 % acetonitrile the standards elute in adsorption order, higher molar
+      mass later. Flow 0.5 mL/min. Only standards up to 18000 g/mol are shown at this
+      composition.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: brun2002gradient, locator: "Section 2 for the column. Fig. 2 and Section 4.1."}
+
+  - id: int-polystyrene-013
+    stationary_phase: c18-silica
+    column: {id_mm: 3.9, length_mm: 300, particle_um: 4, pore_A: 60, product: Nova-Pak C18, vendor: Waters}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 60, solvent: acetonitrile}, {percent: 40, solvent: tetrahydrofuran}]
+    temperature_C: 35
+    regime: adsorption
+    observation: >-
+      This composition is one of the calibration curves of Fig. 4, a tetrahydrofuran volume
+      fraction of 0.4. The text states the adsorption mode for all compositions below a fraction
+      of 0.48 but does not discuss this curve on its own, and the molar masses it covers can be
+      seen only in the figure. The basis is taken from the definition of the composition as a
+      volume fraction. Fig. 4 also has curves at fractions of 0.8, 0.7 and 0.5, for which the
+      text states no regime.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: brun2002gradient, locator: "Fig. 4 and Section 4.1. Section 3.1 for the definition of the composition."}
+
+  - id: int-polystyrene-014
+    stationary_phase: c18-silica
+    column: {id_mm: 3.9, length_mm: 300, particle_um: 4, pore_A: 60, product: Nova-Pak C18, vendor: Waters}
+    mobile_phase:
+      basis: null
+      components: [{percent: 100, solvent: acetonitrile}]
+    temperature_C: 35
+    regime: precipitation
+    observation: >-
+      Polystyrene of 100000 g/mol and above, injected as a solution in tetrahydrofuran into pure
+      acetonitrile at the start of a gradient, separates as a second phase at the column inlet.
+      It redissolves when the gradient reaches about 44 % tetrahydrofuran and then elutes just
+      above the critical composition of 48 %. The paper gives only the lower limit of molar
+      mass.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: brun2002gradient, locator: "Section 4.1, the paragraph on phase separation, with Figs. 5 and 6. Section 2 for the column."}
+
+  - id: int-polystyrene-015
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 150, particle_um: 2, pore_A: null, product: Presto FF-C18 (non-porous particles), vendor: Imtakt}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 46, solvent: tetrahydrofuran}, {percent: 54, solvent: acetonitrile}]
+    temperature_C: 35
+    regime: critical
+    molar_mass_range_kg_mol: [1.35, 186]
+    observation: >-
+      Critical point of adsorption of polystyrene on a column packed with non-porous C18-bonded
+      silica particles. At 54 % acetonitrile by volume the retention volume of the standards
+      does not depend on chain length within the experimental error. The paper gives the
+      composition as percent acetonitrile only, the remainder is tetrahydrofuran. Flow rate 0.25
+      mL/min, UV detection, toluene as the marker of the liquid volume (1.088 mL). The retention
+      volumes themselves are shown only in Fig. 4. The detection wavelength, sample
+      concentration and injection volume are not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: cimino2016critical, locator: "Section 6 for the column, eluent, temperature and critical composition. Fig. 4 (left) for the retention volumes. Section 7 for the marker volume."}
+
+  - id: int-polystyrene-016
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 150, particle_um: 2, pore_A: null, product: Presto FF-C18 (non-porous particles), vendor: Imtakt}
+    mobile_phase:
+      basis: null
+      components: [{percent: 100, solvent: tetrahydrofuran}]
+    temperature_C: 35
+    regime: exclusion
+    molar_mass_range_kg_mol: [1.35, 186]
+    observation: >-
+      In pure tetrahydrofuran the standards elute in size exclusion order although the particles
+      have no pores. The largest chains elute well before the toluene marker and the retention
+      volumes of the largest and smallest chains differ by more than 10 %. The authors attribute
+      the effect to exclusion from the interstitial volume near the particle surface and discuss
+      a hydrodynamic contribution. The same order holds for all compositions below 54 %
+      acetonitrile.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: cimino2016critical, locator: "Section 7, discussion of Fig. 4 (left). Section 6 for the column and temperature."}
+
+  - id: int-polystyrene-017
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 150, particle_um: 2, pore_A: null, product: Presto FF-C18 (non-porous particles), vendor: Imtakt}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 45, solvent: tetrahydrofuran}, {percent: 55, solvent: acetonitrile}]
+    temperature_C: 35
+    regime: adsorption
+    observation: >-
+      One percent more acetonitrile than the critical composition already gives adsorption
+      order: at 55 % acetonitrile and above the large chains are retained far more strongly than
+      the smallest ones. The scan ended at 56 % acetonitrile. The transition from exclusion to
+      adsorption order is very sharp for the large chains. The retention volumes are shown only
+      in Fig. 4, and the paper does not say whether all standards were recovered.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: cimino2016critical, locator: "Section 6 and Section 7, discussion of Fig. 4 (left)."}
+
+  - id: int-polystyrene-018
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 300-7 and Nucleosil 1000-7 (two columns), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 7, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 52.4}, {solvent: n-hexane, percent: 47.6}]
+    temperature_C: 30
+    regime: critical
+    molar_mass_range_kg_mol: [3.7, 114.2]
+    observation: >-
+      Critical composition of polystyrene standards hPS1 to hPS5 (Mn 3.7 to 114.2 kg/mol), all
+      eluting at 6.53 to 6.54 mL. The authors state the mixture must be prepared by weighing to
+      better than 0.1 %. The two columns have 300 and 1000 A pores (pore_A left empty because
+      two values apply) and the paper does not say the packing is bare silica; that is read from
+      the Nucleosil name and normal-phase behaviour, so please check.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: galindo2009polybutadiene, locator: "Section 2.4 for columns, Section 3.2, Fig. 2 caption and Table 1."}
+
+  - id: int-polystyrene-019
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 300-7 and Nucleosil 1000-7 (two columns), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 7, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 52.4}, {solvent: n-hexane, percent: 47.6}]
+    temperature_C: 30
+    regime: full_retention
+    molar_mass_range_kg_mol: [212.4, 935]
+    observation: >-
+      Polystyrene standards of molar mass above about 200 kg/mol (hPS6 to hPS9) are not eluted
+      at the critical composition and were recovered by injecting pure THF afterwards. Some
+      trapped high molar mass polystyrene also stays on the columns after copolymer injections,
+      so the columns must be flushed with THF between injections.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: galindo2009polybutadiene, locator: "Section 3.2, Section 3.3 and Table 1."}
+
+  - id: int-polystyrene-020
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 300-7 and Nucleosil 1000-7 (two columns), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 7, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    molar_mass_range_kg_mol: [3.7, 935]
+    observation: >-
+      In pure THF the retention volume of hPS1 to hPS9 falls steadily from 6.60 to 4.1 mL as
+      molar mass rises, which is size exclusion order. The table gives these volumes without
+      naming the column or temperature for the THF runs; the LC-CC column and 30 C are assumed
+      to apply, so the temperature is left empty.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: galindo2009polybutadiene, locator: "Table 1, column Vr(c)."}
+
+  - id: int-polystyrene-021
+    stationary_phase: bare-silica
+    column: {product: Si-300 + Si-1000 (two-column set), vendor: Knauer, length_mm: 250, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 15.5}, {solvent: cyclohexane, percent: 84.5}]
+    temperature_C: null
+    regime: adsorption
+    observation: >-
+      At the PBA critical composition polystyrene standards are retained in adsorption mode,
+      with elution volume rising with molar mass. A small amount of PS homopolymer in the block
+      copolymer eluted in the same mode in the contour plot.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: adrian2000two, locator: "Section 3, Fig. 1 and Fig. 3."}
+
+  - id: int-polystyrene-022
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 300-7 and Nucleosil 1000-7 in series (30 nm and 100 nm pores), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 7, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 52.4}, {solvent: n-hexane, percent: 47.6}]
+    temperature_C: 30
+    regime: critical
+    molar_mass_range_kg_mol: [3.7, 44.0]
+    observation: >-
+      Polystyrene standards below about 100 kg/mol are eluted completely at one elution volume
+      in this mixture, which the authors call the critical eluent. The range given is that of
+      the standards that were fully eluted (PS1 to PS4 of Table 1). The UV peaks of the heavier
+      standards have the same volume too, but they come from impurities, not from polymer. The
+      sample at 100 kg/mol is called partly recovered; the column length given is for each of
+      the two columns. No recovery figures are in the text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: beaudoin2008reduced, locator: "Section 2.1 and 2.2, Section 3.1, Fig. 1 and Fig. 2, Section 4."}
+
+  - id: int-polystyrene-023
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 300-7 and Nucleosil 1000-7 in series (30 nm and 100 nm pores), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 7, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 52.4}, {solvent: n-hexane, percent: 47.6}]
+    temperature_C: 30
+    regime: full_retention
+    molar_mass_range_kg_mol: [212.4, 935.0]
+    observation: >-
+      Standards of 212.4 to 935 kg/mol gave no ELS signal at all in the critical eluent and were
+      fully retained on the column pair. The polymer was recovered by injecting 100 uL of pure
+      THF, and two-dimensional chromatography showed that its molar mass equalled that of the
+      injected sample. The authors read the eluent as a theta solvent for PS and suspect
+      adsorption or precipitation. PS5 at 114.2 kg/mol gave a signal and is not covered by this
+      record.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: beaudoin2008reduced, locator: "Section 3.2, 3.3, Section 4 and Fig. 4, Fig. 6, Fig. 7, Table 2."}
+
+  - id: int-polystyrene-024
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 300-7 and Nucleosil 1000-7 in series (30 nm and 100 nm pores), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 7, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: 30
+    regime: exclusion
+    molar_mass_range_kg_mol: [3.7, 935.0]
+    observation: >-
+      Table 1 lists retention volumes of PS1 to PS9 in pure THF "for information"; they fall
+      steadily from 6.60 mL at 3.7 kg/mol to 4.1 mL at 935 kg/mol, which is size exclusion
+      order. The text does not itself label this regime for the pure solvent, so the reading
+      comes from the table.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: beaudoin2008reduced, locator: "Section 2.1 and Table 1."}
+
+  - id: int-polystyrene-025
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 300-7 and Nucleosil 1000-7 in series (30 nm and 100 nm pores), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 7, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: dichloromethane, percent: 56.1}, {solvent: n-hexane, percent: 43.9}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      In this second critical eluent, a good solvent for PS, standards are eluted independently
+      of molar mass and recovery starts to fall only near 400 kg/mol instead of 100 kg/mol. The
+      Experimental section gives the critical ratio as 58.1 to 41.9 wt% while the Results and
+      the Fig. 9 caption give 56.1 to 43.9 wt%, so the composition needs a check. The paper does
+      not state the range of the critical behaviour.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: beaudoin2008reduced, locator: "Section 2.1 (58.1 to 41.9), Section 4 (56.1), Fig. 9."}
+
+  - id: int-polystyrene-026
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 300-7 and Nucleosil 1000-7 in series (30 nm and 100 nm pores), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 7, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: dichloromethane, percent: 56.1}, {solvent: n-hexane, percent: 43.9}]
+    temperature_C: 30
+    regime: adsorption
+    molar_mass_range_kg_mol: [382.1, 382.1]
+    observation: >-
+      The 382.1 kg/mol standard (PS7), the heaviest one still detected in the dichloromethane
+      eluent, comes out in adsorption mode; the caption says the intensities are unreliable
+      owing to non-linear ELS response. The composition has the same 56.1 versus 58.1 wt%
+      conflict as above.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: beaudoin2008reduced, locator: "Section 4, Fig. 9."}
+
+  - id: int-polystyrene-027
+    stationary_phase: c18-silica
+    column: {product: Nucleosil, vendor: Alltech, length_mm: 250, id_mm: 4.5, particle_um: 5, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 49}, {solvent: acetonitrile, percent: 51}]
+    temperature_C: 37
+    regime: critical
+    molar_mass_range_kg_mol: [1.7, 2890]
+    observation: >-
+      Isothermal run of the ten-standard mixture. At this temperature all ten polystyrene peaks
+      collapse into one peak next to the solvent peak, which the authors read as the point where
+      size exclusion and interaction contributions cancel. The degree sign is lost in the cached
+      text (the figure caption reads "37 C"). Column temperature is the jacket setting, the real
+      column temperature was not measured.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: lee1996polymer, locator: "Experimental (columns, eluent); Results and discussion, p. 5747 and Fig. 1 caption."}
+
+  - id: int-polystyrene-028
+    stationary_phase: c18-silica
+    column: {product: Nucleosil, vendor: Alltech, length_mm: 250, id_mm: 4.5, particle_um: 5, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 49}, {solvent: acetonitrile, percent: 51}]
+    temperature_C: 5
+    regime: adsorption
+    observation: >-
+      Isothermal run at the lowest temperature of Fig. 1. Retention is by interaction, lower
+      molar mass elutes first, and only the four lowest molar mass standards leave the column
+      within the elution volume window shown. The higher standards are not shown eluting. The
+      cached text gives "5" without unit (Fig. 1 caption "5 C").
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: lee1996polymer, locator: "Results and discussion, p. 5747 and Fig. 1 caption."}
+
+  - id: int-polystyrene-029
+    stationary_phase: c18-silica
+    column: {product: Nucleosil, vendor: Alltech, length_mm: 250, id_mm: 4.5, particle_um: 5, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 49}, {solvent: acetonitrile, percent: 51}]
+    temperature_C: 50
+    regime: exclusion
+    observation: >-
+      Above the temperature at which the peaks merge, size exclusion dominates: polymers elute
+      before the solvent peak and the molar mass order is reversed relative to the low
+      temperature runs. The 50 degree value comes from the Fig. 1 caption and the cached text
+      shows it as "50" with a garbled degree mark.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: lee1996polymer, locator: "Results and discussion, p. 5747 and Fig. 1 caption."}
+
+  - id: int-polystyrene-030
+    stationary_phase: bare-silica
+    column: {product: Kromasil 100A, vendor: Eka Chemicals, length_mm: null, id_mm: null, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Reference curve of log M against retention volume for narrow polystyrene standards in neat
+      THF on the bare silica (Fig. 1), used to compare with the C-18 phase. Size exclusion order
+      is implied by the curve and by the authors' use of it as the SEC reference, but the paper
+      does not describe the regime in words. Column dimensions for this bare silica are not
+      stated; the 30 degrees C is the column oven setting given for the C-18 columns of the
+      paper. Pore size taken from the product name.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquid, locator: "Fig. 1 caption and p. 2076 (Effect of Eluent Composition on Polymer Elution); Apparatus section for the oven."}
+
+  - id: int-polystyrene-031
+    stationary_phase: c18-silica
+    column: {product: 'Kromasil 100A, C-18', vendor: Eka Chemicals, length_mm: 300, id_mm: 7.8, particle_um: 10, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Neat THF as eluent and sample solvent on the C-18 phase. The authors describe polystyrene
+      above about 10 kg/mol as excluded from the packing pores in pure THF, and the bonded C-18
+      groups shrink the effective pore size compared with bare silica. The regime word is not
+      used for this exact entry; reading it from that statement. Doubtful.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquid, locator: "p. 2076 to 2077 (Effect of Eluent Composition), Figs. 1, 2, 4, 6."}
+
+  - id: int-polystyrene-032
+    stationary_phase: c18-silica
+    column: {product: 'Kromasil 100A, C-18', vendor: Eka Chemicals, length_mm: 300, id_mm: 7.8, particle_um: 10, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 80}, {solvent: tetrahydrofuran, percent: 20}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      The authors say the system approached critical conditions of enthalpic partition at 80
+      percent DMF: retention of polystyrene was nearly independent of molar mass up to about 10
+      kg/mol, whereas higher molar masses (excluded from the pores in pure THF) eluted earlier,
+      in size exclusion order. So it is a near-critical behaviour for the lower molar mass part
+      only; the lowest molar mass of the plateau is not stated. THF share is the remainder to
+      100, not stated as such.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquid, locator: "p. 2076 (Effect of Eluent Composition), Fig. 1; Fig. 4 shows the 80 percent eluent."}
+
+  - id: int-polystyrene-033
+    stationary_phase: c18-silica
+    column: {product: 'Kromasil 100A, C-18', vendor: Eka Chemicals, length_mm: 300, id_mm: 7.8, particle_um: 10, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 85}, {solvent: tetrahydrofuran, percent: 15}]
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      At 85 percent DMF the log M versus retention volume curve flips over: enthalpic partition
+      outweighs exclusion and retention volume rises with molar mass. The regime is filed as
+      adsorption because the vocabulary defines it by retention rising with molar mass; the
+      mechanism in the paper is enthalpic partition into the C-18 phase, not adsorption. With
+      the sample injected in neat THF the polymer instead travelled in the THF zone (LC LCP).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquid, locator: "p. 2077 (Effect of Eluent Composition), Fig. 1 and Fig. 2."}
+
+  - id: int-polystyrene-034
+    stationary_phase: c18-silica
+    column: {product: 'Kromasil 100A, C-18', vendor: Eka Chemicals, length_mm: 300, id_mm: 7.8, particle_um: 10, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 95}, {solvent: tetrahydrofuran, percent: 5}]
+    temperature_C: 30
+    regime: full_retention
+    observation: >-
+      At 95 percent DMF only polystyrene of very low molar mass eluted when the sample was
+      dissolved in the eluent; the rest is retained. This is why such eluents suit the LC LCP
+      mode, where the sample is injected in neat THF.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquid, locator: "p. 2077, Effect of Eluent Composition (Fig. 1) and the LC LCP section (Fig. 2)."}
+
+  - id: int-polystyrene-035
+    stationary_phase: c18-silica
+    column: {product: Kromasil C-18, vendor: Eka Chemicals, length_mm: null, id_mm: null, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: n-n-dimethylformamide, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      Low-polarity polymers (polystyrene, poly(n-butyl methacrylate)) are stated to be fully
+      retained on silica C-18 columns flushed with pure DMF. The statement is general
+      (Materials); the exact column and temperature of that statement are not given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquid, locator: "Materials section, p. 2076."}
+
+  - id: int-polystyrene-036
+    stationary_phase: c18-silica
+    column: {product: 'Kromasil 300A, C-18', vendor: Eka Chemicals, length_mm: 300, id_mm: 7.8, particle_um: 10, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 85}, {solvent: tetrahydrofuran, percent: 15}]
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      Wide-pore (30 nm) C-18 phase: at 85 percent DMF enthalpic partition prevails and retention
+      volume rises with molar mass, as on the 10 nm material. Filed as adsorption for the
+      retention-rises-with-M order; mechanism is partition.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquid, locator: "p. 2079 (Effect of Pore Size), Fig. 6."}
+
+  - id: int-polystyrene-037
+    stationary_phase: c18-silica
+    column: {product: 'Kromasil 300A, C-18', vendor: Eka Chemicals, length_mm: 300, id_mm: 7.8, particle_um: 10, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 80}, {solvent: tetrahydrofuran, percent: 20}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Near-critical behaviour for lower molar mass polystyrene at 80 percent DMF on the
+      wide-pore C-18 phase, with SEC-like elution at high molar mass (Fig. 7). Not a full
+      critical point; molar mass range of the plateau not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquid, locator: "p. 2079 (Effect of Pore Size), Fig. 7."}
+
+  - id: int-polystyrene-038
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 30}, {solvent: dichloromethane, percent: 70}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      PS elutes in SEC mode in DMF/DCM 30:70. Column not stated for this sentence.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separation, locator: "Section 4.2, p. 3488; basis Section 3.1; temperature Section 3."}
+
+  - id: int-polystyrene-039
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 50}, {solvent: dichloromethane, percent: 50}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      PS elutes in SEC mode in DMF/DCM 50:50. Column not stated for this sentence.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separation, locator: "Section 4.2, p. 3488; basis Section 3.1; temperature Section 3."}
+
+  - id: int-polystyrene-040
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60A, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 30}, {solvent: tetrahydrofuran, percent: 50}, {solvent: toluene, percent: 20}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Without barriers the column worked in size exclusion mode with this eluent. The 97 kg/mol
+      sample gave a narrow peak because it is practically fully excluded; a 4 kg/mol sample
+      (Fig. 1A) gave a broader peak, as expected for regular size exclusion. Temperature was
+      ambient, 22 to 24 degrees C, stated as a range, so left null here. The eluent is the
+      mobile phase of the limiting-conditions method; the barriers are not part of this record.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2015liquid, locator: "Section 2.2 for column and temperature, Section 3 and Fig. 1A for the elution."}
+
+  - id: int-polystyrene-041
+    stationary_phase: c18-silica
+    column: {product: Nucleosil, vendor: null, length_mm: 150, id_mm: 4.6, particle_um: 7, pore_A: 500}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: dichloromethane, percent: 57}, {solvent: acetonitrile, percent: 43}]
+    temperature_C: 63.0
+    regime: exclusion
+    molar_mass_range_kg_mol: [3.25, 1800]
+    observation: >-
+      Six PS standards (3250 to 1800000 g/mol) elute in SEC order on the C18 column at 63.0 °C,
+      highest molar mass first. The range is the set of standards of the figure; the text does
+      not say how many were resolved.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: im2009two, locator: "Section 3, p. 4608, and Fig. 1 caption."}
+
+  - id: int-polystyrene-042
+    stationary_phase: c18-silica
+    column: {product: Nucleosil, vendor: null, length_mm: 150, id_mm: 4.6, particle_um: 7, pore_A: 500}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: dichloromethane, percent: 57}, {solvent: acetonitrile, percent: 43}]
+    temperature_C: 37.2
+    regime: critical
+    molar_mass_range_kg_mol: [3.25, 1800]
+    observation: >-
+      At 37.2 °C all six PS standards elute at the same volume on the C18 column, which the
+      authors call critical conditions. The critical point is reached here by temperature at
+      fixed 57/43 composition.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: im2009two, locator: "Section 3, p. 4608, and Fig. 1 caption."}
+
+  - id: int-polystyrene-043
+    stationary_phase: c18-silica
+    column: {product: Nucleosil, vendor: null, length_mm: 150, id_mm: 4.6, particle_um: 7, pore_A: 500}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: dichloromethane, percent: 57}, {solvent: acetonitrile, percent: 43}]
+    temperature_C: 28.0
+    regime: adsorption
+    observation: >-
+      At 28.0 °C PS elutes in interaction (adsorption) order, with higher molar mass later; the
+      1800 kg/mol standard is held so strongly that it does not elute. The text does not say
+      which of the other standards were seen in this mode, so no range is entered.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: im2009two, locator: "Section 3, p. 4608, and Fig. 1 caption."}
+
+  - id: int-polystyrene-044
+    stationary_phase: c18-silica
+    column: {product: Nucleosil, vendor: null, length_mm: 100, id_mm: 2.1, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-4-dioxane, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      In the first dimension of the miktoarm star analysis, the PS chains elute in SEC mode in
+      1,4-dioxane on the C18 column, while PI is retained by interaction. The first dimension is
+      a temperature gradient run, but the caption does not give the temperature program or the
+      temperatures, so the temperature is left empty.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: im2009two, locator: "Section 3, p. 4610, text on Fig. 5, and Fig. 5 caption."}
+
+  - id: int-polystyrene-045
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 70}, {solvent: toluene, percent: 30}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Polystyrene is not held back by the toluene barriers and elutes in size exclusion mode in
+      the LC LCD eluent THF/toluene 70/30. The paper states this in general terms and gives no
+      molar mass range for it. The composition is given in weight parts and the temperature is
+      the general column oven setting of the paper (30 plus or minus 0.1 C), not restated for
+      each figure.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2009separation, locator: "Section 3.2 (oven, flow), Section 3.3 (eluent, All samples were SEC eluted), Section 3.1.1 (PS non-retained by barriers), Section 3.4 (weight parts)."}
+
+  - id: int-polystyrene-046
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 30}, {solvent: toluene, percent: 70}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      In the LC LCA experiment of Fig. 1 polystyrene standards (0.26 to 20 600 kg/mol, injected
+      separately with a large PMMA matrix) elute in exclusion mode in THF/toluene 30/70. High
+      molar mass PS shows regular exclusion behaviour; low molar mass PS is shifted to higher
+      volume and broadened by pore permeation. The paper gives no single range for which
+      exclusion order holds, so none is entered.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2009separation, locator: "Fig. 1 caption; Section 4.1 first paragraph."}
+
+  - id: int-polystyrene-047
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18, vendor: null, length_mm: 50, id_mm: 4.6, particle_um: 3, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: dichloromethane, percent: 57}, {solvent: acetonitrile, percent: 43}]
+    temperature_C: 30.3
+    regime: critical
+    observation: >-
+      The paper names 30.3 C as the critical temperature of polystyrene in this eluent on the 50
+      mm column. Above it the mechanism is mainly size exclusion, below it high molar mass PS is
+      strongly retained. No molar mass range is given for the critical point. The value is a
+      column (jacket) temperature as programmed, and the column temperature itself was not
+      measured inside the packing.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ryu2005rapid, locator: "Section 3, paragraph on column length (Table 2, Fig. 5); Fig. 2 caption."}
+
+  - id: int-polystyrene-048
+    stationary_phase: bare-silica
+    column: {product: Silpearl 7 um, vendor: Glasswork, length_mm: 250, id_mm: 4, particle_um: 7, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 35}, {solvent: toluene, percent: 65}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Polystyrene of 233 kg/mol, injected in THF, is not held back by the THF zone and elutes in
+      the size exclusion mode, in the dead volume of the narrow-pore column, while PMMA is held
+      in the THF zone in the same run (Figs. 4 and 9). Polystyrene is stated not to adsorb on
+      bare silica from toluene and THF. Only this one molar mass is shown. The 30 C is the
+      stated temperature of most experiments, and the column is read as column 4 of Table 1
+      whose dimensions are garbled in the cached text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: snauko2005liquidb, locator: "Section 3.1 with Fig. 4 and its text, Fig. 9 caption, Section 2.2 for temperature, Table 1 column 4."}
+
+  - id: int-polystyrene-049
+    stationary_phase: bare-silica
+    column: {product: 'Silpearl (column #1)', vendor: Glasswork, length_mm: 250, id_mm: 4, particle_um: 7, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 50}, {solvent: toluene, percent: 50}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Polystyrene of 498 kg/mol, run with the blend of Fig. 7, elutes in size exclusion mode in
+      the interstitial volume and is not held back by the toluene barrier that slows PMMA. The
+      run is a barrier experiment, so a toluene zone was injected ahead of the sample; the
+      barrier volume of that figure is not stated. The eluent composition is the one stated as
+      used in all experiments of the paper.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: snauko2005liquidc, locator: "Section 2.1, Section 2.3 with Table 1 (column #1), Fig. 7 caption and p. 46."}
+
+  - id: int-polystyrene-050
+    stationary_phase: c18-silica
+    column: {product: Kromasil C18, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 60}, {solvent: n-hexane, percent: 40}]
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      In the introductory tests without barriers all homopolymers and block copolymers of the
+      study, polystyrene included, eluted in size exclusion mode in this eluent. The polystyrene
+      had Mw 97 kg/mol and dispersity 1.08. The paper gives no chromatogram or retention volume
+      for the barrier-free run.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2017separation, locator: "Section 2.1, Section 2.3, Section 3 (p. 3, introductory chromatographic tests)."}
+
+  - id: int-polystyrene-051
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 70}, {solvent: toluene, percent: 30}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      The THF/toluene 70/30 eluent used in the LC LCD runs is described as a
+      desorption-promoting mixture in which the PS-b-PMMA sample constituents, including PS,
+      elute in size exclusion or size-exclusion-like mode. The statement is general for the
+      eluent and column family; the column size and temperature are the paper's general settings
+      for the Kromasil 60 runs of Fig. 4.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separationb, locator: "Section 3 (Experimental) for eluent role, temperature and column; Fig. 4 caption for column size and eluent composition; Section 3.1 for the weight basis."}
+
+  - id: int-polystyrene-052
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: null, id_mm: null, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 25}, {solvent: cyclohexane, percent: 75}]
+    temperature_C: 35
+    regime: exclusion
+    observation: >-
+      In the exploratory PS-b-PI work, PS homopolymer eluted in SEC mode in this eluent. THF is
+      the desorption-promoting and cyclohexane the adsorption-promoting component. Column
+      dimensions for this experiment are not given. This THF/cyclohexane eluent was the most
+      promising of the three tried.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separationb, locator: "Section 4.5, p. 595 (second half of the section)."}
+
+  - id: int-polystyrene-053
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: null, id_mm: null, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: dichloromethane, percent: 30}, {solvent: cyclohexane, percent: 70}]
+    temperature_C: 35
+    regime: exclusion
+    observation: >-
+      PS homopolymer eluted in SEC mode in DCM/cyclohexane 30/70 on Kromasil 60 in the
+      exploratory PS-b-PI work. Column dimensions not given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separationb, locator: "Section 4.5, p. 595."}
+
+  - id: int-polystyrene-054
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: null, id_mm: null, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: toluene, percent: 80}, {solvent: cyclohexane, percent: 20}]
+    temperature_C: 35
+    regime: exclusion
+    observation: >-
+      PS homopolymer eluted in SEC mode in toluene/cyclohexane 80/20 on Kromasil 60 in the
+      exploratory PS-b-PI work. Column dimensions not given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separationb, locator: "Section 4.5, p. 595."}
+
+  - id: int-polystyrene-055
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 70}, {solvent: toluene, percent: 30}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      In the THF/toluene 70/30 eluent all samples are said to elute in SEC mode from the
+      Kromasil 60 column, and PS is stated to be unhindered by any barrier composition. Recovery
+      is called full but is only checked qualitatively with DMF displacer injections. The
+      effective pore size 6 nm is entered as 60 A. Temperature is read from a garbled unit in
+      the PDF text. The column temperature is not entered: the cached text is garbled where the
+      paper gives it.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2008separation, locator: "Experimental Part (p. 2215-2216) for column, temperature and eluent role; Fig. 4 caption (p. 2219) for eluent composition."}
+
+  - id: int-polystyrene-056
+    stationary_phase: c18-silica
+    column: {product: 'FAD7 minicolumn, nonporous silica bonded with C18 (polymeric phase)', vendor: null, length_mm: 30, id_mm: 3.3, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: n-n-dimethylformamide, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      PS is trapped from DMF on C18-bonded nonporous silica, but only for high molar mass;
+      samples of 34 and 60 kg/mol were only partly retained (recoveries 30 and 60 percent) and
+      15 kg/mol about 5 percent. Agreement of molar mass before and after reconcentration was
+      obtained above about 90 kg/mol (PS 92K and 350K in Table 3). The paper gives no upper
+      bound, so no molar mass range is entered.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: nguyen1998reconcentration, locator: "Abstract; Experimental section (FAD7); Results and Discussion, p. 5130; Table 3."}
+
+  - id: int-polystyrene-057
+    stationary_phase: c18-silica
+    column: {product: 'FAD7 minicolumn, nonporous silica bonded with C18 (polymeric phase)', vendor: null, length_mm: 30, id_mm: 3.3, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: toluene, percent: 100}]
+    temperature_C: null
+    regime: not_retained
+    observation: >-
+      Toluene is the desorbing liquid for PS on the C18 nonporous FAD column and the SEC eluent
+      after switching from DMF. The paper states the role but gives no separate elution order on
+      the FAD column.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: nguyen1998reconcentration, locator: "Experimental section; Results and Discussion, p. 5130; Table 3."}
+
+  - id: int-polystyrene-058
+    stationary_phase: bare-silica
+    column: {product: 'Silpearl, column No. 2', vendor: Glasswork Votice, length_mm: 250, id_mm: 4, particle_um: 7, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 50}, {solvent: toluene, percent: 50}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      In the model PS/PMMA separation (PS 17.0 kg/mol) PS is not adsorbed from the THF/toluene
+      50/50 eluent and leaves near the interstitial volume V0, being excluded from the 6 nm
+      pores; the paper does not give a PS-only chromatogram with a molar mass series. Column
+      dimensions come from Table 1, whose layout is scrambled in the cached text. Temperature 30
+      C is the general setting and the Fig. 5 value is not stated separately.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: snauko2005liquidd, locator: "Experimental Part (Chromatography, Stationary and Mobile Phases), Table 1 column No. 2; Practical Application of LC LCD and Fig. 5 caption."}
+
+  - id: int-polystyrene-059
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: null
+      components: [{solvent: toluene, percent: 100}]
+    temperature_C: null
+    regime: not_retained
+    observation: >-
+      The paper states in general that PS is not adsorbed on bare silica gel from toluene and
+      from its mixtures with THF. No column, temperature or molar mass is attached to the
+      statement, and it does not say whether the elution is size exclusion or critical order.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: snauko2005liquidd, locator: "Practical Application of LC LCD, p. 942 (paragraph introducing Fig. 5)."}
+
+  - id: int-polystyrene-060
+    stationary_phase: bare-silica
+    column: {product: 'f.a.d. 1, SGX-500 (50 nm pores)', vendor: Tessek, length_mm: 30, id_mm: 3, particle_um: 10, pore_A: 500}
+    mobile_phase:
+      basis: null
+      components: [{solvent: toluene, percent: 100}]
+    temperature_C: null
+    regime: not_retained
+    observation: >-
+      PS passes through the porous f.a.d. 1 column in toluene and is separated in the SEC
+      column; the paper calls toluene an SEC eluent for PS on silica packings. The porous
+      packing slightly changed the PS calibration curve, and PS polydispersity was somewhat
+      raised.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: janco1995liquidb, locator: "Results and Discussion, Table 1 and Fig. 4 caption."}
+
+  - id: int-polystyrene-061
+    stationary_phase: bare-silica
+    column: {product: 'f.a.d. 2, non-porous spherical silica', vendor: null, length_mm: 30, id_mm: 3, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: toluene, percent: 100}]
+    temperature_C: null
+    regime: not_retained
+    observation: >-
+      PS passes the non-porous f.a.d. 2 column in toluene and its calibration curve with the SEC
+      column was practically parallel to that of the SEC column alone (except for the highest
+      molar mass).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: janco1995liquidb, locator: "Results and Discussion, Fig. 3, Table 1 and Fig. 5 caption."}
+
+  - id: int-polystyrene-062
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60Å–10μm, vendor: null, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 30}, {solvent: 1-chlorobutane, percent: 70}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      PS standards injected in the LCD eluent without any barrier, and in the presence of the
+      barriers, elute in the size exclusion mode and are not slowed by either barrier. Standards
+      above 28.70 kg/mol are totally excluded. The standards range stated in Materials is 0.682
+      to 124 kg/mol; the paper does not state the range for which the exclusion behaviour was
+      checked without barriers, so it is left null. Column is home-packed; vendor of the silica
+      is not named in this paper.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: rollet2015separation, locator: "Section 2.5 for column, temperature and eluent; Section 3.1 and Figs. 3 and 4 for the behaviour; composition basis from Section 2.1."}
+
+  - id: int-polystyrene-063
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 100Å, vendor: Chemco, length_mm: 150, id_mm: 4.0, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: chloroform, percent: 38.5}, {solvent: n-hexane, percent: 61.5}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Isocratic runs of seven PS standards at 30 °C with eight CHCl3/n-hexane compositions were
+      compared. Higher CHCl3 content gave size exclusion order, lower content strong retention,
+      and the 38.5 vol% mixture is described as appearing to be about the critical composition
+      (hedged wording, the authors give no recovery or molar mass range). At lower temperatures
+      the same eluent gave exclusion and at higher temperatures adsorption, so the position of
+      the critical composition moves with temperature (temperatures only in Fig. 3).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: teramachi2005direction, locator: "Section 3, first and second paragraphs; Figs. 2 and 3 captions."}
+
+  - id: int-polystyrene-064
+    stationary_phase: amino-silica
+    column: {product: μ-Bondasphere 100Å, vendor: Waters, length_mm: 150, id_mm: 3.9, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: chloroform, percent: 33.5}, {solvent: n-hexane, percent: 66.5}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      With the NH2-modified silica column the eluent with 33.5 vol% CHCl3 is said to give the
+      critical condition. At higher temperatures the standards were strongly retained and at
+      lower temperatures all eluted in the SEC mode. The temperature at which the critical
+      composition was found is not stated for this system (the paper only says the other
+      conditions follow Fig. 2, where 30 °C was used), so it is left null. The column is named
+      differently in the Experimental section (Waters, μ-bondasphere, 3.9 mm id) and in the Fig.
+      5 and 6 captions (Chemco, Nucleosil, 4.0 mm id); the Experimental reading is entered and
+      the curator should check it.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: teramachi2005direction, locator: "Section 2 for the column, Section 3 (System II) for the composition, Fig. 5 caption."}
+
+  - id: int-polystyrene-065
+    stationary_phase: amino-silica
+    column: {product: μ-Bondasphere 100Å, vendor: Waters, length_mm: 150, id_mm: 3.9, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 47.5}, {solvent: n-hexane, percent: 52.5}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      With the NH2-modified silica column and THF/n-hexane the critical composition at 30 °C is
+      stated as 47.5 vol% THF. Here retention falls with rising temperature, so a positive
+      temperature gradient was used for TGIC. The same column-name conflict as for the CHCl3
+      system applies (Experimental says Waters μ-bondasphere 3.9 mm id, the Fig. 7 caption says
+      Chemco Nucleosil 4.0 mm id).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: teramachi2005direction, locator: "Section 3 (System III), Fig. 7 caption, Section 2 for the column."}
+
+  - id: int-polystyrene-066
+    stationary_phase: diol-silica
+    column: {product: Nucleosil, vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-2-4-trimethylpentane, percent: 55}, {solvent: tetrahydrofuran, percent: 45}]
+    temperature_C: 22
+    regime: adsorption
+    observation: >-
+      Polystyrene of about 90 kg/mol carrying a silyl-protected alcohol, an alcohol or a bromide
+      end group elutes after the solvent peak (interaction mode, not size exclusion). Retention
+      rises with the polarity of the end group; the silyl ether comes first (7.7 mL), then the
+      bromide (8.3 mL), then the alcohol (11.8 mL). The dependence on molar mass was not tested,
+      only the end group, so the adsorption label rests on elution after the solvent peak.
+      Isooctane is entered as 2,2,4-trimethylpentane.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: hutchings2015normal, locator: "Section 2.1 for column and eluent; Section 3.1, Fig. 3 and Fig. 6."}
+
+  - id: int-polystyrene-067
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: null, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 40}, {solvent: 1-chlorobutane, percent: 60}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Polystyrene homopolymer present in the block copolymer samples elutes in size exclusion
+      mode in the DMF/1-chlorobutane eluent, between 5.4 and 6.6 mL, and is not slowed by either
+      barrier. The paper adds that polystyrene above 28 kg/mol is fully excluded and elutes in
+      the interstitial volume of about 5.7 mL, but takes this from an earlier study, so no molar
+      mass range is entered. The column is home-packed.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: rollet2016separation, locator: "Section 2.5 for column, eluent and temperature; Section 3.1 for the elution volumes."}
+
+  - id: int-polystyrene-068
+    stationary_phase: bare-silica
+    column: {product: Silpearl, vendor: Kavalier, length_mm: 250, id_mm: 4, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: toluene, percent: 85}, {solvent: methanol, percent: 15}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Without a barrier, polystyrene standards elute by size exclusion on the narrow-pore bare
+      silica column in toluene with 15 wt% methanol; the log M against elution volume curve is
+      the reference for the barrier experiments. The particle size is printed as 10 mm (micro
+      sign lost in the cached text) and is left empty. Pores are 6 nm.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquidb, locator: "Experimental Part, Apparatus; Results and Discussion, Polarity of Column Packing, Fig. 2."}
+
+  - id: int-polystyrene-069
+    stationary_phase: bare-silica
+    column: {product: Silpearl, vendor: Kavalier, length_mm: 250, id_mm: 4, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 85}, {solvent: methanol, percent: 15}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Without a barrier, polystyrene elutes by size exclusion on the same bare silica column in
+      THF with 15 wt% methanol (Fig. 5, full symbols). The statement of the exclusion mechanism
+      is made for both mixed eluents together.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquidb, locator: "Results and Discussion, Polarity of Column Packing; Fig. 5 caption."}
+
+  - id: int-polystyrene-070
+    stationary_phase: c18-silica
+    column: {product: 'Kromasil 100, C-18', vendor: Eka Chemicals, length_mm: 300, id_mm: 7.8, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: toluene, percent: 85}, {solvent: methanol, percent: 15}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      On the C18 silica column polystyrene is also eluted mainly by size exclusion in toluene
+      with 15 wt% methanol, so the barrier effect resembles that on bare silica. The initial 10
+      nm pores are partly blocked by the C18 groups, so the pore size is left empty.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquidb, locator: "Experimental Part, Apparatus; Results and Discussion, Polarity of Column Packing, Fig. 2."}
+
+  - id: int-polystyrene-071
+    stationary_phase: poly-divinylbenzene
+    column: {product: DVB 100 A, vendor: Jordi, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: toluene, percent: 85}, {solvent: methanol, percent: 15}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      On the narrow-pore divinylbenzene gel polystyrene elutes mainly by size exclusion in
+      toluene with 15 wt% methanol. The packing is described as poly(divinyl benzene) gel; the
+      entry is made under poly-divinylbenzene.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquidb, locator: "Experimental Part, Apparatus; Results and Discussion, Polarity of Column Packing, Fig. 2."}
+
+  - id: int-polystyrene-072
+    stationary_phase: c18-silica
+    column: {product: Nucleosil, vendor: Chemco, length_mm: 150, id_mm: 4.0, particle_um: 7, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: dichloromethane, percent: 56}, {solvent: acetonitrile, percent: 44}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical composition for polystyrene at 30 degrees on the 100 A octadecyl silica column,
+      found by running mixtures of the standards isocratically at several compositions at 30
+      degrees, with the sample dissolved in pure dichloromethane. This composition was then used
+      as the isocratic eluent of the temperature gradient runs. The basis (v/v) is printed with
+      the first value of each list and taken to apply to the others. The molar mass range is not
+      entered because Table 1 gives no unit.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: matsumoto2006effect, locator: "Section 3 Experimental for the column; Section 4, paragraph on eluents of TGIC analysis, for the compositions."}
+
+  - id: int-polystyrene-073
+    stationary_phase: c18-silica
+    column: {product: Nucleosil, vendor: Chemco, length_mm: 150, id_mm: 4.0, particle_um: 7, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: dichloromethane, percent: 57.5}, {solvent: acetonitrile, percent: 42.5}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical composition for polystyrene at 30 degrees on the 300 A octadecyl silica column,
+      found by running mixtures of the standards isocratically at several compositions at 30
+      degrees, with the sample dissolved in pure dichloromethane. This composition was then used
+      as the isocratic eluent of the temperature gradient runs. The basis (v/v) is printed with
+      the first value of each list and taken to apply to the others. The molar mass range is not
+      entered because Table 1 gives no unit.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: matsumoto2006effect, locator: "Section 3 Experimental for the column; Section 4, paragraph on eluents of TGIC analysis, for the compositions."}
+
+  - id: int-polystyrene-074
+    stationary_phase: c18-silica
+    column: {product: Nucleosil, vendor: Chemco, length_mm: 150, id_mm: 4.0, particle_um: 7, pore_A: 1000}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: dichloromethane, percent: 57.5}, {solvent: acetonitrile, percent: 42.5}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical composition for polystyrene at 30 degrees on the 1000 A octadecyl silica column,
+      found by running mixtures of the standards isocratically at several compositions at 30
+      degrees, with the sample dissolved in pure dichloromethane. This composition was then used
+      as the isocratic eluent of the temperature gradient runs. The basis (v/v) is printed with
+      the first value of each list and taken to apply to the others. The molar mass range is not
+      entered because Table 1 gives no unit.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: matsumoto2006effect, locator: "Section 3 Experimental for the column; Section 4, paragraph on eluents of TGIC analysis, for the compositions."}
+
+  - id: int-polystyrene-075
+    stationary_phase: bare-silica
+    column: {product: Silpearl, vendor: Kavalier, length_mm: 250, id_mm: 4, particle_um: null, pore_A: 50}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 50}, {solvent: toluene, percent: 50}]
+    temperature_C: 30
+    regime: exclusion
+    molar_mass_range_kg_mol: [10, 498]
+    observation: >-
+      PS standards of 10 to 498 kg/mol, together with PMMA and the block copolymers, all eluted
+      at the exclusion volume of the column (1.6 mL) in THF/toluene 50/50, so the eluent
+      suppresses adsorption. The column is the 250 x 4 mm Silpearl column with 5 nm pores and a
+      PS exclusion limit of about 7 kg/mol in THF. The 30 C is the general column temperature of
+      the Experimental Part, written with a garbled degree sign. The particle size is printed as
+      10 mm with the micro sign lost, so it is left empty.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2008separationb, locator: "Experimental Part (Apparatus, Polymers and Eluent) pp. 698-699; Results and Discussion p. 700."}
+
+  - id: int-polystyrene-076
+    stationary_phase: bare-silica
+    column: {product: 'Nucleosil, three columns in series with pore sizes 1000, 500 and 100 A', vendor: null, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-2-4-trimethylpentane, percent: 55}, {solvent: tetrahydrofuran, percent: 45}]
+    temperature_C: null
+    regime: adsorption
+    molar_mass_range_kg_mol: [10.3, 1530]
+    observation: >-
+      Eight polystyrene standards (10.3 to 1530 kg/mol) elute after the solvent peak by the
+      interaction mechanism and in order of increasing molar mass as the temperature rises in
+      the programme. The paper names the mechanism interaction chromatography and states that
+      TGIC separation is based on adsorption; the temperature programme is not given as numbers,
+      so temperature is null. The adsorption regime is therefore a reading of the paper's
+      interaction mechanism under a temperature gradient and the curator should decide whether
+      to keep it.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: lee2001characterization, locator: "Section 3.4 and Fig. 7a with caption; Section 3.2."}
+
+  - id: int-polystyrene-077
+    stationary_phase: c18-silica
+    column: {product: 'Nucleosil C18, three columns in series with pore sizes 1000, 500 and 100 A', vendor: null, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: dichloromethane, percent: 80}, {solvent: acetonitrile, percent: 20}]
+    temperature_C: null
+    regime: exclusion
+    molar_mass_range_kg_mol: [10.3, 1530]
+    observation: >-
+      In the reversed-phase simultaneous run the elution order is reversed, and polystyrene is
+      separated by the size exclusion mechanism, which the authors say deteriorates the
+      resolution compared with the NP TGIC of PS. Temperature is programmed and not entered.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: lee2001characterization, locator: "Section 3.4 and Fig. 7b with caption."}
+
+  - id: int-polystyrene-078
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18, vendor: Alltech, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-4-dioxane, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      The 21.5 kg/mol polystyrene arm does not interact significantly with the C18 phase in
+      1,4-dioxane and elutes in the size exclusion region, before the injection solvent peak.
+      The run is a temperature gradient (linear rise from 16 to 49 C), so no single temperature
+      is entered. Only one polystyrene molar mass is shown.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: cho2003characterization, locator: "Section 2.2; Section 3 and Fig. 2 with caption."}
+
+  - id: int-polystyrene-079
+    stationary_phase: bare-silica
+    column: {product: SGX-500, vendor: Tessek, length_mm: 250, id_mm: 6, particle_um: null, pore_A: 500}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Polystyrene follows the same universal calibration in tetrahydrofuran and in toluene on
+      the silica column (Fig. 1), so tetrahydrofuran acts as a size exclusion eluent for it.
+      Temperature is not stated for this part.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: janco1995liquid, locator: "Results and Discussion p. 395, Fig. 1."}
+
+  - id: int-polystyrene-080
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18, vendor: null, length_mm: 100, id_mm: 4.6, particle_um: 10, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      In 100% THF at 0.5 mL/min the oligostyrene fractions were run on the C18 column to obtain
+      their exclusion volumes, used as the unretained marker for retention factors. The
+      exclusion volume was measured at each temperature from 15 to 60 °C and varied linearly
+      with temperature by about 5 to 6%. The paper calls this the tetrahydrofuran SEC system;
+      the column dimensions are those of the same Nucleosil C18 column.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: kayillo2002retention, locator: "Section 2.4 and Fig. 1 caption."}
+
+  - id: int-polystyrene-081
+    stationary_phase: bare-silica
+    column: {product: Kromasil silica, vendor: Sigma-Aldrich, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 60}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: toluene, percent: 40}, {solvent: tetrahydrofuran, percent: 60}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Polystyrene homopolymer elutes in size exclusion mode in this eluent, without barriers;
+      with barriers present it still passes at the column exclusion volume. The authors used
+      standards of 10 to 500 kg/mol, but do not tie the regime statement to a stated range.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: li2016fundamental, locator: "Section 2.2.1 for column, temperature and eluent; Sections 3.1 and 3.1.2 for the behaviour."}
+
+  - id: int-polystyrene-082
+    stationary_phase: c18-silica
+    column: {product: 'C18 on Zorbax-SIL, 30 nm pore (prepared in-house)', vendor: null, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 83}, {solvent: water, percent: 17}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      A 50 kg/mol polystyrene standard gives no observable band in isocratic elution with this
+      eluent (Fig. 2), which the authors read as total retention. At 85 percent THF the sample
+      showed workable retention factors, and at 87 percent it eluted immediately. The
+      temperature is given only as ambient, and no recovery was determined.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: larmann1983separation, locator: "Section Theory, Isocratic retention (text on Fig. 2) and Fig. 2; column in Experimental, Columns and Table I."}
+
+  - id: int-polystyrene-083
+    stationary_phase: c18-silica
+    column: {product: 'C18 on Zorbax-SIL, 30 nm pore (prepared in-house)', vendor: null, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 87}, {solvent: water, percent: 13}]
+    temperature_C: null
+    regime: not_retained
+    observation: >-
+      The 50 kg/mol polystyrene standard elutes immediately with this eluent (Fig. 2), that is
+      with the solvent front. The paper does not say whether the order is by size exclusion or
+      critical, so no exclusion regime is claimed. The temperature is given only as ambient.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: larmann1983separation, locator: "Section Theory, Isocratic retention (text on Fig. 2) and Fig. 2; column in Experimental, Columns and Table I."}
+
+  - id: int-polystyrene-084
+    stationary_phase: c18-silica
+    column: {product: NovaPak C18, vendor: Waters, length_mm: 75, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: 40
+    regime: exclusion
+    molar_mass_range_kg_mol: [0.418, 35]
+    observation: >-
+      In pure THF (with 200 uL/L acetic acid) the narrow polystyrene standards of Mp 418 to 35
+      000 g/mol eluted in a fraction of a minute with retention time falling as molar mass rose,
+      so the authors used them as the non-sorbing reference (t_sec) for retention factors. The
+      flow rate was 2.0 mL/min and standards were injected at 1 mg/mL, 2 uL.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: philipsen1997study, locator: "Section 3.3."}
+
+  - id: int-polystyrene-085
+    stationary_phase: c18-silica
+    column: {product: NovaPak C18, vendor: Waters, length_mm: 75, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 69}, {solvent: water, percent: 31}]
+    temperature_C: null
+    regime: adsorption
+    observation: >-
+      Oligomers 1 to 30 of polystyrene 2900 were run isocratically in THF-water at 39 to 69 %
+      THF and at 10, 20, 30, 40, 55 and 70 C, with k between 0 and 100. Retention rose with
+      degree of polymerisation (Martin plots of ln k against p, non-linear), enthalpy dominated,
+      and van't Hoff plots were linear. This record is for the highest composition, 69 % THF;
+      the same sorption behaviour holds for the lower THF contents, which are not recorded
+      separately. Temperature is left null because it was varied.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: philipsen1997study, locator: "Section 3.4, Fig. 2, Fig. 7 and Section 4."}
+
+  - id: int-polystyrene-086
+    stationary_phase: c18-silica
+    column: {product: Symmetry 300, vendor: Waters, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 18}, {solvent: n-n-dimethylformamide, percent: 82}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      PS standards elute at about the same volume (about 3.3 mL) independent of molar mass. With
+      more THF the PS is excluded and higher molar masses elute first. Standards from 2.2 to
+      72.5 kg/mol were calibrated for the ELSD, but the range over which the critical behaviour
+      was checked is not stated as such.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2012two, locator: "Section 3.2 for column and temperature; Section 4.1, Fig. 1a and Fig. 2a."}
+
+  - id: int-polystyrene-087
+    stationary_phase: c18-silica
+    column: {product: Symmetry 300, vendor: Waters, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: null
+      components: [{solvent: n-n-dimethylformamide, percent: 100}]
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      In neat DMF on the C18 column the PS standards are adsorbed, and higher molar mass
+      standards elute later than lower ones. Elution volume falls as THF is added.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2012two, locator: "Section 4.1, Fig. 1a; column in Section 3.2."}
+
+  - id: int-polystyrene-088
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Si 300, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 96}, {solvent: n-n-dimethylformamide, percent: 4}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      At the critical composition of PEO, PS standards are excluded from the pores and elute in
+      order of decreasing molar mass, earlier than PEO.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2012two, locator: "Section 4.2, Fig. 10b and Fig. 11a."}
+
+  - id: int-polystyrene-089
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Silica 100 A, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 47}, {solvent: n-hexane, percent: 53}]
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [3.7, 100]
+    observation: >-
+      PS standards below about 100 kg/mol elute at one retention time at this composition. Above
+      that molar mass neither critical nor exclusion behaviour holds on this 100 A column,
+      because the coils stay partly outside the pores. The upper limit is read from "lower than
+      105" with a lost superscript, so it is 10^5 g/mol; the lowest standard is 3700 g/mol.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran1999investigation, locator: "Chromatographic study, p. 2075 (Fig. 1) and Tab. 1; experimental part, p. 2075."}
+
+  - id: int-polystyrene-090
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Silica 1000 A, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 1000}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 50}, {solvent: n-hexane, percent: 50}]
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [37, 1700]
+    observation: >-
+      With the 1000 A silica column, PS standards from 37 to 1700 kg/mol elute at the critical
+      composition, a wider range than on the 100 A column. The range is taken from the Fig. 3
+      caption (37000 to 1.7 x 10^6 g/mol, symbols partly garbled in the cached text).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran1999investigation, locator: "Chromatographic study, p. 2075 and Figs. 2 and 3, p. 2076."}
+
+  - id: int-polystyrene-091
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Silica 1000 A, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 1000}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: 25
+    regime: exclusion
+    molar_mass_range_kg_mol: [13.7, 1200]
+    observation: >-
+      In pure THF on the 1000 A column PS elutes in size exclusion order up to about 1.2 x 10^6
+      g/mol; larger chains cannot enter the pores (limit of exclusion).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran1999investigation, locator: "Chromatographic study, p. 2076, Figs. 2 and 4."}
+
+  - id: int-polystyrene-092
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Silica 100 A, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: 25
+    regime: exclusion
+    molar_mass_range_kg_mol: [3.7, 100]
+    observation: >-
+      Pure THF gives size exclusion order on the 100 A column for PS up to about 100 kg/mol;
+      above this the chains stay outside the pores.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran1999investigation, locator: "Chromatographic study, p. 2075 to 2076 and Fig. 1."}
+
+  - id: int-polystyrene-093
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Silica 100 A, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 50}, {solvent: n-hexane, percent: 50}]
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      Above 47 wt.-% THF the retention times fall with molar mass (SEC mode); the 50/50 mixture
+      is plotted in Fig. 1 for the 100 A column. Elution order at 50/50 is derived from this
+      stated rule, not described separately.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran1999investigation, locator: "Chromatographic study, p. 2075, Fig. 1 caption."}
+
+  - id: int-polystyrene-094
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Silica 100 A, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 45}, {solvent: n-hexane, percent: 55}]
+    temperature_C: 25
+    regime: adsorption
+    observation: >-
+      Below 47 wt.-% THF retention times rise with PS molar mass (LAC mode). The 45/55 mixture
+      is one of the plotted compositions in Fig. 1.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran1999investigation, locator: "Chromatographic study, p. 2075, Fig. 1 caption."}
+
+  - id: int-polystyrene-095
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Silica 100 A, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 40}, {solvent: n-hexane, percent: 60}]
+    temperature_C: 25
+    regime: adsorption
+    observation: >-
+      Below 47 wt.-% THF retention times rise with PS molar mass (LAC mode). The 40/60 mixture
+      is one of the plotted compositions in Fig. 1.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran1999investigation, locator: "Chromatographic study, p. 2075, Fig. 1 caption."}
+
+  - id: int-polystyrene-096
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Silica 100 A, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: dichloromethane, percent: 69.0}, {solvent: n-hexane, percent: 31.0}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical composition for PS of about 10^5 g/mol (Mw "a 105", symbol lost), with CH2Cl2 as
+      desorption-promoting solvent. The range of molar masses over which it holds is not given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran1999investigation, locator: "Tab. 1, p. 2077."}
+
+  - id: int-polystyrene-097
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Silica 100 A, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: ethyl-acetate, percent: 37.7}, {solvent: n-hexane, percent: 62.3}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical composition with ethyl acetate as desorli. The authors state that ethyl acetate
+      and MEK are not suited for the highest molar masses, and only PS below about 5 x 10^4
+      g/mol could be eluted.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran1999investigation, locator: "Tab. 1, p. 2077, and text p. 2077 on Fig. 6."}
+
+  - id: int-polystyrene-098
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Silica 100 A, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: 2-butanone, percent: 37.1}, {solvent: n-hexane, percent: 62.9}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical composition with methyl ethyl ketone as desorli. Same limit as with ethyl
+      acetate, since only PS below about 5 x 10^4 g/mol could be eluted with MEK.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran1999investigation, locator: "Tab. 1, p. 2077, and text on Fig. 6."}
+
+  - id: int-polystyrene-099
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: full_retention
+    observation: >-
+      Polystyrene standards below 30 kg/mol adsorb on the graphite column from 1-decanol and can
+      be eluted with the gradient to trichlorobenzene. The lower end of the molar mass range is
+      not given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ginzburg2011characterization, locator: "Section 3.1."}
+
+  - id: int-polystyrene-100
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: insoluble
+    observation: >-
+      Polystyrene standards above about 30 kg/mol do not dissolve in 1-decanol even at 160 C, so
+      they cannot be used to calibrate the SEC dimension of this system.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ginzburg2011characterization, locator: "Section 3.1."}
+
+  - id: int-polystyrene-101
+    stationary_phase: c18-silica
+    column: {product: Zorbax SB-C18, vendor: Agilent Technologies, length_mm: 150, id_mm: 2.1, particle_um: 5, pore_A: 80}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: null
+    regime: not_retained
+    molar_mass_range_kg_mol: [0.5, 2000]
+    observation: >-
+      Control experiment to rule out size exclusion effects. Polystyrene standards of 500 to 2
+      000 000 (units not printed, taken as g/mol) and toluene eluted in pure THF at the hold-up
+      volume of the uracil marker, so neither exclusion nor adsorption was seen. The temperature
+      of this test is not stated separately (the column was run at 30 to 60 degrees C
+      elsewhere).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ceslova2012study, locator: "Section 2.3."}
+
+  - id: int-polystyrene-102
+    stationary_phase: bare-silica
+    column: {product: Deltasil Si 100, vendor: null, length_mm: 300, id_mm: 8, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 50}, {solvent: n-n-dimethylformamide, percent: 50}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      In the 50/50 THF/DMF eluent PS elutes unhindered in size exclusion mode from the bare
+      silica column. This eluent was also used to clean the column between runs.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: netopilik2021fast, locator: "Section 2.3 for the column and temperature, Section 2.4 for the eluent."}
+
+  - id: int-polystyrene-103
+    stationary_phase: bare-silica
+    column: {product: Deltasil Si 100, vendor: null, length_mm: 300, id_mm: 8, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      PS passes both barriers and elutes in size exclusion mode; its calibration on the bare
+      silica column was made separately in neat THF with PS standards, so the barriers do not
+      shift its elution volume.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: netopilik2021fast, locator: "Section 2.5 (barrier description), Fig. 5 caption."}
+
+  - id: int-polystyrene-104
+    stationary_phase: c18-silica
+    column: {product: Nucleodur C18 Gravity, vendor: Macherey & Nagel, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 110}
+    mobile_phase:
+      basis: null
+      components: [{solvent: n-n-dimethylformamide, percent: 100}]
+    temperature_C: 72
+    regime: critical
+    observation: >-
+      Critical point of adsorption of polystyrene in pure DMF, reached by lowering the column
+      temperature from 110 C until standards of different molar mass eluted at one volume. Two
+      columns in series were used (3 um and 5 um particles, both 250 x 4.6 mm, 110 A), so
+      particle size is left null. Retention then depends on the end groups only.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: petit2007liquid, locator: "Section 3.8 for the columns, Section 4.1 and Fig. 6 caption for the temperature."}
+
+  - id: int-polystyrene-105
+    stationary_phase: bare-silica
+    column: {product: Nucleosil, vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 50}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 41}, {solvent: n-hexane, percent: 59}]
+    temperature_C: 44.0
+    regime: critical
+    observation: >-
+      Critical adsorption point of the linear bromo-terminated polystyrene precursors (l-PS-Br),
+      found by adjusting the column temperature at fixed 41/59 eluent. The linear chains elute
+      at nearly the same time whatever their molar mass. The vendor of the column is not named.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: gao2018preparation, locator: "Section 2.2 (analytical LCCC), Section 3, Fig. 1 and Fig. 6a caption."}
+
+  - id: int-polystyrene-106
+    stationary_phase: bare-silica
+    column: {product: Nucleosil, vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 50}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 41}, {solvent: n-hexane, percent: 59}]
+    temperature_C: 44.0
+    regime: adsorption
+    molar_mass_range_kg_mol: [3.3, 13.4]
+    observation: >-
+      Cyclic polystyrene (c-PS) at the critical temperature of the linear precursor elutes later
+      than the linear chains in interaction mode, with elution time rising with molar mass. The
+      range is that of the c-PS samples named by their molar masses.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: gao2018preparation, locator: "Section 3, Fig. 1 (text on p. 5)."}
+
+  - id: int-polystyrene-107
+    stationary_phase: bare-silica
+    column: {product: Nucleosil, vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 50}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 41}, {solvent: n-hexane, percent: 59}]
+    temperature_C: 58.3
+    regime: critical
+    observation: >-
+      Critical adsorption point of cyclic polystyrene (c-PS), reached by raising the column
+      temperature at the same 41/59 eluent. It is about 14 degrees higher than that of the
+      linear precursor.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: gao2018preparation, locator: "Section 2.2, Section 3, Fig. 6b caption."}
+
+  - id: int-polystyrene-108
+    stationary_phase: bare-silica
+    column: {product: Nucleosil, vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 50}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 41}, {solvent: n-hexane, percent: 59}]
+    temperature_C: 58.3
+    regime: exclusion
+    molar_mass_range_kg_mol: [3.3, 13.4]
+    observation: >-
+      Linear polystyrene precursors and linear contaminants at the critical temperature of
+      cyclic polystyrene elute earlier than the cyclic chains in size exclusion order, with high
+      molar mass first. The gap to the cyclic peak grows with molar mass. The range is that of
+      the sample series, not a stated limit.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: gao2018preparation, locator: "Section 3, text on Fig. S4 (supplementary), Fig. 3 caption."}
+
+  - id: int-polystyrene-109
+    stationary_phase: bare-silica
+    column: {product: Nucleosil, vendor: null, length_mm: 70, id_mm: 22, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 45}, {solvent: n-hexane, percent: 55}]
+    temperature_C: 29.0
+    regime: critical
+    observation: >-
+      Critical point of the linear precursor on the preparative column, where linear
+      polystyrenes elute together. It is at a lower temperature than on the analytical column
+      because column and eluent differ. The paper gives the elution time as 7.60 min.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: gao2018preparation, locator: "Section 2.2 (preparative LCCC), Section 3, Fig. 4 caption."}
+
+  - id: int-polystyrene-110
+    stationary_phase: bare-silica
+    column: {product: Nucleosil, vendor: null, length_mm: 70, id_mm: 22, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 45}, {solvent: n-hexane, percent: 55}]
+    temperature_C: 29.0
+    regime: adsorption
+    observation: >-
+      Cyclic polystyrene at the critical temperature of the linear precursor on the preparative
+      column elutes later than the linear chains, in order of rising molar mass.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: gao2018preparation, locator: "Section 3, Fig. 4."}
+
+  - id: int-polystyrene-111
+    stationary_phase: bare-silica
+    column: {product: Nucleosil, vendor: null, length_mm: 70, id_mm: 22, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 45}, {solvent: n-hexane, percent: 55}]
+    temperature_C: 52.3
+    regime: critical
+    observation: >-
+      Critical adsorption point of cyclic polystyrene on the preparative column. Purified cyclic
+      samples elute at nearly the same time, and a small amount of linear impurity elutes
+      earlier. The paper gives the elution time as 7.99 min.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: gao2018preparation, locator: "Section 3, Fig. 5 caption."}
+
+  - id: int-polystyrene-112
+    stationary_phase: bare-silica
+    column: {product: Nucleosil, vendor: null, length_mm: 70, id_mm: 22, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 45}, {solvent: n-hexane, percent: 55}]
+    temperature_C: 52.3
+    regime: exclusion
+    observation: >-
+      Linear bromo-terminated polystyrene at the critical temperature of cyclic polystyrene on
+      the preparative column elutes earlier than the cyclic chains in size exclusion mode.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: gao2018preparation, locator: "Section 3, p. 7 text and Fig. 5."}
+
+  - id: int-polystyrene-113
+    stationary_phase: bare-silica
+    column: {product: Hypersil "bare" silica (home-packed), vendor: ThermoQuest, length_mm: 250, id_mm: 1.0, particle_um: 3, pore_A: 120}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 42}, {solvent: n-hexane, percent: 58}]
+      percent_is_approximate: true
+    temperature_C: 55
+    regime: critical
+    observation: >-
+      Best near-critical conditions for polystyrene on this column, found by raising the
+      temperature at a composition near the room-temperature critical point. Retention still
+      varied slightly with molar mass: low standards were just on the adsorption side, and the
+      largest standard (Mw 200 000) eluted earlier with tailing because it is largely excluded
+      from the 120 Angstrom pores. The authors state perfect critical conditions were not
+      reached and suggest a column with larger pores. The Fig. 5 and Fig. 6 captions name the
+      column as Nucleosil Si 120 and the Fig. 5 caption gives 250 x 10 mm; the experimental
+      section names Hypersil bare silica at 250 x 1.0 mm, which is entered.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: vanderhorst2003comprehensive, locator: "Section 2.2 for the column, Section 3.1 for the composition and temperature, Figs. 5 to 7."}
+
+  - id: int-polystyrene-114
+    stationary_phase: bare-silica
+    column: {product: Hypersil "bare" silica (home-packed), vendor: ThermoQuest, length_mm: 250, id_mm: 1.0, particle_um: 3, pore_A: 120}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 44}, {solvent: n-hexane, percent: 56}]
+      percent_is_approximate: true
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical composition at room temperature, read from the plot of retention time against
+      percentage of n-hexane for four standards (Mw 1060 to 400 000, steps of 5 % non-solvent)
+      in non-stabilised THF. Room temperature is given as ca. 20 degC, so the field is left
+      null. The Fig. 4 caption names a Nucleosil Si 120 column of 250 x 10 mm; the experimental
+      section is followed here. The retention time at this composition is about 120 min. The 56
+      % n-hexane value is later refined to 58:42 at 55 degC.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: vanderhorst2003comprehensive, locator: "Section 3.1 and Fig. 4."}
+
+  - id: int-polystyrene-115
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60 A, vendor: Eka Chemical, length_mm: 300, id_mm: 7.5, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 70}, {solvent: toluene, percent: 30}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      In the carrier eluent alone, polystyrene standards elute pore-excluded from the
+      narrow-pore silica column, with a nearly constant elution volume. Only the lowest standard
+      (17.5 kg/mol peak molar mass) was retained by about 30 s longer, which the authors link to
+      an entropic mechanism. The column temperature is not stated. Barrier injection precedes
+      the sample in these runs, but the barrier does not affect polystyrene.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: clementi2016molar, locator: "Section 3, Fig. 3a and Fig. 3b discussion."}
+
+  - id: int-polystyrene-116
+    stationary_phase: c18-silica
+    column: {product: Discovery C18, vendor: Supelco, length_mm: 150, id_mm: 2.1, particle_um: 5, pore_A: 180}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 49}, {solvent: acetonitrile, percent: 51}]
+    temperature_C: 25
+    regime: adsorption
+    molar_mass_range_kg_mol: [2.1, 325]
+    observation: >-
+      Isocratic run of a mixture of four polystyrene standards (2100 to 325 000 u) just below
+      the critical composition predicted by the model. The authors describe retention as
+      sorption mode here. The 51 % acetonitrile share is the balance of a binary mixture and is
+      not printed in the text. Detector and flow for these isocratic runs are not repeated in
+      the paper; the general experimental section gives 0.2 mL/min.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: fitzpatrick2003application, locator: "Section 4.4, p. 61 (Fig. 6 shows the chromatograms); Section 3 for the column and temperature."}
+
+  - id: int-polystyrene-117
+    stationary_phase: c18-silica
+    column: {product: Discovery C18, vendor: Supelco, length_mm: 150, id_mm: 2.1, particle_um: 5, pore_A: 180}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 50}, {solvent: acetonitrile, percent: 50}]
+      percent_is_approximate: true
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [2.1, 325]
+    observation: >-
+      Approximately critical behaviour of a four-standard polystyrene mixture at 50 % THF in
+      acetonitrile. The model predicted a critical composition of 50.44 % THF with a critical
+      retention factor of 0.086. The authors say only "approximately critical", so the value is
+      entered as approximate; they note that true critical conditions would need temperature as
+      a fine-tuning parameter.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: fitzpatrick2003application, locator: "Section 4.4, pp. 61-62; Fig. 3a for the correlation; Fig. 6."}
+
+  - id: int-polystyrene-118
+    stationary_phase: c18-silica
+    column: {product: Discovery C18, vendor: Supelco, length_mm: 150, id_mm: 2.1, particle_um: 5, pore_A: 180}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 51}, {solvent: acetonitrile, percent: 49}]
+    temperature_C: 25
+    regime: exclusion
+    molar_mass_range_kg_mol: [2.1, 325]
+    observation: >-
+      Isocratic run of the same four-standard polystyrene mixture just above the predicted
+      critical composition. The authors report that retention has moved to exclusion mode. The
+      acetonitrile share is the balance of the binary mixture.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: fitzpatrick2003application, locator: "Section 4.4, p. 61; Fig. 6."}
+
+  - id: int-polystyrene-119
+    stationary_phase: bare-silica
+    column: {product: Nucleosil (column 1), vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 44.2}, {solvent: n-hexane, percent: 55.8}]
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [1, 135]
+    observation: >-
+      Retention times of polystyrene standards (1 to 135 kg/mol) were flat across molar mass at
+      this composition, so it is the critical point on silica. The same composition holds for
+      hydroxyl, aldehyde, acetal and acid terminated polystyrene, which allows the end-group
+      separations.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Section 3.1, Fig. 1 and Fig. 2, Table 1 (column 1) and Table 2."}
+
+  - id: int-polystyrene-120
+    stationary_phase: bare-silica
+    column: {product: Nucleosil (column 1), vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: 25
+    regime: exclusion
+    molar_mass_range_kg_mol: [1, 135]
+    observation: >-
+      In pure THF on silica the polystyrene standards elute in size exclusion order, and
+      hydroxyl-terminated polystyrene runs almost with the non-functional standard, so end
+      groups cannot be separated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Section 3.1, Fig. 1."}
+
+  - id: int-polystyrene-121
+    stationary_phase: bare-silica
+    column: {product: Nucleosil (column 1), vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 40}, {solvent: n-hexane, percent: 60}]
+    temperature_C: 25
+    regime: adsorption
+    molar_mass_range_kg_mol: [1, 135]
+    observation: >-
+      With less than 44.2 wt.% THF the retention time of polystyrene rises with molar mass
+      (adsorption order). At 40:60 hydroxyl-terminated polystyrene and non-functional
+      polystyrene of about three times higher mass co-elute, so the end-group separation is poor
+      in this mode.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Section 3.1, Fig. 1."}
+
+  - id: int-polystyrene-122
+    stationary_phase: bare-silica
+    column: {product: Nucleosil (column 1), vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 49}, {solvent: n-hexane, percent: 51}]
+    temperature_C: 13
+    regime: critical
+    observation: >-
+      Critical composition of THF and hexane at 13 degrees C on silica, used to test temperature
+      as a tuning parameter for aldehyde-terminated polystyrene. The Fig. 6 caption also prints
+      T=25 degrees C, which conflicts with the 13 degrees C in the text and the same caption;
+      the text value is entered.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Section 3.2.2, p. 3; Fig. 6a."}
+
+  - id: int-polystyrene-123
+    stationary_phase: bare-silica
+    column: {product: Nucleosil (column 1), vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 45}, {solvent: n-hexane, percent: 55}]
+    temperature_C: 75
+    regime: critical
+    observation: >-
+      Critical composition of THF and hexane at 75 degrees C on silica. Selectivity for
+      aldehyde-terminated polystyrene was about the same as at 13 degrees C. The Fig. 6 caption
+      also prints T=25 degrees C; the text value is entered.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Section 3.2.2, Fig. 6b."}
+
+  - id: int-polystyrene-124
+    stationary_phase: bare-silica
+    column: {product: Nucleosil (column 1), vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: toluene, percent: 83.9}, {solvent: n-hexane, percent: 16.1}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical composition of toluene and hexane on silica from the adsorbent table. In this
+      eluent acetal-terminated polystyrene is irreversibly adsorbed on silica.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 2 and Section 3.2.1."}
+
+  - id: int-polystyrene-125
+    stationary_phase: bare-silica
+    column: {product: Nucleosil (column 1), vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: dichloromethane, percent: 74.3}, {solvent: n-hexane, percent: 25.7}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical composition of dichloromethane and hexane on silica. Acetal-terminated
+      polystyrene is irreversibly adsorbed on silica in this eluent.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 2 and Section 3.2.1."}
+
+  - id: int-polystyrene-126
+    stationary_phase: bare-silica
+    column: {product: Nucleosil (column 1), vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: ethyl-acetate, percent: 38.0}, {solvent: n-hexane, percent: 62.0}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical composition of ethyl acetate and hexane on silica. This is the system chosen for
+      aldehyde and acid terminated polystyrene, limited to chains below 50 kg/mol because ethyl
+      acetate is a poor solvent for polystyrene.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 2; Section 3.2.2; Fig. 4 and Fig. 5."}
+
+  - id: int-polystyrene-127
+    stationary_phase: amino-silica
+    column: {product: Nucleosil (column 2), vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: toluene, percent: 81.7}, {solvent: n-hexane, percent: 18.3}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical composition of toluene and hexane on amino-silica from the adsorbent table.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 2."}
+
+  - id: int-polystyrene-128
+    stationary_phase: amino-silica
+    column: {product: Nucleosil (column 2), vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: dichloromethane, percent: 63.5}, {solvent: n-hexane, percent: 36.5}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical composition of dichloromethane and hexane on amino-silica; the best system for
+      acetal-terminated polystyrene. Aldehyde and acid terminated polystyrene are irreversibly
+      adsorbed on amino-silica in all eluents.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 2; Section 3.2.1; Fig. 3."}
+
+  - id: int-polystyrene-129
+    stationary_phase: amino-silica
+    column: {product: Nucleosil (column 2), vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 56.4}, {solvent: n-hexane, percent: 43.6}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical composition of THF and hexane on amino-silica from the adsorbent table.
+      Selectivity for functional polystyrene was very low.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 2; Section 3.2.1."}
+
+  - id: int-polystyrene-130
+    stationary_phase: amino-silica
+    column: {product: Nucleosil (column 2), vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: ethyl-acetate, percent: 50.0}, {solvent: n-hexane, percent: 50.0}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical composition of ethyl acetate and hexane on amino-silica from the adsorbent table.
+      The text remarks that this eluent is a poor one for polystyrene and leads to adsorption of
+      the chains, so the tabulated value should be treated with care.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 2; Section 3.2.1."}
+
+  - id: int-polystyrene-131
+    stationary_phase: c18-silica
+    column: {product: Prontosil (column 6), vendor: null, length_mm: 125, id_mm: 4, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 87.7}, {solvent: water, percent: 12.3}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical composition of polystyrene in THF and water on Prontosil octadecyl-silica, the
+      basis for PS-b-PEO runs on this column.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 5, Table 1 column 6."}
+
+  - id: int-polystyrene-132
+    stationary_phase: c18-silica
+    column: {product: Nucleosil (column 7), vendor: null, length_mm: 125, id_mm: 4, particle_um: 7, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 87.1}, {solvent: water, percent: 12.9}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical composition of polystyrene in THF and water on Nucleosil octadecyl-silica with
+      100 A pores.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 5, Table 1 column 7."}
+
+  - id: int-polystyrene-133
+    stationary_phase: c18-silica
+    column: {product: Nucleosil (column 8), vendor: null, length_mm: 125, id_mm: 4, particle_um: 7, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 87.4}, {solvent: water, percent: 12.6}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical composition of polystyrene in THF and water on Nucleosil octadecyl-silica with
+      300 A pores.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 5, Table 1 column 8."}
+
+  - id: int-polystyrene-134
+    stationary_phase: c18-silica
+    column: {product: Nucleosil (column 9), vendor: null, length_mm: 125, id_mm: 4, particle_um: 7, pore_A: 500}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 87.0}, {solvent: water, percent: 13.0}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical composition of polystyrene in THF and water on Nucleosil octadecyl-silica with
+      500 A pores; used for the PS-b-PEO chromatograms.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 5, Fig. 8, Table 1 column 9."}
+
+  - id: int-polystyrene-135
+    stationary_phase: c18-silica
+    column: {product: Nucleosil (column 10), vendor: null, length_mm: 125, id_mm: 4, particle_um: 7, pore_A: 1000}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 86.4}, {solvent: water, percent: 13.6}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical composition of polystyrene in THF and water on Nucleosil octadecyl-silica with
+      1000 A pores.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 5, Table 1 column 10."}
+
+  - id: int-polystyrene-136
+    stationary_phase: c18-silica
+    column: {product: 'Kromasil C-18, 100A', vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 52}, {solvent: acetonitrile, percent: 48}]
+      percent_is_approximate: true
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      The author reports that the critical range of polystyrene on the C-18 phase needs about 48
+      wt.-% acetonitrile in THF, which is close to the solubility limit of high molar mass
+      polystyrene. The exact composition is not a single sharp value; the plot series covers
+      52/48, 52.5/47.5 and 53/47 THF/acetonitrile, and Table 3 gives 52 wt.-% THF. Weights are
+      weight percent of the mixed eluent. The column in the figure caption is 2 x 150 x 7.5 mm
+      with a particle size printed as 5 "mm" (probably micrometres), while the experimental part
+      gives 300 x 7.5 mm; particle size left empty.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005adsorption, locator: "Results, THF/ACN eluents, p. 1920-1921, Fig. 5b and Table 3."}
+
+  - id: int-polystyrene-137
+    stationary_phase: c1-silica
+    column: {product: 'Kromasil 100A, C-1', vendor: null, length_mm: 150, id_mm: 7.5, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 45}, {solvent: acetonitrile, percent: 55}]
+      percent_is_approximate: true
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      On the trimethylsilyl phase the critical range is reached at about 55 wt.-% acetonitrile
+      in THF, where polystyrene of 100 kg/mol is only partly soluble and higher molar masses
+      hardly dissolve at 35 degrees C. The author calls it a range, so the composition is
+      approximate. The paper prints the particle size as 5 "mm" (probably micrometres), so it is
+      left empty.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005adsorption, locator: "Results, THF/ACN eluents, p. 1921, Fig. 5c."}
+
+  - id: int-polystyrene-138
+    stationary_phase: c18-silica
+    column: {product: 'Kromasil C-18, 100A', vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 50}, {solvent: methanol, percent: 50}]
+      percent_is_approximate: true
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      The critical range on the C-18 phase is reached with an eluent of 50 wt.-% methanol in
+      THF, far poorer than a theta solvent. Polystyrene of 37 kg/mol is only partly soluble
+      there and masses above 100 kg/mol are practically insoluble. No critical range was reached
+      on the C-1 phase. The paper states a range, so the composition is approximate; the
+      particle size is printed as 10 "mm" in the caption and is left empty.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005adsorption, locator: "Results, THF/methanol eluents, p. 1921-1922, Fig. 6a and Table 3."}
+
+  - id: int-polystyrene-139
+    stationary_phase: c18-silica
+    column: {product: Kromasil C18 100A plus Kromasil C18 300A in tandem, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 35}, {solvent: n-hexane, percent: 65}]
+      percent_is_approximate: true
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      The caption describes the tandem of two C18 columns (each 300 x 7.5 mm) as nearly critical
+      conditions of enthalpic partition for polystyrene, so the composition is approximate. With
+      a bare silica column in front to separate the polymer from its bulk solvent, retention
+      volumes shifted clearly. Molar masses of the standards are not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2016critical, locator: "Section 3 (columns, eluent, 25 degrees C), Fig. 3B and its caption."}
+
+  - id: int-polystyrene-140
+    stationary_phase: cyano-silica
+    column: {product: CN-Micropak, vendor: Varian, length_mm: 250, id_mm: 2, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-2-4-trimethylpentane, percent: 92.86}, {solvent: dichloromethane, percent: 7.14}]
+    temperature_C: null
+    regime: adsorption
+    molar_mass_range_kg_mol: [0.6, 0.73]
+    observation: >-
+      Oligomers of the two polystyrene standards (nominal molar mass 600 and 730) are retained
+      and resolved, and log k' rises linearly with degree of polymerization (adsorption order).
+      Percentages are calculated from the stated volume ratio 13:1 (PS600); 12:1 (7.69 %
+      dichloromethane) was used for PS730. The temperature is given only as ambient. The
+      isooctane is named isooctane in the paper, entered as 2,2,4-trimethylpentane.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: lai1982separation, locator: "Experimental (HPLC), Figs. 1, 2 and 5."}
+
+  - id: int-polystyrene-141
+    stationary_phase: cyano-silica
+    column: {product: CN-Micropak, vendor: Varian, length_mm: 250, id_mm: 2, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: dichloromethane, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      In pure dichloromethane the nitrile phase acts as a size exclusion medium; a mixture of
+      the 196 kg/mol standard and PS730 was cleanly separated. Flow was 10 mL/h as stated (ml/h
+      in the paper). Temperature given only as ambient for the isocratic runs.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: lai1982separation, locator: "Results and discussion, Fig. 6, and Experimental (HPLC)."}
+
+  - id: int-polystyrene-142
+    stationary_phase: bare-silica
+    column: {product: Nova-Pak, vendor: Waters, length_mm: 150, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 40.7}, {solvent: n-hexane, percent: 59.3}]
+      percent_is_approximate: true
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical composition found from gradient elution (eluent at the column outlet where
+      molar-mass-independent elution starts), not from isocratic runs. Temperature printed
+      garbled in the cached text, so not entered here.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: brun2010characterization, locator: "Table 1, Fig. 1 and Section 2.2."}
+
+  - id: int-polystyrene-143
+    stationary_phase: c18-silica
+    column: {product: Nova-Pak, vendor: Waters, length_mm: 300, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 49.2}, {solvent: acetonitrile, percent: 50.8}]
+      percent_is_approximate: true
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Gradient-derived critical composition on the reversed-phase column, acetonitrile to THF.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: brun2010characterization, locator: "Table 1, Fig. 2."}
+
+  - id: int-polystyrene-144
+    stationary_phase: ps-dvb
+    column: {product: PL Gel Mixed A, vendor: Polymer Laboratories, length_mm: 300, id_mm: 7.5, particle_um: 20, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 71.5}, {solvent: n-hexane, percent: 28.5}]
+    temperature_C: 25
+    regime: exclusion
+    molar_mass_range_kg_mol: [7.6, 15]
+    observation: >-
+      At the PEO critical composition, PS standards of 7.6, 12 and 15 kg/mol elute in size
+      exclusion order, larger ones earlier.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: beaudoin2006polystyrene, locator: "Section 3.2, Fig. 4."}
+
+  - id: int-polystyrene-145
+    stationary_phase: c18-silica
+    column: {product: Macrosphere RP 300, vendor: Alltech, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 87.4}, {solvent: water, percent: 12.6}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical conditions for PS; homopolystyrene samples of different molar masses eluted at
+      one volume. Composition said to be similar to a literature value for a similar column.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: beaudoin2006polystyrene, locator: "Section 2.4, Section 3.2.4."}
+
+  - id: int-polystyrene-146
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.0, particle_um: 7, pore_A: 1000}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 52}, {solvent: tetrahydrofuran, percent: 48}]
+      percent_is_approximate: true
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      Polystyrene homopolymer (Mw 240 kg/mol by the authors' calibration against polystyrene
+      standards). Composition at elution in a 10 min linear gradient from acetonitrile to THF,
+      taken as an estimate of the critical composition. The isocratic run next to it was 51/49
+      (Table 2).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bashir2012predicting, locator: "Section 4, Fig. 2, Table 1 and Table 2 (column a)."}
+
+  - id: int-polystyrene-147
+    stationary_phase: bare-silica
+    column: {product: Nucleosil, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: null
+      components: [{solvent: chloroform, percent: 100}]
+    temperature_C: 35
+    regime: not_retained
+    observation: >-
+      Polystyrene is stated not to adsorb from chloroform on the polar Nucleosil column. The
+      paper does not say whether it elutes in exclusion or critical order.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: leinweber2016characterization, locator: "Section 2.3 for the column and temperature, Section 3 (gradient chromatography paragraph)."}
+
+  - id: int-polystyrene-148
+    stationary_phase: bare-silica
+    column: {product: Nucleosil, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: 35
+    regime: exclusion
+    observation: >-
+      In THF polystyrene elutes before the hold-up volume of the column, which the authors read
+      as absence of strong enthalpic interaction.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: leinweber2016characterization, locator: "Section 2.3 for the column, Section 3 (gradient chromatography paragraph)."}
+
+  - id: int-polystyrene-149
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300Å, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 49.5}, {solvent: acetonitrile, percent: 50.5}]
+    temperature_C: 31.5
+    regime: critical
+    molar_mass_range_kg_mol: [2.59, 72.45]
+    observation: >-
+      Critical conditions of protonated polystyrene. Standards of six molar masses elute at one
+      elution volume. The range is the peak molar mass (Mp) of the standards used. The column
+      temperature quoted belongs to the establishment of the critical conditions with instrument
+      1.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012comprehensive, locator: "Section 2.3 for column and temperature, Section 3.1 and Fig. 1a for the composition."}
+
+  - id: int-polystyrene-150
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300Å, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 60}, {solvent: acetonitrile, percent: 40}]
+    temperature_C: 31.5
+    regime: exclusion
+    molar_mass_range_kg_mol: [2.59, 72.45]
+    observation: >-
+      Protonated polystyrene standards show size exclusion order in the stronger eluent on the
+      way to the critical diagram.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012comprehensive, locator: "Section 2.3, Section 3.1 and Fig. 1a."}
+
+  - id: int-polystyrene-151
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300Å, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 47}, {solvent: acetonitrile, percent: 53}]
+    temperature_C: 31.5
+    regime: adsorption
+    molar_mass_range_kg_mol: [2.59, 72.45]
+    observation: >-
+      Protonated polystyrene standards show adsorption order in the weaker eluent of the
+      critical diagram.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012comprehensive, locator: "Section 2.3, Section 3.1 and Fig. 1a."}
+
+  - id: int-polystyrene-152
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Si 300Å, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 23}, {solvent: cyclohexane, percent: 77}]
+    temperature_C: 30
+    regime: exclusion
+    molar_mass_range_kg_mol: [2.59, 72.45]
+    observation: >-
+      At the critical composition of deuterated polystyrene on silica, the protonated standards
+      elute in size exclusion order.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012comprehensive, locator: "Section 3.4 and Fig. 4b."}
+
+  - id: int-polystyrene-153
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300Å, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 47}, {solvent: acetonitrile, percent: 53}]
+    temperature_C: 41
+    regime: adsorption
+    observation: >-
+      At 41 C in THF/acetonitrile 47:53 the protonated standards show adsorption behaviour
+      (instrument 2, Fig. 7a).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012comprehensive, locator: "Section 3.7 and Fig. 7a."}
+
+  - id: int-polystyrene-154
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300Å, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 47}, {solvent: acetonitrile, percent: 53}]
+    temperature_C: 45
+    regime: adsorption
+    observation: >-
+      At 45 C the protonated standards elute in adsorption order in THF/acetonitrile 47:53 (Fig.
+      7c).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012comprehensive, locator: "Section 3.7 and Fig. 7c."}
+
+  - id: int-polystyrene-155
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300Å, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 47}, {solvent: acetonitrile, percent: 53}]
+    temperature_C: 54
+    regime: critical
+    observation: >-
+      At 54 C the protonated standards elute at critical conditions in THF/acetonitrile 47:53
+      (Fig. 7b). The same composition is adsorptive at 31.5 C.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012comprehensive, locator: "Section 3.7 and Fig. 7b."}
+
+  - id: int-polystyrene-156
+    stationary_phase: c18-silica
+    column: {product: µBondapak C18, vendor: Waters, length_mm: 300, id_mm: 3.9, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Polystyrene standards elute before the unretarded position on the reversed-phase column in
+      THF, in size exclusion order; only the styrene monomer is retained. The authors derive
+      that exclusion starts near a molar mass of 200 and is total near 17 000 g/mol. The text
+      gives a column temperature that is garbled in the cached text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: vandermaeden1978oligomer, locator: "Experimental (columns), Results and discussion, Size-exclusion effect, Figs. 10 and 11."}
+
+  - id: int-polystyrene-157
+    stationary_phase: c18-silica
+    column: {product: Kromasil C18, vendor: null, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: dichloromethane, percent: 53}, {solvent: acetonitrile, percent: 47}]
+    temperature_C: 53.3
+    regime: critical
+    molar_mass_range_kg_mol: [2.5, 113]
+    observation: >-
+      Six polystyrene standards (Mw 2.5 to 113 kg/mol) co-elute at about 53 C in this eluent,
+      and 53.3 C was used as the critical temperature of linear polystyrene. At this temperature
+      the broad polystyrene precursor gives a sharp peak, and branched polystyrene is separated
+      by number of branches. Only the temperature is varied to reach the critical point; the
+      composition is fixed.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: im2006separation, locator: "Section 2.3, Section 3 and Fig. 6."}
+
+  - id: int-polystyrene-158
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 300-5, vendor: Macherey & Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 18}, {solvent: cyclohexane, percent: 82}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical point of polystyrene on a set of two silica columns (shown in a critical diagram,
+      Fig. 1a). Polyisoprene then elutes in size exclusion mode, so the polyisoprene block of
+      PS-b-PI is analysed. The text says "vol.-%"; temperature is not stated in the text, and
+      the columns are two in series.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mass2008two, locator: "Results and Discussion, Fig. 1a; Experimental Part, Columns."}
+
+  - id: int-polystyrene-159
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300-5, vendor: Macherey & Nagel, length_mm: 250, id_mm: 4, particle_um: 5, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 91.5}, {solvent: cyclohexane, percent: 8.5}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      At the critical composition of polyisoprene on C18, polystyrene (and the polystyrene block
+      of the copolymer) elutes in size exclusion mode; polystyrene molar masses of the
+      precursors agreed with size exclusion values. Temperature is not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mass2008two, locator: "Results and Discussion, Analyses at Critical Conditions for PI, Figs. 1b, 5, 6."}
+
+  - id: int-polystyrene-160
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-2-4-trichlorobenzene, percent: 100}]
+    temperature_C: null
+    regime: not_retained
+    molar_mass_range_kg_mol: [0.687, 0.687]
+    observation: >-
+      A low molar mass polystyrene (Mw 0.687 kg/mol) was used to measure the void volume of the
+      HPLC dimension, because it is not retained and elutes with the initial TCB mobile phase.
+      Column identity and run temperature of this measurement are not stated separately.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ginzburg2010high, locator: "Section 3, void volume paragraph; Fig. 6."}
+
+  - id: int-polystyrene-161
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Si 300 (two columns in series), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 17.8}, {solvent: cyclohexane, percent: 82.2}]
+    temperature_C: 30
+    regime: critical
+    molar_mass_range_kg_mol: [18.3, 78.2]
+    observation: >-
+      Critical point of adsorption of polystyrene found with standards of 18.3, 38, 53.2 and
+      78.2 kg/mol, which eluted at one retention volume. Used to make the polystyrene block
+      invisible when analysing polystyrene-b-polyisoprene. The degree sign and the micro sign
+      are lost in the cached text (30C, 5 m), so temperature and particle size are read, not
+      printed.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012analysis, locator: "Section 2.2 for column and temperature, Section 3.1 and Fig. 1A for the critical diagram."}
+
+  - id: int-polystyrene-162
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Si 300 (two columns in series), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 20}, {solvent: cyclohexane, percent: 80}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Size exclusion behaviour of the polystyrene standards at a THF content above the critical
+      point. Temperature and particle size are read from garbled text, as in the critical
+      record.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012analysis, locator: "Section 3.1 and Fig. 1A."}
+
+  - id: int-polystyrene-163
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Si 300 (two columns in series), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 15}, {solvent: cyclohexane, percent: 85}]
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      Liquid adsorption chromatography of the polystyrene standards at a THF content below the
+      critical point. Temperature and particle size are read from garbled text, as in the
+      critical record.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012analysis, locator: "Section 3.1 and Fig. 1A."}
+
+  - id: int-polystyrene-164
+    stationary_phase: c18-silica
+    column: {product: null, vendor: null, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: dichloromethane, percent: 100}]
+    temperature_C: 25
+    regime: exclusion
+    molar_mass_range_kg_mol: [2.35, 929]
+    observation: >-
+      In pure dichloromethane the polystyrene standards elute by size exclusion on each of the
+      C18 columns (7, 50 and 100 nm pores, and the pellicular one), and these elution volumes
+      (Table 2) serve as the unretained volume for capacity factors. The range is the standards
+      listed for Table 2. Pore size differs between columns and Table 1 is garbled in the cached
+      text, so no single pore size is entered.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: shalliker1994comparison, locator: "Section 2 for columns and temperature, Section 3 and Table 2 for the size-exclusion volumes."}
+
+  - id: int-polystyrene-165
+    stationary_phase: bare-silica
+    column: {product: Hypersil, vendor: Supelco, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: 120}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 76.5}, {solvent: n-hexane, percent: 23.5}]
+    temperature_C: 25
+    regime: exclusion
+    molar_mass_range_kg_mol: [4.92, 325]
+    observation: >-
+      At the PMMA critical conditions on bare silica, three PS standards (4920, 52 400, 325 000)
+      eluted in size exclusion order with the largest first.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: vanhulst2010comprehensive, locator: "Section 3.1, p. 1416 to 1417."}
+
+  - id: int-polystyrene-166
+    stationary_phase: c18-silica
+    column: {product: null, vendor: Supelco, length_mm: null, id_mm: null, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: acetonitrile, percent: 51.5}, {solvent: tetrahydrofuran, percent: 48.5}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical composition for PS on a C18 column with ACN/THF, located first by gradient runs
+      of different steepness and then isocratically between 48 and 52 % ACN (Fig. 2). The text
+      does not say which of the two C18 columns was used for this step, so the column is left
+      open. Temperature given globally for all analyses.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: vanhulst2010comprehensive, locator: "Section 3.1, p. 1417, Fig. 2."}
+
+  - id: int-polystyrene-167
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Si 300, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: n-hexane, percent: 55}, {solvent: tetrahydrofuran, percent: 45}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical adsorption point of polystyrene standards, which elute at about the same volume
+      regardless of molar mass (void volume given as 3.4 mL). Mixtures were prepared by volume.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2011characterization, locator: "Experimental, Liquid Chromatography, p. 1223. Results and Discussion p. 1224, Fig. 3a."}
+
+  - id: int-polystyrene-168
+    stationary_phase: c18-silica
+    column: {product: Jupiter Octadecyl, vendor: Phenomenex, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: methanol, percent: 41}, {solvent: tetrahydrofuran, percent: 59}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      At the critical composition of PDMS, polystyrene standards elute in size exclusion mode
+      with a molar mass dependence, which is used to calibrate the PS block length.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2011characterization, locator: "Results and Discussion, p. 1225, Fig. 7b and Fig. 8."}
+
+  - id: int-polystyrene-169
+    stationary_phase: c18-silica
+    column: {product: Nucleosil-C18, vendor: Alltech, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: dichloromethane, percent: 80}, {solvent: acetonitrile, percent: 20}]
+    temperature_C: null
+    regime: exclusion
+    molar_mass_range_kg_mol: [3.6, 2890]
+    observation: >-
+      The eluent that retains polyisoprene is a good solvent for polystyrene, which therefore
+      elutes before the injection solvent peak in size exclusion order, the high molar mass
+      first. Three Nucleosil C18 columns of 1000, 500 and 100 A pore size were coupled to
+      improve the SEC region. The column temperature was programmed (see the method), so no
+      single temperature is entered.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: lee2000characterization, locator: "SEC-TGIC simultaneous separation section, Fig. 4a."}
+
+  - id: int-polystyrene-170
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18, vendor: Macherey & Nagel, length_mm: null, id_mm: null, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 50}, {solvent: acetonitrile, percent: 50}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Isocratic elution of polystyrene standards in THF-acetonitrile 50:50 v/v on the C18 column
+      showed size exclusion behaviour. Raising the acetonitrile content moved polystyrene into
+      adsorption mode, but the paper gives no composition for that. Temperature is room
+      temperature, not stated numerically. The standards were 19.6, 83.5 and 771 kg/mol, but the
+      text does not say which were run in this test.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: braun1999phase, locator: "Results and discussion, p. 951; HPLC measurements, p. 950 for the column."}
+
+  - id: int-polystyrene-171
+    stationary_phase: c18-silica
+    column: {product: Symmetry C18, vendor: Waters, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 88.5}, {solvent: water, percent: 11.5}]
+    temperature_C: 30
+    regime: critical
+    molar_mass_range_kg_mol: [0.58, 33]
+    observation: >-
+      Critical point of adsorption of polystyrene standards (Mp 580 to 33000 g/mol) on C18. At
+      this composition the standards elute at the same volume irrespective of molar mass (2.91
+      mL in the blends). Eluent was premixed by volume; flow 0.5 mL/min.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012characterization, locator: "Experimental, HPLC section (p. 164); Results and Discussion, Fig. 1 and p. 164; Fig. 3 caption."}
+
+  - id: int-polystyrene-172
+    stationary_phase: c18-silica
+    column: {product: Symmetry C18, vendor: Waters, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 87}, {solvent: water, percent: 13}]
+    temperature_C: 30
+    regime: exclusion
+    molar_mass_range_kg_mol: [0.58, 33]
+    observation: >-
+      Polystyrene standards on the C18 column in THF-water 87:13 v/v show size exclusion
+      behaviour in the critical diagram (Fig. 1).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012characterization, locator: "Results and Discussion, p. 164; Fig. 1 caption."}
+
+  - id: int-polystyrene-173
+    stationary_phase: c18-silica
+    column: {product: Symmetry C18, vendor: Waters, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 90}, {solvent: water, percent: 10}]
+    temperature_C: 30
+    regime: adsorption
+    molar_mass_range_kg_mol: [0.58, 33]
+    observation: >-
+      Polystyrene standards on the C18 column in THF-water 90:10 v/v show adsorption (LAC)
+      behaviour in the critical diagram (Fig. 1).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012characterization, locator: "Results and Discussion, p. 164; Fig. 1 caption."}
+
+  - id: int-polystyrene-174
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Si 300-5, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 17.8}, {solvent: cyclohexane, percent: 82.2}]
+    temperature_C: 30
+    regime: critical
+    molar_mass_range_kg_mol: [3.4, 130]
+    observation: >-
+      PS standards of 3.4 to 130 kg/mol (Mp) eluted at one retention volume at this composition,
+      which the authors take as the critical condition of PS on silica. Flow 0.5 mL/min, ELSD.
+      The temperature is printed as "301C" in the cached text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2010characterisation, locator: "Section 2.2 for the columns, flow and temperature, Section 3 p. 3496 for the composition, Section 2.1 for the standards."}
+
+  - id: int-polystyrene-175
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300-5, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 91.5}, {solvent: cyclohexane, percent: 8.5}]
+    temperature_C: 30
+    regime: exclusion
+    molar_mass_range_kg_mol: [3.4, 130]
+    observation: >-
+      At the critical composition of PI on C18, PS standards eluted in size exclusion order,
+      with lower molar mass eluting later. The range is the Mp of the PS in blends 6 to 10.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2010characterisation, locator: "Section 3 p. 3498, Tables 2 and 5."}
+
+  - id: int-polystyrene-176
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300 Å-5 µm and C18 1000 Å-7 µm, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-4-dioxane, percent: 100}]
+    temperature_C: 54
+    regime: exclusion
+    molar_mass_range_kg_mol: [3.5, 125]
+    observation: >-
+      At the polyisoprene critical conditions the polystyrene standards (Mw 3.5 to 125 kg/mol)
+      eluted in size exclusion order, lower molar masses later. They served to build a
+      calibration curve for the PS block of the copolymers. Temperature degree sign and µm are
+      read as in the polyisoprene record.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2014hplc, locator: "Results and Discussion p. 47 and Fig. 1 caption."}
+
+  - id: int-polystyrene-177
+    stationary_phase: bare-silica
+    column: {product: Uptisphere Strategy SI Prep-LC, vendor: Interchim, length_mm: 250, id_mm: 10, particle_um: 10, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 50}, {solvent: toluene, percent: 50}]
+    temperature_C: 40
+    regime: exclusion
+    observation: >-
+      Polystyrene standards elute by size exclusion in isocratic THF/toluene 50:50, and the
+      calibration curve is the same as in pure THF, so toluene does not affect PS elution. The
+      authors checked this with several molar masses before developing the gradient. The
+      supporting figure with the curves is not in the cached text and the oven temperature is
+      the one given for the LC LCDG runs.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-03', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: rollet2025characterization, locator: "Results and Discussion, LC LCDG, paragraph on calibration curves (Fig. S2, supporting information); Experimental, LC LCDG."}
+
+  - id: int-polystyrene-178
+    stationary_phase: bare-silica
+    column: {product: Nucleosil-Si (300 A), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: n-hexane, percent: 60}, {solvent: tetrahydrofuran, percent: 40}]
+    temperature_C: 55
+    regime: critical
+    observation: >-
+      Polystyrene standards (2.1, 51 and 97.2 kg/mol) elute at the same volume at this
+      composition, which the authors take as the critical condition for polystyrene. Flow rate
+      0.5 mL/min, UV at 254 nm. The 250 x 4 mm size is that given for the normal-phase gradient
+      column Nucleosil-Si; the critical-conditions text and figures name a Nucleosil Si 300 A
+      column without dimensions, so the identity of the two is assumed.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-03', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: smigovecljubic2012separation, locator: "Section 2.4.2 for the standards, Section 3.5 and Fig. 8 for the composition, Section 2.4.1 for the column dimensions."}

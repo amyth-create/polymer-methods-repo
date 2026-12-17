@@ -1,0 +1,69 @@
+id: MTH-0424
+title: Block and random EO/PO copolyethers at the critical point of PEO, acetonitrile/water on C18 silica
+summary: Under the PEO critical conditions the PEO blocks do not contribute to retention, so EO-PO block
+  copolymers separate by the size of the PPO block. A random EO/PO copolymer elutes earlier than a block
+  copolymer of similar overall composition, which distinguishes the two sequence types.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide-block-poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: PEO outer blocks vanish at the PEO critical point and the chains elute according to the PPO
+    block, with oligomer-resolved zones (Figs. 5 and 6).
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Two-block copolymers carrying a terminal butyl group show the PPO block distribution, shifted
+    to higher retention by the OC4H9 end (Fig. 4).
+goals:
+- block_copolymer_analysis
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: RP-18
+    vendor: Chrompak
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 42
+      B: 58
+  flow_mL_min: 1
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Conditions of Figs. 4 to 7 are stated as the Fig. 3 conditions. The 298 K is the apparatus statement.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: null
+detection:
+- type: ri
+  settings: RIDK 101 differential refractometer.
+results:
+  elution_order: null
+  observations: A random copolymer HO(PEO)30(PPO)11OH emerges sooner than a block copolymer of similar
+    composition (Fig. 7). The authors could not find the PPO critical point on this column.
+pitfalls: Unmodified silanol sites of the reversed phase interact strongly with PEO, which limited the
+  work on this column.
+references:
+- key: gorshkov1990chromatographic
+  locator: Results and Discussion, Figs. 4 to 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

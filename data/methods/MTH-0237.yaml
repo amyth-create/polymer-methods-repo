@@ -1,0 +1,104 @@
+id: MTH-0237
+title: LC x SEC of RAFT-made hydroxy-functional PMMA samples, 50 percent acetonitrile in dichloromethane
+  on bare silica
+summary: Two RAFT-synthesised PMMA samples (VL37A and VL37B) are analysed by comprehensive LC x SEC with
+  50 percent acetonitrile in dichloromethane in the first dimension on bare silica and THF size exclusion
+  in the second. Non-, mono- and (for VL37B) di-hydroxy chains are quantified with UV at 300 nm and calibrated
+  ELSD.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 1 non-functional PMMA and peak 2 mono-hydroxy PMMA in VL37A, with a di-hydroxy peak
+    in VL37B. Peaks of very low molar mass and residual RAFT agent were seen by UV in VL37A.
+goals:
+- end_group_functionality
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Hypersil bare silica, home-packed
+    vendor: ThermoQuest
+    length_mm: 150
+    id_mm: 1.0
+    particle_um: 3
+    pore_A: 100
+    count: 2
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: dichloromethane
+    elution: isocratic
+    isocratic:
+      A: 50
+      B: 50
+  flow_mL_min: 0.004
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Column temperature is given as room temperature only. Other conditions as in the 48 percent method.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PLgel 5 um 100 A
+    vendor: Polymer Laboratories
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  - stationary_phase: sec-packing-unspecified
+    product: oligoPore 100 A
+    vendor: Polymer Laboratories
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: 6
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 0.9
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Fresh non-stabilized THF. The two 50 mm columns were used in series.
+modulation:
+  type: comprehensive
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: Ten-port valve with two equal loops, sizes between 4 and 40 uL; the loop used for this run is
+    not stated.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: uv
+  settings: 300 nm; 220 nm also used
+- type: elsd
+  settings: 62 C, N2 pressure 2.2 bar; calibrated with plateau method
+results:
+  elution_order: null
+  observations: Weight and mole fractions of non-, mono- and di-functional chains are given in Tables
+    3 and 4 from calibrated ELSD and from UV.
+pitfalls: null
+references:
+- key: jiang2005comprehensive
+  locator: Section 3.4, Fig. 6 and Fig. 7 captions, Tables 3 and 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,19 @@
+id: poly-3-hexylthiophene
+name: Poly(3-hexylthiophene)
+abbreviations: []
+synonyms: []
+class: other
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*c1sc(*)cc1CCCCCC"
+repeat_units: [3-hexylthiophene]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: regioregular oligomers, called (3HT)n in the paper; bromine end groups
+curation_status: draft

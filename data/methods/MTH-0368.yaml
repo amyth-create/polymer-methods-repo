@@ -1,0 +1,78 @@
+id: MTH-0368
+title: Gradient elution of polystyrene on a 300 A C18 column with dichloromethane and methanol (Serva)
+summary: Same gradient system as on the 120 A column but with a 300 A C18 column. Polymer of 50 kg/mol
+  and below adsorbs, 110 kg/mol elutes at its solubility composition and 410 and 929 kg/mol give two peaks,
+  one at the solubility composition and one below it (pre-elution).
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 9
+  - 929
+  behaviour: The exclusion limit is just under 110 kg/mol. Below 50 kg/mol adsorption is seen, above the
+    limit the pre-eluted share of polymer rises with molar mass and with flow rate.
+goals:
+- molar_mass_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: Serva C18 300 A
+    vendor: Serva
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 50
+        B: 50
+    - time_min: 25
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 0.5
+  temperature_C: 25.0
+  dwell_volume_mL: null
+  notes: Gradient as for the first column (2 % per minute, 50 % start calculated to 25 min). Fig. 6 shows
+    the effect of flow rates from 0.5 to 2.0 mL/min on the 410 kg/mol standard on this column. The degree
+    sign is lost in the cached text for the temperature.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: Sample load 0.5 ug per injection.
+detection:
+- type: uv
+  settings: 262 nm variable-wavelength UV-VIS
+results:
+  elution_order: null
+  observations: Two distinct peaks for 410 and 929 kg/mol (Fig. 4), the later one near the solubility
+    composition. Plate number 5000.
+pitfalls: Same pre-elution and band broadening for polymer above the pore exclusion limit as on the smaller-pore
+  column.
+references:
+- key: shalliker1991reversed
+  locator: Experimental p. 159, Fig. 2b, Fig. 4, Fig. 5, Fig. 6, Table I.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

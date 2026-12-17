@@ -1,0 +1,19 @@
+id: adrian2000two
+type: journal_article
+title: Two-dimensional chromatography of complex polymers Part 1. Analysis of a graft copolymer by two-dimensional
+  chromatography with on-line FTIR detection
+authors:
+- Adrian, J.
+- Esser, E.
+- Hellmann, G.
+- Pasch, H.
+year: 2000
+container: Polymer
+volume: '41'
+pages: 2439-2449
+doi: 10.1016/s0032-3861(99)00402-4
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0055, int-poly-n-butyl-acrylate-001, int-polybutadiene-002, int-polystyrene-021. Not entered: Flow rates and temperatures are not stated. Retention positions, molar masses of the fractions and the FTIR band results are mostly in the contour plots and spectra (Figs. 3 to 10). No record was made for the PS-PB block copolymer itself, since its elution depends on the composition and no single regime is stated."

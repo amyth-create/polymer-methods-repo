@@ -1,0 +1,82 @@
+id: MTH-0020
+title: Styrene-butadiene copolymers by chemical composition, gradient from acetonitrile to tetrahydrofuran
+  on C8 silica
+summary: Polystyrene, polybutadiene and five statistical styrene-butadiene copolymers of narrow composition
+  distribution are separated by styrene content in a linear gradient from acetonitrile to tetrahydrofuran
+  on a reversed-phase C8 column. Each copolymer elutes at its own critical point of adsorption, independent
+  of molar mass, which gives a calibration of composition against eluent composition.
+analytes:
+- polymer: poly-styrene-co-butadiene
+  molar_mass_range_kg_mol: null
+  behaviour: Peaks 2 to 6 for 50, 36, 23.5, 16 and 5.2 mol% styrene.
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 1.
+- polymer: polybutadiene
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 7.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c8-silica
+    product: SymmetryShield RP8
+    vendor: Waters
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: 5
+    pore_A: 90
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 20
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 35
+  dwell_volume_mL: 0.6
+  notes: Waters Alliance 2690. The dwell volume is the lag volume to the column inlet given in the paper.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: Unstabilised tetrahydrofuran. Concentration 0.2 % (v/v as printed).
+detection:
+- type: elsd
+  settings: Alltech Model 500 with LTA module, drift tube 40 °C, nitrogen 1.75 L/min
+- type: dad
+  settings: Waters 996, used to monitor the eluent composition online
+results:
+  elution_order: Polystyrene first, then the copolymers in order of falling styrene content, polybutadiene
+    last, as the peaks are numbered in Fig. 11.
+  observations: The copolymers were made by emulsion polymerisation at low conversion and have similar
+    molar masses. The calibration of styrene content against eluent composition at elution is given only
+    as a plot (Fig. 12).
+pitfalls: All samples are insoluble in pure acetonitrile and separate as a second phase at the injection
+  point. The method works because each copolymer redissolves before its critical composition is reached.
+references:
+- key: brun2002gradient
+  locator: Section 2 for system, columns, flow, sample and detectors. Figs. 11 and 12 and Section 4.1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,102 @@
+id: MTH-0534
+title: End-group-selective SEC of PLA and PLGA, TEA to formic acid gradient in neat ethyl acetate on a
+  Luna HILIC diol column
+summary: Proof-of-principle esSEC on a 2.0 mm i.d. diol HILIC column with ethyl acetate and a triethylamine-to-formic-acid
+  gradient, run with a shallow (6 min) and a steep (1 min) transition. Acid-terminated chains are strongly
+  retained with TEA, and retention in neat ethyl acetate includes an adsorption contribution beyond size
+  exclusion.
+analytes:
+- polymer: poly-lactic-acid
+  molar_mass_range_kg_mol: null
+  behaviour: Ester-terminated PLA elutes as in SEC; acid-terminated PLA is retained until the formic acid
+    gradient.
+- polymer: poly-lactide-co-glycolide
+  molar_mass_range_kg_mol: null
+  behaviour: Acid-terminated samples a-L50-S and a-L50-M compared under shallow and steep gradients.
+goals:
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: diol-silica
+    product: Luna HILIC
+    vendor: Phenomenex
+    length_mm: 150
+    id_mm: 2.0
+    particle_um: 3
+    pore_A: 200
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: ethyl-acetate
+    - label: B
+      solvent: ethyl-acetate
+    additives:
+    - name: triethylamine
+      amount: 0.1% (v/v)
+      in: A
+    - name: formic acid
+      amount: 0.1% (v/v)
+      in: B
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 1
+      percent:
+        A: 100
+        B: 0
+    - time_min: 7
+      percent:
+        A: 0
+        B: 100
+    - time_min: 8
+      percent:
+        A: 0
+        B: 100
+    - time_min: 9
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 0.2
+  temperature_C: 23
+  dwell_volume_mL: null
+  notes: This is the shallow gradient. The steep gradient uses the same eluents with times 0.0-3.0-4.0-8.0-9.0-10.0
+    min at 0-0-100-100-0-0 % B. Other runs replaced ethyl acetate by THF or EA/THF mixtures (0 to 40 %
+    THF); the data for those are in figures only. The pore size 200 A is stated in the text.
+sample:
+  solvent: ethyl-acetate
+  concentration_mg_mL: 1.0
+  injection_volume_uL: 1.0
+  dissolution: null
+detection:
+- type: elsd
+  settings: Evaporative light scattering detector of the Agilent 1290 system; no settings given.
+results:
+  elution_order: Ester-terminated chains first, acid-terminated chains after the formic acid ramp.
+  observations: In neat ethyl acetate the Mn of e-L100-S by esSEC (12.6 kDa) was below the SEC value (16.0
+    kDa), pointing to an adsorption contribution. Shallow gradients gave similar apex positions for samples
+    of different molar mass and tailing that grew with molar mass, steep gradients gave narrower peaks
+    and molar mass dependent apexes.
+pitfalls: THF alone suppresses retention of acid-terminated chains, so end-group discrimination is lost.
+references:
+- key: serizawa2026end
+  locator: Section 2.3.3 and Section 3.1, Figs. 1 and 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

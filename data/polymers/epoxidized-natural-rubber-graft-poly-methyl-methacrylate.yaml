@@ -1,0 +1,19 @@
+id: epoxidized-natural-rubber-graft-poly-methyl-methacrylate
+name: Epoxidized natural rubber-graft-poly(methyl methacrylate)
+abbreviations: []
+synonyms: []
+class: other
+architecture: graft_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [isoprene, epoxidized-isoprene, methyl-methacrylate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Emulsion grafted ENR50, samples M1 to M10
+curation_status: draft

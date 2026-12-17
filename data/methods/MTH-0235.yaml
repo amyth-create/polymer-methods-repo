@@ -1,0 +1,82 @@
+id: MTH-0235
+title: Functionality separation of nitroxide-mediated polystyrenes at critical conditions in pure DMF
+  on C18 columns at 72 C
+summary: Polystyrene chains from nitroxide-mediated polymerisation are separated by end group at the critical
+  point of the polystyrene backbone, which is reached in pure DMF by setting the column temperature to
+  72 C. Non-functional, monofunctional and difunctional chains elute at different volumes independent
+  of chain length, which allows the living chain fraction to be calculated from peak areas.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3.7
+  - 52.4
+  behaviour: Species with carboxylic acid, nitroxide or hydroxyl end groups elute at distinct volumes
+    around the non-functional chain. Non-functional and monofunctional chains elute independent of molar
+    mass, while some difunctional chains show a weak molar mass dependence. The range is the number-average
+    molar mass of the synthesised samples in Table 1.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleodur C18 Gravity
+    vendor: Macherey & Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 3
+    pore_A: 110
+  - stationary_phase: c18-silica
+    product: Nucleodur C18 Gravity
+    vendor: Macherey & Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 110
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: n-n-dimethylformamide
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 0.8
+  temperature_C: 72
+  dwell_volume_mL: null
+  notes: The two columns were used in series with the injection loop, columns and RI detector in the same
+    oven. A Varian PL-GPC 120 apparatus with an Agilent 1100 pump was used. The paper also describes a
+    two-dimensional set-up (first dimension at 0.04 mL/min, THF size exclusion second dimension at 4 mL/min,
+    two 200 uL loops) used for Fig. 15 only, without a stated first-dimension temperature; it is not staged
+    as a separate method.
+sample:
+  solvent: n-n-dimethylformamide
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: About 0.5 wt.% in DMF, filtered through a 0.2 um Nylon filter.
+detection:
+- type: ri
+  settings: null
+results:
+  elution_order: Elution volumes for the main species are given in the text for the samples, for example
+    hydroxy-terminated chains at about 4.56 mL, carboxylic-acid-terminated chains at about 4.93 mL and
+    non-functional chains at about 5.5 mL.
+  observations: The critical temperature was found by starting at 110 C and lowering it stepwise. Effective
+    interaction parameters of the end groups were derived from the elution volumes.
+pitfalls: Nitroxide end groups can decompose at high temperature; the authors estimate about 3 percent
+  loss during the 6 min elution. Non-functional chains and the difunctional living chains coelute and
+  cannot be separated.
+references:
+- key: petit2007liquid
+  locator: Section 3.8, Section 4.1, Fig. 6 caption, Sections 4.2 and 4.5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

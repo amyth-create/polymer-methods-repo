@@ -1,0 +1,19 @@
+id: lee1999temperature
+type: journal_article
+title: Temperature gradient interaction chromatography of low molecular weight polystyrene
+authors:
+- Lee, W.
+- Lee, H.
+- Park, T.
+- Chang, T.
+- Chang, J.
+year: 1999
+container: Polymer
+volume: '40'
+pages: 7227-7231
+doi: 10.1016/s0032-3861(99)00132-9
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0152, MTH-0153, MTH-0154, MTH-0155. Not entered: No behaviour records: the paper reports TGIC separations but states no isocratic regime for a polymer on a stated eluent and temperature. Fig. 3(a) to (c) variants are described only in the notes of the Fig. 3(d) method; their temperature ramps (1.0 or 0.5 degrees C/min after a 5 min hold at 0 degrees C) have no stated end temperature, so no programme was built. Fig. 1 ramp rate and the Fig. 3 end temperatures are only in the figures."

@@ -1,0 +1,65 @@
+id: MTH-0398
+title: Oligomer chain length separation of fatty alcohol ethoxylates, isopropanol and water on monolithic
+  bare silica
+summary: Ethylene oxide oligomers of fatty alcohol ethoxylates are separated isocratically by adsorption
+  on monolithic silica, shortest first. Samples are dissolved in the mobile phase, since a methanol-water
+  sample solvent degrades the resolution.
+analytes:
+- polymer: fatty-alcohol-ethoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: One peak per oligomer, retention rising exponentially with number of EO units.
+goals:
+- oligomer_separation
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Chromolith Si
+    vendor: Merck
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-propanol
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 88
+      B: 12
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Temperature not stated for this separation.
+sample:
+  solvent: null
+  concentration_mg_mL: 2
+  injection_volume_uL: null
+  dissolution: 2 mg of sample dissolved in 1 mL of the mobile phase.
+detection:
+- type: elsd
+  settings: ELSD 1000, Polymer Laboratories; no settings given.
+results:
+  elution_order: Shortest EO oligomers first; oligomers of the C16,C18 product eluted slightly before
+    the corresponding C12,C14 oligomers.
+  observations: Identification of the oligomers was by MALDI-TOF-MS.
+pitfalls: Injecting samples dissolved in methanol/water 80/20 made oligomer separation much less efficient,
+  because methanol weakens adsorption on the silica.
+references:
+- key: raust2010two
+  locator: Section 2.3, Section 3.2, Figs. 2 to 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,79 @@
+id: MTH-0516
+title: Solvent gradient interaction chromatography of ethylene-co-1-octene blends, 1-dodecanol to 1,2,4-trichlorobenzene
+  on a 300 mm porous graphitic carbon column at 160 C
+summary: Binary 1:1 blends of ethylene-co-1-octene copolymers (0.6 and 3.1 mol%, and 7.5 and 10.0 mol%
+  1-octene) are separated with a 30 min gradient from 1-dodecanol to 1,2,4-trichlorobenzene on a 300 mm
+  Hypercarb column. This combination gave the best resolution of the study and showed a third component
+  in the first blend.
+analytes:
+- polymer: poly-ethylene-co-1-octene
+  molar_mass_range_kg_mol: null
+  behaviour: Blends of two copolymers differing by 2.5 mol% 1-octene are resolved; resolution is better
+    for the low comonomer pair.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 300
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-dodecanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 30
+      percent:
+        A: 0
+        B: 100
+    - time_min: 40
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.5
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: The 300 mm column is a combination of three 100 mm columns. The 30 min gradient and 10 min hold
+    are those of the general Experimental section; the text for Fig. 10 says similar gradient and temperature
+    conditions were used.
+sample:
+  solvent: null
+  concentration_mg_mL: 1.2
+  injection_volume_uL: 200
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 1000, gas flow 1.5 L/min, nebuliser 160 C, evaporator 270 C
+results:
+  elution_order: null
+  observations: Resolution clearly better than with 1-decanol and a 100 mm column. A lower injection volume
+    of 20 to 50 uL is suggested by the authors for better resolution.
+pitfalls: null
+references:
+- key: ndiripo2020improving
+  locator: Results, Effect of column length, Fig. 10 and text above it; Conclusions.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

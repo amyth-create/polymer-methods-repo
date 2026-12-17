@@ -1,0 +1,17 @@
+id: snauko2005liquidb
+type: journal_article
+title: 'Liquid chromatography of polymers under limiting conditions of adsorption: III. Role of experimental
+  variables'
+authors:
+- Šnauko, M.
+- Berek, D.
+year: 2005
+container: Journal of Separation Science
+volume: '28'
+pages: 2094-2103
+doi: 10.1002/jssc.200500079
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0111, int-polystyrene-048. Not entered: The cached text is garbled (micro sign as l, degree sign as 8 or lost, multiplication sign as 6). The dimensions of Silpearl columns in Table 1 are unreliable, so columns 1 to 3 and 5 to 8 were not entered as separate methods. Retention in pure THF is described as weak adsorption of PMMA without a regime, and no record was made. Claims about the 35 to 5 wt% THF working range and critical conditions above 35 wt% come from an earlier paper by the author and were not used for records. The curator dropped a record of PMMA fully retained from toluene on silica: the paper states it without a temperature or an experiment of its own."

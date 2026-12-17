@@ -1,0 +1,28 @@
+# Copy to data/polymers/<id>.yaml. The file name must equal the id.
+# Schema: schemas/polymer.schema.yaml
+
+id: polymer-id                      # lower-case slug, permanent
+name: Full polymer name
+abbreviations: [ABBR]
+synonyms: []
+class: other                        # vocab.yaml > polymer_class
+architecture: homopolymer           # vocab.yaml > architecture
+# components: [polymer-id-a, polymer-id-b]   # copolymers and blends only
+cas: null
+repeat_unit_smiles: "*CC*"
+bigsmiles: null
+crystallinity: amorphous            # amorphous | semicrystalline | null
+hansen: null                        # or {dD: 18.0, dP: 1.0, dH: 2.0, R0: 8.0, references: [{key: ...}]}
+detection:
+  uv_chromophore: false
+  uv_wavelength_nm: null
+  notes: Which detectors work and why.
+solubility:
+  - solvent: tetrahydrofuran        # id from data/solvents.yaml
+    quality: good                   # good | theta | poor | nonsolvent
+    temperature_C: 25
+    note: null
+    evidence: peer_reviewed
+    references: [{key: reference-key, locator: "Table 2"}]
+notes: null
+curation_status: draft

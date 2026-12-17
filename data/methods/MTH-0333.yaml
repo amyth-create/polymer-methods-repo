@@ -1,0 +1,89 @@
+id: MTH-0333
+title: Linear and cyclic oligomers in polyamide-6 by water to acetonitrile gradient on C18 with sandwich
+  injection
+summary: The first six linear and cyclic oligomers of polyamide-6 are determined directly in the polymer
+  solution in formic acid, without extraction or precipitation. The sample is sandwiched between two plugs
+  of formic acid so that it reaches the C18 column before precipitating, and a 50 uL formic acid plug
+  at the end of the run removes retained higher oligomers.
+analytes:
+- polymer: polyamide-6
+  molar_mass_range_kg_mol: null
+  behaviour: The polymer precipitates on the column and does not elute. Cyclic and linear oligomers up
+    to about the hexamer elute and are fully recovered; the cyclic dimer elutes directly before the cyclic
+    monomer. Higher oligomers (above 6) are only partly recovered.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil 120-5C18
+    vendor: Machery-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: phosphoric acid
+      amount: 10 mM
+      in: A
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 22
+      percent:
+        A: 50
+        B: 50
+  flow_mL_min: 1.2
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Mobile phase A is water with 1% acetonitrile and 10 mM phosphoric acid, so the true start is
+    1% acetonitrile, entered here as pure A. B is pure acetonitrile. Gradient time is the stated change
+    of B from 0 to 50 in 22 min. A 50 uL formic acid plug is injected onto the column at 23 min. The column
+    temperature is not stated. Post-column derivatisation with o-phthalic dicarboxaldehyde for the linear
+    oligomers at 0.5 mL/min.
+sample:
+  solvent: formic-acid
+  concentration_mg_mL: 20
+  injection_volume_uL: 6
+  dissolution: Dissolved in formic acid by ultrasonic agitation, about 200 mg in 10 mL within an hour.
+    The sample (6 uL in the text, 5 uL in the caption of Fig. 10) is drawn between two 2 uL zones of formic
+    acid.
+detection:
+- type: uv
+  settings: 200 nm
+- type: fluorescence
+  settings: excitation 330 nm, emission 420 nm, after post-column derivatisation with o-phthalic dicarboxaldehyde
+results:
+  elution_order: Cyclic dimer elutes directly before the cyclic monomer caprolactam, 6-aminocaproic acid
+    first.
+  observations: Resolution of the cyclic monomer and dimer falls from 4.0 to about 1.0 after 60 polymer
+    injections; the column can be cleaned with 15 mL hexafluoroisopropanol. Recovery equals that of a
+    water to hexafluoroisopropanol gradient up to the cyclic heptamer.
+pitfalls: Needs an autosampler that can stack zones in the needle. Higher oligomers (n above 6) stay on
+  the column and elute in later runs unless the formic acid plug is injected. Secondary adsorption from
+  retained polymer degrades resolution after about 60 injections.
+references:
+- key: mengerink2000analysis
+  locator: Section 2, Section 3.1 and 3.2, Table 1, Figs. 2, 8 to 10.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

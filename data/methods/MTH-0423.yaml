@@ -1,0 +1,68 @@
+id: MTH-0423
+title: End-group functionality separation of poly(ethylene oxide) at critical conditions, acetonitrile/water
+  on C18 silica
+summary: PEO is eluted at its critical composition, acetonitrile/water 42:58, on a Chrompak RP-18 column,
+  so molar mass does not matter and chains separate by end group. PEO with hydroxyl, butyl ether or vinyl
+  ether termini gives separate peaks.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Different end groups (HO-OH, HO-OC4H9, CH2=CH-OH type) give separate zones. The aliphatic
+    OC4H9 end is held more strongly than the vinyl end. Fig. 3 uses Mn 2000. PEO samples of Mn 0.15 to
+    20 kg/mol were available.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: RP-18
+    vendor: Chrompak
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 42
+      B: 58
+  flow_mL_min: 1
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: The paper gives 298 K, entered as 25 C. The pore size is not stated, although the paper says
+    that a larger pore size would reduce retention volumes.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: null
+detection:
+- type: ri
+  settings: RIDK 101 differential refractometer.
+results:
+  elution_order: Retention of the OC4H9-terminated chains is stronger than of the vinyl-terminated chains.
+    The position of the HO-OH chains is not described in the text.
+  observations: PEO molar mass does not influence retention up to 20 kg/mol at this composition.
+pitfalls: A critical point of PPO was not reached on this phase because it needs THF/water with little
+  water, where residual silanol sites make PEO tail strongly.
+references:
+- key: gorshkov1990chromatographic
+  locator: Experimental, Apparatus. Results and Discussion, Figs. 2 and 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

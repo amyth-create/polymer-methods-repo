@@ -1,0 +1,19 @@
+id: poly-styrene-co-methyl-acrylate
+name: Poly(styrene-co-methyl acrylate)
+abbreviations: []
+synonyms: []
+class: styrenic
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [styrene, methyl-acrylate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Called SMA copolymers in the paper, styrene content 20 to 90 %.
+curation_status: draft

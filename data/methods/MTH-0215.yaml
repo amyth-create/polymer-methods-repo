@@ -1,0 +1,71 @@
+id: MTH-0215
+title: Separation of PS homopolymer from PS-b-PEO at the critical point of PS, THF and DMF on C18 silica
+summary: At 18:82 THF to DMF on a C18 silica column PS chains are invisible, so PS-b-PEO elutes by its
+  PEO block in size exclusion order while PS homopolymer elutes at the critical volume near 3.3 mL. Used
+  to detect and quantify PS homopolymer by ELSD calibration and to collect fractions for FTIR and for
+  analysis at the critical point of PEO.
+analytes:
+- polymer: polystyrene-block-poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes earlier than the PS critical volume, separated by PEO block length.
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: PS homopolymer elutes at the critical volume near 3.3 mL.
+goals:
+- block_copolymer_analysis
+- blend_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Symmetry 300
+    vendor: Waters
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-n-dimethylformamide
+    elution: isocratic
+    isocratic:
+      A: 18
+      B: 82
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The autosampler had a 100 uL sample loop; the injection volume itself is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Sample concentrations between 3.0 and 10.0 g/L.
+detection:
+- type: uv
+  settings: 254 nm, Agilent 1100 variable wavelength
+- type: elsd
+  settings: PL-ELS 1000, nitrogen 1.5 L/min, evaporator 180 C, nebuliser 80 C
+results:
+  elution_order: PEO homopolymer and block copolymer earlier than 3.30 mL (by PEO block); PS homopolymer
+    at 3.30 mL.
+  observations: Only PS-b-PEO
+pitfalls: PEO is partly excluded and its calibration is poor above 40 kg/mol, so the PEO block molar mass
+  distribution from this system is not reliable.
+references:
+- key: malik2012two
+  locator: Sections 3.2 and 4.1, Figs. 1 to 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

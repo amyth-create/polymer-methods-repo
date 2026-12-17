@@ -1,0 +1,19 @@
+id: polydimethylsiloxane
+name: Poly(dimethylsiloxane)
+abbreviations: []
+synonyms: []
+class: polysiloxane
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*[Si](C)(C)O*"
+repeat_units: [dimethylsiloxane]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Residual silicone homopolymer in the copolymer samples; DP 25 to 150 for the block copolymer backbones.
+curation_status: draft

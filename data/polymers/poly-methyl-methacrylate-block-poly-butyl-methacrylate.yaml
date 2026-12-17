@@ -1,0 +1,21 @@
+id: poly-methyl-methacrylate-block-poly-butyl-methacrylate
+name: Poly(methyl methacrylate)-block-poly(butyl methacrylate)
+abbreviations: []
+synonyms: []
+class: acrylic
+architecture: block_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [methyl-methacrylate, n-butyl-methacrylate]
+structure_note: "Butyl methacrylate is drawn as the n-butyl ester; the name does not give the isomer."
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: The paper abbreviates the second block as PBMA but describes the monomer as tert-butylmethacrylate
+  in the synthesis, so the isomer is not certain. Made by ATRP, ref. 27 of the paper.
+curation_status: draft

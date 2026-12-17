@@ -1,0 +1,69 @@
+id: MTH-0273
+title: Separation of end-functional poly(ethylene oxide) at critical conditions, dimethoxyethane and water
+  on cyano-silica
+summary: Alpha-hydroxyl, omega-diphenyl PEO is separated from alpha,omega-hydroxyl PEO at the critical
+  composition of PEO on cyano-silica in dimethoxyethane/water 21.5:78.5 by weight, 25 degrees C. Table
+  3 gives the composition; Fig. 7a shows the chromatograms.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 0.25
+  - 95
+  behaviour: Retention depends on end groups only, not on molar mass.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: cyano-silica
+    product: Nucleosil (column 5)
+    vendor: null
+    length_mm: 125
+    id_mm: 4
+    particle_um: 7
+    pore_A: 300
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: 1-2-dimethoxyethane
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 21.5
+      B: 78.5
+  flow_mL_min: 1
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: The Fig. 7 caption names the eluent only as DME-water; the composition used is the Table 3 critical
+    value.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: PEO at 0.5 wt.% in the eluent, dissolved in a water bath at 40 to 50 degrees C. The 20
+    uL is the injection loop volume.
+detection:
+- type: ri
+  settings: refractometry
+results:
+  elution_order: null
+  observations: The authors judge this and the C18 / ACN-water system the best for the two PEO types.
+    Retention times for this column are not given in the text.
+pitfalls: MeOH-water eluents do not separate functional PEOs on any adsorbent; bare silica and diol phases
+  adsorb PEO irreversibly.
+references:
+- key: baran2001fractionation
+  locator: Section 3.3, Table 3, Fig. 7a.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

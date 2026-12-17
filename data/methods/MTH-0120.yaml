@@ -1,0 +1,107 @@
+id: MTH-0120
+title: Comprehensive-type HT HPLC x HT SEC of propylene-ethylene copolymer with 1-decanol to TCB gradient
+  on Hypercarb and TCB on PL Rapide H
+summary: A slow 1-decanol to TCB gradient on Hypercarb in the first dimension is coupled through an eight-port
+  valve with two sample loops to a fast SEC dimension in TCB. It gives chemical composition and molar
+  mass of the bulk propylene-ethylene copolymer and of its TREF fractions.
+analytes:
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: Separated by ethylene content in the first dimension and by size in the second; molar mass
+    falls with rising ethylene content in the 40 C fraction.
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Low molar mass iPP elutes in 1-decanol in the first dimension.
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+    count: 1
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 100
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.05
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Linear gradient from 100 percent 1-decanol to 100 percent TCB within 5 mL, given as 100 min at
+    0.05 mL/min. The text does not give a hold time. The first-dimension column is not described in the
+    two-dimensional section; the Hypercarb column of the one-dimensional section is assumed. The oven
+    temperature for this dimension is not stated in this section.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PL Rapide H
+    vendor: Polymer Laboratories
+    length_mm: 100
+    id_mm: 10
+    particle_um: 6
+    pore_A: null
+    count: 1
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-4-trichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 2.75
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: Column kept in an oven at 160 C. The interface is an eight-port valve with two 100 uL sample
+    loops.
+sample:
+  solvent: null
+  concentration_mg_mL: 3.0
+  injection_volume_uL: 110
+  dissolution: null
+detection:
+- type: elsd
+  settings: 'Same settings as in the one-dimensional HPLC: PL-ELS 1000, gas flow 1.5 SLM, nebuliser 160
+    C, evaporator 270 C'
+results:
+  elution_order: null
+  observations: The 40 C TREF fraction is broad in both molar mass and composition, and the molar masses
+    of the HPLC fractions fall with increasing elution volume (ethylene content). Weight average molar
+    masses from the 2D runs agree with HT-SEC alone. The paper does not state the modulation type or cycle
+    time, so no modulation entry is made.
+pitfalls: null
+references:
+- key: liu2017chemical
+  locator: Section 2.4 and Section 3 with Fig. 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns
+  - sample.injection_volume_uL

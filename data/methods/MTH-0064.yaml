@@ -1,0 +1,107 @@
+id: MTH-0064
+title: Two-dimensional chromatography of trapped polystyrene, critical THF/n-hexane on silica then SEC
+  in THF, to check recovered molar mass
+summary: The eluate of the critical first dimension (THF/n-hexane on two bare silica columns) is transferred
+  through two alternating 200 uL loops to a size exclusion column in THF with RI detection. After a 100
+  uL THF injection releases trapped polystyrene, the second dimension shows the recovered chains have
+  the molar mass of the sample injected.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3.7
+  - 935.0
+  behaviour: Below 100 kg/mol the polymer is fully eluted and nothing is released later; above that, it
+    is trapped and released by THF with unchanged molar mass (shown with PS8, 679 kg/mol).
+goals:
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 300-7
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 7
+    pore_A: null
+  - stationary_phase: bare-silica
+    product: Nucleosil 1000-7
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 7
+    pore_A: null
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-hexane
+    elution: isocratic
+    isocratic:
+      A: 52.4
+      B: 47.6
+  flow_mL_min: null
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: UV detection at 254 nm after the first dimension. Pump is a Waters 515 isocratic pump. Flow rate
+    not stated.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: High-Speed column
+    vendor: Polymer Standards Service
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Second dimension on a Waters 515 isocratic pump with RI detection (Waters 2414). Calibration
+    curve in Fig. 5.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 200
+  cycle_time_min: null
+  notes: Two 200 uL loops on an eight-port two-way valve, alternately filled and injected under WinGPC-7
+    control.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Dissolved in the eluent mixture at 0.5 percent w/w unless otherwise specified.
+detection:
+- type: uv
+  settings: 254 nm after the first dimension
+- type: ri
+  settings: Waters 2414 after the second dimension
+results:
+  elution_order: null
+  observations: Standards below 100 kg/mol show a strong second-dimension signal and nothing after the
+    THF injection. For heavier standards, no polymer reaches the second dimension until THF is injected,
+    after which PS8 (about 600 kg/mol on the calibration) is recovered.
+pitfalls: The calibration of the second dimension is not linear at the highest and lowest masses.
+references:
+- key: beaudoin2008reduced
+  locator: Section 2.2, Section 3.3, Figs. 5 to 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

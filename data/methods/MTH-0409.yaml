@@ -1,0 +1,82 @@
+id: MTH-0409
+title: EPON 828 bisphenol A epoxy resin oligomers by gradient THF/water on a mu-Bondapak C18 column
+summary: Commercial DGEBA resin samples from four countries are separated on a C18 reversed bonded-phase
+  column with a linear gradient from 40 % THF in water to pure THF. The method resolves the dihydroxy
+  species, the p,p' and o,p' DGEBA isomers and the n = 1 to 3 oligomers, and is used to compare resin
+  batches quantitatively by peak area.
+analytes:
+- polymer: bisphenol-a-epoxy-resin
+  molar_mass_range_kg_mol: null
+  behaviour: 'Elution times in the paper (Fig. 2, Table 2): dihydroxy DGEBA about 300 s, p,p'' DGEBA (n
+    = 0) 534 s, o,p'' DGEBA 573 to 576 s, dimer about 810 s, trimer about 850 s, tetramer about 1040 s.
+    Larger oligomers elute later.'
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: µBondapak C18
+    vendor: Waters
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 40
+        B: 60
+    - time_min: 30
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 2
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The paper states ambient temperature, so no number is entered. The gradient is called "gradient
+    6 (linear)" on a solvent programmer and was started at injection. The end of the gradient is printed
+    as "1009 THF" in the cached text and is read as 100 % THF. The column vendor is not named in the paper;
+    the product name is read from "pBondapak", the micro sign being lost. Column dimensions and particle
+    size are not stated. Composition basis is not stated.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 10
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: uv
+  settings: 280 nm (printed as 280 mm in the cached text)
+results:
+  elution_order: Dihydroxy DGEBA, then p,p' DGEBA monomer, o,p' DGEBA, then the dimer, trimer and tetramer.
+  observations: The method separates the EPON 828 samples from different manufacturers more clearly than
+    size exclusion does. Quantification by area percent of p,p' DGEBA, calibrated with a purified p,p'
+    DGEBA standard.
+pitfalls: null
+references:
+- key: hagnauer1980quality
+  locator: Experimental (p. 82), Fig. 2, Table 2 (p. 84).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.columns.0.product
+  - sample.concentration_mg_mL
+  - sample.injection_volume_uL
+  - detection.0.settings

@@ -1,0 +1,17 @@
+id: wu2011one
+type: journal_article
+title: One‐ and comprehensive two‐dimensional high‐performance liquid chromatography analysis of alkylphenol
+  polyethoxylates
+authors:
+- Wu, Z.
+- Marriott, P. J.
+year: 2011
+container: Journal of Separation Science
+volume: '34'
+pages: 3322-3329
+doi: 10.1002/jssc.201100701
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0377. Not entered: Single-column NPLC (amino column, hexane/dichloroethane against acetonitrile/2-propanol gradient), HILIC and RPLC runs are described but not staged as separate methods; no regime is stated for any run."

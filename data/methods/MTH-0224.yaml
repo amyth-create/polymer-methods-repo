@@ -1,0 +1,91 @@
+id: MTH-0224
+title: Gradient RP-HPLC of acetylated polypropylene glycol amines (Jeffamines), methanol-water on C4 silica
+  with ELSD
+summary: With methanol as the organic modifier all six acetylated Jeffamines, up to molar mass about 5000,
+  elute quantitatively from the reversed-phase columns tested, with the best resolution on the C4 phase.
+  Retention depends on molar mass, so samples of broad molar mass range can be separated in one run.
+analytes:
+- polymer: poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Acetylated Jeffamine D 230 to T 5000 elute completely with methanol on C18, C8, C6, C1 and
+    C4; resolution of oligomers is best on C4 and falls with increasing molar mass.
+goals:
+- molar_mass_separation
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c4-silica
+    product: Nucleosil C4
+    vendor: Macherey-Nagel
+    length_mm: 125
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 0
+        B: 100
+    - time_min: 40
+      percent:
+        A: 100
+        B: 0
+    - time_min: 50
+      percent:
+        A: 100
+        B: 0
+    - time_min: 51
+      percent:
+        A: 0
+        B: 100
+    - time_min: 65
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Same gradient table, flow rate and derivatization as for acetonitrile; the table is garbled in
+    the cached text and was reassembled. The Fig. 3 caption prints the column garbled and the text names
+    C4 as the column with best resolution, so C4 is assumed. Temperature is ambient, so left null.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: About 25 mg of the amine was dissolved in 100 uL pyridine-acetic anhydride (1:1, v/v) and
+    heated at 60 C for 30 min, then 1.5 mL methanol was added and heated at 60 C for 10 min.
+detection:
+- type: elsd
+  settings: Sedex 45 (SEDERE); nebulization chamber 40 C; nitrogen 4.5 L/min
+results:
+  elution_order: Increasing molar mass.
+  observations: Quantitative elution of all the investigated samples on every phase. The author attributes
+    this to better solvation of the polypropylene glycol backbone through hydrogen bonding with the protic
+    solvent.
+pitfalls: Same as for the acetonitrile method. Underivatized amines are not eluted without additives.
+references:
+- key: rissler1994separation
+  locator: Section 3, Table 1, Fig. 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.columns.0.product
+  - dimensions.0.columns.0.particle_um

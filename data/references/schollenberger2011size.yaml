@@ -1,0 +1,17 @@
+id: schollenberger2011size
+type: journal_article
+title: 'Size exclusion chromatography-gradients, an alternative approach to polymer gradient chromatography:
+  2. Separation of poly(meth)acrylates using a size exclusion chromatography-solvent/non-solvent gradient'
+authors:
+- Schollenberger, M.
+- Radke, W.
+year: 2011
+container: Journal of Chromatography A
+volume: '1218'
+pages: 7828-7831
+doi: 10.1016/j.chroma.2011.08.090
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0183, int-poly-methyl-methacrylate-071, int-poly-n-butyl-acrylate-002, int-poly-tert-butyl-acrylate-001. Not entered: Behaviour in the methanol to THF and chloroform to THF gradients is not entered as records, because a gradient has no single eluent composition and elution before the solvent peak in a gradient is not a stated regime. Cloud points are batch measurements without a stationary phase. The column length is garbled in the cached text."

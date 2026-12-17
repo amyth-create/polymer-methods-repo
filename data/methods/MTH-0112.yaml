@@ -1,0 +1,76 @@
+id: MTH-0112
+title: Isocratic liquid adsorption chromatography of poly(ethylene glycol) 300 oligomers on a C18 column
+  with 24.61 wt% methanol in water at 25 C
+summary: PEG 300 is separated into individual oligomers on C18 columns with methanol/water eluent mixed
+  by mass, detected by refractive index and density detectors. The paper uses the elution volumes to determine
+  the accessible volume, the interaction parameter of the ethylene oxide unit and the pore surface. The
+  Prodigy column gave the best separation of the four tested.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers elute in order of increasing repeat unit number, with elution volume growing exponentially
+    with n.
+goals:
+- oligomer_separation
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Prodigy ODS3
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 24.61
+      B: 75.39
+  flow_mL_min: 0.5
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: The same conditions were run on three other C18 columns, Spherisorb S5X C18 (250 x 4.6 mm, 5
+    um, 300 A), Novapak C18 (300 x 3.9 mm, 4 um, 60 A) and Chromolith Performance RP-18e 100-4.6 (100
+    x 4.6 mm); only the Prodigy column is entered here. The columns were placed in a thermostatted box
+    and could be switched with two 6-port valves. The eluent was mixed by mass, degassed under vacuum
+    and checked by density measurement. Water share is the remainder of the stated methanol content. The
+    pore size of Prodigy is printed as 100s in the column list and 100 A in the text.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: null
+detection:
+- type: ri
+  settings: Waters 2414, connected to the density detector
+- type: density
+  settings: DDS 70 (Chromtech, Graz)
+results:
+  elution_order: Oligomers in order of increasing number of repeat units.
+  observations: Straight lines in plots of elution volume against the difference of consecutive oligomers,
+    in Martin plots and in ln of the difference against n, give consistent interaction parameters for
+    the ethylene oxide unit on all four columns. Numeric values are in Fig. 9 and 10 only.
+pitfalls: The pore surface from the intercept is only valid for non-functional chains whose end groups
+  do not interact with the surface. Peak assignment matters for the intercept, not for the slope.
+references:
+- key: trathnigg2006rule
+  locator: Section 4 and Section 5, Figs. 5 to 10.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.pore_A

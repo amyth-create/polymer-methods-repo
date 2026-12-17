@@ -1,0 +1,87 @@
+id: MTH-0173
+title: HDPE oligomers by TGIC on silica plus short porous graphitic carbon columns in series, 1,2-dichlorobenzene
+  eluent
+summary: A silica column serves as the non-adsorptive crystallisation support and a 50 mm Hypercarb column
+  as the adsorptive column. The sample is crystallised on the silica column during dynamic cooling and
+  then eluted with a temperature ramp. Oligomers up to C98 are identified with the ELSD in this configuration.
+analytes:
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers separated by carbon number; those with fewer than about 40 carbons neither crystallise
+    nor are retained on the carbon column and elute early. The sample HDPE 1 has Mn 1.1 kg/mol and Mw
+    1.9 kg/mol, doped with C50.
+goals:
+- oligomer_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+    count: 1
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+    count: 1
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-dichlorobenzene
+    elution: temperature_gradient
+    isocratic:
+      A: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'The flow is 0.5 mL/min in all experiments except during the cooling stage, when a dynamic (low)
+    flow is used; the cooling flow rates studied were 0.02, 0.05 and 0.075 mL/min, and the value used
+    for the best separation of Fig. 9 is not stated. The temperature programme is not given as numbers
+    in the text: it only says linear gradients were applied, 10 for cooling and 4 for heating (units not
+    printed; the Fig. 4 caption gives the heating rate as 4 C/min), and start and end temperatures appear
+    only in Fig. 3, so no temperature_program is entered. The injector and switching valves sit in a second
+    oven at 160 C; the main oven holds the columns. Elution volumes are corrected to start at 0 mL after
+    the cooling phase. Other PGC lengths 10, 100, 150 and 300 mm were tested; 50 mm gave the best oligomer
+    separation. The same set-up is also run with a 70:30 ODCB:decane eluent, entered as a separate method.'
+sample:
+  solvent: 1-2-dichlorobenzene
+  concentration_mg_mL: 1.2
+  injection_volume_uL: 200
+  dissolution: Dissolved in 1,2-dichlorobenzene (ODCB). Dissolution temperature and time not stated in
+    the text.
+detection:
+- type: elsd
+  settings: PL-ELS 1000; gas flow 1.5 L/min, nebulizer 160 C, evaporator 230 C
+- type: ir
+  settings: Tried once with the ODCB eluent under the best conditions; oligomers only up to C86 were identified
+    because of mixing in the detector cell (Fig. S4, Supporting Information)
+results:
+  elution_order: Oligomers elute in order of carbon number on the carbon column; shortest chains (below
+    about 40 carbons) come early at 2 to 3 mL.
+  observations: With the 50 mm Hypercarb column behind the 250 mm silica column, oligomers up to C98 are
+    identified in ODCB. Shorter carbon columns (10 and 50 mm) gave better separation than 100 mm, and
+    300 mm lost resolution through longitudinal and Eddy diffusion.
+pitfalls: Peak broadening by diffusion in longer carbon columns. The IR detector cell mixes the zones.
+  Low cooling flow rates give poor resolution above C60 with the 100 mm carbon column.
+references:
+- key: ndiripo2021improving
+  locator: Section 2.1, Section 2.2, Section 3, Figs. 3, 7 and 9 and their captions.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,72 @@
+id: MTH-0155
+title: Polystyrene oligomers to 16-mer by TGIC on C18 silica, pure methanol with a temperature ramp of
+  0.5 degrees C per min from 5 to 70 degrees C
+summary: Pure methanol, a nonsolvent for polystyrene, gives baseline resolution of every oligomer of PS
+  950 from monomer to 16-mer on one C18 column. The oligomer areas yield the absolute number and weight
+  average molar masses.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 0.95
+  - 0.95
+  behaviour: PS 2 (Mp 950) resolved into individual oligomers down to the baseline; Mn 873 and Mw 990
+    from the peak areas.
+goals:
+- oligomer_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil
+    vendor: Alltech
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: methanol
+    elution: temperature_gradient
+    isocratic:
+      A: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  temperature_program:
+  - time_min: 0
+    temperature_C: 5
+  - time_min: 130
+    temperature_C: 70
+  dwell_volume_mL: null
+  notes: End time computed by the extractor as 65 degrees C divided by the stated linear ramping speed
+    0.5 degrees C/min (130 min). The ramp is assumed to start at injection; any initial hold is not mentioned.
+    Jacket fluid temperatures.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: PS 2 dissolved in a THF/CH3CN mixture with 50 vol% THF because it is not completely soluble
+    in pure methanol; 50 µL sample loop, concentration not stated.
+detection:
+- type: uv
+  settings: 260 nm
+results:
+  elution_order: Individual oligomers from monomer to 16-mer in order of degree of polymerisation.
+  observations: Relative abundance of each oligomer was measured assuming the same absorptivity per oligomer.
+pitfalls: The sample needs a stronger injection solvent than the eluent.
+references:
+- key: lee1999temperature
+  locator: Section 3, paragraph on Fig. 6; Fig. 6 caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_program

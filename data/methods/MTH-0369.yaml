@@ -1,0 +1,77 @@
+id: MTH-0369
+title: Gradient elution of polystyrene on a 4000 A C18 column with dichloromethane and methanol
+summary: On a self-coated C18 column with 4000 A pores all polystyrene standards up to 2700 kg/mol can
+  enter the pores. All of them eluted above their solubility composition, with no pre-elution, which the
+  authors read as adsorption.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 9
+  - 929
+  behaviour: Elution composition rises with molar mass up to 929 kg/mol and always lies above the solubility
+    composition. The profile did not change over the sample loads tested.
+goals:
+- molar_mass_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: LiChrospher Si 4000 coated with C18 in situ
+    vendor: Merck
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 10
+    pore_A: 4000
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 50
+        B: 50
+    - time_min: 25
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 0.5
+  temperature_C: 25.0
+  dwell_volume_mL: null
+  notes: Gradient as for the other columns (2 % per minute, 50 % start calculated to 25 min). The packing
+    was coated in situ by a method cited from earlier work. The degree sign is lost in the cached text
+    for the temperature.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: Sample load 0.5 ug per injection.
+detection:
+- type: uv
+  settings: 262 nm variable-wavelength UV-VIS
+results:
+  elution_order: null
+  observations: Lower molar masses adsorb less than on the small-pore columns because the surface area
+    is smaller. Plate number 1100.
+pitfalls: Band broadening remained a problem, especially for the lower molar masses.
+references:
+- key: shalliker1991reversed
+  locator: Experimental p. 159, Fig. 2c, Fig. 5, Table I, p. 166.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

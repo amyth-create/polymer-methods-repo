@@ -1,0 +1,20 @@
+id: chitta2011separating
+type: journal_article
+title: Separating ethylene-propylene-diene terpolymers according to the content of diene by HT-HPLC and
+  HT 2D-LC
+authors:
+- Chitta, R.
+- Ginzburg, A.
+- van Doremaele, G.
+- Macko, T.
+- Brüll, R.
+year: 2011
+container: Polymer
+volume: '52'
+pages: 5953-5960
+doi: 10.1016/j.polymer.2011.10.050
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0286, MTH-0287, int-poly-ethylene-co-propylene-co-enb-001, int-poly-ethylene-co-propylene-008. Not entered: The paper does not call the coupling comprehensive, so the modulation field is null and the loop and cycle values are in the first dimension's notes. Sample concentration and dissolution of the 2D samples are not separately stated."

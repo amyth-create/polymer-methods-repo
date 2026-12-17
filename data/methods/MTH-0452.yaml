@@ -1,0 +1,82 @@
+id: MTH-0452
+title: Composition separation of styrene-vinyl acetate block copolymers by gradient adsorption chromatography
+  on silica, DCE and ethanol
+summary: Block copolymers of styrene and vinyl acetate are eluted from a small silica column with a 20
+  min linear gradient from 1,2-dichloroethane-ethanol 98:2 to 85:15 v/v at 30 C and UV detection at 254
+  nm. They elute in order of increasing vinyl acetate content. LAC fractions were analysed by IR for composition
+  and by SEC for molar mass.
+analytes:
+- polymer: polystyrene-block-poly-vinyl-acetate
+  molar_mass_range_kg_mol: null
+  behaviour: Each of three samples gave one broad, leading peak between 4.7 and 9.3 mL, in order of increasing
+    vinyl acetate content. Fractions across the peak ranged from about 87 to 34 wt.-% styrene. Polystyrene
+    homopolymer residue elutes with the initial eluent; PVAc homopolymer, invisible at 254 nm, is expected
+    near 9.0 mL.
+goals:
+- chemical_composition_distribution
+- block_copolymer_analysis
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: null
+    vendor: Nomura Chemical
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 30
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloroethane
+    - label: B
+      solvent: ethanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 98
+        B: 2
+    - time_min: 20
+      percent:
+        A: 85
+        B: 15
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The paper calls the initial eluent A (DCE-ethanol 98:2) and the final B (85:15), changed from
+    100 % A to 100 % B in 20 min. The sample was injected 1 min after the start of the gradient. Particle
+    size and pore diameter are read from damaged text (5 um, 30 A). Retention volumes fell with rising
+    column temperature.
+sample:
+  solvent: dichloroethane
+  concentration_mg_mL: null
+  injection_volume_uL: 100
+  dissolution: Dissolved in DCE at 0.1 % (basis not stated); 0.4 % and 0.2 mL for fractionation runs.
+detection:
+- type: uv
+  settings: 254 nm; PVAc has weak absorption there and is practically invisible (237 nm would show it)
+results:
+  elution_order: Styrene-rich material first, increasing vinyl acetate content with retention volume.
+  observations: Fractions rich in vinyl acetate also had higher molar mass averages (PS-equivalent SEC).
+    Composition and molar mass distributions of the copolymers are broad and independent of each other.
+pitfalls: A peak at 2.5 mL and breakthrough at 4.0-4.5 mL come from the DCE solvent or baseline drift,
+  and a first peak at 0.5-1.0 mL is residual polystyrene, so the copolymer window starts at about 4.7
+  mL.
+references:
+- key: mori1990separation
+  locator: Experimental, Elution (pp. 412-413); Results and discussion, Fig. 1 and Fig. 2, Table I.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - dimensions.0.columns.0.pore_A

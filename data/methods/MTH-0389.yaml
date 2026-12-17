@@ -1,0 +1,85 @@
+id: MTH-0389
+title: Gradient elution of high molar mass polystyrene on C18 silica, dichloromethane and acetonitrile,
+  linear gradient from 0.4 volume fraction dichloromethane
+summary: Polystyrene standards of 17.5 to 929 kg/mol are eluted from a C18 column of 50 nm pores by a
+  linear gradient from 0.4 to 1.0 volume fraction of dichloromethane in acetonitrile at a series of gradient
+  rates, to derive solvent strength parameters S. Gradient rates below 2 % per minute gave constant S,
+  and only molar masses under 50 kg/mol agreed with isocratic values.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 17.5
+  - 929
+  behaviour: Retention time rises with molar mass and falls with gradient rate (Table 5). Peaks of the
+    lower molar masses broaden and merge into the baseline at slow gradients.
+goals:
+- molar_mass_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: null
+    vendor: null
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 10
+    pore_A: 500
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 40
+        B: 60
+    - time_min: 60
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 1.0
+  temperature_C: 25
+  dwell_volume_mL: 5.4
+  notes: Gradient rates of 10, 5, 2, 1, 0.5 and 0.25 % per minute were run (Table 5). The steps shown
+    are the 1 % per minute case, calculated as 60 percentage points at 1 % per minute, and are one example.
+    The delay time of 5.4 min is given in minutes at 1.0 mL/min, so 5.4 mL is a calculated dwell volume.
+    The 50 nm pore column is the one shown in Fig. 4; the 7 nm, 100 nm and pellicular columns were also
+    used. Table 1 (columns) is garbled in the cached text, so the 500 Å pore value and 10 µm particle
+    come from the figure captions. Brand names are not tied to pore sizes reliably.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: 1
+  injection_volume_uL: 10
+  dissolution: 10 µg polystyrene in 10 µL dichloromethane; the concentration is calculated from these
+    two values.
+detection:
+- type: uv
+  settings: 262 nm, variable wavelength UVIS 200
+results:
+  elution_order: Retention rises with molar mass.
+  observations: Plots of t_g/t_G against log t_G become linear only below about 2 % per minute, so S from
+    steep gradients is too low. Isocratic and gradient S values agree up to about 50 kg/mol, and above
+    that the isocratic values are higher by roughly 100 % at 110 and 200 kg/mol.
+pitfalls: Gradient rates above 2 % per minute give curved plots and low S values.
+references:
+- key: shalliker1994comparison
+  locator: Section 2, Section 3, Table 5 and Fig. 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - dimensions.0.sample.injection_volume_uL
+  - sample.injection_volume_uL
+  - dimensions.0.dwell_volume_mL

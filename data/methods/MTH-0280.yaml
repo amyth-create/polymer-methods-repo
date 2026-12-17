@@ -1,0 +1,71 @@
+id: MTH-0280
+title: Chemical composition distribution of styrene-butadiene copolymers by gradient HPLC, hexane and
+  chloroform on acrylonitrile gel
+summary: A mixture of six styrene-butadiene copolymers (11 to 82 mol-% styrene) is separated into isolated
+  peaks by a gradient of chloroform in hexane from 10 to 45 vol-% on crosslinked acrylonitrile-ethylene
+  dimethacrylate beads. Copolymers with less styrene elute first, and molar mass has a negligible effect
+  on elution volume.
+analytes:
+- polymer: poly-styrene-co-butadiene
+  molar_mass_range_kg_mol:
+  - 40
+  - 210
+  behaviour: Elute in order of rising styrene content; the six samples are completely resolved. Range
+    is the number-average molar mass estimated by GPC against polystyrene, given as (4 to 21) x 10^4.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: acrylonitrile-ethylene-dimethacrylate-gel
+    product: Home-packed crosslinked acrylonitrile copolymer beads
+    vendor: null
+    length_mm: 500
+    id_mm: null
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: n-hexane
+    - label: B
+      solvent: chloroform
+    elution: solvent_gradient
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The gradient runs from 10 to 45 vol-% chloroform in hexane, but the paper gives no gradient time
+    or profile (Fig. 1 plots chloroform content against elution volume only), so no gradient steps are
+    entered. Flow rate and column temperature are not stated. The column inner diameter is printed as
+    "73 mm", which cannot be right and is probably 7.3 mm, so it is left empty. Bead diameter is 2.5 to
+    5.0 micrometres (range, so particle size is left empty).
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: uv
+  settings: 254 nm, Jasco Uvidec 254 II
+results:
+  elution_order: Copolymers elute in order of increasing styrene content (11, 21, 33, 41, 58, 82 mol-%).
+  observations: Standard deviation of elution volume is below 1.0 ml, equal to 1.4 mol-% styrene. Fractions
+    of the 33 mol-% sample with different molar masses eluted within 48.1 to 49.1 ml, which the authors
+    regard as within experimental error.
+pitfalls: Isocratic hexane/chloroform 85/15 fails to elute copolymers with 21 mol-% styrene or more within
+  60 min.
+references:
+- key: sato1984determination
+  locator: Experimental part p. 719, Results and discussion pp. 720-722, Fig. 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

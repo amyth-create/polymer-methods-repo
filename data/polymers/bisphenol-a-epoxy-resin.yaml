@@ -1,0 +1,23 @@
+id: bisphenol-a-epoxy-resin
+name: Bisphenol A epoxy resin
+abbreviations: []
+synonyms: ["Bisphenol A diglycidyl ether oligomers"]
+class: other
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*Oc1ccc(cc1)C(C)(C)c1ccc(cc1)OCC(O)C*"
+repeat_units: [bisphenol-a-glycidyl-ether]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: true
+  uv_wavelength_nm: 280
+  notes: Detected by UV at 280 nm in adrian1999analytical.
+solubility: []
+notes: >-
+  Oligomers from bisphenol A and epichlorohydrin with glycidyl end groups. Technical resins also
+  contain chains with hydrolysed (diol) end groups and branched chains. The repeat unit has a
+  mass of 284 Da (adrian1999analytical). Class is set to other because the vocabulary has no
+  class for epoxy resins.
+curation_status: draft

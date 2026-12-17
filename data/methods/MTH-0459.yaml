@@ -1,0 +1,80 @@
+id: MTH-0459
+title: LC-CC-NMR of polystyrene-polyisoprene blends at the critical point of PS, THF-cyclohexane on silica
+summary: At the critical composition of polystyrene on silica the PS component of a 50:50 blend elutes
+  at one retention volume while polyisoprene elutes by size, so PI molar mass can be read from a PI calibration.
+  On-line 1H-NMR gives the 1,4- and 3,4-PI microstructure and the blend composition.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3.4
+  - 130
+  behaviour: Elutes at the critical retention volume regardless of molar mass.
+- polymer: polyisoprene
+  molar_mass_range_kg_mol:
+  - 1.1
+  - 58.8
+  behaviour: Elutes in size exclusion mode, highest molar mass first.
+goals:
+- blend_separation
+- molar_mass_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil Si 300-5
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+    count: 2
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: cyclohexane
+    elution: isocratic
+    isocratic:
+      A: 17.8
+      B: 82.2
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Two columns in series. Non-deuterated solvents were used; WET solvent suppression on three solvent
+    proton signals. Particle and pore size are not stated apart from the product name. The 50 uL injection
+    volume and the 30 C are printed with lost unit symbols.
+sample:
+  solvent: null
+  concentration_mg_mL: 5
+  injection_volume_uL: 50
+  dissolution: 5 mg/mL of each blend component for the coupled runs (0.5 mg/mL, 10 uL when establishing
+    the critical point). Blends made as 50:50 wt% mixtures of the homopolymers.
+detection:
+- type: elsd
+  settings: PL 1100, used to establish the critical conditions.
+results:
+  elution_order: PS elutes at the critical retention volume, PI in SEC order with the highest molar mass
+    first.
+  observations: The coupled runs used a 400 MHz NMR with a 60 uL flow cell as the detector (1H, 8 scans
+    per increment, WET solvent suppression); NMR is not a controlled detector term, so it is described
+    here. Molar masses of PI from the NMR trace were close to the supplier values and the PI contained
+    more than 90 percent 1,4 units.
+pitfalls: null
+references:
+- key: sinha2010characterisation
+  locator: Section 2.2, 2.3 and Section 3 pp. 3496 to 3497, Tables 1, 3 and 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - sample.injection_volume_uL

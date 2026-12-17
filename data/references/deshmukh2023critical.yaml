@@ -1,0 +1,33 @@
+id: deshmukh2023critical
+type: journal_article
+title: 'Critical conditions for liquid chromatography of statistical polyolefins: Evaluation of diene
+  distribution in EPDM terpolymers'
+authors:
+- Deshmukh, S.
+- Macko, T.
+- Arndt, J.
+- Malz, F.
+- Bernardo, R.
+- Niessen, S.
+- van Doremaele, G.
+- Brüll, R.
+year: 2023
+container: Analytica Chimica Acta
+volume: '1246'
+pages: '340856'
+doi: 10.1016/j.aca.2023.340856
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: 'Full text read on 2026-11-19 from the publisher''s text-mining interface. Gives MTH-0056, MTH-0057,
+  MTH-0058, int-poly-ethylene-co-propylene-001, int-poly-ethylene-co-propylene-002, int-poly-ethylene-co-propylene-003,
+  int-poly-ethylene-co-propylene-004. Not entered: Critical compositions and temperatures for other E/P
+  ratios (Fig. 3, Fig. 4c) are in figures only. Table 4 lists the retention factor at the critical composition
+  for toluene, xylene, ethylbenzene and propylbenzene with 1,2,4-TCB (56.9, 62.7, 58.2 and 60.2 vol./vol.),
+  but it does not say which solvent the percentage refers to, the ethylene/propylene ratio or the temperature,
+  so these four are not entered. The 90/10 TCB/TMB run (Fig. 1b) is described as molar mass dependent
+  without naming the regime. Fractionation conditions, NMR and the single-eluent EPDM results (Fig. S4)
+  are outside the staged scope or in the unavailable supporting information. A fourth method, for EPDM
+  at critical conditions, was not entered: the paper gives the eluent composition of each sample only
+  in Fig. 3.'

@@ -1,0 +1,19 @@
+id: isotactic-polypropylene
+name: Isotactic polypropylene
+abbreviations: [iPP]
+synonyms: [isotactic polypropene]
+class: polyolefin
+architecture: homopolymer
+cas: 25085-53-4
+repeat_unit_smiles: "*CC(*)C"
+repeat_units: [propylene]
+bigsmiles: "{[$]CC(C)[$]}"
+crystallinity: semicrystalline
+hansen: null
+detection:
+  uv_chromophore: false
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: null
+curation_status: draft

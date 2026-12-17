@@ -1,0 +1,89 @@
+id: MTH-0207
+title: Multilinear methanol to THF gradient on Accucore C18 for PDMS fractionation, comparison with saw
+  tooth gradient
+summary: Polydimethylsiloxane (viscosity 350 mPa s) is fractionated on a short C18 column with a multilinear
+  gradient from methanol to tetrahydrofuran, collected in 1.5 min fractions and checked by MALDI-TOF-MS.
+  It serves as the reference for the saw tooth gradient of the same paper, whose full gradient table is
+  only in the supplement.
+analytes:
+- polymer: polydimethylsiloxane
+  molar_mass_range_kg_mol: null
+  behaviour: PDMS elutes as a distribution as the THF fraction rises. The fractions of the linear gradient
+    gave a lower mass resolution than those of the saw tooth gradient.
+goals:
+- molar_mass_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: Accucore C18
+    vendor: Thermo Fisher Scientific
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: 2.6
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 15
+      percent:
+        A: 70
+        B: 30
+    - time_min: 78
+      percent:
+        A: 35
+        B: 65
+    - time_min: 79
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1.0
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Column temperature is not stated for this separation. The particle size 2.6 um is from the stationary
+    phase section and the Fig. 7 caption, the fraction collection text gives only 50 x 4.6 mm. The saw
+    tooth gradient (effective step height 1.0 %, step length 1.50 min) is only described by its parameters,
+    the gradient table is in supplementary file S1 which is not available, so it is not staged. Methanol
+    is the weaker or non-solvent, THF the desorption-promoting solvent.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: 0.4 mg of sample injected 100 times to collect enough material per fraction. Sample solvent
+    not stated.
+detection:
+- type: elsd
+  settings: Thermo 385 ELSD with Burgener MiraMist PTFE nebulizer, 40 C evaporator, 90 C nebulizer, 1.2
+    SLM gas. Fractions then measured by MALDI-ToF-MS with silver trifluoroacetate.
+results:
+  elution_order: Low molar mass first, higher molar mass later as THF rises (stated generally for the
+    homopolymers fractionated in the paper).
+  observations: 16 fractions were collected between 37 and 61 min in 1.5 min intervals for both the multilinear
+    and the saw tooth gradient. The fraction at the distribution maximum (about 22 kg/mol peak) showed
+    a shoulder at 24 to 25 kg/mol and poorer mass resolution with the linear gradient.
+pitfalls: Repeated high-load injections on the analytical column raised the backpressure irreversibly
+  for PS and for PDMS; flushing with THF, toluene or n-hexane did not help.
+references:
+- key: durner2019high
+  locator: Section 2.2.3 and 2.3 for conditions, Section 3.2.2 for the comparison with the saw tooth gradient.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

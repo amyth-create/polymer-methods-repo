@@ -1,0 +1,84 @@
+id: MTH-0407
+title: Composition gradient of poly(methyl methacrylate-co-ethyl acrylate) on silica, toluene to methyl
+  ethyl ketone
+summary: Random MMA/EA copolymers of different conversion are separated by chemical composition on a silica
+  column with a gradient from 90:10 toluene/MEK to pure MEK. Retention is independent of molar mass between
+  about 10 and 1000 kg/mol, so peak breadth reflects composition heterogeneity. A calibration curve from
+  low-conversion copolymers converts the chromatograms to composition distributions.
+analytes:
+- polymer: poly-methyl-methacrylate-co-ethyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elution in order of increasing MMA content. High-conversion samples give broad, tailing peaks.
+    PMMA, PEA and poly(tert-butyl acrylate) calibration standards of about 10 to 1000 kg/mol elute at
+    a retention time independent of molar mass (Fig. 1).
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: YMC R & D SIL S-5-120
+    vendor: YMC
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 120
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: toluene
+    - label: B
+      solvent: 2-butanone
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 90
+        B: 10
+    - time_min: 3
+      percent:
+        A: 90
+        B: 10
+    - time_min: 33
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Temperature is given as room temperature, so it is null. The experimental section says the gradient
+    runs from 90 vol.-% toluene to 100 vol.-% MEK in 30 min; the results section adds an isocratic elution
+    of 3 mL before the gradient. The 3 min hold is calculated from 3 mL at 1 mL/min, and the gradient
+    end time of 33 min follows from it.
+sample:
+  solvent: toluene
+  concentration_mg_mL: 4
+  injection_volume_uL: 20
+  dissolution: Dissolved in toluene.
+detection:
+- type: elsd
+  settings: Alltech model 500, gas flow 4 slpm, 25 psi; refractive index and UV were found unsuitable
+    for the gradient
+results:
+  elution_order: Copolymers elute in order of increasing methyl methacrylate content.
+  observations: Peak breadth and tailing to short retention times rise with conversion and with ethyl
+    acrylate content, matching theoretical composition distributions. Calibration used low-conversion
+    copolymers of 30 to 40 percent conversion.
+pitfalls: A refractive index detector gives baseline drift in gradient elution, and UV cannot distinguish
+  the acrylate units, so ELSD was used. Resolution of MEA copolymers with n-hexane/THF on polar phases
+  was low.
+references:
+- key: braun2000phase
+  locator: Experimental, HPLC measurements; Results and discussion p. 1050; Fig. 1 and Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

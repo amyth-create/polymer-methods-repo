@@ -1,0 +1,84 @@
+id: MTH-0298
+title: Two-dimensional LC-CC at PS critical conditions by SEC for PS-b-PEO minor species
+summary: The PS critical separation on C18 silica is coupled by two 200 uL loops to THF size exclusion
+  on a Styragel column. Peaks are identified by hydrodynamic volume in the second dimension.
+analytes:
+- polymer: polystyrene-block-poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: 'Four spots in the 2D map: triblock, macroalkoxyamine, diblock, homopolystyrene.'
+goals:
+- block_copolymer_analysis
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Macrosphere RP 300
+    vendor: Alltech
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 87.4
+      B: 12.6
+  flow_mL_min: 0.02
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Flow lowered from 1 to 0.02 mL/min for coupling; critical conditions were unchanged. 200 uL loops,
+    valve switch every 10 min.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: Styragel HR3
+    vendor: Waters
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: RI detection, 10 min per chromatogram. Temperature not restated for this set-up (40 C is given
+    for the stand-alone SEC).
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: null
+detection:
+- type: ri
+  settings: Waters 2414 on the SEC dimension
+results:
+  elution_order: null
+  observations: Fractions 2.5, below 1, 95 and 1.5 percent for peaks 1 to 4.
+pitfalls: Loop volume of 200 uL limits resolution on the first-dimension axis.
+references:
+- key: beaudoin2006polystyrene
+  locator: Section 2.5, Section 3.3, Fig. 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

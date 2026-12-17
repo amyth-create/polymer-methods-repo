@@ -1,0 +1,94 @@
+id: MTH-0519
+title: GPEC of an eight-component acrylic polymer blend, acetonitrile to THF gradient on TSKgel ODS-100V
+summary: A blend of eight poly(alkyl acrylate)s and poly(alkyl methacrylate)s, dissolved in THF, is injected
+  on a C18 column filled with acetonitrile and eluted by a linear gradient to THF. All components separate
+  by composition except a partial overlap of PEMA and PBMA. PMA shows tailing and is thought to elute
+  in SEC mode.
+analytes:
+- polymer: poly-methyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes first, around 2.5 mL, with tailing; the 2D run suggests SEC-mode elution because acetonitrile
+    acts as a good solvent for it.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Separated from the other components.
+- polymer: poly-ethyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Separated from the other components.
+- polymer: poly-ethyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak partly overlaps with PBMA.
+- polymer: poly-n-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak partly overlaps with PEMA.
+- polymer: poly-cyclohexyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Separated from the other components.
+- polymer: poly-2-ethylhexyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Separated from the other components.
+- polymer: poly-lauryl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Separated from the other components.
+goals:
+- blend_separation
+- chemical_composition_distribution
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: TSKgel ODS-100V
+    vendor: Tosoh
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 30
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1.0
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Instrument is the Tosoh 8020 series HPLC. The gradient is linear over 30 min as stated in the
+    Table 2 entry; the hold after the gradient is not stated.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 8
+  injection_volume_uL: 20
+  dissolution: Equal amounts of the eight polymers mixed and dissolved in HPLC-grade THF.
+detection:
+- type: elsd
+  settings: Varian ELSD 380-LC, evaporator 70 C, nebuliser 40 C, gas 1.6 L/min
+results:
+  elution_order: Peak labels (a) to (h) follow Table 1 of the paper; the order is not spelled out in the
+    text apart from PMA first.
+  observations: A peak at 4.2 mL marked with an asterisk is attributed to an impurity in the sample.
+pitfalls: PMA tails and may elute in SEC mode, because acetonitrile is not a poor solvent for it.
+references:
+- key: kagawa2022characterization
+  locator: Section 4.1, Table 1 and Table 2, Fig. 3 (acrylic blend, Ref. 20 in the paper).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

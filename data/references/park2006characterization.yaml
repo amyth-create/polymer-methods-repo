@@ -1,0 +1,19 @@
+id: park2006characterization
+type: journal_article
+title: Characterization of polydisperse poly(vinyl chloride) by temperature gradient interaction chromatography
+authors:
+- Park, S.
+- Ko, C.
+- Choi, H.
+- Kwon, K.
+- Chang, T.
+year: 2006
+container: Journal of Chromatography A
+volume: '1123'
+pages: 22-25
+doi: 10.1016/j.chroma.2006.04.095
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0108, int-poly-vinyl-chloride-001. Not entered: The SEC measurement of PVC in THF is plain size exclusion and is not entered. The temperature programme of the TGIC method is only in Fig. 3."

@@ -1,0 +1,91 @@
+polymer: polystyrene-block-polyisoprene
+records:
+  - id: int-polystyrene-block-polyisoprene-001
+    stationary_phase: c18-silica
+    column: {product: Kromasil C18, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 60}, {solvent: n-hexane, percent: 40}]
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      Kraton PS-block-polyisoprene samples (15 and 22 percent PS) eluted in size exclusion mode
+      in the barrier-free introductory test. Molar masses of the block copolymers are not given
+      in the paper.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2017separation, locator: "Section 2.2 with Table 1, Section 2.3, Section 3 (p. 3, introductory chromatographic tests)."}
+
+  - id: int-polystyrene-block-polyisoprene-002
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: null, id_mm: null, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 25}, {solvent: cyclohexane, percent: 75}]
+    temperature_C: 35
+    regime: exclusion
+    observation: >-
+      PS-b-PI of about 50/50 composition eluted in SEC mode in THF/cyclohexane 25/75. Sample
+      recovery, tested by THF injections, was reported as below 50 percent in the barrier
+      experiments.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separationb, locator: "Section 4.5, p. 595."}
+
+  - id: int-polystyrene-block-polyisoprene-003
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: null, id_mm: null, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: dichloromethane, percent: 30}, {solvent: cyclohexane, percent: 70}]
+    temperature_C: 35
+    regime: exclusion
+    observation: >-
+      PS-b-PI of about 50/50 composition eluted in SEC mode in DCM/cyclohexane 30/70 on Kromasil
+      60. Column dimensions not given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separationb, locator: "Section 4.5, p. 595."}
+
+  - id: int-polystyrene-block-polyisoprene-004
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: null, id_mm: null, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: toluene, percent: 80}, {solvent: cyclohexane, percent: 20}]
+    temperature_C: 35
+    regime: exclusion
+    observation: >-
+      PS-b-PI of about 50/50 composition eluted in SEC mode in toluene/cyclohexane 80/20 on
+      Kromasil 60. Column dimensions not given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separationb, locator: "Section 4.5, p. 595."}
+
+  - id: int-polystyrene-block-polyisoprene-005
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18, vendor: Alltech, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-4-dioxane, percent: 100}]
+    temperature_C: null
+    regime: adsorption
+    observation: >-
+      The 51.4 kg/mol PS-b-PI diblock arm precursor is eluted in the interaction chromatography
+      regime, after the solvent peak, and the retention is governed mainly by the PI block,
+      rising with its molar mass. The paper uses the term IC regime and not adsorption, and the
+      run is a temperature gradient from 16 to 49 C, so the regime is a reading of the stated
+      interaction mechanism and the curator should confirm it. Only one molar mass is shown.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: cho2003characterization, locator: "Section 3 and Fig. 2 with caption."}

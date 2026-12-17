@@ -1,0 +1,22 @@
+id: cong2023use
+type: journal_article
+title: Use graphene coated silica core shell particles to provide rapid, precise, and equivalent chemical
+  composition distribution analysis for polyolefin materials by high temperature thermal gradient interaction
+  chromatography
+authors:
+- Cong, R.
+- Hollis, C.
+- Bautista, J.
+- Hill, T.
+- Bailey, K.
+- Joseph, K.
+year: 2023
+container: Journal of Chromatography A
+volume: '1709'
+pages: '464393'
+doi: 10.1016/j.chroma.2023.464393
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0130. Not entered: No behaviour records: the paper reports elution temperatures in a thermal gradient, not isocratic regimes. Conditions of the earlier graphite-column work and of the concentration study (15 cm column, 300 uL loop) are mentioned only as variants. EH-1 molar mass differs between Table 1 (17,800) and the text (about 19,000)."

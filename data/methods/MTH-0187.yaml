@@ -1,0 +1,112 @@
+id: MTH-0187
+title: RP x RP of PMA and PSSA, polypropylene fiber column then polyester fiber column with shift gradient,
+  water and acetonitrile with TFA
+summary: Both dimensions use reversed-phase gradients of acetonitrile in water with 0.1% TFA on capillary-channeled
+  polymer fiber columns, polypropylene first and polyester second. A shift gradient in the second dimension
+  follows the first-dimension composition. The authors count 7 distinct species for RP x RP against 3
+  for SEC x RP, with shorter analysis time (40 min) and lower sample concentrations.
+analytes:
+- polymer: poly-methacrylic-acid
+  molar_mass_range_kg_mol: null
+  behaviour: One uniform peak over a small range of organic composition in both dimensions.
+- polymer: poly-styrene-sulfonic-acid
+  molar_mass_range_kg_mol: null
+  behaviour: Main band with a broad hydrophobicity range, a tail, and a small discrete population between
+    PSSA and PMA.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: pp-cp-fiber
+    product: null
+    vendor: null
+    length_mm: 300
+    id_mm: 0.76
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: trifluoroacetic acid
+      amount: 0.1%
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 40
+      percent:
+        A: 50
+        B: 50
+  flow_mL_min: 0.1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Linear gradient 0 to 50% B at 0.1 mL/min for 40 min. Temperature is not stated.
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: pet-cp-fiber
+    product: null
+    vendor: null
+    length_mm: 300
+    id_mm: 0.76
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: trifluoroacetic acid
+      amount: 0.1%
+      in: null
+    elution: solvent_gradient
+  flow_mL_min: 0.6
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Shift gradient from 0 to 50% B in which the starting composition rises with each successive second-dimension
+    injection; the individual step values of the shift are not given in the text, so no gradient table
+    is entered. Flow was varied from 0.5 to 0.7 mL/min and 0.6 mL/min was chosen as optimal. The text
+    gives gradient times of 30 to 42 s in Section 3.2.2 but 36 to 48 s in Section 2.4.2 (the experimental
+    value is 36 to 48 s). The 40 min of the first dimension fixes the cycle time only indirectly and no
+    cycle time is entered. Temperature is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: PMA 0.595 mg/mL and PSSA 0.05 mg/mL; the sample solvent is not stated.
+detection:
+- type: uv
+  settings: 224 nm for the whole study
+results:
+  elution_order: PSSA before PMA in the first dimension; a narrow band of apparently unretained species
+    leaves the first dimension in the void and is retained in the second.
+  observations: Faster second-dimension flow narrows the bands but reduces the difference in %B between
+    the two polymers.
+pitfalls: Wraparound can occur with shift gradients when strongly retained species are not fully eluted
+  in the transferred fraction.
+references:
+- key: wysor2023two
+  locator: Section 2.4.2 (RP x RP), Section 3.2.2, Fig. 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

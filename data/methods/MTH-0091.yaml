@@ -1,0 +1,70 @@
+id: MTH-0091
+title: PLA from PET by LC LCD on Kromasil 60 bare silica, HFIP/chloroform/DMF eluent, barrier with 25
+  wt% dichloromethane
+summary: The barrier that holds PET (25 wt% dichloromethane in eluent) lets racemic PLA through, so PLA
+  is separated from PET, including 0.5 and 5 wt% PLA in a PET matrix.
+analytes:
+- polymer: poly-dl-lactide
+  molar_mass_range_kg_mol: null
+  behaviour: Not affected by the barrier; elutes freely in the SEC mode.
+- polymer: poly-ethylene-terephthalate
+  molar_mass_range_kg_mol: null
+  behaviour: Held by the barrier.
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil 60
+    vendor: Eka Chemicals
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: hexafluoroisopropanol
+    - label: B
+      solvent: chloroform
+    - label: C
+      solvent: n-n-dimethylformamide
+    elution: isocratic
+    isocratic:
+      A: 2
+      B: 96
+      C: 2
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'Barrier: eluent with 25 wt% dichloromethane, loop 1000 µL, time delay 0-1.5 min. Fig. 5. Not
+    thermostated, laboratory 20 to 26 °C. ELSD evaporator 100 °C.'
+sample:
+  solvent: null
+  concentration_mg_mL: 10
+  injection_volume_uL: 50
+  dissolution: 'As for the other methods: dissolved in HFIP and diluted with chloroform to 98 vol% chloroform.
+    Loop 50 µL.'
+detection:
+- type: elsd
+  settings: PL-Agilent Model 1000, evaporator 100 °C
+results:
+  elution_order: PLA in the SEC mode first, PET behind the barrier.
+  observations: 0.5 wt% and 5 wt% PLA in PET matrix both discriminated.
+pitfalls: Same DMF precipitation limits as for the PET/PBT method.
+references:
+- key: siskova2012liquid
+  locator: Section 3.2, Fig. 5 and caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

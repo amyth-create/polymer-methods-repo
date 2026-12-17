@@ -1,0 +1,75 @@
+id: MTH-0462
+title: Model poly(1,2-propylene glycol phthalate) by gradient RP-HPLC, THF-methanol-water on C18 silica
+summary: A model polyester made from propylene glycol and phthalic anhydride is separated on the same
+  C18 column with a longer, shallower THF-methanol-water gradient, giving a resolved oligomer series.
+analytes:
+- polymer: poly-propylene-glycol-phthalate
+  molar_mass_range_kg_mol: null
+  behaviour: The paper shows resolved peaks for this model resin (Fig. 5); GPC Mn 1,640 and Mw 2,810 g/mol.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Separon SGX C18
+    vendor: Tessek
+    length_mm: 250
+    id_mm: 4
+    particle_um: 7
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: methanol
+    - label: C
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 25
+        B: 20
+        C: 55
+    - time_min: 60
+      percent:
+        A: 50
+        B: 45
+        C: 5
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Gradient from the caption of Fig. 5 (water is the remainder). The paper states no column temperature.
+    Particle size is printed "7 pm" in the cached text and read as micrometres.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: Samples injected as 3 to 5 % solutions in THF (general HPLC statement, not specific to
+    this sample).
+detection:
+- type: uv
+  settings: 254 nm, Spectra-Physics SP 8440
+results:
+  elution_order: null
+  observations: The chromatogram is offered only as an example of the potential of HPLC for resin analysis;
+    no peak assignment is given.
+pitfalls: null
+references:
+- key: podzimek1994gpc
+  locator: Experimental, HPLC equipment; Fig. 5 caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um

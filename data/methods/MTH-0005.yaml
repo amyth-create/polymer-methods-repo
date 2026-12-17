@@ -1,0 +1,94 @@
+id: MTH-0005
+title: Reversed-phase gradient HPLC of ethylene-vinyl acetate copolymers by vinyl acetate content, acetonitrile to chloroform on C18
+summary: >-
+  Ethylene-vinyl acetate copolymers dissolved in chloroform are injected into 100 % acetonitrile
+  and eluted by a linear gradient to chloroform. The copolymers elute in order of falling vinyl
+  acetate content and, above a few kg/mol, independently of molar mass. The chloroform content of
+  the eluent at elution correlates with the vinyl acetate content and agrees with the critical
+  adsorption point of each copolymer in chloroform-acetonitrile.
+analytes:
+  - polymer: poly-ethylene-co-vinyl-acetate
+    molar_mass_range_kg_mol: [1.8, 1000]
+    behaviour: >-
+      Seven copolymers with 18 to 80 wt% vinyl acetate (6.9 to 56.7 mol%), and narrow fractions of
+      them prepared by preparative size exclusion chromatography. Elution in order of falling
+      vinyl acetate content. The range is the weight-average molar mass of the fractions.
+  - polymer: poly-vinyl-acetate
+    molar_mass_range_kg_mol: [20, 940]
+    behaviour: >-
+      Elutes before all copolymers. Lower molar mass elutes later, which the authors attribute to
+      size exclusion because acetonitrile is not a poor solvent for poly(vinyl acetate).
+  - polymer: polystyrene
+    molar_mass_range_kg_mol: [0.5, 6770]
+    behaviour: >-
+      Used to test the gradient. Above about 10 kg/mol the standards elute at nearly the same
+      time. Below that, lower molar mass elutes earlier.
+goals: [chemical_composition_distribution]
+mode: gradient_adsorption
+dimensions:
+  - mode: gradient_adsorption
+    columns:
+      - stationary_phase: c18-silica
+        product: TSKgel ODS-80Ts
+        vendor: Tosoh
+        length_mm: 250
+        id_mm: 4.6
+        particle_um: null
+        pore_A: null
+        count: 1
+    mobile_phase:
+      basis: v/v
+      components:
+        - {label: A, solvent: acetonitrile}
+        - {label: B, solvent: chloroform}
+      elution: solvent_gradient
+      gradient:
+        - {time_min: 0, percent: {A: 100, B: 0}}
+        - {time_min: 10, percent: {A: 0, B: 100}}
+        - {time_min: 15, percent: {A: 0, B: 100}}
+    flow_mL_min: 0.8
+    temperature_C: 40
+    dwell_volume_mL: null
+    notes: >-
+      The actual eluent composition at the detector was calculated from the rise of the chloroform
+      background absorbance at 260 nm. Particle size and pore size of the column are not stated.
+sample:
+  solvent: chloroform
+  concentration_mg_mL: 1.0
+  injection_volume_uL: 10
+  dissolution: >-
+    10 mg weighed into 10 mL chloroform, left to dissolve overnight without stirring, then shaken
+    gently and filtered through a 0.5 um PTFE cartridge filter.
+detection:
+  - type: uv
+    settings: 260 nm. Used to follow the chloroform background and so the eluent composition.
+  - type: elsd
+    settings: Varian 380-LC, in series after the UV detector. Nebuliser 40 C, evaporator 70 C, nitrogen 1.0 L/min.
+results:
+  elution_order: >-
+    Poly(vinyl acetate) first, then the copolymers in order of falling vinyl acetate content. The
+    copolymer with 18 wt% vinyl acetate elutes last.
+  observations: >-
+    Elution time of fractions of comparable molar mass correlates linearly with vinyl acetate
+    content in mol% (Fig. 6). The chloroform content at elution agrees with the critical
+    adsorption point determined by critical-condition chromatography in chloroform-acetonitrile
+    (Fig. 7, values shown only as a plot). No critical adsorption point could be found for
+    poly(vinyl acetate) in this solvent pair. The extrapolated line predicts none above about
+    75 mol% vinyl acetate.
+pitfalls: >-
+  The two highest molar mass fractions of the copolymer with 18 wt% vinyl acetate (650 and
+  220 kg/mol) elute late and appear as a small peak on the tail. The authors suggest slow
+  redissolution of crystalline, high molar mass material. Fractions below about 5 kg/mol elute
+  earlier than their composition predicts. Poly(vinyl acetate) does not follow the copolymer
+  calibration, because it elutes by size exclusion.
+references:
+  - {key: kagawa2010characterization, locator: "Sections 2.2 and 2.3 for conditions, Tables 1 and 2 for samples, Sections 3.1 and 3.2 and Figs. 1 to 7 for results. Paper is in Japanese."}
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: "2026-11-18"
+  extractor: Claude, from the full text (J-STAGE PDF), read in Japanese
+  reviewed_by: null
+  reviewed_on: null
+  unverified_fields: []

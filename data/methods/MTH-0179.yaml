@@ -1,0 +1,70 @@
+id: MTH-0179
+title: Star-shaped polystyrene linking reaction by normal-phase TGIC on bare silica, isooctane/THF 55:45
+summary: Ten aliquots from the linking of living polystyrene arms with a hexavalent chlorosilane are analysed
+  by normal-phase TGIC, giving star species of increasing arm number and unlinked arm. The experimental
+  set-up is that of the Fig. 2a separation.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Star polystyrene with more arms forms progressively; the precursor arm (80 kg/mol) remains
+    in excess and its peak shape differs from the reversed-phase run.
+goals:
+- branching_topology
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: null
+    length_mm: 250
+    id_mm: 2.1
+    particle_um: null
+    pore_A: 100
+    count: 1
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: temperature_gradient
+    isocratic:
+      A: 55
+      B: 45
+  flow_mL_min: 0.1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Conditions given by reference to Fig. 2a in the Fig. 6 caption; the temperature programmes are
+    shown on the top axis of Fig. 6 and are not given as numbers, so no temperature_program is entered.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Aliquots taken from the reactor at ten reaction times; concentration not stated.
+detection:
+- type: uv
+  settings: variable-wavelength UV-Vis detector (TSP, SC-100); wavelength not stated
+results:
+  elution_order: Unlinked arm first, then stars of increasing arm number.
+  observations: NP-TGIC shows less broadening of the precursor peaks than RP-TGIC, with broadening in
+    the opposite direction at 8 h, which the authors read as a side reaction making part of the arms less
+    polar.
+pitfalls: The elution order within the star series is inferred from the progressive formation of higher
+  arm number products and is not stated as a list in the text.
+references:
+- key: lee2001characterization
+  locator: Section 3.3; Fig. 6 with caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.isocratic
+  - dimensions.0.columns.0.pore_A

@@ -1,0 +1,82 @@
+id: MTH-0143
+title: Polystyrene molar mass separation by precipitation/redissolution, linear 0-60 percent THF in methanol
+  gradient on a monolithic PS-DVB column
+summary: Nine polystyrene standards are eluted in order of increasing molar mass by a 5 min linear gradient
+  of THF into methanol on a 50 x 4.6 mm monolith. The calibration curve is exponential, so high molar
+  mass peaks are compressed and their calculated molar masses are too low.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3
+  - 980
+  behaviour: Precipitates at the column head in methanol and is redissolved as THF rises; lower molar
+    masses elute first, opposite to SEC.
+goals:
+- molar_mass_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: ps-dvb
+    product: Macroporous poly(styrene-co-divinylbenzene) monolith
+    vendor: null
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 0
+        B: 100
+    - time_min: 5
+      percent:
+        A: 60
+        B: 40
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Gradient is 0 to 60 percent THF in methanol in 5 min; composition basis is not stated. Column
+    temperature is not stated for the HPLC runs (room temperature is given only for cloud point titrations).
+    Monolith made in the authors' laboratory; the paper says such columns are now available from ISCO,
+    so the vendor is left null. The paper notes a short stainless steel capillary between injector and
+    column inlet to avoid precipitation in the line.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 18
+  injection_volume_uL: 10
+  dissolution: Mixture of nine standards in THF, 2 mg/mL of each, 18 mg/mL overall. The volume is printed
+    as 10 mL with the micro sign lost; entered as 10 µL, which agrees with the 10 µL loop of the Experimental
+    section.
+detection:
+- type: elsd
+  settings: Polymer Laboratories 950 EMD, in series after the UV detector
+results:
+  elution_order: Increasing molar mass; standards of 3, 7, 12.9, 20.65, 34.8, 50.4, 96, 214.5 and 980
+    kg/mol.
+  observations: Calculated Mw of low molar mass standards is slightly higher than by SEC and of high molar
+    mass standards much lower, because of peak tail compression (Table I).
+pitfalls: The exponential calibration curve lowers resolution at high molar mass and compresses peaks,
+  which led the authors to design a nonlinear gradient.
+references:
+- key: jano2000rapid
+  locator: Section Results and Discussion, Polystyrene, Linear Gradient; Fig. 3, Fig. 4 and Table I.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.injection_volume_uL

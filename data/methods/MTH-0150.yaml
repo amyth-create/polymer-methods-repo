@@ -1,0 +1,75 @@
+id: MTH-0150
+title: Polystyrene molar mass separation by normal-phase TGIC on amino-silica, chloroform/n-hexane 33.5:66.5
+  with a falling temperature gradient
+summary: Seven polystyrene standards are separated on an NH2-modified silica column with a negative temperature
+  gradient at the critical chloroform content. Retention rises with temperature in this system, as on
+  bare silica.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 2.63
+  - 4480
+  behaviour: Standards separated with a negative temperature gradient; standards 6 and 7 overlap, and
+    the authors suggest a flatter gradient at low temperature would resolve them.
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: amino-silica
+    product: μ-Bondasphere 100Å
+    vendor: Waters
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: null
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: n-hexane
+    elution: temperature_gradient
+    isocratic:
+      A: 33.5
+      B: 66.5
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Direction only is stated in the text (negative gradient); the temperature programme, with its
+    start, end and rate, is shown in Fig. 6 and is not given in the text, so no temperature_program is
+    entered. Column identity differs between the Experimental section (Waters μ-bondasphere, 3.9 mm id)
+    and the Fig. 6 caption (Chemco Nucleosil, 4.0 mm id).
+sample:
+  solvent: null
+  concentration_mg_mL: 0.25
+  injection_volume_uL: null
+  dissolution: About 0.25 mg/mL for each sample; filtered through 0.50 µm; 20 µL sample loop, injected
+    volume not stated.
+detection:
+- type: uv
+  settings: 254 nm
+- type: elsd
+  settings: Polymer Laboratories PL-ELS 1000; settings not given
+results:
+  elution_order: Increasing molar mass.
+  observations: Peaks of standards 6 and 7 overlapped.
+pitfalls: Overlap at the high molar mass end with the gradient used.
+references:
+- key: teramachi2005direction
+  locator: Section 2; Section 3 (System II), Figs. 5 and 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.product
+  - dimensions.0.columns.0.vendor
+  - dimensions.0.columns.0.id_mm

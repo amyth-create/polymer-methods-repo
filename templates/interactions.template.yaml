@@ -1,0 +1,42 @@
+# Copy to data/interactions/<polymer-id>.yaml, or append records to the existing file.
+# Schema: schemas/interactions.schema.yaml
+# One record = one polymer on one stationary phase in one mobile phase at one temperature.
+
+polymer: polymer-id
+records:
+  # A pure solvent. Classifies the solvent as adsorption- or desorption-promoting on this phase.
+  - id: int-polymer-id-001
+    stationary_phase: c18-silica          # id from data/stationary_phases.yaml
+    column: {product: Brand and product, vendor: Vendor, length_mm: 150, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: 25
+    regime: exclusion                     # exclusion | critical | adsorption | full_retention | precipitation | insoluble
+    molar_mass_range_kg_mol: [5, 500]
+    recovery_percent: null
+    observation: One sentence in your own words.
+    evidence: peer_reviewed
+    curation_status: draft                # set to reviewed only by scripts/review.py sign
+    provenance: {extracted_by: human, extracted_on: "2026-01-01", extractor: "Your name, optional comment"}
+    references: [{key: reference-key, locator: "Fig. 2"}]
+
+  # A critical point. Composition, basis, temperature and column are all essential.
+  - id: int-polymer-id-002
+    stationary_phase: c18-silica
+    column: {product: Brand and product, vendor: Vendor, length_mm: 150, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components:
+        - {solvent: tetrahydrofuran, percent: 49.5}
+        - {solvent: acetonitrile, percent: 50.5}
+      percent_is_approximate: false
+    temperature_C: 30
+    regime: critical
+    molar_mass_range_kg_mol: [2, 200]
+    recovery_percent: null
+    observation: Highest molar mass still eluting with full recovery, and how the point was found.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: human, extracted_on: "2026-01-01", extractor: "Your name, optional comment"}
+    references: [{key: reference-key, locator: "Table 1"}]

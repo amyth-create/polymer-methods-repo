@@ -1,0 +1,19 @@
+id: poly-styrene-co-butadiene
+name: Poly(styrene-co-butadiene)
+abbreviations: []
+synonyms: []
+class: polydiene
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [styrene, butadiene]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Statistical emulsion copolymers with 5.2 to 50 mol% styrene in this paper.
+curation_status: draft

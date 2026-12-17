@@ -1,0 +1,18 @@
+polymer: poly-tert-butyl-acrylate
+records:
+  - id: int-poly-tert-butyl-acrylate-001
+    stationary_phase: sec-packing-unspecified
+    column: {product: Proteema, vendor: PSS Polymer Standards Service GmbH, length_mm: null, id_mm: 8, particle_um: 3, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: 35
+    regime: exclusion
+    observation: >-
+      Poly(tert-butyl acrylate) of Mn 53.0 kg/mol elutes by size exclusion in isocratic THF at
+      about the same retention volume as PMMA and poly(n-butyl acrylate).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: schollenberger2011size, locator: "Section 3.1; Fig. 1 caption; Table 1."}

@@ -1,0 +1,71 @@
+id: MTH-0437
+title: Critical conditions chromatography of polyisoprene on bare silica, isooctane with acetic acid in
+  MTBE
+summary: 'A second, acidic critical eluent for polyisoprene on the same silica column: isooctane with
+  0.65 % of a 0.5 % (v/v) acetic acid solution in MTBE. It gives the same molar mass independent retention
+  for non-functionalised polyisoprene and is intended for later work with polar end groups.'
+analytes:
+- polymer: polyisoprene
+  molar_mass_range_kg_mol: null
+  behaviour: Retention independent of molar mass at the stated composition.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: YMC-Pack SIL AP
+    vendor: YMC Europe
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 200
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: methyl-tert-butyl-ether
+    additives:
+    - name: acetic acid
+      amount: 0.5 % (v/v)
+      in: B
+    elution: isocratic
+    isocratic:
+      A: 99.35
+      B: 0.65
+  flow_mL_min: 0.5
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: B is the 0.5 % (v/v) solution of acetic acid in MTBE. Temperature 308 K, flow from the Fig. 2
+    conditions that Fig. 5 refers to. Column washed and equilibrated at least 10 min with each mixture
+    before and after a separation.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: Sedex 55, 323 K, N2, 2 bar
+results:
+  elution_order: null
+  observations: Critical composition found from retention against molar mass of the polyisoprene standards
+    (Fig. 5).
+pitfalls: Acetic acid may adsorb strongly to silica and compete with polar groups of the polymer, so stable
+  conditions need thorough equilibration.
+references:
+- key: czichocki1997liquid
+  locator: Section 3.4, Fig. 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

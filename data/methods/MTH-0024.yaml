@@ -1,0 +1,82 @@
+id: MTH-0024
+title: Separation of ethylene/1-octene copolymers by octene content at the critical conditions of polyethylene,
+  1,2,4-trichlorobenzene and n-decane on porous graphitic carbon at 160 C
+summary: Statistical ethylene/1-octene copolymers of similar molar mass are run isocratically at the composition
+  at which linear polyethylene elutes independently of molar mass on porous graphitic carbon. Octene units
+  lower the retention, so the copolymers elute in order of falling octene content, while in pure 1,2,4-trichlorobenzene
+  they all co-elute.
+analytes:
+- polymer: poly-ethylene-co-1-octene
+  molar_mass_range_kg_mol:
+  - 102.9
+  - 123.4
+  behaviour: Elution volume at peak maximum falls as the average 1-octene content rises from 0.3 to 13.9
+    mol %, down to a lowest value of 0.85 mL. The range is the weight average molar mass of the samples
+    of Fig. 10.
+- polymer: polyethylene
+  molar_mass_range_kg_mol:
+  - 1.18
+  - 145.5
+  behaviour: Linear polyethylene is at its critical point and elutes independently of molar mass. The
+    octene-free sample of the copolymer series is the most retained of that series.
+goals:
+- chemical_composition_distribution
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: ThermoFisher Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-2-4-trichlorobenzene
+    - label: B
+      solvent: n-decane
+    elution: isocratic
+    isocratic:
+      A: 48.5
+      B: 51.5
+  flow_mL_min: 1
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: The binary eluent was mixed by a high-pressure gradient pump at room temperature and heated to
+    160 C in the transfer capillary. The paper reports a column dead volume of 1.0 mL and a system delay
+    volume of 3.7 mL. The solvents were used as received, without stabiliser.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: Dissolved in the mobile phase itself at about 1 to 2 mg/mL for isocratic runs, at 100 to
+    160 C for 2 to 3 h depending on molar mass and octene content.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebuliser 160 C, evaporator 260 C, nitrogen 1.5 L/min
+results:
+  elution_order: Copolymers with more 1-octene elute earlier. The octene-free sample elutes last.
+  observations: The same samples co-elute in pure 1,2,4-trichlorobenzene. The order by octene content
+    holds for the six samples of similar molar mass with 0 to 13.9 mol % 1-octene.
+pitfalls: The order by octene content is only clear when the samples have similar molar mass and dispersity.
+  For copolymers of dissimilar molar mass (the series up to 100 mol % 1-octene with 2.7 to 39.6 kg/mol)
+  molar mass also affects elution. The critical composition is very sensitive in this eluent pair. The
+  authors could only bracket it between 48/52 and 48.5/51.5.
+references:
+- key: mekap2013liquid
+  locator: Section 2.1 for sample preparation, Section 2.2 for the instrument, Section 3.3 with Figs.
+    10 and 11 and Table 2 for the separation.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

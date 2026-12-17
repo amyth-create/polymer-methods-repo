@@ -1,0 +1,107 @@
+id: MTH-0504
+title: Polysorbate 80 subspecies fingerprint by water-acetonitrile gradient with formic acid on a diphenyl
+  column, LC-MS
+summary: Polysorbate 80 from three vendors is separated on a wide-pore diphenyl column with a water/acetonitrile
+  gradient containing 0.1 % formic acid, coupled to a high-resolution Orbitrap mass spectrometer. Monoester
+  species (PEG sorbitan, PEG isosorbide and PEG esters of oleic, palmitic, linoleic and stearic acid)
+  elute in one peak cluster and diester and triester species in a later one. The profile is vendor specific
+  and shows oxidation and hydrolysis products of aged or stressed samples.
+analytes:
+- polymer: polysorbate
+  molar_mass_range_kg_mol: null
+  behaviour: Two peak clusters, monoesters first and polyesters later. Within the monoesters shorter fatty
+    acid chains elute earlier, and for one fatty acid the order is PEG sorbitan, PEG isosorbide, PEG.
+    Oxidised species elute before the corresponding unmodified cluster.
+goals:
+- oligomer_separation
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: phenyl-silica
+    product: Zorbax 300 RRHD Diphenyl
+    vendor: Agilent
+    length_mm: 100
+    id_mm: 2.1
+    particle_um: 1.8
+    pore_A: 300
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: formic acid
+      amount: 0.1 %
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 95
+        B: 5
+    - time_min: 2
+      percent:
+        A: 95
+        B: 5
+    - time_min: 5
+      percent:
+        A: 70
+        B: 30
+    - time_min: 45
+      percent:
+        A: 30
+        B: 70
+    - time_min: 50
+      percent:
+        A: 0
+        B: 100
+    - time_min: 65
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.2
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Times are calculated from the stated durations (hold 2 min, 3 min ramp to 30 % B, 40 min ramp
+    to 70 % B, 5 min ramp to 100 % B, 15 min hold). The return to initial conditions and re-equilibration
+    time are not given and are not listed. The text says 0.1 % formic acid in both eluents without a basis.
+    The paper also tested a Vydac 214MS C4 column (2.1 x 150 mm, 5 um, 300 A) during development, but
+    gives no separate conditions for it.
+sample:
+  solvent: water
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: 0.05 % (w/v) polysorbate 80 in LC-MS grade water, made by 20-fold dilution of a 1 % (w/v)
+    stock. Injection volume not stated.
+detection:
+- type: ms
+  settings: Q Exactive Orbitrap, positive HESI, resolution 70,000 at m/z 200, scan range m/z 150-2000,
+    in-source CID 15 eV
+results:
+  elution_order: PEG sorbitan oleate monoester first, then the other monoesters (palmitate, linoleate,
+    oleate of PEG isosorbide/PEG, stearate) as the first cluster at about 23 min, and diester and triester
+    species as the second cluster at about 41 min.
+  observations: The diphenyl column gave a distinct monoester pattern for each of three vendors, which
+    the authors trace to different fatty acid distributions. A C4 column gave fewer features. Oxidised
+    degradants from aged bottles eluted before the monoester and polyester clusters.
+pitfalls: Protein formulations need solid phase extraction before injection. Very hydrophobic polyester
+  species may be poorly recovered on more hydrophobic phases such as C18 according to the work the authors
+  cite.
+references:
+- key: liu2022characterization
+  locator: Materials and Methods, PS80 Subspecies Analysis by LC-MS; Results and Discussion, PS80 Subspecies
+    LC-MS Method; Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

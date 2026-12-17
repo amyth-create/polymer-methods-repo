@@ -1,0 +1,69 @@
+id: MTH-0260
+title: Diblock and triblock PEG fatty acid esters by exclusion-adsorption (LEAC), acetone-water 86 wt.%
+  on C18 silica
+summary: Above the first critical point the EO chain is in exclusion mode while the hydrophobic end blocks
+  stay adsorbed. Diblocks elute in a narrow peak and the triblocks are baseline separated with stronger
+  retention, shown for a C12 ester with 9 EO units.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Diblocks (one C12 end group) elute in a narrow peak. Triblocks (two C12 end groups) are retained
+    more and resolved by EO chain length.
+goals:
+- end_group_functionality
+- oligomer_separation
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Prodigy ODS(3)
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 86
+      B: 14
+  flow_mL_min: 0.5
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: System A. The paper calls this liquid exclusion-adsorption chromatography (LEAC). The mode is
+    entered as isocratic_adsorption because the vocabulary has no separate term.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: null
+detection:
+- type: ri
+  settings: Bischoff 8110 connected to the DDS 70 density system
+- type: density
+  settings: DDS 70 density detection system
+results:
+  elution_order: Diblocks in a narrow peak first, triblocks later and resolved by EO chain length.
+  observations: Stated for the n=9 sample at 86 wt.% acetone (Fig. 11) and for the n=3 sample at 86 wt.%
+    (Fig. 10).
+pitfalls: null
+references:
+- key: rappel2003liquid
+  locator: Section 4.3, Figs. 10 and 11.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,130 @@
+id: MTH-0531
+title: Cyclic oligomer markers of polyamide 6, 6.6 and 12 by gradient HILIC on BEH amide with acetonitrile
+  and ammonium formate buffer, coupled to ion-mobility QTOF-MS
+summary: Cyclic oligomers (monomer to hexamer) extracted from polyamides in methanol/toluene are separated
+  on an XBridge BEH Amide HILIC column using an acetonitrile-rich gradient with increasing ammonium formate.
+  PA 12 markers elute first and are not separated from each other, and PA 6 and PA 6.6 cyclic isomers
+  co-elute except partly for the hexamers, so drift-tube collision cross sections are used to tell PA
+  6 from PA 6.6. The analytes are low-molar-mass cyclic oligomers, not polymer chains; the curator may
+  judge this out of scope.
+analytes:
+- polymer: polyamide-6
+  molar_mass_range_kg_mol: null
+  behaviour: Cyclic caprolactam monomer to hexamer elute between about 1.7 and 3.6 min, in order of ring
+    size.
+- polymer: polyamide-6-6
+  molar_mass_range_kg_mol: null
+  behaviour: Cyclic dimer, tetramer and hexamer co-elute with the PA 6 isomers of the same mass, apart
+    from partial separation (resolution near 1) of the hexamers.
+- polymer: polyamide-12
+  molar_mass_range_kg_mol: null
+  behaviour: Laurolactam and its cyclic dimer and trimer elute shortly after the injection peak, about
+    1.4 min, without separation from each other.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: amide-hilic
+    product: XBridge BEH Amide
+    vendor: Waters
+    length_mm: 100
+    id_mm: 2.1
+    particle_um: 2.5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    - label: C
+      solvent: water
+    additives:
+    - name: ammonium formate
+      amount: 5 mM
+      in: A
+    - name: formic acid
+      amount: 0.1 %
+      in: A
+    - name: formic acid
+      amount: 0.1 %
+      in: B
+    - name: ammonium formate
+      amount: 100 mM
+      in: C
+    - name: formic acid
+      amount: 0.1 %
+      in: C
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 15
+        B: 85
+        C: 0
+    - time_min: 2
+      percent:
+        A: 15
+        B: 85
+        C: 0
+    - time_min: 8
+      percent:
+        A: 15
+        B: 55
+        C: 30
+    - time_min: 12
+      percent:
+        A: 15
+        B: 55
+        C: 30
+    - time_min: 12.5
+      percent:
+        A: 15
+        B: 85
+        C: 0
+    - time_min: 20
+      percent:
+        A: 15
+        B: 85
+        C: 0
+  flow_mL_min: 0.3
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'A guard column XBridge Glycan BEH Amide 2.1 x 5 mm, 2.5 um was used. Gradient times are calculated
+    from the text: hold 2 min, linear change from 2 to 8 min, hold 4 min (to 12 min), return to start
+    within 0.5 min, re-equilibration 7.5 min. Eluent A and C are both aqueous buffers, so both are labelled
+    water. Percentage basis not stated.'
+sample:
+  solvent: acetonitrile
+  concentration_mg_mL: null
+  injection_volume_uL: 2
+  dissolution: 100 mg recyclate or polyamide extracted with 2 mL methanol/toluene 50/50 by microwave at
+    160 C for 20 min, filtered, 500 uL evaporated and taken up in 500 uL acetonitrile; diluted tenfold
+    if the polyamide content exceeded 10 wt percent.
+detection:
+- type: ms
+  settings: Agilent 6560 drift-tube ion-mobility QTOF, dual AJS-ESI positive mode, collision cross sections
+    in nitrogen
+results:
+  elution_order: PA 12 markers first (about 1.4 min), then PA 6 and PA 6.6 cyclic oligomers in order of
+    ring size, with dimers and tetramers of both types co-eluting.
+  observations: Collision cross section separates co-eluting PA 6 and PA 6.6 isomers, for example the
+    cyclic hexamers at 255.1 and 261.6 square angstrom.
+pitfalls: An RP column gave co-eluting peaks and tailing; diol and zwitterionic HILIC columns were worse
+  than the BEH amide. Chromatography alone cannot tell PA 6 from PA 6.6.
+references:
+- key: schweighuber2021differentiation
+  locator: Section 2.2 and 2.3, Section 3, Tables 1 and 3, Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

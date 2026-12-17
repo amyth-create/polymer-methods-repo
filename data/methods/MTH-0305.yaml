@@ -1,0 +1,147 @@
+id: MTH-0305
+title: SEC x RPLC with active solvent modulation of vinyl acetate/acrylic acid copolymers, THF with formic
+  acid then water/acetonitrile on C18
+summary: Copolymer dispersants are separated by size on a styrene-divinylbenzene SEC column in THF with
+  5 % formic acid, and each fraction is moved through an active solvent modulation valve that dilutes
+  the strong THF with the weak starting eluent of a fast water/acetonitrile gradient on a C18 column.
+  Without the dilution, acrylic acid rich polymer breaks through; with a flush of two loop volumes it
+  does not. The 2D retention time then shows composition and exposes vinyl acetate homopolymer left over
+  from poor monomer incorporation.
+analytes:
+- polymer: poly-vinyl-acetate
+  molar_mass_range_kg_mol: null
+  behaviour: Hydrophobic reference homopolymer; with ASM off, peak splitting occurred at the low molar
+    mass end, with ASM on it did not. Retained longest on the C18 dimension of the standards.
+- polymer: poly-acrylic-acid
+  molar_mass_range_kg_mol: null
+  behaviour: Hydrophilic reference homopolymer; broke through badly without ASM and with one loop flush,
+    and not with two loop flushes.
+- polymer: poly-vinyl-acetate-co-acrylic-acid
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in 2D between the two homopolymers, later with more vinyl acetate. Some samples also
+    showed a separate vinyl acetate homopolymer distribution.
+- polymer: poly-vinyl-acetate-co-itaconic-acid-co-acrylic-acid
+  molar_mass_range_kg_mol: null
+  behaviour: The monomers elute in the order itaconic acid, acrylic acid, vinyl acetate on the RPLC dimension.
+    The 60/20/20 sample showed three distributions including vinyl acetate homopolymer.
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: sec
+  columns:
+  - stationary_phase: ps-dvb
+    product: Shodex GPC KF-803
+    vendor: Shodex
+    length_mm: 300
+    id_mm: 8
+    particle_um: 6.0
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    additives:
+    - name: formic acid
+      amount: 5 % by volume
+      in: null
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 0.1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The 30 C is the setting of the column thermal compartment, stated once for the system. The mobile
+    phase is THF with 5 % formic acid by volume, so the isocratic split of 100 for THF is nominal. The
+    vendor of the column is inferred from the name only in the product field. Exclusion limit 70 000 for
+    polystyrene. The 40 uL sample loop was overfilled, so 60 % of the 1D effluent went to waste.
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Zorbax Eclipse Plus C18
+    vendor: Agilent
+    length_mm: 50
+    id_mm: 3
+    particle_um: 1.8
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: formic acid
+      amount: 0.2 %
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 95
+        B: 5
+    - time_min: 0.12
+      percent:
+        A: 95
+        B: 5
+    - time_min: 0.82
+      percent:
+        A: 0
+        B: 100
+    - time_min: 0.87
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 2
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Gradient times are calculated by me for the ASM set-up with two loop flushes: 0.12 min initial
+    hold at 5 % B, a ramp to 100 % B in 0.7 min, and a 0.05 min hold at 100 % B (modulation time 1.12
+    min). Without ASM the paper gives the same ramp starting at once, with a 1 min modulation time. The
+    flow of 2 mL/min applies while the first dimension is sampled (30 to 115 min of the run); otherwise
+    it is idled at 0.05 mL/min. Mobile phases A and B contain 0.2 % formic acid in water and in acetonitrile.
+    The paper does not state that the gradient is linear. The column thermal compartment was set at 30
+    C.'
+modulation:
+  type: comprehensive
+  loop_volume_uL: 40
+  cycle_time_min: 1.12
+  notes: Active solvent modulation valve with a nominal dilution factor of 3 (split about 1:2) and two
+    loop flushes; the authors call the set-up pseudo-comprehensive because the loop is overfilled and
+    only part of the 1D effluent is transferred. Without ASM the cycle is 1 min.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 10
+  injection_volume_uL: 20
+  dissolution: Standards and dispersant samples prepared in THF with 5 % formic acid.
+detection:
+- type: elsd
+  settings: Agilent 1290 Infinity II ELSD, evaporator and nebulizer at 80 C, drying gas 1 L/min, 80 Hz
+results:
+  elution_order: On the C18 dimension the order was itaconic acid, then acrylic acid, then vinyl acetate
+    rich material; copolymers fall between the homopolymers.
+  observations: 'Samples made at the same nominal ratio by two processes differed: one was homogeneous,
+    the other contained vinyl acetate homopolymer next to a higher molar mass copolymer. PIA homopolymer
+    showed two 2D peaks, which LC/MS traced to phosphate end groups.'
+pitfalls: Without active solvent modulation the strong THF causes polymer breakthrough of polar polymers
+  and peak splitting of PVAc. A flush of one loop volume was not enough for PAA; two were; three gave
+  no further gain. Polymer chains with charged (phosphate) end groups elute earlier and can be mistaken
+  for breakthrough.
+references:
+- key: yang2019two
+  locator: Section 2.2 for the conditions, Section 2.5 for the samples, Section 3.1 and Figs. 1 and 2
+    for the modulation.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.1.mobile_phase.gradient

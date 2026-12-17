@@ -1,0 +1,41 @@
+polymer: poly-ethyl-acrylate
+records:
+  - id: int-poly-ethyl-acrylate-001
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.0, particle_um: 7, pore_A: 1000}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 86}, {solvent: tetrahydrofuran, percent: 14}]
+      percent_is_approximate: true
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      Composition at elution of the homopolymer in a 10 min linear gradient from acetonitrile to
+      THF. The authors treat this composition as an estimate of the critical one, since
+      isocratic runs at the composition of elution gave retention volumes at or very close to
+      the column dead volume. One percent less THF gave adsorption mode and one percent more
+      gave size exclusion mode. Table 2 lists 84/16 as the isocratic composition run next to it
+      for this sample, not as the critical point.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bashir2012predicting, locator: "Section 3.2 for the column and temperature, Section 4, Fig. 2 and Table 2 (column a) for the composition."}
+
+  - id: int-poly-ethyl-acrylate-002
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18, vendor: Macherey & Nagel, length_mm: null, id_mm: null, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 50}, {solvent: acetonitrile, percent: 50}]
+    temperature_C: null
+    regime: not_retained
+    observation: >-
+      Poly(ethyl acrylate) standards of different molar mass eluted at the void volume in
+      THF-acetonitrile 50:50 v/v on C18, independent of molar mass. The paper does not call this
+      exclusion or critical behaviour. Temperature not stated (room temperature).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: braun1999phase, locator: "Results and discussion, p. 951; HPLC measurements, p. 950."}

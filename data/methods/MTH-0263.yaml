@@ -1,0 +1,78 @@
+id: MTH-0263
+title: HILIC critical-conditions LC/MS of polypropylene glycol diglycidyl ether end-group classes, acetonitrile/water
+  on core-shell silica
+summary: dGE-PPG, mono glycidyl ether PPG, hydrolysed species and PPG are separated by end group, independent
+  of chain length, at critical conditions in HILIC mode with 93.75 % acetonitrile. Run time is below 2
+  min, and the high acetonitrile content suits ESI-MS. Quantification is by high-resolution MS with PPG
+  as external calibrant.
+analytes:
+- polymer: poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Compound classes with different end groups (dGE-PPG, mGE-PPG, PPG, hydrolysed variants) separate
+    regardless of repeat unit number, which was 1 to 30 in the data evaluation.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Ascentis Express HILIC
+    vendor: Merck Sigma-Aldrich
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 2.7
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    additives:
+    - name: ammonium formate
+      amount: 10 mM solution added post column at 100 uL/min through a T-piece, to enhance ionization
+      in: null
+    elution: isocratic
+    isocratic:
+      A: 93.75
+      B: 6.25
+  flow_mL_min: 1.5
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Agilent 1290 Infinity quaternary pump with a 380 uL Jet Weaver for mixing. Flows of 0.5, 1.0
+    and 1.5 mL/min were compared and 1.5 selected for speed and signal. The additive is added after the
+    column, not in the eluent.
+sample:
+  solvent: acetonitrile
+  concentration_mg_mL: 0.005
+  injection_volume_uL: null
+  dissolution: Injection from pure acetonitrile gave no visible difference to injection from the mobile
+    phase mixture. Concentration 5 ug/mL is for the MS measurement.
+detection:
+- type: ms
+  settings: Agilent 6450 QToF, Dual AJS ESI, positive mode
+- type: cad
+  settings: Used for a higher concentration sample (100 ug/mL) to check response factors
+results:
+  elution_order: null
+  observations: Peak resolution is highest at critical conditions. Separation conditions stayed stable
+    over several months. Species with more polar end groups, such as hydrolysed dGE-PPG and PPG, were
+    also eluted.
+pitfalls: Injecting from methanol split the mGE-PPG peak and affected later eluting classes. Injecting
+  from water shifted the split peak ratio. The composition window is narrow, since 97 and 92 % acetonitrile
+  give opposite elution orders.
+references:
+- key: hagenhoff2026high
+  locator: Section 2.2, Section 3 including Sections 3.1 and 3.2, Figs. 3 to 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

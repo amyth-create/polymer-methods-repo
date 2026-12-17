@@ -1,0 +1,67 @@
+id: MTH-0274
+title: Separation of end-functional poly(ethylene oxide) at critical conditions, acetonitrile and water
+  on octadecyl-silica
+summary: Alpha,omega-hydroxyl PEO elutes at 4 min regardless of mass (50 and 95 kg/mol), and alpha-hydroxyl,
+  omega-diphenyl PEO at 5.5 min (2.5 and 17.5 kg/mol), on octadecyl-silica in acetonitrile/water 36.7:63.3
+  by weight, 25 degrees C.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 2.5
+  - 95
+  behaviour: Retention depends on end groups only.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil (column 8)
+    vendor: null
+    length_mm: 125
+    id_mm: 4
+    particle_um: 7
+    pore_A: 300
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 36.7
+      B: 63.3
+  flow_mL_min: 1
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: The composition is the Table 3 critical value; the Fig. 7 caption does not repeat it.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: PEO at 0.5 wt.% in the eluent, dissolved in a water bath at 40 to 50 degrees C. The 20
+    uL is the injection loop volume.
+detection:
+- type: ri
+  settings: refractometry
+results:
+  elution_order: alpha,omega-hydroxyl PEO first (4 min), alpha-hydroxyl omega-diphenyl PEO second (5.5
+    min).
+  observations: Demonstrates that end groups alone control retention at the PEO critical point.
+pitfalls: null
+references:
+- key: baran2001fractionation
+  locator: Section 3.3, Table 3, Fig. 7b.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

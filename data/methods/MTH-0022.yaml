@@ -1,0 +1,93 @@
+id: MTH-0022
+title: Poly(alkyl methacrylate)s by normal-phase gradient elution, toluene to tetrahydrofuran on bare
+  silica
+summary: Poly(methyl methacrylate) standards and a mixture of butyl, ethyl and methyl methacrylate polymers
+  are eluted in a linear gradient from toluene to tetrahydrofuran on bare silica. Standards of 50000 g/mol
+  and above elute close to the isocratic critical point of 41 % tetrahydrofuran, and the three polymers
+  are separated by polarity.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 1.02
+  - 1100
+  behaviour: Standards of 50000 g/mol and above elute together close to the critical composition, including
+    a broad sample with a number average of 48300 and a weight average of 102600 g/mol. Peak 3, the last,
+    in the mixture.
+- polymer: poly-ethyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 2 in the mixture.
+- polymer: poly-n-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 1 in the mixture.
+goals:
+- blend_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Nova-Pak silica
+    vendor: Waters
+    length_mm: 300
+    id_mm: 3.9
+    particle_um: 4
+    pore_A: 60
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: toluene
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 5
+      percent:
+        A: 100
+        B: 0
+    - time_min: 25
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 35
+  dwell_volume_mL: 0.6
+  notes: The paper gives a hold of 5 min in the initial eluent for all normal-phase gradients and a linear
+    gradient over 20 min. Placing the hold before the 20 min ramp is the reading of the extractor. The
+    dwell volume is the lag volume to the column inlet given in the paper.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: Unstabilised tetrahydrofuran. Standards 0.03 to 0.5 % depending on molar mass, other polymers
+    0.2 % (v/v as printed).
+detection:
+- type: elsd
+  settings: Alltech Model 500 with LTA module, drift tube 40 °C, nitrogen 1.75 L/min
+- type: dad
+  settings: Waters 996, used to monitor the eluent composition online
+results:
+  elution_order: Poly(n-butyl methacrylate), poly(ethyl methacrylate), poly(methyl methacrylate), as the
+    peaks are numbered in Fig. 14.
+  observations: The order is the reverse of the reversed-phase order, the more polar polymer being retained
+    longer on silica. The broad poly(methyl methacrylate) gives a peak no wider than the narrow standards.
+pitfalls: The hold in the initial eluent is needed to separate the polymers from the band of the injection
+  solvent.
+references:
+- key: brun2002gradient
+  locator: Section 2 for system, columns, flow, hold time, sample and detectors. Figs. 13 and 14 and Section
+    4.2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

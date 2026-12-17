@@ -1,0 +1,86 @@
+id: MTH-0071
+title: Composition and molar mass fractionation of PHBV by chloroform/ethanol gradient polymer elution
+  on C18 silica
+summary: Polyhydroxyalkanoate copolymers are injected in chloroform onto a C18 column in an ethanol-rich
+  mobile phase and eluted by stepping toward chloroform, so that they redissolve fraction by fraction.
+  Later fractions have higher molar mass and lower 3HV content. The same pattern on an aminopropyl column
+  points to precipitation and redissolution rather than adsorption.
+analytes:
+- polymer: poly-3-hydroxybutyrate-co-3-hydroxyvalerate
+  molar_mass_range_kg_mol: null
+  behaviour: Three or four fractions per sample elute with rising molar mass (apparent PS-equivalent Mw
+    from 48 to 280 kg/mol, Table 1) and falling 3HV content (for the 21 mol% sample from 24.9 to 16.3
+    % 3HV, Table 2).
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: Kromasil C18
+    vendor: Kromasil
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: ethanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 10
+        B: 90
+    - time_min: 15
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 1
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: The gradient entered is the scouting linear gradient from 10:90 chloroform:ethanol to 100% chloroform
+    in 15 min, which the paper uses to locate elution. The actual separations used individually optimised
+    step gradients (slow steps to give three fractions, then a quick step to 100% chloroform) and these
+    are shown only in Fig. 2 (A to C), not in the text. The ratio basis is not stated. Chloroform of LC
+    grade contained 1% ethanol stabiliser. The same step gradient was also run for the 21 mol% sample
+    on a Supelco NH2 column, 150 x 4.6 mm, 100 A, 5 um, with the same elution pattern (Fig. 5).
+sample:
+  solvent: chloroform
+  concentration_mg_mL: 16
+  injection_volume_uL: null
+  dissolution: 25 mg of copolymer in 1.5 mL CHCl3 with ultrasonication. Injection 5 to 10 uL depending
+    on the polymer. The 16 mg/mL is the paper's approximate figure for the concentration used.
+detection:
+- type: elsd
+  settings: Varian 380-LC, nebulizer 40 C, evaporation 62 C, gas 3.00 SLM
+results:
+  elution_order: Fractions elute with increasing molar mass and decreasing 3HV content as the share of
+    chloroform rises.
+  observations: Fractions were collected, re-injected on SEC (PL gel polydivinylbenzene, chloroform, 55
+    C, PS calibration) and analysed by 1H NMR. Fractions have lower polydispersity than the parent samples
+    (Table 1). The authors conclude that the stationary phase has little influence and precipitation and
+    redissolution dominate.
+pitfalls: Starting in highly eluting conditions would give a breakthrough peak, so the gradient starts
+  with a quick move to where elution begins. ELSD response is not linear with concentration for concentrated
+  samples (Fig. 3).
+references:
+- key: pomeranz2011separation
+  locator: Sections 2.2 to 2.3 for the conditions, Section 3 and Fig. 2 for the gradients, Fig. 5 for
+    the NH2 column.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

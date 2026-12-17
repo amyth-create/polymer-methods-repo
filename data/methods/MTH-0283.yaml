@@ -1,0 +1,102 @@
+id: MTH-0283
+title: Offline LCCC at PBO critical point on ODS, then SEC in chloroform, of PEO-b-PBO block copolymer
+summary: A MeO-PEO-b-PBO sample is fractionated by semipreparative LCCC at the critical point of PBO in
+  THF-water on ODS silica, which separates copolymer from PBO homopolymer. Fractions are freeze-dried,
+  redissolved in chloroform and run on SEC with density and RI detection to get molar mass and composition
+  across the distribution.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-butylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Fraction 1, block copolymer, maximum of the distribution slightly above 2000 (g/mol) and
+    about 55 % butylene oxide.
+- polymer: poly-butylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Fraction 2, broad homopolymer fraction with butylene oxide content of almost 100 %.
+goals:
+- block_copolymer_analysis
+- end_group_functionality
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Spherisorb ODS2
+    vendor: PhaseSep
+    length_mm: 250
+    id_mm: 10
+    particle_um: 5
+    pore_A: 80
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 88
+      B: 12
+  flow_mL_min: 2.0
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Semipreparative; 500 µL loop, RI plus density detection, fraction collector. The PEO-b-PHO sample
+    was run at 92 wt% THF. The Fig. 3 caption gives 88.23 and 92.23 wt%; the experimental values are used.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: Phenogel 100 Å
+    vendor: Phenomenex
+    length_mm: 600
+    id_mm: 7.8
+    particle_um: null
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: chloroform
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 1.0
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: A 7.8 x 300 mm PLgel MIXED E column (Polymer Laboratories) is named as the alternative. 100 µL
+    loop; calibration with PPG standards; sample concentration 3.0 to 10.0 g/L.
+modulation:
+  type: offline
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: Fractions collected, solvent removed by freeze drying, residue redissolved in the second-dimension
+    eluent.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 500
+  dissolution: null
+detection:
+- type: ri
+  settings: Bischoff 8110 RI coupled with density detector DDS 70 (density detection used for the chromatograms
+    in the figures)
+results:
+  elution_order: Copolymer elutes ahead of the homopolymer in the first dimension, which is at the critical
+    point of PBO.
+  observations: Copolymer composition is constant across its molar mass distribution; the homopolymer
+    fraction forms the low molar mass shoulder of the raw sample. For the PHO copolymer the two fractions
+    separate better in SEC than for PBO, where they overlap.
+pitfalls: In SEC the molar mass distributions of copolymer and homopolymer fractions overlap for the PBO
+  sample.
+references:
+- key: malik2010characterization
+  locator: Section 2, Sections 3.3 and 3.4, Figs. 3 to 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

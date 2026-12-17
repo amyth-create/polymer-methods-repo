@@ -1,0 +1,79 @@
+id: MTH-0460
+title: LC-CC-NMR of polystyrene-polyisoprene blends at the critical point of PI, MEK-cyclohexane on C18
+summary: At the critical composition of polyisoprene on C18 the PI component elutes at one retention time
+  (11.0 min) and polystyrene elutes by size, giving PS molar masses from a PS calibration. On-line 1H-NMR
+  monitors the aromatic and olefinic protons.
+analytes:
+- polymer: polyisoprene
+  molar_mass_range_kg_mol:
+  - 21.6
+  - 21.6
+  behaviour: Elutes at one retention time of 11.0 min in the blends.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3.4
+  - 130
+  behaviour: Elutes in size exclusion mode, lower molar mass later.
+goals:
+- blend_separation
+- molar_mass_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18 300-5
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: null
+    pore_A: null
+    count: 2
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-butanone
+    - label: B
+      solvent: cyclohexane
+    elution: isocratic
+    isocratic:
+      A: 91.5
+      B: 8.5
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The paper says the other conditions were similar to the PS experiments, so flow and temperature
+    are taken from those. The critical composition was adjusted from an earlier published value for this
+    column. Two columns in series.
+sample:
+  solvent: null
+  concentration_mg_mL: 5
+  injection_volume_uL: 50
+  dissolution: Blends were dissolved in the critical eluent MEK/cyclohexane 91.5:8.5 v/v; 5 mg/mL per
+    component and 50 uL are the stated values for the coupled runs of the PS experiments.
+detection:
+- type: elsd
+  settings: PL 1100, used to establish the critical conditions.
+results:
+  elution_order: PI at the critical retention time of 11.0 min, PS in SEC order.
+  observations: On-line 1H-NMR (400 MHz, WET suppression on four solvent signals) was the detector for
+    the coupled runs; NMR is not a controlled detector term. PS Mp from the NMR trace (3.4 to 131.2 kg/mol)
+    was close to the supplier values.
+pitfalls: null
+references:
+- key: sinha2010characterisation
+  locator: Section 2.2, 2.3 and Section 3 p. 3498, Tables 2 and 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.flow_mL_min
+  - sample.injection_volume_uL

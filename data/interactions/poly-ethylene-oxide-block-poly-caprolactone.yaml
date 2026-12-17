@@ -1,0 +1,65 @@
+polymer: poly-ethylene-oxide-block-poly-caprolactone
+records:
+  - id: int-poly-ethylene-oxide-block-poly-caprolactone-001
+    stationary_phase: diol-silica
+    column: {product: Nucleosil 100-5 OH, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 77.01}, {solvent: water, percent: 22.99}]
+    temperature_C: 25.0
+    regime: exclusion
+    observation: >-
+      Diblocks made with PEG-MME 2000 as initiator and several monomer-to-initiator ratios elute
+      in size exclusion order at the critical composition of the PEG block, because the
+      caprolactone block is excluded and the PEG block is invisible. The chromatogram is in Fig.
+      4; the numerical block lengths are not stated in the text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ahmed2009characterization, locator: "Section 4 (Fig. 4)."}
+
+  - id: int-poly-ethylene-oxide-block-poly-caprolactone-002
+    stationary_phase: poly-divinylbenzene
+    column: {product: Jordi Gel DVB 500 RP, vendor: Jordi, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 500}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 80.98}, {solvent: water, percent: 19.02}]
+    temperature_C: 25.0
+    regime: exclusion
+    observation: >-
+      At the critical point of caprolactone, the block copolymer elutes at the position of its
+      PEG monomethyl ether initiator, i.e. the PEG block is in exclusion mode and the
+      caprolactone block is invisible. Extra, later-eluting peaks belong to side products. The
+      statement is made for BF3 etherate products whose figures give 80.92 percent THF (Figs. 7
+      and 8, the latter as 80.920) and was taken to hold for the 80.98 percent used in the other
+      captions; the curator should check this.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ahmed2009characterization, locator: "Section 4 (Figs. 7 to 11, 17 to 19), Section 5."}
+
+  - id: int-poly-ethylene-oxide-block-poly-caprolactone-003
+    stationary_phase: c18-silica
+    column: {product: Spherisorb ODS (prep), vendor: PhaseSep, length_mm: null, id_mm: null, particle_um: 5, pore_A: 80}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetonitrile, percent: 69.12}, {solvent: water, percent: 30.88}]
+      percent_is_approximate: true
+    temperature_C: 25
+    regime: adsorption
+    observation: >-
+      With the ethylene oxide block near its critical condition, MeO-(EO)m-(CL)n copolymers made
+      with PEG-MME and other initiators separate by the number of caprolactone units (adsorption
+      mode); the lower oligomers resolve well and at least nine CL series were resolved in the
+      fractionation. Retention of an oligomer falls as the EO block grows, which the authors
+      call surprising and tentatively attribute to small pores or shielding. The separation
+      works if the EO block is below about 1000 g/mol. Composition is the one of Fig. 2 (69.12
+      wt-%); 69.06 wt-% was used for the sample of Fig. 3. Temperature is read from a garbled
+      value (25.0 C).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ahmed2009characterizationb, locator: "Section 5, Figs. 2 and 3; Section 4.3."}

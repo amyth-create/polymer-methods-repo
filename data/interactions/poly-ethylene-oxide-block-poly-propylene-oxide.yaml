@@ -1,0 +1,65 @@
+polymer: poly-ethylene-oxide-block-poly-propylene-oxide
+records:
+  - id: int-poly-ethylene-oxide-block-poly-propylene-oxide-001
+    stationary_phase: poly-divinylbenzene
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 500, product: Jordi Gel DVB 500 RP, vendor: Jordi}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 92.42, solvent: acetone}, {percent: 7.58, solvent: water}]
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      At the critical point of the propylene oxide block the triblock copolymers elute in size
+      exclusion order according to their ethylene oxide blocks, ahead of poly(propylene glycol)
+      homopolymer, which elutes behind the solvent peak. The separation from the homopolymer
+      needs sufficiently large ethylene oxide blocks. The regime is entered from the statement
+      that the non-critical block elutes in exclusion mode. Sample molar masses are in Tables 2
+      and 3 and in the figures.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2005characterization, locator: "Section 4 and Fig. 3 (caption). Abstract and Section 5 for the exclusion statement."}
+
+  - id: int-poly-ethylene-oxide-block-poly-propylene-oxide-002
+    stationary_phase: peg-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 120, product: Discovery HS-PEG, vendor: Supelco}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 44.52, solvent: acetone}, {percent: 55.48, solvent: water}]
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      Near the critical point of the propylene oxide block the triblock copolymers elute at the
+      positions of poly(ethylene glycol)s of corresponding molar mass, that is in size exclusion
+      order by their ethylene oxide blocks. Poly(propylene glycol) homopolymer would elute at
+      the void volume. With refractive index detection it cannot be told from a solvent peak
+      there, so an evaporative light scattering detector was used to show its absence. The
+      copolymers were run at 44.52 wt% acetone, about one percent below the composition used for
+      the homopolymers.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2005characterization, locator: "Section 4 with Figs. 6 and 7 (captions), and the text below Table 4."}
+
+  - id: int-poly-ethylene-oxide-block-poly-propylene-oxide-003
+    stationary_phase: diol-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 100, product: Nucleosil 100-5 OH, vendor: Macherey-Nagel}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 78.54, solvent: acetone}, {percent: 21.46, solvent: water}]
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      At the critical point of the ethylene oxide block the triblock copolymers are separated by
+      the length of their propylene oxide block in size exclusion mode, and poly(ethylene
+      glycol) homopolymer shows up as a separate peak at the critical elution volume. The regime
+      is entered from the statement that the non-critical block elutes in exclusion mode.
+      Samples with a propylene oxide centre block of similar length gave similar chromatograms
+      and contained traces of poly(ethylene glycol).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2005characterization, locator: "Section 4 and Fig. 10 (caption). Abstract and Section 5 for the exclusion statement."}

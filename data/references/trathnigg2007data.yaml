@@ -1,0 +1,18 @@
+id: trathnigg2007data
+type: journal_article
+title: 'A data base for polymer chromatography: Dependence of interaction parameters on mobile phase composition'
+authors:
+- Trathnigg, B.
+- Malik, M. I.
+- Jamelnik, O.
+- Cuong, N. V.
+year: 2007
+container: Analytica Chimica Acta
+volume: '604'
+pages: 39-44
+doi: 10.1016/j.aca.2007.06.043
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives int-poly-propylene-oxide-010, int-poly-ethylene-oxide-091, int-poly-propylene-oxide-011. Not entered: Interaction-parameter data for PEG, PPG and fatty alcohols on the other columns (Novapak, Spherisorb, Nucleosil 4000, Jordi Gel DVB) are given only in figures, not as stated compositions with regimes, and the paper describes a prediction approach rather than a separation method."

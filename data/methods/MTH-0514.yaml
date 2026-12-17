@@ -1,0 +1,88 @@
+id: MTH-0514
+title: Solvent gradient interaction chromatography of polypropylene stereoisomers, 1-octanol to 1,2,4-trichlorobenzene
+  on porous graphitic carbon at 160 C
+summary: A 1:1:1 blend of isotactic, atactic and syndiotactic polypropylene is eluted with a 30 min linear
+  gradient from 1-octanol to 1,2,4-trichlorobenzene on a Hypercarb column at 160 C. All three stereoisomers
+  are retained in 1-octanol and can be told apart. The paper also ran 1-decanol, 1-undecanol, 1-dodecanol,
+  decane, undecane and tetradecane as starting solvents.
+analytes:
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Retained in 1-octanol, eluting separately from the other stereoisomers in the blend.
+- polymer: atactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Retained in 1-octanol, eluting separately from the other stereoisomers in the blend.
+- polymer: syndiotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Retained in 1-octanol and also in the longer alcohols and alkanes tried, with retention falling
+    as the alcohol chain grows.
+goals:
+- tacticity_microstructure
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: null
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-octanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 30
+      percent:
+        A: 0
+        B: 100
+    - time_min: 40
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.5
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: The gradient is 0 to 100 % TCB in 30 min followed by a 10 min hold, then the initial conditions
+    are re-established (Experimental). The paper states the volume fraction of TCB. The column length
+    used for the polypropylene blend is not stated. Injector and valves at 160 C. The ELSD sets the detection
+    (see detection).
+sample:
+  solvent: null
+  concentration_mg_mL: 1.2
+  injection_volume_uL: 200
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 1000, gas flow 1.5 L/min, nebuliser 160 C, evaporator 270 C
+results:
+  elution_order: null
+  observations: All three stereoisomers retained in 1-octanol, retention decreasing with alcohol chain
+    length.
+pitfalls: iPP and aPP lose retention with longer alcohols or alkanes (not retained in 1-undecanol, 1-dodecanol
+  or tetradecane).
+references:
+- key: ndiripo2020improving
+  locator: Experimental, Solvent gradient interaction chromatography; Results, Polypropylene stereoisomers,
+    Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.length_mm

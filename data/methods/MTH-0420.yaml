@@ -1,0 +1,103 @@
+id: MTH-0420
+title: Composition separation of PVP/VA copolymers by water/THF gradient on PLRP-S polystyrene-divinylbenzene
+summary: Statistical VP-VA copolymers, PVP and PVAc are separated in a linear THF/water gradient on a
+  1000 A PLRP-S column. Retention rises with vinyl acetate content for the water-soluble grades, and FTIR
+  of the eluate confirms the composition trend. The method also quantified about 1 wt% PVP homopolymer
+  in a copolymer.
+analytes:
+- polymer: poly-vinylpyrrolidone-co-vinyl-acetate
+  molar_mass_range_kg_mol:
+  - 23.8
+  - 45.1
+  behaviour: Elutes between PVP and PVAc, later with higher VA content (E-735 3.2 min, E-535 3.8 min).
+    Range is Mw relative to PEO of the four grades (Table 1). Peak width reflects molar mass effects as
+    well as composition.
+- polymer: poly-vinylpyrrolidone
+  molar_mass_range_kg_mol:
+  - 24.93
+  - 703.77
+  behaviour: PVP homopolymer grades K15 to K90 elute almost together near 2.2 min, only weakly retained
+    (column dead time 0.8 min). Range is Mw of K30, K60 and K90 (Table 2).
+- polymer: poly-vinyl-acetate
+  molar_mass_range_kg_mol:
+  - 90
+  - 170
+  behaviour: PVAc elutes last, about 6.8 min in the FTIR run, probably through both interaction and precipitation.
+    Range is the supplier values relative to PS.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: ps-dvb
+    product: PLRP-S
+    vendor: Polymer Laboratories
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 1000
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 95
+        B: 5
+    - time_min: 5
+      percent:
+        A: 25
+        B: 75
+    - time_min: 8
+      percent:
+        A: 25
+        B: 75
+  flow_mL_min: 1.0
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: Gradient is 5 to 75 percent THF in water over 5 min, then 75 percent THF for 3 min, as stated
+    for the 50 x 4.6 mm column. The composition basis is not stated. Other columns used in the paper (4000
+    A 30 um 250 x 4.6 mm with a 15 min gradient, and 300, 1000, 4000 A 10 um 150 x 4.6 mm) are only in
+    figure captions. The 35 C is the column heater setting.
+sample:
+  solvent: water
+  concentration_mg_mL: 1.0
+  injection_volume_uL: 20
+  dissolution: Samples 0.1 to 0.2 wt percent in HPLC grade water, except PVA in THF and E-335 in 20 wt
+    percent aqueous THF. Concentration and injection volume are from the Fig. 2 caption.
+detection:
+- type: dad
+  settings: Waters PDA 996, wavelength not stated.
+- type: elsd
+  settings: Waters 2424, nebulizer heated at 75% power, drift tube 75 C, nitrogen 50 psi.
+- type: ir
+  settings: Online FTIR (DiscovIR-LC), VA mol% from bands at 1740 and 1680 cm-1.
+results:
+  elution_order: PVP, then copolymers with rising VA content (E-735, E-535), then the water-insoluble
+    E-335 and PVA.
+  observations: RPLC-SEC cross-fractionation of E-635 shows molar mass dependence in the early peak and
+    a plateau later, so peak width cannot be read as composition distribution alone. A 300 A column retained
+    the copolymer 0.4 min longer than a 4000 A column. A blank THF injection showed full recovery.
+pitfalls: Wide-pore C8/C18 silica columns gave no usable result (attributed by the authors to silanol
+  interaction with the VP units). Water-insoluble copolymers and PVA may separate partly by precipitation
+  and redissolution. A calibration of composition against retention is not practical because the same
+  elution time gives different VA content in different samples.
+references:
+- key: cheng2011separation
+  locator: Section 2.2, Section 3, Fig. 2 caption for column and gradient, Tables 1 and 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,99 @@
+id: MTH-0348
+title: Composition distribution of PMMA-methacrylic acid copolymers by gradient adsorption HPLC on 100
+  A silica, toluene to methanol/acetic acid
+summary: Copolymers of methyl methacrylate and methacrylic acid are eluted from narrow-pore bare silica
+  in order of increasing methacrylic acid content with a linear gradient from toluene to methanol containing
+  5% acetic acid. Acetic acid is needed to elute copolymers rich in the acid and to keep peaks sharp.
+  Fractions can be methylated and run by SEC for a composition and molar mass map.
+analytes:
+- polymer: poly-methyl-methacrylate-co-methacrylic-acid
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in order of increasing mole percent methacrylic acid; adsorption dominates retention
+    after redissolution in the gradient.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes first; elution composition becomes independent of molar mass above 54.4 kg/mol on
+    the 100 A silica (size exclusion from the pores).
+- polymer: poly-methacrylic-acid
+  molar_mass_range_kg_mol: null
+  behaviour: Included in the test mixture with the copolymers as the most retained homopolymer.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: LiChrospher Si100
+    vendor: E.M. Science
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 10
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: toluene
+    - label: B
+      solvent: methanol
+    additives:
+    - name: glacial acetic acid
+      amount: 5% (v/v) in the methanol strong solvent
+      in: B
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 98
+        B: 2
+    - time_min: 75
+      percent:
+        A: 60
+        B: 40
+  flow_mL_min: 1.0
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: B is the strong solvent, methanol containing 5% glacial acetic acid, and the gradient percentages
+    are of that mixture in toluene. This is the gradient used for the composition profiles of the high-conversion
+    copolymers and for the semi-preparative run (100 mg/mL injected). Other gradients (2 to 100% in 25
+    or 55 min) were used in other figures. The gradient lag volume was measured but its value is not in
+    the cached text. Column temperature is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: 5.0
+  injection_volume_uL: 100
+  dissolution: Each copolymer was dissolved in mobile phase mixtures at least 10% above its solubility
+    limit in the strong-solvent fraction. The 5.0 mg/mL value is for the composition profiles; other runs
+    used 2 to 10 mg/mL.
+detection:
+- type: elsd
+  settings: Applied Chromatography Systems model 750/14; temperature setting 30 (unit not legible), nitrogen
+    40 p.s.i.g; response calibrated with a third-order polynomial. UV 280 nm used only to measure the
+    gradient lag.
+results:
+  elution_order: Increasing mole percent methacrylic acid; copolymers above about 36% MAA could not be
+    eluted without acetic acid.
+  observations: Elution composition always exceeded the solubility limit of the copolymer in the same
+    solvents, and peak shape did not show precipitation distortion over a hundredfold range of injected
+    mass. Three 14 mol% MAA copolymers from different polymerisation routes gave clearly different composition
+    distributions.
+pitfalls: Without acetic acid the peaks broaden strongly with MAA content and copolymers above about 36%
+  MAA do not elute. Copolymers above about 8 mol% MAA are insoluble in the initial mobile phase, so retention
+  starts with precipitation; the method works because adsorption then dominates.
+references:
+- key: schunk1994composition
+  locator: Experimental (columns, gradients, detector); Results and Discussion, Figs. 1 to 4, 7, 11 to
+    13.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.injection_volume_uL
+  - detection.0.settings

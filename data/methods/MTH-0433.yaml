@@ -1,0 +1,71 @@
+id: MTH-0433
+title: Reversed-phase gradient HPLC of bisphenol A epoxy resin oligomers, water to acetonitrile on C18
+summary: Epoxy resin dissolved in acetonitrile-THF 9:1 is eluted from a C18 column with a convex water-acetonitrile
+  gradient at 50 C. Diepoxide oligomers are resolved up to about the 16- to 18-mer, and the monoepoxide
+  by-product oligomers with dihydroxypropyloxy, hydroxymethoxy- propyloxy or tert-butylphenoxy end groups
+  elute as separate series, mostly ahead of the diepoxide oligomer of the same degree of polymerisation.
+analytes:
+- polymer: bisphenol-a-epoxy-resin
+  molar_mass_range_kg_mol: null
+  behaviour: Diepoxide oligomers are completely separated up to a degree of polymerisation of 16 or 18.
+    The three by-product series elute faster than the matching diepoxide oligomer.
+goals:
+- oligomer_separation
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: uBondapak C18
+    vendor: Waters
+    length_mm: 300
+    id_mm: 3.9
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+  flow_mL_min: 1.5
+  temperature_C: 50
+  dwell_volume_mL: null
+  notes: The gradient is described only as a convex profile shown in Fig. 1, with no times or percentages
+    in the text, so no steps are entered. The product name is garbled in the cached text (read as microBondapak
+    C18). The temperature is read from the garbled text as 50 C.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Samples dissolved in acetonitrile-tetrahydrofuran (9:1) for the analytical column, because
+    solubility in water-acetonitrile was too low. The sample amount in the Fig. 1 caption is garbled.
+detection:
+- type: uv
+  settings: 280 nm
+results:
+  elution_order: By-product oligomers elute ahead of the diepoxide oligomer with the same degree of polymerisation.
+  observations: Water-dioxane or water-THF gradients gave poorer separation than water-acetonitrile. A
+    preparative Nucleosil C8 column (250 x 10 mm) was used to collect by-product oligomers.
+pitfalls: Acetonitrile-THF as sample solvent caused no extra band broadening or sample solvent effects
+  according to the authors.
+references:
+- key: shiono1980separation
+  locator: Experimental (Apparatus), Results and Discussion, Liquid chromatography, pp. 245 to 247, Figs.
+    1 and 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.product
+  - dimensions.0.columns.0.id_mm
+  - dimensions.0.temperature_C

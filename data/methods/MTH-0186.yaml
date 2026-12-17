@@ -1,0 +1,109 @@
+id: MTH-0186
+title: SEC x RP of PMA and PSSA, size exclusion on diol hybrid then reversed phase gradient on polypropylene
+  fiber column, water and acetonitrile with TFA
+summary: Same first dimension as the polyester case, with a capillary-channeled polypropylene fiber column
+  in the second dimension and a 0 to 50% acetonitrile gradient of 30 s. The authors chose 0.6 mL/min as
+  the second-dimension flow, since 0.7 mL/min lost the retention difference between the two polymers.
+analytes:
+- polymer: poly-methacrylic-acid
+  molar_mass_range_kg_mol: null
+  behaviour: Slightly less retained in the second dimension than on the polyester fiber.
+- polymer: poly-styrene-sulfonic-acid
+  molar_mass_range_kg_mol: null
+  behaviour: Broad band across the first dimension with an interband region following PSSA retention.
+goals:
+- molar_mass_separation
+- blend_separation
+mode: two_dimensional
+dimensions:
+- mode: sec
+  columns:
+  - stationary_phase: diol-hybrid-sec
+    product: X-Bridge BEH SEC Column
+    vendor: Waters
+    length_mm: 300
+    id_mm: 7.8
+    particle_um: 3.5
+    pore_A: 200
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: trifluoroacetic acid
+      amount: 0.1%
+      in: null
+    elution: isocratic
+    isocratic:
+      A: 70
+      B: 30
+  flow_mL_min: 0.1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Temperature is not stated.
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: pp-cp-fiber
+    product: null
+    vendor: null
+    length_mm: 300
+    id_mm: 0.76
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: trifluoroacetic acid
+      amount: 0.1%
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 0.5
+      percent:
+        A: 50
+        B: 50
+  flow_mL_min: 0.6
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Gradient 0 to 50% B in 30 s with 6 s re-equilibration; the paper reports flows 0.5 to 0.7 mL/min
+    and gradient times 30 to 42 s, with 0.6 mL/min deemed optimal. The 30 s gradient is the one used in
+    the flow series; the paper says longer gradients brought no gain. Temperature is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: PMA 1.79 mg/mL and PSSA 0.175 mg/mL; the sample solvent is not stated.
+detection:
+- type: uv
+  settings: 224 nm for the whole study
+results:
+  elution_order: PMA retained slightly less on the polypropylene fiber than on polyester in the second
+    dimension, differing by about 3 to 6 s.
+  observations: Longer gradient times gave broadening, sample loss and no gain in resolution.
+pitfalls: Little differentiation between the polymers in the second dimension, and loop overfill at longer
+  gradient times.
+references:
+- key: wysor2023two
+  locator: Section 3.2.1, Fig. 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

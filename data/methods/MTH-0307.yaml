@@ -1,0 +1,127 @@
+id: MTH-0307
+title: Comprehensive SEC x RPLC with active solvent modulation of a phenol novolac and epoxy novolac blend,
+  THF then acetonitrile and water on C18
+summary: A blend of phenol novolac and epoxy novolac is separated by size in THF on a sub-2 um SEC column
+  and by polarity in the second dimension on a C18 column with an acetonitrile and water gradient. Active
+  solvent modulation dilutes each 40 uL THF fraction before it reaches the C18 column, so no sample breaks
+  through. Two distributions appear, phenol novolac at lower molar mass and the less polar epoxy novolac
+  at higher, with ortho and para isomers resolved for n = 0 and n = 1.
+analytes:
+- polymer: epoxy-novolac
+  molar_mass_range_kg_mol: null
+  behaviour: Less polar, broader molar mass distribution; a series of oligomer peaks in the second dimension.
+- polymer: phenol-novolac
+  molar_mass_range_kg_mol: null
+  behaviour: More polar and lower molar mass; forms its own distribution in the 2D plot.
+goals:
+- blend_separation
+- oligomer_separation
+mode: two_dimensional
+dimensions:
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: APC XT 45 A
+    vendor: Waters
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 1.7
+    pore_A: 45
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: null
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: 'Flow rate left null because it changes during the comprehensive run: 0.75 mL/min at first, reduced
+    to 0.04 mL/min at 0.85 min until the end of the run (about 20 min). Typical injection volume 1 uL,
+    UV 280 nm. Packing described as small-particle silica-based UHP-SEC.'
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Ascentis Express C18
+    vendor: Merck Sigma-Aldrich
+    length_mm: 50
+    id_mm: 3
+    particle_um: 2.7
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 90
+        B: 10
+    - time_min: 0.16
+      percent:
+        A: 90
+        B: 10
+    - time_min: 0.17
+      percent:
+        A: 60
+        B: 40
+    - time_min: 0.4
+      percent:
+        A: 0
+        B: 100
+    - time_min: 0.7
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 2
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The paper prints the gradient as 10-10-40-100-100 % B from 0 to 0.16-0.17-0.4-0.7-0.8 min, which
+    has five percentages and six times. I paired the percentages with the first five times and left out
+    the last time, 0.8 min, so the reading is doubtful. The initial 10 % B hold coincides with the 0.16
+    min active solvent modulation period (flush factor 1.6, 40 uL loops, ASM factor about 5, split ratio
+    about 1:4). The 2D cycle was 1 min, the rest being re-equilibration. A 10 mm UV flow cell was used
+    in 2D for the blend experiments (Fig. 5); the paper does not say which cell was used for Fig. 6.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 40
+  cycle_time_min: 1
+  notes: Multiple heart-cutting interface with an active solvent modulation valve, first loop of each
+    deck used for sampling; a 1 min cycle corresponds to full loop filling.
+sample:
+  solvent: acetonitrile
+  concentration_mg_mL: null
+  injection_volume_uL: 1
+  dissolution: Epoxy novolac 1 wt-% in acetonitrile mixed with 0.4 wt-% phenol novolac to give blend ratios
+    from 1:2.5 to 1:40, epoxy novolac 0.5 wt-% in the final blend. The paper does not state which blend
+    is shown in the comprehensive plot of Fig. 6.
+detection:
+- type: dad
+  settings: Diode array in both dimensions; 1D at 280 nm. 2D wavelength not stated.
+results:
+  elution_order: Phenol novolac forms a lower molar mass distribution; epoxy novolac follows with the
+    larger molar mass distribution and is less polar.
+  observations: No breakthrough in the 2D plot. Ortho and para isomers of the n = 0 and n = 1 oligomers
+    are resolved. Run time in 1D about 20 min.
+pitfalls: Without ASM, 40 uL of pure THF caused breakthrough, most of the sample eluting at the void volume.
+  Flush factors below 1.6 gave breakthrough or peak splitting; the heart-cut work used 2.6.
+references:
+- key: pursch2018evaluation
+  locator: Section 2.2.1 to 2.2.3, Section 3 final paragraph, Fig. 6 caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.1.mobile_phase.gradient

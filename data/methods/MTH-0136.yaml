@@ -1,0 +1,84 @@
+id: MTH-0136
+title: SMMA copolymers by composition with a flow reduction, 2-2-4-trimethylpentane to THF with 10 percent methanol
+  on Polygosil silica
+summary: Same gradient as the steep run, but the flow rate is lowered from 1 to 0.3 mL/min at 10 min.
+  This gives better shaped peaks and virtually baseline separation of the seven copolymers.
+analytes:
+- polymer: poly-styrene-co-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Seven copolymers elute in order of increasing MMA content, virtually baseline separated.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Polygosil 60-5
+    vendor: Macherey-Nagel
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    additives:
+    - name: methanol
+      amount: 10% (v/v) of solvent B
+      in: B
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 90
+        B: 10
+    - time_min: 8
+      percent:
+        A: 50
+        B: 50
+    - time_min: 10
+      percent:
+        A: 20
+        B: 80
+    - time_min: 11
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Flow is 1 mL/min until 9.9 min and 0.3 mL/min from 10 min (flow step at the 80 percent B point).
+    The column temperature is printed without a unit in the cached text, so it is left empty. Solvent
+    B is THF with 10 percent (v/v) methanol. The injection volume is garbled in the cached text and is
+    not entered.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 1.6
+  injection_volume_uL: null
+  dissolution: 'Conditions as for the first gradient: mixture of copolymers I to VII in stabilised THF.'
+detection:
+- type: uv
+  settings: 259 nm
+results:
+  elution_order: Increasing methyl methacrylate content.
+  observations: Eluent compositions at peak position differ only slightly from the faster run.
+pitfalls: null
+references:
+- key: glockner1986precipitation
+  locator: Fig. 2 caption and Results, p. 516.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C

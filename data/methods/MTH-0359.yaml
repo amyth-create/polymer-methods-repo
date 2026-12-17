@@ -1,0 +1,64 @@
+id: MTH-0359
+title: HT-TGIC of bimodal HDPE in o-dichlorobenzene on non-adsorptive Nucleosil silica with ELSD
+summary: With silica in place of graphite the chains crystallise out on cooling and redissolve on heating
+  instead of adsorbing. Three peaks resolve, assigned tentatively to low molar mass PE, copolymer and
+  HDPE, with better resolution than on graphite.
+analytes:
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Three peaks, with the copolymer and HDPE close together; bHDPE 1 differs in peak position
+    from the other two resins.
+goals:
+- chemical_composition_distribution
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-dichlorobenzene
+    elution: temperature_gradient
+    isocratic:
+      A: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Same procedure as the graphite TGIC run, so the rate figures are the same "10 and 4 C" without
+    a unit, and no temperature programme is staged. Flow during cooling was lower (0.02 mL/min in the
+    graphite run; the text says all other steps used 0.5 mL/min). Vendor is printed as "Machery-Nagel".
+sample:
+  solvent: null
+  concentration_mg_mL: 1.2
+  injection_volume_uL: 200
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 1000; evaporator temperature 230 C when ODCB is the mobile phase; gas flow 1.5 L/min,
+    nebulizer 160 C
+results:
+  elution_order: Low molar mass PE first, then copolymer and HDPE, which are close.
+  observations: Peak positions of bHDPE 1 differ from bHDPE 2 and 3, in line with DSC and CRYSTAF.
+pitfalls: HDPE and copolymer have similar crystallisability and partly co-elute.
+references:
+- key: ndiripo2022reverse
+  locator: Section 2 (Fig. 5c,d) and Section 4, Temperature Gradient Interaction Chromatography.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_program

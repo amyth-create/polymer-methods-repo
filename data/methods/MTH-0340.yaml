@@ -1,0 +1,100 @@
+id: MTH-0340
+title: Comprehensive 2D-LC of polysorbates, C18 critical conditions first dimension and HILIC second dimension,
+  acetone-water
+summary: The dimensions of the first setup were exchanged so that the strongly retained higher esters
+  elute in the slow first dimension and the HILIC column in the second dimension finishes within 2 min.
+  A full separation of the functionalities of Tween 40 and 60 is reported in 90 min.
+analytes:
+- polymer: polysorbate
+  molar_mass_range_kg_mol: null
+  behaviour: Tween 40, 60, methanolysed Tween 40 and the triester separated into mono-, di- and triesters
+    and hydrophilic parts.
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: PEG 600 palmitate resolved into PEG, mono- and diesters.
+goals:
+- end_group_functionality
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Jupiter 5um C18 300A
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 90
+      B: 10
+  flow_mL_min: 0.1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Critical conditions for the polyoxyethylene chain, 90 to 95% acetone is the stated range. Temperature
+    not stated.
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: hilic-silica-unspecified
+    product: Luna HILIC
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 200
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 95
+      B: 5
+  flow_mL_min: 2.0
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Temperature not stated.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 200
+  cycle_time_min: 2
+  notes: Two 200 uL loops on a 10-port valve; all peaks elute on the HILIC column within 2 min at 2.5
+    mL/min, the cycle time given in the conclusions.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: ELSD is the detector of the gradient system B; the paper does not name the detector for each
+    2D figure.
+results:
+  elution_order: null
+  observations: Separation of PEG, mono- and diesters for PEG 600 palmitate; for Tween 40 even monoesters
+    with different hydrophilic parts are resolved.
+pitfalls: null
+references:
+- key: abrar2010separation
+  locator: Section 2.4 (Setup 2), Section 3, Figs. 8 to 12, Section 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

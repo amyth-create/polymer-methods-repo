@@ -1,0 +1,17 @@
+id: snauko2005liquid
+type: journal_article
+title: Liquid chromatography of polymers under limiting conditions of adsorption
+authors:
+- Šnauko, M.
+- Berek, D.
+- Hunkeler, D.
+year: 2005
+container: Journal of Chromatography A
+volume: '1084'
+pages: 173-179
+doi: 10.1016/j.chroma.2004.10.098
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0104, MTH-0105. Not entered: No behaviour records: the weak adsorption of PMMA in THF and the retention of PMMA by toluene are cited from earlier work, and the paper does not state the regime of PMMA in THF/toluene 35/65 injected in the eluent. Recovery numbers per column (Figs. 4 to 7) are only partly given in the text."

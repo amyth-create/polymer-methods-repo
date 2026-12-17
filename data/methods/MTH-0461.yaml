@@ -1,0 +1,94 @@
+id: MTH-0461
+title: Unsaturated polyester resin by gradient RP-HPLC, THF-methanol-water on C18 silica
+summary: Unsaturated polyester resin batches are compared by a THF-methanol-water gradient on a C18 column.
+  The chromatogram is divided into three zones, assigned to polar low molar mass compounds, lower oligoesters
+  and the highest molar mass molecules, and relative zone areas are compared.
+analytes:
+- polymer: unsaturated-polyester-resin
+  molar_mass_range_kg_mol: null
+  behaviour: The authors assign early peaks to low molar mass polar compounds, the middle group to lower
+    oligoesters and the late group to the highest molar mass molecules. For resins with more maleic anhydride
+    the late zone shrinks, which they read as separation by chemical composition (phenyl content) prevailing
+    over molar mass.
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Separon SGX C18
+    vendor: Tessek
+    length_mm: 250
+    id_mm: 4
+    particle_um: 7
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: methanol
+    - label: C
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 15
+        B: 20
+        C: 65
+    - time_min: 25
+      percent:
+        A: 30
+        B: 25
+        C: 45
+    - time_min: 35
+      percent:
+        A: 30
+        B: 25
+        C: 45
+    - time_min: 60
+      percent:
+        A: 60
+        B: 40
+        C: 0
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Gradient taken from the caption of Fig. 6 (water is the remainder after THF and methanol). The
+    paper states no column temperature. Particle size is printed "7 pm" in the cached text and read as
+    micrometres. Figs. 7 and 8 reuse this gradient.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: Resin injected as 3 to 5 % solution in THF.
+detection:
+- type: uv
+  settings: 254 nm, Spectra-Physics SP 8440
+results:
+  elution_order: Low molar mass polar compounds first, then lower oligoesters, then the highest molar
+    mass molecules.
+  observations: Two resin batches differ in zone areas (Fig. 6) while containing the same share of the
+    first zone. Zone areas shift as the polycondensation proceeds (Fig. 7) and with the maleic to phthalic
+    anhydride ratio (Table I, Fig. 8).
+pitfalls: Chromatograms of real resins are much less clear than that of the model polyester because the
+  oligomers contain different acid and glycol segments, so only three zones are evaluated.
+references:
+- key: podzimek1994gpc
+  locator: Experimental, HPLC equipment; Fig. 6 caption for the gradient; Figs. 6 to 8 and Table I for
+    the results.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um

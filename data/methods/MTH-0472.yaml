@@ -1,0 +1,79 @@
+id: MTH-0472
+title: Analysis of EPDM-g-PMMA graft product at the critical point of PMMA, THF and cyclohexane on cyano
+  silica
+summary: Isocratic LC at the critical conditions of PMMA separates the PMMA homopolymer from the rest
+  of the grafting product. The graft copolymer and the ungrafted EPDM are not resolved, because the PMMA
+  content of the graft chains is low. Peak areas of the PMMA peak, calibrated on the ELSD signal, give
+  the homopolymer content over the reaction time.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolymer elutes as a separate peak near 4.6 mL, independent of molar mass at the critical
+    composition.
+- polymer: ethylene-propene-diene-rubber-graft-poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes together with ungrafted EPDM in the other peak.
+- polymer: ethylene-propene-diene-rubber
+  molar_mass_range_kg_mol: null
+  behaviour: Co-elutes with the graft copolymer.
+goals:
+- block_copolymer_analysis
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: cyano-silica
+    product: Nucleosil CN
+    vendor: Knauer
+    length_mm: 250
+    id_mm: 4
+    particle_um: 7
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: cyclohexane
+    elution: isocratic
+    isocratic:
+      A: 63
+      B: 37
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The paper gives the flow rate of 1 mL/min once, under the mobile phase of chromatograph 1, and
+    not specifically for the LC-CC runs. The column temperature of these runs is not stated. The column
+    set is written as Nucleosil CN 300 + 500, with the pore size unit lost in the cached text, so pore
+    size is not entered.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 100
+  dissolution: Graft product precipitated in methanol after reaction. Injection loop volume 100 uL (micro
+    sign lost in the text). Sample solvent not stated.
+detection:
+- type: uv
+  settings: 239 nm (Fig. 2 caption)
+- type: elsd
+  settings: Alltech model ELSD 500
+results:
+  elution_order: PMMA homopolymer first, at about 4.6 mL, then graft copolymer together with EPDM.
+  observations: PMMA content in the crude products rose from 14 to 40 wt% with reaction time (Table 1).
+pitfalls: Graft copolymer and ungrafted EPDM are not separated at the critical point of PMMA.
+references:
+- key: siewing2001two
+  locator: Experimental Part, Results and Discussion pp. 2892-2893, Figs. 2 and 3, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

@@ -1,0 +1,85 @@
+id: MTH-0036
+title: Separation of star-shaped poly(L-lactide)s by number of hydroxyl-terminated arms at critical conditions,
+  1,4-dioxane and n-hexane on bare silica
+summary: At the critical point of adsorption of the lactide chain on bare silica, molar mass does not
+  contribute to retention, and hydroxyl-terminated poly(L-lactide) stars of similar molar mass are separated
+  by the number of hydroxyl end groups, which equals the number of arms. Retention rises exponentially
+  with the number of arms. Acetylating the end groups removes most of the effect, which shows that the
+  hydroxyl ends carry the interaction.
+analytes:
+- polymer: poly-l-lactide
+  molar_mass_range_kg_mol: null
+  behaviour: Linear chains with one hydroxyl end elute first at a volume that does not depend on molar
+    mass between 2.3 and 74 kg/mol. Stars of about 10 kg/mol with 2, 3, 4 and 6 hydroxyl-terminated arms
+    elute later in that order. The 2-arm and 3-arm species nearly co-elute, the 4-arm species is better
+    separated from the 3-arm species, and the 6-arm species is close to baseline separated. A star with
+    about 13 arms gives no detectable peak. Acetylated stars with 3, 6 and 13 arms elute close together.
+goals:
+- branching_topology
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Si-100
+    vendor: Macherey-Nagel
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: 100
+  - stationary_phase: bare-silica
+    product: Si-300
+    vendor: Macherey-Nagel
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-4-dioxane
+    - label: B
+      solvent: n-hexane
+    elution: isocratic
+    isocratic:
+      A: 56.25
+      B: 43.75
+  flow_mL_min: 0.5
+  temperature_C: 50
+  dwell_volume_mL: null
+  notes: Column dimensions and particle size are not stated. The pore sizes are the average pore sizes
+    the paper gives for the two columns. Both solvents were HPLC grade and used as received. Pump Waters
+    510, column oven Waters.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 100
+  dissolution: null
+detection:
+- type: uv
+  settings: 235 nm, Waters 486 tunable detector
+results:
+  elution_order: Linear chain with one hydroxyl end, then stars with 2, 3, 4 and 6 hydroxyl-terminated
+    arms. The 13-arm star is not eluted within the run.
+  observations: The logarithm of the elution volume is a linear function of the number of arms. A mixture
+    of the 2-, 3-, 4- and 6-arm stars of similar molar mass shows the individual species, which size exclusion
+    chromatography cannot separate.
+pitfalls: Stars with many hydroxyl ends are retained too strongly for this system. The authors suggest
+  a less polar packing or acetylation of the end groups, but acetylation also removes the selectivity
+  for the number of arms. The injection volume entered is the volume of the sample loop. Sample solvent
+  and concentration are not stated for the one-dimensional runs.
+references:
+- key: biela2003characterization
+  locator: Section 2.5 for the system. Section 3.3 and Figs. 2 to 5 for the separation.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,70 @@
+id: MTH-0259
+title: Diblock and triblock PEG fatty acid esters at the second critical point of PEG, acetone-water 92
+  wt.% on C18 silica
+summary: A C12 fatty acid polyglycol ester is run at the second critical point of the ethylene oxide chain.
+  PEG and diblocks elute as narrow peaks while the symmetrical triblocks are baseline-resolved by EO chain
+  length. A methyl ester ethoxylate with very short second block shows the same pattern at lower resolution.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Samples are PEG with one or two C12 fatty acid end groups (n=3 and n=1 EO on average). PEG
+    and diblocks elute together as narrow peaks, triblocks are resolved oligomer by oligomer.
+goals:
+- end_group_functionality
+- oligomer_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Prodigy ODS(3)
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 92
+      B: 8
+  flow_mL_min: 0.5
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: System A. Mobile phase mixed by mass and checked by density measurement. Table 1 gives 90 wt.%
+    for the second critical point on this column; the chromatograms were run at 92.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: null
+detection:
+- type: ri
+  settings: Bischoff 8110 connected to the DDS 70 density system
+- type: density
+  settings: DDS 70 density detection system
+results:
+  elution_order: PEG and diblocks first as narrow peaks, then the triblocks resolved by EO chain length.
+  observations: Even highly asymmetrical triblocks (methyl ester ethoxylate, n=1) show oligomer separation,
+    with lower resolution than the dilaurates.
+pitfalls: The second critical point is a region on several columns rather than a sharp point, and it shifts
+  between columns (85 to 90 wt.% acetone in Table 1).
+references:
+- key: rappel2003liquid
+  locator: Section 3.1, Section 4.2, Figs. 8 and 9.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

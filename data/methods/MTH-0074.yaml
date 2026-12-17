@@ -1,0 +1,83 @@
+id: MTH-0074
+title: Minor polar polymers from a polystyrene matrix by limiting conditions of enthalpic partition, 95
+  percent DMF eluent on Kromasil C-18
+summary: The eluent is DMF/THF 95:5 by weight, so polystyrene would be fully retained on the C-18 phase.
+  The sample is injected in neat THF, and polystyrene travels in that zone while PMMA, P2VP and PVAC,
+  which do not partition, elute earlier by exclusion. One percent of a polar polymer in 99 percent polystyrene
+  was discriminated.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Held back by the DMF-rich eluent, moves in the THF sample zone and elutes last, independent
+    of molar mass.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in size exclusion mode ahead of polystyrene (1 percent component).
+- polymer: poly-2-vinylpyridine
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in size exclusion mode ahead of polystyrene (1 percent component).
+- polymer: poly-vinyl-acetate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in size exclusion mode ahead of polystyrene (1 percent component).
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: c18-silica
+    product: Kromasil 100, C-18
+    vendor: Eka Chemicals
+    length_mm: 300
+    id_mm: 7.8
+    particle_um: 10
+    pore_A: 100
+    count: 1
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: n-n-dimethylformamide
+    - label: B
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 95
+      B: 5
+  flow_mL_min: null
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Flow rate not stated in the paper. Column oven at 30 degrees C. The eluent itself is the barrier;
+    no DMF zone is injected.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: 500
+  dissolution: 1 mg of the polar polymer and 99 mg of polystyrene in 10 mL of neat THF (Fig. 12), about
+    10 mg/mL in total.
+detection:
+- type: ri
+  settings: Differential refractometer Model 7515 A (ERC) or ELSD DDL-21 (Eurosep) were the detectors
+    of the paper; the text does not say which one recorded Fig. 12.
+- type: elsd
+  settings: DDL-21 (Eurosep), see the note on the refractometer.
+results:
+  elution_order: Polar non-partitioning polymers first by exclusion, polystyrene last.
+  observations: The injection of 500 uL, over 15 percent of the column volume, still gave reasonably narrow
+    peaks.
+pitfalls: LC LCP and LC LCU peaks are broader, skewed and sometimes split compared with adsorption-based
+  limiting-conditions methods, which the authors attribute to slow partition equilibrium and narrow pores.
+  Not applicable to oligomers.
+references:
+- key: berek2006liquid
+  locator: Fig. 12 caption and text p. 2081 to 2083.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

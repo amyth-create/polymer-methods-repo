@@ -1,0 +1,83 @@
+id: MTH-0204
+title: Limiting conditions of desorption with a decane/ODCB adsorption barrier on Hypercarb to isolate
+  HDPE segments of an olefin block copolymer
+summary: A plug of ODCB containing 24 % w/w decane is injected ahead of the sample into a pure ODCB eluent
+  on porous graphitic carbon at 170 degrees C. Chains with long ethylene sequences (HDPE monoblock and
+  HDPE-rich asymmetric block copolymer chains) are held back and elute after the plug, while block copolymer
+  and VLDPE-rich chains cross the barrier and elute earlier in size exclusion mode.
+analytes:
+- polymer: ethylene-octene-olefin-block-copolymer
+  molar_mass_range_kg_mol: null
+  behaviour: Mostly crosses the barrier (breakthrough peak); HDPE-rich asymmetric chains are retained
+    and elute after the barrier plug.
+- polymer: poly-ethylene-co-1-octene
+  molar_mass_range_kg_mol: null
+  behaviour: HDPE monoblock (about 0.2 mol% octene) is retained at the optimum barrier and elutes after
+    it independent of molar mass.
+goals:
+- block_copolymer_analysis
+- chemical_composition_distribution
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 250
+    count: 2
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-dichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 0.5
+  temperature_C: 170
+  dwell_volume_mL: null
+  notes: Barrier liquid is a mixture of ODCB and decane, 24 % w/w decane at the optimum (barrier strength
+    was varied from 18 % upward). About 500 uL of barrier was pushed through the 100 uL external loop;
+    the volume between the external barrier valve and the sample injection valve was about 50 uL. Barrier
+    injected at 4.67 min and sample at 4.97 min, a gap of about 150 uL. Exclusion and total volume of
+    the column set are about 1.37 and 2.28 mL. Hypercarb particle size is not stated. The text mentions
+    both a 10 uL sample loop and a 100 uL barrier loop.
+sample:
+  solvent: 1-2-dichlorobenzene
+  concentration_mg_mL: 5
+  injection_volume_uL: 10
+  dissolution: Shaking at 160 degrees C for 2 h, then vials held in the autosampler at 170 degrees C for
+    about 1 h. The concentration is given as approximately 5 mg/ml.
+detection:
+- type: elsd
+  settings: Polymer Labs ELS1000, nitrogen 1.4 L/min, nebulizer 200 degrees C, evaporator 270 degrees
+    C
+- type: ir
+  settings: DiscovIR-LC online FTIR for octene content
+results:
+  elution_order: Block copolymer and VLDPE chains break through ahead of the barrier plug; retained HDPE-rich
+    chains elute after it.
+  observations: At the optimum barrier (24 % decane) the HDPE monoblock was almost entirely retained,
+    and the retained fraction of the OBC had higher average octene content than the HDPE block alone,
+    showing that asymmetric block copolymer chains are retained too.
+pitfalls: Results depend strongly on barrier composition; a barrier stronger than the optimum retains
+  more block copolymer, a weaker one lets HDPE monoblock break through. Low molar mass chains also show
+  a size exclusion effect on the 250 A pores.
+references:
+- key: chatterjee2016separating
+  locator: Sections 3.2 to 3.4 for set-up, Section 4.1 and Figs. 2 to 4 for the optimum barrier, Section
+    4.2 and Fig. 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

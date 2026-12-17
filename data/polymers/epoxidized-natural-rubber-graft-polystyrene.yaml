@@ -1,0 +1,19 @@
+id: epoxidized-natural-rubber-graft-polystyrene
+name: Epoxidized natural rubber-graft-polystyrene
+abbreviations: []
+synonyms: []
+class: other
+architecture: graft_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [isoprene, epoxidized-isoprene, styrene]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Emulsion grafted ENR50, samples S3 to S8
+curation_status: draft

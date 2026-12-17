@@ -1,0 +1,20 @@
+polymer: poly-butylene-adipate
+records:
+  - id: int-poly-butylene-adipate-001
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: hexafluoroisopropanol, percent: 2}, {solvent: chloroform, percent: 96}, {solvent: n-n-dimethylformamide, percent: 2}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      PBAd elutes in the SEC mode without a barrier, but its high molar mass part is excluded
+      from the 6 nm Kromasil pores, so the peak front is sharp and the low molar mass part
+      tails. The figure caption gives the eluent only as CHCl3/HFIP/DMF; the 2/96/2 composition
+      is taken from the eluent section.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: siskova2012liquid, locator: "Section 3.3, Fig. 7a caption; Section 2.3 for eluent."}

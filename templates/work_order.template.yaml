@@ -1,0 +1,37 @@
+# Copy to foundry/work_orders/WO-NNNN.yaml, or run:  python scripts/foundry.py new <type> "<title>"
+# Schema: schemas/work_order.schema.yaml
+
+id: WO-0000
+type: develop                       # extract | review | replicate | develop
+title: What the order achieves, in one line
+status: open                        # open | in_progress | blocked | done | cancelled
+priority: 2                         # 1 is highest
+
+targets:
+  references: []                    # extract: the source(s) to mine
+  methods: []                       # review or replicate: method ids
+  records: []                       # review or replicate: behaviour record ids
+  gaps:                             # develop: what is missing
+    - {polymer: polymer-id, stationary_phase: c18-silica, goal: "Regime in each panel solvent and the critical composition"}
+
+# Develop orders only. The expected outcome and where the expectation comes from.
+# A hypothesis plans the experiment. It is never copied into a record.
+hypothesis: null
+
+# What done looks like: which records must exist or change when the order closes.
+acceptance: >-
+  State the records that must exist, their completeness, and the status they must reach.
+
+depends_on: []                      # work order ids that must close first
+blocked_by: null                    # required when status is blocked
+assigned_to: null
+created_on: "2026-01-01"
+closed_on: null
+
+# Filled in when the order closes.
+outputs:
+  runs: []
+  methods: []
+  records: []
+  references: []
+notes: null

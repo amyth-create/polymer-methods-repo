@@ -1,0 +1,17 @@
+id: trathnigg2007characterization
+type: journal_article
+title: Characterization of different reversed phase systems in liquid adsorption chromatography of polymer
+  homologous series
+authors:
+- Trathnigg, B.
+- Jamelnik, O.
+year: 2007
+container: Journal of Chromatography A
+volume: '1146'
+pages: 78-84
+doi: 10.1016/j.chroma.2007.01.123
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives int-poly-ethylene-oxide-030, int-poly-ethylene-oxide-031, int-poly-ethylene-oxide-032. Not entered: No method staged because the paper is a measurement study of interaction parameters and pore surface. Table 1 lists, for nine columns, void, interstitial and pore volumes and interaction parameters of the EO unit in 10.04 wt% acetone (about 2.5 for most columns), which are numeric data but not eluent behaviour records. Per-column records were not made since the paper treats the columns as equivalent for the interaction parameter. Synergi (dodecyl phase) columns have no matching stationary phase id (no C12 id exists) and are not staged separately. The curator dropped two critical-point entries that the paper gives only as ranges (25 to 30 % acetone, 70 to 80 % methanol) recalled from earlier work, without a column."

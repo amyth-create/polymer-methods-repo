@@ -1,0 +1,98 @@
+id: MTH-0294
+title: Comonomer content of ethylene/1-alkene copolymers by 2-octanol to ODCB gradient on porous graphitic
+  carbon at 160 C
+summary: Hypercarb gradient from 2-octanol to 1,2-dichlorobenzene. ODCB is a weaker desorption-promoting
+  liquid than TCB, so the copolymers elute at larger volumes and the peaks are somewhat broader.
+analytes:
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol:
+  - 50
+  - 72
+  behaviour: Linear decrease of elution volume with propene content, shifted to larger volumes than with
+    TCB.
+- polymer: poly-ethylene-co-1-hexene
+  molar_mass_range_kg_mol:
+  - 43
+  - 134
+  behaviour: Linear decrease of elution volume with 1-hexene content.
+- polymer: poly-ethylene-co-1-octene
+  molar_mass_range_kg_mol:
+  - 57
+  - 116
+  behaviour: Linear decrease of elution volume with 1-octene content.
+- polymer: poly-ethylene-co-1-octadecene
+  molar_mass_range_kg_mol:
+  - 65
+  - 82
+  behaviour: Linear decrease of elution volume with content.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 2-octanol
+    - label: B
+      solvent: 1-2-dichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 3
+      percent:
+        A: 100
+        B: 0
+    - time_min: 13
+      percent:
+        A: 0
+        B: 100
+    - time_min: 15
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: Times calculated from the stated programme (3 min alcohol, 10 min linear gradient, 2 min pure
+    ODCB; 20 min alcohol purge between runs). Column temperature taken from the statement that the separation
+    was run at 160 C. Composition basis not stated.
+sample:
+  solvent: 2-octanol
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: 1 to 2 mg/mL in the alcohol, 2 to 5 h at 160 C; the paper does not tie one sample solvent
+    to each run.
+detection:
+- type: elsd
+  settings: PL-ELS 1000; nebulizer 160 C, evaporator 260 C, gas flow 1.5 L/min
+results:
+  elution_order: As for the TCB systems; retention falls with rising comonomer content.
+  observations: The composition distribution derived from this system is the broadest of the four alcohol-to-chlorobenzene
+    systems tested.
+pitfalls: null
+references:
+- key: chitta2015characterization
+  locator: Section 2.3, Section 3.2.2, Fig. 4d, Fig. 5, Fig. 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

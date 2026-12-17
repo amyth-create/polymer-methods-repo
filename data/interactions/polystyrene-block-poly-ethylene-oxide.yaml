@@ -1,0 +1,22 @@
+polymer: polystyrene-block-poly-ethylene-oxide
+records:
+  - id: int-polystyrene-block-poly-ethylene-oxide-001
+    stationary_phase: c18-silica
+    column: {product: Nucleosil (column 9), vendor: null, length_mm: 125, id_mm: 4, particle_um: 7, pore_A: 500}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 87.0}, {solvent: water, percent: 13.0}]
+    temperature_C: 25
+    regime: adsorption
+    observation: >-
+      At the critical composition of polystyrene the PS block is invisible and the copolymers
+      are separated by PEO block length in adsorption order on the 300 and 500 A Nucleosil C18
+      columns. The paper states the PEO block must stay below about 50 kg/mol, above which the
+      copolymer is adsorbed irreversibly. On Prontosil C18 the same copolymers elute in
+      exclusion mode, and on 100 A Nucleosil those with PEO below 5.6 kg/mol elute in exclusion
+      mode. A residual PEO homopolymer appears as an early second peak.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Section 3.4, Fig. 8, Fig. 9 and Fig. 10."}

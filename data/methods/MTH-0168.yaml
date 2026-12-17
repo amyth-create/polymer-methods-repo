@@ -1,0 +1,92 @@
+id: MTH-0168
+title: Chemical composition distribution of PMMA-graft-PS (p-vinylbenzyl series) by reversed-phase gradient
+  HPLC on butyl silica, THF/acetonitrile gradient
+summary: Graft copolymers made from the p-vinylbenzyl end-group macromonomer are separated by composition
+  on a butyl-bonded silica column with a THF/acetonitrile gradient from 1 to 55 vol% THF, then a wash
+  at 100 vol% THF. Samples with less polystyrene elute earlier.
+analytes:
+- polymer: poly-methyl-methacrylate-graft-polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Elute in order of increasing polystyrene content in reversed-phase mode.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c4-silica
+    product: C4 100% (printed with garbled characters)
+    vendor: Waters
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: null
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 1
+        B: 99
+    - time_min: 15
+      percent:
+        A: 55
+        B: 45
+    - time_min: 20
+      percent:
+        A: 55
+        B: 45
+    - time_min: 21
+      percent:
+        A: 100
+        B: 0
+    - time_min: 31
+      percent:
+        A: 100
+        B: 0
+    - time_min: 46
+      percent:
+        A: 1
+        B: 99
+  flow_mL_min: 1.0
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Programme No.2 of Table 6, read as THF vol% against time; acetonitrile is the balance. The table
+    heading is garbled in the cached text (printed as a C6 column) while the Experimental text says butyl-modified
+    silica, so the C4 reading is taken from the text. The product name is garbled, and the particle diameter
+    has a garbled unit, so it is left empty. Pore diameter 10 nm.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Sample concentration, injection volume and sample solvent are not given in the text.
+detection:
+- type: uv
+  settings: 254 nm, Shimadzu SPD-6A
+results:
+  elution_order: Lower polystyrene (macromonomer) content elutes earlier.
+  observations: Chromatograms of samples A, B and C of the VB series are in Fig. 1. The CCDs agree with
+    those from normal-phase mode (Figs. 3 and 4).
+pitfalls: Incomplete retention gives subpeaks right after the solvent peak. The column identity rests
+  on the text, because the Table 6 heading is garbled.
+references:
+- key: teramachi1996chemical
+  locator: Experimental Part, HPLC Measurements; Table 6 (programme No.2); Fig. 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.product
+  - dimensions.0.columns.0.particle_um

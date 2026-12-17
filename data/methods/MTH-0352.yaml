@@ -1,0 +1,75 @@
+id: MTH-0352
+title: Tacticity separation of polypropylene at the critical point of syndiotactic polypropylene, 2-ethyl-1-hexanol
+  and o-dichlorobenzene on graphitic carbon
+summary: Syndiotactic polypropylene is held at its critical point on a Hypercarb column at 160 C in 2-ethyl-1-hexanol
+  and o-dichlorobenzene 65:35 (v/v), so that sPP of any molar mass elutes at one volume while isotactic
+  and atactic polypropylene are separated from it over their whole molar mass range, in an isocratic run.
+analytes:
+- polymer: syndiotactic-polypropylene
+  molar_mass_range_kg_mol:
+  - 32.7
+  - 348
+  behaviour: Coelutes irrespective of molar mass at the critical point.
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Separated from sPP; the text expects size exclusion behaviour here but does not state the
+    elution order.
+- polymer: atactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Separated from sPP; the text expects size exclusion behaviour here but does not state the
+    elution order.
+goals:
+- tacticity_microstructure
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Fisher Scientific
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-ethyl-1-hexanol
+    - label: B
+      solvent: 1-2-dichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 65
+      B: 35
+  flow_mL_min: 1
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: Injector, transfer line and column oven at 160 C.
+sample:
+  solvent: null
+  concentration_mg_mL: 2
+  injection_volume_uL: 50
+  dissolution: Dissolved at 160 C for 2 h in the mobile phase, about 2 mg/mL; the injection volume is
+    taken from the 50 uL sample loop.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebulizer 160 C, evaporator 260 C, nitrogen 1.5 L/min
+results:
+  elution_order: null
+  observations: Chromatograms of iPP, aPP and sPP samples overlaid in Fig. 8; peak volume against Mw of
+    iPP and aPP in Fig. 9.
+pitfalls: null
+references:
+- key: bhati2015liquid
+  locator: Sections 3.3 and 3.4, Figs. 7 to 9.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

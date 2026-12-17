@@ -1,0 +1,72 @@
+id: MTH-0436
+title: Critical conditions chromatography of polyisoprene on bare silica, isooctane with 0.88 percent
+  THF
+summary: Polyisoprene-1,4 standards elute independently of molar mass on a polar silica column in isooctane
+  with 0.88 % (v/v) THF at 308 K. Retention against molar mass inverts when the THF content is lowered
+  or raised, which was used to locate the critical composition.
+analytes:
+- polymer: polyisoprene
+  molar_mass_range_kg_mol:
+  - 0.56
+  - 98.2
+  behaviour: One narrow peak at the critical composition, size exclusion order above 0.88 % THF and adsorption
+    order below it.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: YMC-Pack SIL AP
+    vendor: YMC Europe
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 200
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 99.12
+      B: 0.88
+  flow_mL_min: 0.5
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: Temperature given as 308 K. The experimental section also allows 1 mL/min, the Fig. 2 conditions
+    give 0.5 mL/min. Runs began with THF-rich eluent and the THF content was lowered step by step to avoid
+    irreversible adsorption in pure isooctane.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Sample solutions of 1 to 50 uL were injected by autosampler. Solvent and concentration
+    are not stated.
+detection:
+- type: elsd
+  settings: Sedex 55, 323 K, N2, 2 bar. The RI detector was removed for the critical runs.
+results:
+  elution_order: Narrow single peak for standards of Mn 0.56, 10.5 and 39 kg/mol.
+  observations: The critical point was confirmed by the intersection of the KD lines at one, with an estimated
+    KD error of about 8 %.
+pitfalls: Any shift in composition leaves the critical condition; the authors advise checking with higher
+  molar mass standards because the energetic and entropic terms may not scale together. The column should
+  be equilibrated for at least 10 min per solvent change.
+references:
+- key: czichocki1997liquid
+  locator: Sections 2, 3.2 and 3.3, Figs. 2 to 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

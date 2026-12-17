@@ -1,0 +1,73 @@
+id: MTH-0152
+title: Ten polystyrene standards by TGIC on C18 silica, CH2Cl2/CH3CN 57:43 with rising column temperature
+  from 5 to 38 degrees C
+summary: Ten narrow polystyrene standards of 3.2 to 1530 kg/mol are separated by molar mass at constant
+  eluent by raising the jacket temperature. The calibration curve is linear above 10 kg/mol but curves
+  down steeply at lower molar mass.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3.2
+  - 1530
+  behaviour: Elute in order of molar mass as the temperature rises; resolution of the low molar mass end
+    is poorer.
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil
+    vendor: Alltech
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: temperature_gradient
+    isocratic:
+      A: 57
+      B: 43
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The text gives the range, 5 to 38 degrees C, of the column temperature but no rate or times;
+    the temperature programme is plotted on the right ordinate of Fig. 1 only, so no temperature_program
+    is entered. The temperature is that of the fluid circulating in the column jacket, not measured in
+    the column. Eluent pre-mixed and delivered by an isocratic pump. The injection solvent peak appears
+    at VR 2.8 mL.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Dissolved in a small portion of the eluent; a 50 µL sample loop was fitted, injected volume
+    not stated; concentration not stated.
+detection:
+- type: uv
+  settings: 260 nm, LDC Spectromonitor 3000
+results:
+  elution_order: Increasing molar mass (sample codes 5 and 7 to 15 of Table 1).
+  observations: All ten standards well separated; log M against retention volume is linear above 10 kg/mol
+    (Fig. 2).
+pitfalls: Low molar mass resolution is the weak point and led to the poorer-solvent eluents of the other
+  methods.
+references:
+- key: lee1999temperature
+  locator: Section 2; Section 3 first paragraphs; Figs. 1 and 2; Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

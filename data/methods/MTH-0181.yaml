@@ -1,0 +1,89 @@
+id: MTH-0181
+title: Simultaneous TGIC of polyisoprene and SEC of polystyrene on three C18 silica columns, dichloromethane/acetonitrile
+  80:20
+summary: Three C18 columns of 1000, 500 and 100 A pore size in series with CH2Cl2/CH3CN 80/20 give a reversed
+  elution order, with PS by size exclusion and PI by interaction under the temperature gradient. It is
+  the reversed-phase counterpart to the normal-phase simultaneous run.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 10.3
+  - 1530
+  behaviour: Separated by size exclusion; resolution is poorer than in the NP run.
+- polymer: polyisoprene
+  molar_mass_range_kg_mol:
+  - 2.7
+  - 208
+  behaviour: Favourably adsorbed and separated by the temperature gradient.
+goals:
+- blend_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 100
+    count: 1
+  - stationary_phase: c18-silica
+    product: Nucleosil C18
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 500
+    count: 1
+  - stationary_phase: c18-silica
+    product: Nucleosil C18
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 1000
+    count: 1
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: temperature_gradient
+    isocratic:
+      A: 80
+      B: 20
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The temperature programme is shown in Fig. 7b and not given as numbers, so no temperature_program
+    is entered.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Mixture of PI and PS standards; concentration not stated for this run.
+detection:
+- type: uv
+  settings: variable-wavelength UV-Vis detector (TSP, SC-100); wavelength not stated
+results:
+  elution_order: Reversed relative to the normal-phase run in molar mass and in polymer species.
+  observations: The TGIC separation of PS that is well resolved under NP conditions deteriorates when
+    PS is separated by SEC under RP conditions.
+pitfalls: Which species leads the elution order is read from the caption and text and not tabulated.
+references:
+- key: lee2001characterization
+  locator: Section 3.4; Fig. 7b with caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,86 @@
+id: MTH-0052
+title: Separation of PMMA blends with PDMA at the PDMA critical point on Nucleosil C18, tetrahydrofuran
+  and acetonitrile
+summary: Model blends of PDMA with PMMA, and blends of PDMA with technical PMMA plus PnBMA or PMMA plus
+  a MMA-nBMA copolymer, are run on two C18 columns at THF/ACN 78.5:21.5 by volume. PDMA elutes at one
+  volume whatever its molar mass and the more polar components elute by size exclusion. An on-line viscometer
+  gives intrinsic viscosity and so molar mass through Mark-Houwink plots.
+analytes:
+- polymer: poly-decyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 11.6
+  - 118.7
+  behaviour: Critical elution, one retention volume for all molar masses. The range is the experimental
+    Mw values of Table 1.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Size exclusion mode, decreasing molar mass order.
+- polymer: poly-n-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Size exclusion mode, not resolved from PMMA in the technical blend.
+goals:
+- blend_separation
+- molar_mass_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil 5C18
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: null
+    pore_A: 300
+  - stationary_phase: c18-silica
+    product: Nucleosil 5C18
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: null
+    pore_A: 1000
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: isocratic
+    isocratic:
+      A: 78.5
+      B: 21.5
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Flow rate and column temperature are not stated although a column oven was used. Particle size
+    is not stated apart from the product name.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Blends were technical products or film-cast mixtures from a common solvent. Concentrations
+    of the components are listed in Table 1 but the table is not readable enough to be entered.
+detection:
+- type: viscometer
+  settings: Viscotek 200 dual refractive index-viscosity detector, viscometer channel.
+- type: ri
+  settings: Same Viscotek 200 unit.
+results:
+  elution_order: PDMA at one retention volume, the PMMA and PnBMA components at smaller retention volumes
+    by size exclusion.
+  observations: Molar masses from LCCC-viscometry agreed with the nominal values (Table 1).
+pitfalls: PMMA and PnBMA of similar molar mass are not separated from each other under these conditions.
+references:
+- key: pasch1998chromatographic
+  locator: Section 3, Figs. 2 to 4, Tables 1 and 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

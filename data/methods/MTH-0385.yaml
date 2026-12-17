@@ -1,0 +1,79 @@
+id: MTH-0385
+title: Combined methanol gradient and temperature programme for PEG 1000 on Zr-carbon C18
+summary: Ethylene glycol oligomers of PEG 1000 are separated on a zirconia carbon C18 column with a 30
+  to 50% methanol/water gradient over 15 min and a temperature ramp from 40 to 80 degrees C at 2 degrees
+  C/min. About 20 EO oligomers were resolved in 30 min.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Individual EO oligomers resolved; solvent gradient with temperature programme gave better
+    resolution and peak shape than either alone.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: zirconia-carbon-c18
+    product: Discovery Zr-carbon C18
+    vendor: Supelco
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 70
+        B: 30
+    - time_min: 15
+      percent:
+        A: 50
+        B: 50
+  flow_mL_min: 0.75
+  temperature_C: null
+  temperature_program:
+  - time_min: 0
+    temperature_C: 40
+  - time_min: 20
+    temperature_C: 80
+  dwell_volume_mL: null
+  notes: The 20 min end time of the temperature ramp is calculated from 2 degrees C/min over 40 to 80
+    degrees C. The gradient ends at 15 min. Aqueous acetonitrile gave poor resolution of PEG on this column.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: Sedex 75, 70 C.
+results:
+  elution_order: By increasing EO number.
+  observations: The isothermal gradient (Fig. 6A) gave 15 to 16 peaks with poor late resolution; the isocratic
+    temperature programme (Fig. 6B) gave 10 to 11 peaks in 80 min with tailing.
+pitfalls: The authors note that many silica-based C18 columns separate PEG better.
+references:
+- key: welerowicz2006solvent
+  locator: Section 3.3, Fig. 6 and its caption, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.length_mm
+  - dimensions.0.columns.0.id_mm
+  - dimensions.0.columns.0.particle_um

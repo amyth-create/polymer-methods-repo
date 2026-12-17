@@ -1,0 +1,99 @@
+id: MTH-0337
+title: PS-b-PI block copolymers by LC-CC at the polystyrene critical point on silica and SEC, two-dimensional
+summary: Diblock copolymers and their precursors are separated in the first dimension at the critical
+  condition of polystyrene on silica (THF and cyclohexane), where the polyisoprene block governs retention,
+  and each fraction is analysed on a fast SEC column in THF. This gives composition and molar mass of
+  the polyisoprene block, and detects homopolymer and coupling by-products.
+analytes:
+- polymer: polystyrene-block-polyisoprene
+  molar_mass_range_kg_mol:
+  - 84.5
+  - 129.4
+  behaviour: Four diblock samples (Mw by SEC against polystyrene 84.5 to 129.4 kg/mol); the block elutes
+    in line with its polyisoprene block, polystyrene homopolymer elutes separately.
+goals:
+- block_copolymer_analysis
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 300-5
+    vendor: Macherey & Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+    count: 2
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: cyclohexane
+    elution: isocratic
+    isocratic:
+      A: 18
+      B: 82
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Flow rates of the 2D runs are said to be adjusted to the 2D requirements but are not given. Temperature
+    is not stated. Fractions go to the second dimension through an electronically controlled eight-port
+    valve with two 100 uL loops (printed as mL in the cached text); the paper does not say comprehensive,
+    heart-cut or offline, so modulation is left empty.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PSS SDV 104 A high speed
+    vendor: Polymer Standards Service
+    length_mm: 50
+    id_mm: 20
+    particle_um: null
+    pore_A: 10000
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The 2D flow rate is not stated. 5 mL/min is given only for the one-dimensional SEC calibration
+    curves (Fig. 8).
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: ELSD 1000, Polymer Laboratories, no further settings
+results:
+  elution_order: null
+  observations: The 18:82 critical composition gave single peaks for pure precursors and revealed by-products
+    with roughly double polyisoprene molar mass, attributed to coupling of two chains. Analytical values
+    are in Tables 2, 5 and 6.
+pitfalls: Polystyrene and polyisoprene calibrations differ, so total molar masses depend on the one chosen.
+  The fast SEC dimension gave higher apparent polydispersities than one-dimensional runs.
+references:
+- key: mass2008two
+  locator: Experimental Part, Chromatographic System and Columns. 2D Chromatographic Analyses and Figs.
+    9, 12.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.1.columns.0.pore_A

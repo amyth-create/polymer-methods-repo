@@ -1,0 +1,85 @@
+id: MTH-0361
+title: HT-2D-LC of bimodal HDPE, TGIC on Nucleosil silica x SEC on PL Rapide H, all in o-dichlorobenzene
+summary: Temperature gradient chromatography on non-adsorptive silica in ODCB is the first dimension and
+  fast ODCB SEC the second. Silica gives better resolution of the components than graphite, and the SEC
+  dimension separates HDPE from copolymer that co-elute in the first dimension.
+analytes:
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Low molar mass PE elutes first, then copolymer and HDPE together, resolved in the SEC dimension.
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-dichlorobenzene
+    elution: temperature_gradient
+    isocratic:
+      A: 100
+  flow_mL_min: 0.05
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The text gives a linear TGIC from 40 to 170 C in the first dimension but no rates or times, so
+    no temperature programme is staged. Loop volumes are as in the SGIC x SEC method (200 uL injection
+    loop, two 100 uL loops).
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PL Rapide H
+    vendor: Agilent Technologies
+    length_mm: 100
+    id_mm: 10
+    particle_um: 6
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-dichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 2.75
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: null
+sample:
+  solvent: null
+  concentration_mg_mL: 1.2
+  injection_volume_uL: 200
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 1000; gas flow 1.5 L/min, nebulizer 160 C, evaporator 230 C
+results:
+  elution_order: Low molar mass PE, then copolymer, then HDPE (the last two co-elute in the first dimension).
+  observations: bHDPE 1 shows more copolymer than bHDPE 2 and 3; the latter show a low crystalline copolymer
+    component.
+pitfalls: HDPE and copolymer co-elute in the first dimension because their crystallisabilities are similar.
+references:
+- key: ndiripo2022reverse
+  locator: Section 2 (Fig. 8) and Section 4, High-Temperature 2D Liquid Chromatography.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_program

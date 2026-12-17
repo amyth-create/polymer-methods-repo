@@ -1,0 +1,94 @@
+id: MTH-0109
+title: Gradient polymer elution chromatography of amorphous and crystalline polyesters on C18 with a THF/water
+  gradient at 25 C
+summary: A water to THF gradient on a C18 column at 25 C separates the oligomers of the amorphous bisphenol-A
+  maleate polyester PE5 by end groups, with sorption governing retention. The same run on the crystalline
+  butanediol dodecanedioate polyester CP1 gives a bimodal, non-reproducible pattern because the polymer
+  crystallises after precipitation. Raising the column temperature above about 35 C gives normal elution
+  for CP1.
+analytes:
+- polymer: poly-bisphenol-a-dipropoxylate-maleate
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers resolved, with separate peaks for chains with 0, 1 or 2 diacid end groups in the
+    n=2 oligomer; reproducible.
+- polymer: poly-butylene-dodecanedioate
+  molar_mass_range_kg_mol: null
+  behaviour: Bimodal distribution whose shape and maximum change from injection to injection at 25 C;
+    governed by crystallisation and redissolution.
+goals:
+- oligomer_separation
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Novapak C18
+    vendor: Waters
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: 4
+    pore_A: 60
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: tetrahydrofuran
+    additives:
+    - name: acetic acid
+      amount: 0.02 % (v/v)
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 70
+        B: 30
+    - time_min: 23.3
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1.0
+  temperature_C: 25
+  dwell_volume_mL: 3.9
+  notes: Gradient of 3 %/min, started at injection. After each gradient the system was reset in 1 min
+    and 15 column volumes of starting eluent were pumped. The paper calls the 3.9 mL the system hold-up
+    volume, determined from methanol/acetone gradients. Eluents were mixed by the pump, no premixes. A
+    stainless-steel in-line pre-column filter was used for most runs. Column temperature by cryo bath.
+    Nothing else about the packing is stated. Fig. 12 shows CP1 at 16, 27, 29, 31 and 50 C; the text says
+    the pattern turns unimodal between about 25 and 35 C. The acetic acid was added to both solvents as
+    stated for most experiments.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 20
+  injection_volume_uL: 5
+  dissolution: null
+detection:
+- type: uv
+  settings: 277 nm (used for PE5)
+- type: elsd
+  settings: Applied Chromatography Systems 750/14, 80 C, nitrogen at 3 bar inlet (used for CP1)
+results:
+  elution_order: Oligomers first, then rising molar mass; for PE5 an end-group separation within the oligomers.
+  observations: PE5 gives a high-resolution oligomer pattern. CP1 oligomers are few because it is fully
+    alcohol-terminated, and its main distribution is bimodal and irreproducible. CN column shifts retention
+    lower; bare silica removes oligomer resolution.
+pitfalls: Crystalline polyesters crystallise on the column below about 35 C and elute non-reproducibly.
+  The pattern depends on injection volume, injected mass, flow at injection and precipitation medium.
+  Peaks from crystallisation in the non-thermostated autosampler and tubing sometimes appear after the
+  main distribution at high temperature.
+references:
+- key: philipsen1997characterization
+  locator: Section 2.1 to 2.5, Fig. 2 caption and Fig. 12 caption, Section 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

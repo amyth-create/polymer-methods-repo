@@ -1,0 +1,20 @@
+id: miller2011separation
+type: journal_article
+title: Separation of polyolefins based on comonomer content using high‐temperature gradient adsorption
+  liquid chromatography with a graphitic carbon column
+authors:
+- Miller, M. D.
+- deGroot, A. W.
+- Lyons, J. W.
+- Van Damme, F. A.
+- Winniford, B. L.
+year: 2011
+container: Journal of Applied Polymer Science
+volume: '123'
+pages: 1238-1244
+doi: 10.1002/app.33809
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0396. Not entered: No behaviour records because only gradient elution is shown and the paper states no regime for a fixed eluent."

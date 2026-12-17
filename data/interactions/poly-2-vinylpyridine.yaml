@@ -1,0 +1,127 @@
+polymer: poly-2-vinylpyridine
+records:
+  - id: int-poly-2-vinylpyridine-001
+    stationary_phase: c18-silica
+    column: {product: 'Kromasil 100A, C-18', vendor: Eka Chemicals, length_mm: 300, id_mm: 7.8, particle_um: 10, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 55}, {solvent: tetrahydrofuran, percent: 45}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Sample Mw 135 kg/mol, dissolved in the eluent and injected behind a 100 uL DMF barrier
+      (Fig. 11). The paper says such polar polymers do not partition and elute in size exclusion
+      mode; the barrier did not hold them back.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquid, locator: "Abstract, Fig. 11 caption, p. 2082 to 2083."}
+
+  - id: int-poly-2-vinylpyridine-002
+    stationary_phase: c18-silica
+    column: {product: 'Kromasil 100, C-18', vendor: Eka Chemicals, length_mm: 300, id_mm: 7.8, particle_um: 10, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 95}, {solvent: tetrahydrofuran, percent: 5}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      As for PMMA: 1 percent P2VP (Mw 135 kg/mol) in 99 percent polystyrene, LC LCP with sample
+      in neat THF (Fig. 12), elutes in size exclusion mode.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquid, locator: "Fig. 12 caption, p. 2081."}
+
+  - id: int-poly-2-vinylpyridine-003
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60A, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 30}, {solvent: tetrahydrofuran, percent: 50}, {solvent: toluene, percent: 20}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Sample Mw 68 kg/mol, no barrier, size exclusion mode (Fig. 1D, injected at 10 mg/mL).
+      Marked low molar mass tail. Temperature ambient, 22 to 24 degrees C.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2015liquid, locator: "Section 3, Fig. 1D caption."}
+
+  - id: int-poly-2-vinylpyridine-004
+    stationary_phase: bare-silica
+    column: {product: null, vendor: null, length_mm: null, id_mm: null, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      Same statement as for poly(ethylene oxide): fully retained from neat tetrahydrofuran on
+      bare silica in the introductory experiments. Column of these runs, temperature and molar
+      mass not given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2015liquid, locator: "Section 3, paragraph on selecting the mobile phase (p. 546)."}
+
+  - id: int-poly-2-vinylpyridine-005
+    stationary_phase: bare-silica
+    column: {product: Deltasil Si 100, vendor: null, length_mm: 300, id_mm: 8, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 50}, {solvent: n-n-dimethylformamide, percent: 50}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      In the 50/50 THF/DMF eluent P2VP elutes unhindered in size exclusion mode from the bare
+      silica column, as the authors found in introductory tests. In more THF-rich liquid
+      (barrier 2, 84 % THF) it is held back, which is used in the method.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: netopilik2021fast, locator: "Section 2.3 for the column and temperature, Section 2.4 for the eluent."}
+
+  - id: int-poly-2-vinylpyridine-006
+    stationary_phase: c18-silica
+    column: {product: 'Aquasil C18, 100 Å', vendor: Thermo Hypersil-Keystone, length_mm: null, id_mm: null, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 70}, {solvent: n-n-dimethylformamide, percent: 30}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      On the C18 packing that carries added polar surface groups, 30 % DMF in THF removed the
+      adsorption of the polymer and gave regular size exclusion behaviour. With 15 % DMF a
+      slight back-turn remained for high molar masses. Composition basis is not stated; particle
+      and column size are given only as ranges for the whole column set.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2002evaluation, locator: "Section 4, p. 36 and Fig. 6; Section 3 for the column set."}
+
+  - id: int-poly-2-vinylpyridine-007
+    stationary_phase: c18-silica
+    column: {product: 'Kromasil C18, 100 Å', vendor: AKZO Nobel, length_mm: null, id_mm: null, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      P2VP in THF shows the same unusual back-turn calibration shape as PEO, that is rising
+      retention at high molar mass after exclusion behaviour at low molar mass, although the
+      order of the limiting sizes between columns is reversed. Stated together for the TSK gel
+      ODS and Kromasil columns; the value of the limiting size is not given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2002evaluation, locator: "Section 4, p. 36 and Figs. 3, 11."}

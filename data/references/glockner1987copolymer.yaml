@@ -1,0 +1,16 @@
+id: glockner1987copolymer
+type: journal_article
+title: Copolymer fractionation by gradient high-performance liquid chromatography
+authors:
+- Glöckner, G.
+- van den Berg, J. H.
+year: 1987
+container: Journal of Chromatography A
+volume: '384'
+pages: 135-144
+doi: 10.1016/s0021-9673(01)94665-5
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0427, MTH-0428. Not entered: Behaviour records were not staged because retention is described only for gradients, not isocratic eluents. Other columns (C18, C8, CN, Bondagel) and the SMMA solubility boundary are not entered."

@@ -1,0 +1,83 @@
+id: MTH-0421
+title: Oxyethylene distribution of PEG stearates, water/acetonitrile gradient on C8 silica with ELSD
+summary: PEG stearates are separated oligomer by oligomer in order of increasing number of ethylene oxide
+  units on a C8 column with a long water/acetonitrile gradient. Resolution reaches up to about 82 EO units
+  for PEG-55 stearate. Peaks were identified by LC-ESI-MS.
+analytes:
+- polymer: peg-stearate
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers elute in order of rising EO number. Resolved ranges were 17 to 38 EO (PEG-25),
+    27 to 52 EO (PEG-40) and 37 to 68 EO (PEG-55), with PEG-55 extending to 82 EO or more.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c8-silica
+    product: YMC-Pack C8
+    vendor: YMC
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 80
+        B: 20
+    - time_min: 30
+      percent:
+        A: 74.4
+        B: 25.6
+    - time_min: 100
+      percent:
+        A: 65
+        B: 35
+    - time_min: 105
+      percent:
+        A: 80
+        B: 20
+  flow_mL_min: null
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'The flow rate is programmed in Table 1A: 1.0 mL/min at 0 and 30 min, 0.5 mL/min at 100 min,
+    1.0 mL/min at 105 min. Stop time 105 min, equilibration 10 min. The composition basis is not stated.
+    The vendor YMC is inferred from the product name only.'
+sample:
+  solvent: methanol
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: Standards from a 5 percent (w/v) methanol stock solution, diluted in methanol. Cosmetic
+    samples dissolved in methanol, centrifuged and filtered (PTFE 0.45 um).
+detection:
+- type: elsd
+  settings: Alltech 3300, 45 C, nitrogen nebulizing gas 1.5 L/min.
+- type: ms
+  settings: Offline-identification by LC-ESI-MS on a separate Gemini C18 system.
+results:
+  elution_order: Increasing number of EO units.
+  observations: Fig. 2 shows EO distributions of PEG-25, -40 and -55 stearate. Cosmetic samples (lotion,
+    cream) gave resolved EO distributions without interference.
+pitfalls: null
+references:
+- key: lee2008separation
+  locator: Section 2.2, Table 1A, Fig. 2, Section 3.1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

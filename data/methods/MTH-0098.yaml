@@ -1,0 +1,88 @@
+id: MTH-0098
+title: Miktoarm star PSPI3 block copolymer and by-products by on-line RP-TGIC x HT-SEC, C18 with 1,4-dioxane
+  temperature gradient, second dimension SEC at 110 C
+summary: The as-synthesized miktoarm star PSPI3 with all by-products is separated by PI content in the
+  first dimension (PS in SEC mode, PI in interaction mode in dioxane) and by size in the second. Dual
+  UV at 230 and 260 nm identifies PI-rich species.
+analytes:
+- polymer: polystyrene-miktoarm-polyisoprene
+  molar_mass_range_kg_mol: null
+  behaviour: Target PSPI3 with PS 200 kg/mol and PI 50 kg/mol; species elute PS, PS2PI, PSPI, PSPI2, PSPI3,
+    PI in the first dimension.
+goals:
+- branching_topology
+mode: two_dimensional
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil
+    vendor: null
+    length_mm: 100
+    id_mm: 2.1
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-4-dioxane
+    elution: temperature_gradient
+    isocratic:
+      A: 100
+  flow_mL_min: 0.015
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The temperature programme of the first dimension is shown only in Fig. 5 and is not given in
+    the text, so it is not entered.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PolyPore
+    vendor: Polymer Laboratories
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 1.7
+  temperature_C: 110
+  dwell_volume_mL: null
+  notes: SEC run repeated every 1.6 min.
+modulation:
+  type: comprehensive
+  loop_volume_uL: null
+  cycle_time_min: 1.6
+  notes: Two-loop switching valve, SEC every 1.6 min; loop volume not given.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: null
+detection:
+- type: uv
+  settings: 230 nm and 260 nm; PI is transparent at 260 nm
+results:
+  elution_order: null
+  observations: null
+pitfalls: null
+references:
+- key: im2009two
+  locator: Section 3, p. 4610, Fig. 5 and caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

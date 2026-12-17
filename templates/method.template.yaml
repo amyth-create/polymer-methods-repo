@@ -1,0 +1,94 @@
+# Copy to data/methods/MTH-NNNN.yaml (next free number). Schema: schemas/method.schema.yaml
+# Use null for anything the source does not state. One source per record.
+
+id: MTH-0000
+title: What is separated from what, by which technique, on which phase
+summary: >-
+  Two or three sentences in your own words. What is retained, what is not, and why the
+  conditions work.
+
+analytes:
+  - polymer: polymer-id                 # id from data/polymers/
+    molar_mass_range_kg_mol: [5, 500]   # or null
+    behaviour: How this analyte elutes.
+
+goals: [chemical_composition_distribution]   # terms from vocab.yaml > goal
+mode: gradient_adsorption                    # vocab.yaml > mode. Use two_dimensional for 2D methods.
+
+dimensions:
+  - mode: gradient_adsorption
+    columns:
+      - stationary_phase: bare-silica   # id from data/stationary_phases.yaml
+        product: Brand and product name
+        vendor: Vendor
+        length_mm: 150
+        id_mm: 4.6
+        particle_um: 5
+        pore_A: 100
+        count: 1
+    mobile_phase:
+      basis: v/v                        # v/v, w/w, mol/mol or null if not stated
+      components:
+        - {label: A, solvent: n-heptane}        # weak eluent or non-solvent
+        - {label: B, solvent: tetrahydrofuran}  # strong eluent
+      additives: []                     # for example [{name: LiBr, amount: 10 mmol/L, in: B}]
+      elution: solvent_gradient         # isocratic | solvent_gradient | temperature_gradient
+      gradient:
+        - {time_min: 0, percent: {A: 100, B: 0}}
+        - {time_min: 20, percent: {A: 0, B: 100}}
+        - {time_min: 25, percent: {A: 0, B: 100}}
+      # For isocratic or critical conditions use instead:
+      # elution: isocratic
+      # isocratic: {A: 49.5, B: 50.5}
+    flow_mL_min: 1.0
+    temperature_C: 25
+    # For temperature gradient interaction chromatography add:
+    # temperature_program:
+    #   - {time_min: 0, temperature_C: 5}
+    #   - {time_min: 60, temperature_C: 45}
+    dwell_volume_mL: null
+    notes: null
+
+  # For a two-dimensional method add a second entry and set the top-level mode to two_dimensional:
+  # - mode: sec
+  #   columns:
+  #     - {stationary_phase: ps-dvb, product: ..., length_mm: 50, id_mm: 20, particle_um: 5, pore_A: null, count: 1}
+  #   mobile_phase:
+  #     basis: null
+  #     components: [{label: A, solvent: tetrahydrofuran}]
+  #     elution: isocratic
+  #   flow_mL_min: 4.0
+  #   temperature_C: 30
+
+# Two-dimensional methods only:
+# modulation: {type: comprehensive, loop_volume_uL: 100, cycle_time_min: 2, notes: null}
+
+sample:
+  solvent: tetrahydrofuran              # id from data/solvents.yaml
+  concentration_mg_mL: 2
+  injection_volume_uL: 10
+  dissolution: Temperature, time, stabiliser, filtration.
+
+detection:
+  - {type: elsd, settings: "Nebuliser and evaporator temperatures, gas flow"}
+
+results:
+  elution_order: First to last.
+  observations: Resolution, recovery, molar mass dependence.
+
+pitfalls: Breakthrough peaks, incomplete recovery, memory effects, solvent mismatch.
+
+references:
+  - {key: reference-key, locator: "Experimental section, Table 1"}
+
+evidence: peer_reviewed                 # vocab.yaml > evidence
+curation_status: draft                  # stays draft until a second person has checked it
+
+provenance:
+  extracted_by: human                   # human | llm_assisted
+  extracted_on: "2026-01-01"
+  extractor: Your name, optional comment  # the name is the text before the first comma
+  reviewed_by: null                     # these three are written by scripts/review.py sign
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []                 # dotted paths of anything you could not confirm

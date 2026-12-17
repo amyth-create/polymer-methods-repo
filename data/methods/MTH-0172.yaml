@@ -1,0 +1,80 @@
+id: MTH-0172
+title: PMMA from PS-b-PMMA by LC LCU on Kromasil C-18, THF/DMF 30:70 eluent with a neat DMF barrier
+summary: On a C18 bonded silica column the retention mechanism is changed to enthalpic partition so that
+  the order reverses. A barrier of neat DMF holds back PS and the PS-containing block copolymer, while
+  PMMA breaks through first. The peak at 5.9 mL was shown to be PMMA by spiking and by the absence of
+  UV absorption in the collected fraction.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Breaks through the DMF barrier and elutes first, at about 5.9 mL; the fraction collected
+    from sample 4 did not absorb UV at 254 nm.
+- polymer: polystyrene-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 39
+  - 140
+  behaviour: Held by the DMF barrier and elutes later; samples 2 (39 kg/mol) and 4 (140 kg/mol).
+goals:
+- block_copolymer_analysis
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: c18-silica
+    product: Kromasil Si C-18
+    vendor: Eka Chemicals
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: null
+    pore_A: null
+    count: 1
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-n-dimethylformamide
+    elution: isocratic
+    isocratic:
+      A: 30
+      B: 70
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'One barrier of neat DMF injected just before the sample; there is no second barrier. Barrier
+    volume is conflicting in the paper: the Experimental Part gives 300 (printed mL, micro sign lost)
+    for the Kromasil C-18 column and the Fig. 6 caption gives 1 mL. Particle size printed as 10 mm, left
+    empty. Collected PMMA peak from six elutions of sample 4 was evaporated at 120 C and redissolved in
+    0.5 mL THF for the UV check. The estimated PMMA content from this arrangement was about 0.2 percent
+    for sample 2 and 0.4 percent for sample 4, about half the LC LCD values.'
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: null
+  dissolution: Dissolved and injected in the eluent, ci 1 mg/mL in Fig. 6.
+detection:
+- type: elsd
+  settings: Model 1000, Polymer Laboratories; evaporating chamber 80 C. UV at 254 nm was used only on
+    the collected fraction.
+results:
+  elution_order: PMMA first (about 5.9 mL), then the PS-containing species.
+  observations: Spiking sample 4 with PMMA 31 kg/mol enlarged only the 5.9 mL peak. The experiment is
+    a confirmation of the PMMA assignment in the LC LCD runs; a two-barrier version of this system is
+    stated to be in preparation.
+pitfalls: Only the PMMA is separated from the rest; PS and the block copolymer are not resolved with the
+  single barrier.
+references:
+- key: berek2008separationb
+  locator: Experimental Part pp. 698-699; Results and Discussion p. 702, Fig. 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.notes

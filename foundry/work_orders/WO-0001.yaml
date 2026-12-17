@@ -1,0 +1,26 @@
+id: WO-0001
+type: extract
+title: Complete MTH-0001 from the full text of the Macko and Pasch 2009 paper
+status: blocked
+priority: 1
+targets:
+  references: [macko2009separation]
+  methods: [MTH-0001]
+  records:
+    - int-polyethylene-001
+    - int-isotactic-polypropylene-001
+    - int-syndiotactic-polypropylene-001
+    - int-atactic-polypropylene-001
+acceptance: >-
+  MTH-0001 states the column product and dimensions, the gradient programme, flow rate, sample
+  solvent, concentration, injection volume, dissolution procedure and detector, each with a
+  locator in the paper. The four behaviour records name the column. Any further regimes the paper
+  demonstrates, for example in pure 1,2,4-trichlorobenzene, are added as new records. The
+  validator reports no warnings for MTH-0001.
+depends_on: []
+blocked_by: Full text is behind a paywall. Only the abstract has been read so far.
+assigned_to: null
+created_on: "2026-11-18"
+closed_on: null
+outputs: {runs: [], methods: [], records: [], references: []}
+notes: null

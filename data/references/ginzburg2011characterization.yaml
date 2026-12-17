@@ -1,0 +1,19 @@
+id: ginzburg2011characterization
+type: journal_article
+title: Characterization of polyolefins by comprehensive high-temperature two-dimensional liquid chromatography
+  (HT 2D-LC)
+authors:
+- Ginzburg, A.
+- Macko, T.
+- Dolle, V.
+- Brüll, R.
+year: 2011
+container: European Polymer Journal
+volume: '47'
+pages: 319-329
+doi: 10.1016/j.eurpolymj.2010.11.016
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0219, int-polyethylene-012, int-atactic-polypropylene-003, int-syndiotactic-polypropylene-006, int-poly-1-hexene-001, int-poly-ethylene-co-1-hexene-001, int-polystyrene-099, int-polystyrene-100. Not entered: The TREF x SEC comparison runs are not staged. The partial retention of isotactic polypropylene gives no single regime, so no record was made for it."

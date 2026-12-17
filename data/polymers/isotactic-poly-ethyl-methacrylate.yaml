@@ -1,0 +1,20 @@
+id: isotactic-poly-ethyl-methacrylate
+name: Isotactic poly(ethyl methacrylate)
+abbreviations: [iPEMA]
+synonyms: []
+class: acrylic
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*CC(*)(C)C(=O)OCC"
+repeat_units: [ethyl-methacrylate]
+structure_note: "Tacticity is not shown."
+bigsmiles: "{[$]CC(C)(C(=O)OCC)[$]}"
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: false
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: null
+curation_status: draft

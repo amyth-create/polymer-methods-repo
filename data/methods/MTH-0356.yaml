@@ -1,0 +1,109 @@
+id: MTH-0356
+title: Gradient adsorption HPLC of polyolefin copolymers and PE/PP blends, 1-decanol to trichlorobenzene
+  on graphite at 160 C
+summary: Polyethylene, syndiotactic PP and ethylene or propene copolymers with long or syndiotactic-backbone
+  branching are adsorbed on a Hypercarb column from 1-decanol at 160 C and desorbed with a linear gradient
+  to 1,2,4-trichlorobenzene. Isotactic PP and propene copolymers with short branches elute before the
+  gradient. Retention follows tacticity, branch length and comonomer content.
+analytes:
+- polymer: polyethylene
+  molar_mass_range_kg_mol:
+  - 2
+  - 260
+  behaviour: Retained in 1-decanol, desorbed in the gradient.
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol:
+  - 8.5
+  - 198
+  behaviour: Not adsorbed, elutes in 1-decanol in size exclusion order.
+- polymer: syndiotactic-polypropylene
+  molar_mass_range_kg_mol:
+  - 18.8
+  - 193
+  behaviour: Retained in 1-decanol, desorbed in the gradient.
+- polymer: poly-propylene-co-1-octadecene
+  molar_mass_range_kg_mol: null
+  behaviour: Retained, elutes later with more comonomer.
+- polymer: poly-ethylene-co-1-hexene
+  molar_mass_range_kg_mol: null
+  behaviour: Retained, elutes earlier with more hexene.
+goals:
+- chemical_composition_distribution
+- blend_separation
+- tacticity_microstructure
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+    - time_min: 20
+      percent:
+        A: 0
+        B: 100
+    - time_min: 22
+      percent:
+        A: 100
+        B: 0
+    - time_min: 47
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 0.5
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: 'Gradient times are cumulative, calculated from the stated steps: 10 min from 0 to 100 % TCB,
+    10 min pure TCB, 2 min back to 100 % 1-decanol, 25 min purge with 1-decanol. A footnote says the gradient
+    reached the column entrance only at an elution volume of 7 to 8 mL, although it started at 3 mL in
+    the pump, which points to a large delay volume (not given as a number).'
+sample:
+  solvent: 1-decanol
+  concentration_mg_mL: null
+  injection_volume_uL: 13
+  dissolution: In 1-decanol at 160 C, about 1 to 2 mg/mL, dissolution time 30 to 100 min. Ternary blends
+    in 1.5 mL of 1-decanol.
+detection:
+- type: elsd
+  settings: PL-ELS 1000; gas flow 1.5 L/min, nebulizer 160 C, evaporator 260 C
+results:
+  elution_order: In the blends iPP elutes in 1-decanol, then PE and sPP in the gradient. Propene copolymers
+    with side chains of 6 carbons or fewer elute with iPP.
+  observations: Retention of propene/1-tetradecene and 1-octadecene copolymers rises with comonomer content.
+    It falls with comonomer content for ethylene/1-hexene and syndiotactic propene/1-pentene copolymers.
+pitfalls: ELSD response depends on copolymer composition and on the mobile phase composition, which complicates
+  quantitation in the gradient.
+references:
+- key: macko2009separationb
+  locator: Sections 2.1 to 2.3, Section 3, Figs. 1 to 6, Tables 1 and 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

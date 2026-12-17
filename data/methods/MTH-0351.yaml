@@ -1,0 +1,77 @@
+id: MTH-0351
+title: Isocratic LCCC of isotactic polypropylene in 2-octanol and trichlorobenzene on porous graphitic
+  carbon at 160 C
+summary: Isotactic polypropylene elutes independent of molar mass on a Hypercarb column in 2-octanol and
+  trichlorobenzene 87:13 (v/v) at 160 C. Atactic and syndiotactic polypropylene and the ethylene-propylene
+  rubber phase of high impact polypropylene adsorb more strongly under these conditions, so the iPP part
+  can be isolated.
+analytes:
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol:
+  - 1.2
+  - 348.3
+  behaviour: Elutes at one volume irrespective of molar mass, in a narrow peak.
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: Adsorbed; needs a gradient or pure desorbing solvent to elute.
+goals:
+- tacticity_microstructure
+- blend_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Fisher Scientific
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-octanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 87
+      B: 13
+  flow_mL_min: 1
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: Injector, transfer line and column oven all at 160 C. The same critical point was found in 2-ethyl-1-hexanol/trichlorobenzene
+    88:12, 2-octanol/o-dichlorobenzene 83:17 and 2-ethyl-1-hexanol/o-dichlorobenzene 84.5:15.5 (see the
+    behaviour records). A two-dimensional LCCC x SEC experiment at 2-octanol/trichlorobenzene 87:13 with
+    a short desorbing gradient (Table 2, garbled in the cached text) and an IR detector is not staged.
+sample:
+  solvent: null
+  concentration_mg_mL: 2
+  injection_volume_uL: 50
+  dissolution: Dissolved at 160 C for 2 h in the mobile phase, about 2 mg/mL; the injection volume is
+    taken from the 50 uL sample loop.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebulizer 160 C, evaporator 260 C, nitrogen 1.5 L/min
+results:
+  elution_order: At 2-octanol/TCB 87:13 iPP elutes by itself; EP copolymer stays on the column.
+  observations: Peak shape narrowest at the critical composition. Full recovery of iPP was reported after
+    flushing with pure desorbing solvent.
+pitfalls: The critical composition shifts with the solvent pair and falls almost linearly with column
+  temperature between 140 and 180 C, so it needs to be re-established on another column or at another
+  temperature. The ELSD response is semiquantitative.
+references:
+- key: bhati2015liquid
+  locator: Sections 2.2, 2.3, 3.1, 3.2, 3.5; Table 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

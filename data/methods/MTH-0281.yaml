@@ -1,0 +1,99 @@
+id: MTH-0281
+title: Offline SEC x LAC of poly-1-octene tacticity, preparative SEC in THF then THF to TCB gradient on
+  porous graphite
+summary: Poly-1-octene is cut into molar mass fractions by preparative SEC in THF, then each fraction
+  is separated by solvent-gradient LAC on a Hypercarb column from THF to TCB, and the collected fractions
+  are measured by 13C NMR. The reversed order SEC x LAC removes most of the molar mass effect on LAC retention,
+  so the LAC separation reflects tacticity.
+analytes:
+- polymer: poly-1-octene
+  molar_mass_range_kg_mol: null
+  behaviour: Isotactic material elutes earlier than atactic in LAC; one SEC fraction of the isotactic-rich
+    sample B showed two distinct populations that differ in tacticity. Molar mass has a small influence
+    on LAC retention, strongest below about 15 kg/mol.
+goals:
+- tacticity_microstructure
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: Oligopore
+    vendor: Polymer Laboratories
+    length_mm: 300
+    id_mm: 7.8
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 1
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: Preparative fractionation with fractions collected from 100 injections (injection 100 uL at 33.3
+    mg/mL). Cut points 4.0, 5.0, 6.4, 7.3, 9.0 and 11.0 mL. Calibrated with polystyrene standards.
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+  flow_mL_min: null
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: The gradient shape and flow rate are shown only in Fig. 2 and are not stated in the text, so
+    they are null. The column is flushed with THF at 0.8 mL/min after each run. LAC fractions are collected
+    between 4.1, 4.5, 4.7, 5.3, 6.5 and 6.9 mL. Sample 50 mg/mL in THF at room temperature, 100 uL injected.
+modulation:
+  type: offline
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: SEC fractions are evaporated at 50 C under vacuum, redissolved in THF and run by LAC; LAC fractions
+    dried and measured by 13C NMR in CDCl3.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 33.3
+  injection_volume_uL: 100
+  dissolution: SEC step 33.3 mg/mL, LAC step 50 mg/mL; LAC samples dissolved in THF at room temperature.
+detection:
+- type: ri
+  settings: or ELSD for SEC
+- type: elsd
+  settings: PL, evaporation temperature 260 C, nebulizer 160 C, nitrogen 1.5 ml/min
+results:
+  elution_order: In LAC, isotactic-rich fractions elute before atactic ones.
+  observations: 13C NMR of SEC fractions shows tacticity gradient along molar mass for the isotactic-rich
+    sample; NMR of LAC fractions confirms separation by tacticity, with the bimodal LAC4 fraction of sample
+    B containing a mainly isotactic and an atactic population. Low molar mass oligomers are lost on evaporation.
+pitfalls: Oligomers evaporate with solvent and are not seen by ELSD; molar mass influence on LAC retention
+  is reduced but not eliminated. Only fractions above about 7 mg were measurable by NMR.
+references:
+- key: rode2019studying
+  locator: Sections 2.2, 2.3, 3.1 to 3.6, Figs. 2 to 16.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,127 @@
+id: MTH-0110
+title: Separation of a blend of amorphous and crystalline polyesters on C18 by two THF/water gradients
+  at 6 C and 40 C
+summary: The amorphous polyester PE5 is eluted in a first THF/water gradient at 6 C, while the crystalline
+  polyester CP1 or CP2, which has crystallised on the column, stays behind. The column is then heated
+  to 40 C and a second gradient elutes the crystalline resin. The separation of PE5 and CP2 was better
+  than of PE5 and CP1, where some crystalline resin eluted in the first run.
+analytes:
+- polymer: poly-bisphenol-a-dipropoxylate-maleate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in the first gradient at the low temperature.
+- polymer: poly-butylene-dodecanedioate
+  molar_mass_range_kg_mol: null
+  behaviour: Mostly retained in the first gradient and eluted in the second gradient at 40 C; part eluted
+    in the first run.
+- polymer: poly-decamethylene-dodecanedioate
+  molar_mass_range_kg_mol: null
+  behaviour: Almost completely retained in the first gradient, very small oligomer fraction aside; eluted
+    in the second.
+goals:
+- blend_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: Novapak C18
+    vendor: Waters
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: 4
+    pore_A: 60
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: tetrahydrofuran
+    additives:
+    - name: acetic acid
+      amount: 0.02 % (v/v)
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 90
+        B: 10
+    - time_min: 30
+      percent:
+        A: 0
+        B: 100
+    - time_min: 40
+      percent:
+        A: 0
+        B: 100
+    - time_min: 41
+      percent:
+        A: 90
+        B: 10
+    - time_min: 55
+      percent:
+        A: 90
+        B: 10
+    - time_min: 70
+      percent:
+        A: 90
+        B: 10
+    - time_min: 100
+      percent:
+        A: 0
+        B: 100
+    - time_min: 110
+      percent:
+        A: 0
+        B: 100
+    - time_min: 111
+      percent:
+        A: 90
+        B: 10
+    - time_min: 125
+      percent:
+        A: 90
+        B: 10
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'The temperature programme is given in Table 3 as set values only: 6 C for the first run and
+    40 C for the second run (heating period before it), back to 6 C for the cooling period. The table
+    gives no ramp times, so no temperature_program is entered. Flow is 1 mL/min except 0.1 mL/min at 55.1
+    min during the heating period and from 125.1 min during cooling down, to 190 min. The gradient list
+    stops at the 125 min row. The ordering of the labels in the table (first run analysis, heating period,
+    second run analysis, cooling down period) against the rows is read by position and may be off by one
+    row. Temperatures below 6 C were not usable because of excessive back pressure. Acetic acid is stated
+    for the solvents of most experiments, not specifically for this one. Lower injection volume and lower
+    starting %THF favour the separation.'
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 50
+  injection_volume_uL: 1
+  dissolution: 50:50 w/w blend of PE5 with CP1 or CP2, 50 mg/ml total concentration in THF.
+detection:
+- type: elsd
+  settings: Sedex-55, operated at 40 C and 2.4 bar inlet pressure
+results:
+  elution_order: Amorphous PE5 in the first gradient, crystalline CP1 or CP2 in the second.
+  observations: Separation of PE5 and CP1 is fairly good but not fully reproducible, some CP1 elutes in
+    the first gradient. PE5 and CP2 separate better.
+pitfalls: Part of CP1 eluted in the first gradient. The method relies on the crystalline resin crystallising
+  on the column at low temperature, so injection volume and starting eluent composition matter.
+references:
+- key: philipsen1997characterization
+  locator: Section 3 last paragraphs, Fig. 14 caption and Table 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.flow_mL_min

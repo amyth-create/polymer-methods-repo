@@ -1,0 +1,123 @@
+id: MTH-0066
+title: Quantitative end-group separation of polyoxyethylene isosorbide, sorbitan and sorbitol from hydrolysed
+  Polysorbate 80 on an amide HILIC column
+summary: Polysorbate 80 is hydrolysed with NaOH, and the three polyether types released are separated
+  by their number of hydroxy end groups, independent of the number of oxyethylene units, on a Waters XBridge
+  Amide column with a methanol-water to acetonitrile gradient and ELSD. Oleic acid elutes first and is
+  quantified in the same run. The authors present this as hydrophilic interaction chromatography at critical
+  conditions for the oxyethylene chain.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 0.6
+  - 1.8
+  behaviour: Three polyether types (polyoxyethylene isosorbide with 2 hydroxy ends, sorbitan with 4, sorbitol
+    with 6) elute in that order, as one peak each, whatever the number of oxyethylene units. The molar
+    mass range is stated as that of the three types of polyethers.
+goals:
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: amide-hilic
+    product: XBridge Amide
+    vendor: Waters
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 3.5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    - label: C
+      solvent: acetonitrile
+    additives:
+    - name: formic acid
+      amount: 0.1 in each mobile phase (50:50:0.1 and 100:0.1, v/v ratio)
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 0
+        B: 0
+        C: 100
+    - time_min: 1
+      percent:
+        A: 5
+        B: 5
+        C: 90
+    - time_min: 5
+      percent:
+        A: 9
+        B: 9
+        C: 82
+    - time_min: 17
+      percent:
+        A: 12
+        B: 12
+        C: 76
+    - time_min: 18
+      percent:
+        A: 25
+        B: 25
+        C: 50
+    - time_min: 20
+      percent:
+        A: 25
+        B: 25
+        C: 50
+    - time_min: 21
+      percent:
+        A: 0
+        B: 0
+        C: 100
+    - time_min: 40
+      percent:
+        A: 0
+        B: 0
+        C: 100
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The paper defines mobile phase A as methanol/water/formic acid 50:50:0.1 and mobile phase B as
+    acetonitrile/formic acid 100:0.1, each by volume. Methanol and water in the steps above are half of
+    the stated "A" share, a conversion made here, and the formic acid is listed as an additive. The text
+    puts the first gradient step at 0.01 min, shown here as 0. Temperature had no effect on retention
+    of the polyoxyethylene chain between 10 and 50 C.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: About 60 mg of Polysorbate 80 is heated with 5.0 mL of 1 M NaOH at 60 C for 4 h, cooled,
+    made up to 250 mL with methanol:acetonitrile (1:1) and filtered through a 0.45 um Teflon filter.
+detection:
+- type: elsd
+  settings: Alltech ELSD 2000 ES, impactor off, drift tube 65 C, nitrogen 1.6 L/min
+- type: ms
+  settings: Online ESI-MS was used to identify the species; settings are not given in the text
+results:
+  elution_order: Oleic acid (about 4.5 min), then polyoxyethylene isosorbide, polyoxyethylene sorbitan
+    and polyoxyethylene sorbitol (Table 1 gives 12.4, 14.2 and 15.8 min).
+  observations: Calibration is linear on log-log axes (R2 0.9949 to 0.9996), recoveries are 95.42 to 104.8
+    percent and repeatability RSD 0.83 to 2.76 percent. Eight commercial lots from three makers were assayed.
+pitfalls: ELSD response is not linear in mass, so calibration is on log-log axes. Sodium formate from
+  the sample elutes as a peak and conditions had to keep it from interfering with the polyether peaks.
+references:
+- key: zhang2013quantitative
+  locator: Sections 2.2, 2.3, 3.2, 3.3; Figs. 8 and 10; Tables 1 to 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

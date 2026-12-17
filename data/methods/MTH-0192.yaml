@@ -1,0 +1,65 @@
+id: MTH-0192
+title: Isocratic RPLC of poly(ethylene oxide) oligomers on C8 silica in acetonitrile-water 18:82
+summary: PEO oligomers are resolved individually on a C8 bonded silica column in acetonitrile and water,
+  with retention increasing regularly with repeat-unit number. Detection is by evaporative light scattering.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Individual oligomers resolve; retention increases with degree of polymerization, also beyond
+    60 units. The sample is a low molar mass standard (printed values garbled in the cached text).
+goals:
+- oligomer_separation
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c8-silica
+    product: LC8
+    vendor: Supelco
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 18
+      B: 82
+  flow_mL_min: 1.0
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Column temperature not stated. Sample polymer from American Polymer Standards Corp.
+sample:
+  solvent: water
+  concentration_mg_mL: 10
+  injection_volume_uL: 20
+  dissolution: null
+detection:
+- type: elsd
+  settings: Applied Chromatography Systems Model 750/14, temperature =100 and pressure = 25 p.s.i.g. filtered
+    nitrogen (temperature printed without unit)
+results:
+  elution_order: Retention increases with the number of ethylene oxide units.
+  observations: The Martin equation (ln k' linear in degree of polymerization) held beyond 60 repeat units.
+pitfalls: null
+references:
+- key: schunk1993chemical
+  locator: Section 6 (Experimental), Section 7.1, Fig. 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

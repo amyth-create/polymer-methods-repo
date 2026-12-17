@@ -1,0 +1,64 @@
+id: MTH-0045
+title: Critical conditions of PMMA by isocratic runs at 37 percent THF in toluene on bare silica
+summary: Isocratic runs of PMMA standards at the composition at elution (37 % THF in toluene) and one
+  percent above and below it. The Cools plot of elution volume against composition intersects near 37
+  % THF, which is taken as the critical composition.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Molar mass independent at about 37 % THF, size exclusion at 38 %, adsorption at 36 %.
+goals:
+- molar_mass_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil bare silica
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.0
+    particle_um: 7
+    pore_A: 1000
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: toluene
+    elution: isocratic
+    isocratic:
+      A: 37
+      B: 63
+  flow_mL_min: 1
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: Composition basis not stated. Found value in Table 2 is 37.20 %.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: Concentrations 1 to 2 g/l; solvent not stated.
+detection:
+- type: elsd
+  settings: Polymer Laboratories ELS 1000
+results:
+  elution_order: null
+  observations: Four PMMA standards elute at practically the same volume at 37 % THF, with a slight tendency
+    to adsorption.
+pitfalls: Weaker eluent by one percent already gives adsorption and the highest molar mass PMMA is not
+  eluted.
+references:
+- key: bashir2005fast
+  locator: Section 3, Figs. 4 and 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

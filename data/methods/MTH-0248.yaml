@@ -1,0 +1,67 @@
+id: MTH-0248
+title: Preparative fractionation of cyclic polystyrene at its own critical point, THF and n-hexane on
+  bare silica at 52.3 C
+summary: Second step of the two-step purification, on the same preparative column with THF and n-hexane
+  45/55 at 52.3 C. Cyclic polystyrene elutes in one place and remaining linear impurities elute earlier.
+  Applied after the 29.0 C step it gave cyclic polystyrene of purity above 99.6 percent.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3.3
+  - 13.4
+  behaviour: Cyclic chains elute independent of molar mass, with linear impurities earlier.
+goals:
+- branching_topology
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: null
+    length_mm: 70
+    id_mm: 22
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-hexane
+    elution: isocratic
+    isocratic:
+      A: 45
+      B: 55
+  flow_mL_min: 3.0
+  temperature_C: 52.3
+  dwell_volume_mL: null
+  notes: Elution time at the critical point of cyclic polystyrene is 7.99 min.
+sample:
+  solvent: null
+  concentration_mg_mL: 10
+  injection_volume_uL: 1000
+  dissolution: null
+detection:
+- type: uv
+  settings: 260 nm, same detector as the analytical system
+results:
+  elution_order: Linear impurities first, then cyclic polystyrene.
+  observations: Purity after the two-step fractionation was above 99.6 percent in the analytical check
+    (Table 1).
+pitfalls: The authors note that cyclic dimers may co-elute with monocyclic chains at the cyclic critical
+  point.
+references:
+- key: gao2018preparation
+  locator: Section 3, Fig. 5, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

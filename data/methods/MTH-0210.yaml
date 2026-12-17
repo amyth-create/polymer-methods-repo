@@ -1,0 +1,154 @@
+id: MTH-0210
+title: HILIC x RPLC-HRMS of castor oil ethoxylate COE-40 with extended 50 percent buffer hold in the HILIC
+  dimension
+summary: Castor oil reacted with 40 mole equivalents of ethylene oxide is run with the COE-20 method but
+  with a much longer hold at 50 % buffer in the first dimension, so that the more hydrophilic, more highly
+  ethoxylated species elute. The second dimension is unchanged.
+analytes:
+- polymer: castor-oil-ethoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: Higher EO numbers than COE-20; the HILIC dimension still resolves them by ethoxylation while
+    the second dimension keeps the fatty acid speciation.
+goals:
+- chemical_composition_distribution
+- oligomer_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: hilic-core-shell-unspecified
+    product: Kinetex HILIC
+    vendor: Phenomenex
+    length_mm: 150
+    id_mm: 2.1
+    particle_um: 2.6
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: ammonium formate
+      amount: 10 mM, buffered to pH 3 with formic acid
+      in: A
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 5
+        B: 95
+    - time_min: 10
+      percent:
+        A: 5
+        B: 95
+    - time_min: 100
+      percent:
+        A: 25
+        B: 75
+    - time_min: 160
+      percent:
+        A: 50
+        B: 50
+    - time_min: 500
+      percent:
+        A: 50
+        B: 50
+    - time_min: 500.01
+      percent:
+        A: 5
+        B: 95
+    - time_min: 520
+      percent:
+        A: 5
+        B: 95
+  flow_mL_min: 0.02
+  temperature_C: 10
+  dwell_volume_mL: null
+  notes: The table lists percent A (aqueous buffer). Third column of Table 2 is assigned to COE-40, consistent
+    with the text on a longer isocratic hold. The reset time 500.01 min is added by analogy; the table
+    prints 500.0 for both the end of the hold and the start of the 5 % step.
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: phenyl-silica
+    product: Acquity UPLC BEH Phenyl
+    vendor: null
+    length_mm: 50
+    id_mm: 2.1
+    particle_um: 1.7
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: ammonium formate
+      amount: 0.1 %
+      in: A
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 50
+        B: 50
+    - time_min: 0.01
+      percent:
+        A: 30
+        B: 70
+    - time_min: 0.75
+      percent:
+        A: 0
+        B: 100
+    - time_min: 0.85
+      percent:
+        A: 0
+        B: 100
+    - time_min: 0.86
+      percent:
+        A: 50
+        B: 50
+    - time_min: 1.1
+      percent:
+        A: 50
+        B: 50
+  flow_mL_min: 1.2
+  temperature_C: 50
+  dwell_volume_mL: null
+  notes: Same second-dimension conditions as for COE-20 (Table 2, third column).
+modulation:
+  type: comprehensive
+  loop_volume_uL: 40
+  cycle_time_min: 1.1
+  notes: Two-position four-port duo valve with two 40 uL loops, modulation volume 22 uL.
+sample:
+  solvent: acetonitrile
+  concentration_mg_mL: 0.5
+  injection_volume_uL: 1
+  dissolution: null
+detection:
+- type: ms
+  settings: Agilent G6540B Q-TOF, dual-jet electrospray, positive mode, scan range 100 to 3000 m/z.
+results:
+  elution_order: Same pattern as COE-20 with higher degrees of ethoxylation.
+  observations: The chromatogram is shown in Fig. S4 of the supplement, which is not available. Species
+    identified for both samples are listed in Table 3.
+pitfalls: null
+references:
+- key: groeneveld2018characterization
+  locator: Section 3.2.2, last paragraph on COE-40, and Table 2 (third column).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient

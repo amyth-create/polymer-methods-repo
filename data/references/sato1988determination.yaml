@@ -1,0 +1,19 @@
+id: sato1988determination
+type: journal_article
+title: Determination of chemical composition distribution of styrene-methyl methacrylate copolymers by
+  reversed-phase high-performance liquid chromatography
+authors:
+- Sato, H.
+- Mitsutani, K.
+- Shimizu, I.
+- Tanaka, Y.
+year: 1988
+container: Journal of Chromatography A
+volume: '447'
+pages: 387-391
+doi: 10.1016/0021-9673(88)90049-0
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0353. Not entered: No behaviour records: only a gradient is used, so no isocratic regime is stated. Column temperature is given only as ambient."

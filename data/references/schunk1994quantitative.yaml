@@ -1,0 +1,18 @@
+id: schunk1994quantitative
+type: journal_article
+title: Quantitative polymer composition characterization with a liquid chromatography—Fourier transform
+  infrared spectrometry—solvent-evaporation interface
+authors:
+- Schunk, T.
+- Balke, S.
+- Cheung, P.
+year: 1994
+container: Journal of Chromatography A
+volume: '661'
+pages: 227-238
+doi: 10.1016/0021-9673(93)e0882-u
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives no records. Not entered: Only plain size exclusion runs in THF on PLgel columns, used to test an FT-IR deposition interface; no interaction-based separation or stated regime."

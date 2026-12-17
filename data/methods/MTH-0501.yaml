@@ -1,0 +1,81 @@
+id: MTH-0501
+title: Gradient RPLC of polystyrene standards, acetonitrile to THF on C18 silica, with a cold trap after
+  the column
+summary: Polystyrene standards of 3.5 to 125 kDa are separated on a short C18 column with a 10 min linear
+  gradient from acetonitrile to THF. Two detectors, one before and one after a cooled C18 trap, show how
+  the trap delays and sharpens high molar mass polystyrene. The high standards elute close together near
+  a pseudo-critical composition.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3.5
+  - 125
+  behaviour: Low molar mass standards elute first; the higher ones elute increasingly close together near
+    the pseudo-critical composition, which shifts to higher THF content at lower column temperature. Behind
+    the trap, the two highest standards are better resolved.
+goals:
+- molar_mass_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: XBridge BEH Shield RP18 XP
+    vendor: Waters
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: 2.5
+    pore_A: 130
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The text says "a linear gradient from 0 to 100% ACN to THF was run in 10 min", read as acetonitrile
+    to THF. The column temperature was varied in the 1D experiments (Fig. 3, colour coded) and is 80 C
+    in the cold-trap work (trap at 5 C); no single value applies, so it is null. The flow rate of this
+    1D experiment is not stated. The trap is a pair of 2.1 x 5 mm XBridge BEH C18 VanGuard cartridges,
+    one in use, at about 5 C.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: dad
+  settings: 254 nm, two detectors, one before and one after the cold trap
+results:
+  elution_order: Polystyrene standards elute in order of increasing molar mass.
+  observations: Resolution of the two highest standards rose from 0.0842 to 0.995 behind the trap at 80
+    C. The trap delays high molar mass polystyrene more than low molar mass material, and loses recovery
+    for standards below about 10 kDa.
+pitfalls: 'Fast gradients (10 %/min) and small polymers are poorly trapped: the delay behind the trap
+  shrinks as molar mass falls, so low molar mass standards are only partly focused.'
+references:
+- key: niezen2021thermal
+  locator: Materials and methods 3.1 and 3.3; Results 4.2.1, Figs. 3 and 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,21 @@
+id: c8-alcohol-propoxylate-ethoxylate
+name: C8 alcohol propoxylate-ethoxylate (alcohol-PO-EO diblock surfactant)
+abbreviations: []
+synonyms: []
+class: polyether
+architecture: block_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [propylene-oxide, ethylene-oxide]
+structure_note: "Only the repeating unit is drawn. The end groups that make up the rest of this product (the hydrophobe or the core) are described by the name, not drawn."
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Eight-carbon alcohol reacted first with PO and then with EO; oligomers described by n EO and p
+  PO groups
+curation_status: draft

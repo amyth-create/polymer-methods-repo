@@ -1,0 +1,106 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: Foundry run
+description: >-
+  One file per laboratory run in foundry/runs/RUN-NNNN.yaml. A run is one experimental session on
+  one column that either replicates published records or develops new ones. It is the source of
+  every in-house record and of every validation, so it must say exactly what was used and where
+  the raw data is. Never write a run file for an experiment that was not carried out.
+type: object
+additionalProperties: false
+required: [id, work_order, purpose, date, operator, laboratory, instrument, column, eluents, samples, summary, raw_data]
+properties:
+  id: {type: string, pattern: "^RUN-[0-9]{4}$"}
+  work_order: {type: string, pattern: "^WO-[0-9]{4}$"}
+  purpose: {enum: [replicate, develop]}
+  date: {type: string, pattern: "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}
+  operator: {type: string, minLength: 2}
+  laboratory: {type: string, minLength: 2}
+  protocol:
+    type: object
+    additionalProperties: false
+    properties:
+      name: {type: string, description: "For example scouting-protocol."}
+      version: {type: ["string", "null"]}
+      steps: {type: array, items: {type: integer}}
+  instrument:
+    type: object
+    additionalProperties: false
+    required: [vendor, model]
+    properties:
+      vendor: {type: string}
+      model: {type: string}
+      dwell_volume_mL: {type: ["number", "null"]}
+      detectors:
+        type: array
+        items:
+          type: object
+          additionalProperties: false
+          required: [type]
+          properties:
+            type: {x-vocab: detector}
+            settings: {type: ["string", "null"]}
+  column:
+    type: object
+    additionalProperties: false
+    required: [stationary_phase, product, vendor]
+    properties:
+      stationary_phase: {type: string, description: "id from data/stationary_phases.yaml"}
+      product: {type: string}
+      vendor: {type: string}
+      lot: {type: ["string", "null"]}
+      serial: {type: ["string", "null"]}
+      length_mm: {type: ["number", "null"]}
+      id_mm: {type: ["number", "null"]}
+      particle_um: {type: ["number", "null"]}
+      pore_A: {type: ["number", "null"]}
+  eluents:
+    type: array
+    minItems: 1
+    items:
+      type: object
+      additionalProperties: false
+      required: [solvent]
+      properties:
+        solvent: {type: string, description: "id from data/solvents.yaml"}
+        supplier: {type: ["string", "null"]}
+        grade: {type: ["string", "null"]}
+        stabiliser: {type: ["string", "null"]}
+        water_ppm: {type: ["number", "null"]}
+  samples:
+    type: array
+    minItems: 1
+    items:
+      type: object
+      additionalProperties: false
+      required: [polymer]
+      properties:
+        polymer: {type: string, description: "id from data/polymers/"}
+        supplier: {type: ["string", "null"]}
+        product: {type: ["string", "null"]}
+        lot: {type: ["string", "null"]}
+        molar_mass_kg_mol: {type: ["number", "null"], description: "Peak or weight-average molar mass as certified."}
+        dispersity: {type: ["number", "null"]}
+  temperature_C: {type: ["number", "null"]}
+  temperature_tolerance_C: {type: ["number", "null"]}
+  targets:
+    description: Replicate runs only. Ids of the methods and behaviour records the run tested.
+    type: array
+    items: {type: string}
+  tolerance:
+    description: Replicate runs only. What counted as reproduced, for example retention within 5 percent.
+    type: ["string", "null"]
+  deviations:
+    description: Every difference from the published or planned conditions. Different column brand, lot, eluent grade.
+    type: ["string", "null"]
+  summary: {type: string, minLength: 10}
+  raw_data:
+    description: Where the chromatograms and instrument files are. A run without retrievable raw data is not a source.
+    type: object
+    additionalProperties: false
+    required: [location]
+    properties:
+      location: {type: string, minLength: 5, description: "DOI, URL, or path inside the foundry's data store."}
+      doi: {type: ["string", "null"], pattern: "^10\\.[0-9]{4,9}/.+$"}
+      format: {type: ["string", "null"]}
+      checksum_sha256: {type: ["string", "null"], pattern: "^[a-f0-9]{64}$"}
+  notes: {type: ["string", "null"]}

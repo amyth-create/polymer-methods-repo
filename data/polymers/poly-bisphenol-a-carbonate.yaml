@@ -1,0 +1,19 @@
+id: poly-bisphenol-a-carbonate
+name: Poly(bisphenol A carbonate)
+abbreviations: []
+synonyms: []
+class: polycarbonate
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*Oc1ccc(cc1)C(C)(C)c1ccc(cc1)OC(=O)*"
+repeat_units: [bisphenol-a-carbonate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Commercial PC with tert-butyl end groups and cyclic oligomers; hydrolysis creates OH end groups.
+curation_status: draft

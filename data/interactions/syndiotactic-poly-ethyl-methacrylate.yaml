@@ -1,0 +1,17 @@
+polymer: syndiotactic-poly-ethyl-methacrylate
+records:
+  - id: int-syndiotactic-poly-ethyl-methacrylate-001
+    stationary_phase: amino-silica
+    column: null
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 64}, {solvent: cyclohexane, percent: 36}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Molar-mass-independent elution of highly syndiotactic PEMA on an aminopropyl bonded silica column. The eluent also passed a polystyrene/divinylbenzene size exclusion column connected in series. The abstract does not state the temperature.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: "2026-11-18", extractor: "Claude, from the publisher abstract"}
+    references:
+      - {key: janco2000discrimination, locator: "Abstract. Full text not yet consulted."}

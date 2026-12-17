@@ -1,0 +1,96 @@
+id: MTH-0318
+title: Two-dimensional HT-HPLC by SEC of high-impact polypropylene, Hypercarb with 1-decanol to trichlorobenzene
+  gradient then PL Rapide H
+summary: Effluent of the Hypercarb composition separation is cut into 200 uL fractions every 2 min and
+  each is run on a fast SEC column in trichlorobenzene. The contour plot links ethylene content and molar
+  mass of the rubber and shows the iPP in two spots of about 100 and 500 kg/mol.
+analytes:
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Two spots in the plot, one at about 100 kg/mol early in the first dimension and one at about
+    500 kg/mol later.
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: EP rubber spot at the end of the first dimension with a molar mass of about 600 kg/mol, as
+    polyethylene equivalents.
+goals:
+- chemical_composition_distribution
+- blend_separation
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Fischer Scientific
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+  flow_mL_min: 0.1
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: The gradient is only named as 1-decanol to TCB, with no duration or steps in the text, so no
+    gradient is entered. The injection loop was 50 uL. The first dimension was run on a prototype system
+    with two ovens, which gave smaller elution volumes than the 100 mm column used in the one-dimensional
+    runs.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PL Rapide H
+    vendor: Polymer Labs
+    length_mm: 150
+    id_mm: 7.5
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-4-trichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 2.5
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: null
+sample:
+  solvent: 1-decanol
+  concentration_mg_mL: 6
+  injection_volume_uL: 50
+  dissolution: Concentration given as about 6 mg/mL; higher concentration was not possible because of
+    poor solubility. The 50 uL is the first-dimension injection loop.
+detection:
+- type: elsd
+  settings: Gas flow 1.5 L/min, nebulizer 160 C, evaporator 260 C stated for the one-dimensional system;
+    the text says polymers in 2D-LC are detected in TCB.
+results:
+  elution_order: null
+  observations: An eight-port valve with two 200 uL loops was switched every 2 min and 70 fractions were
+    analysed. The paper does not call the coupling comprehensive, heart-cut or stop-flow, so modulation
+    type is left null.
+pitfalls: Rubber spot is weak compared with its 25 wt% share, because ELSD response depends on analyte
+  and eluent composition.
+references:
+- key: macko2012separation
+  locator: Section 2.3, Section 3 (Fig. 10 and its caption).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

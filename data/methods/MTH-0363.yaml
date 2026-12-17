@@ -1,0 +1,70 @@
+id: MTH-0363
+title: Temperature gradient interaction chromatography of high-molar-mass PEO in acetonitrile/water 70:30
+  on amino-bonded silica
+summary: Four PEO samples of 21 to 270 kg/mol are separated to baseline by raising the column temperature
+  at constant acetonitrile/water composition on an amino-bonded silica column. Retention in this normal-phase
+  system rises with molar mass and falls with temperature, so an increasing temperature gradient elutes
+  PEO in order of molar mass.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 21
+  - 270
+  behaviour: Retained more strongly with rising molar mass at low temperature; elutes in order of increasing
+    molar mass as the temperature is raised.
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: amino-silica
+    product: Nucleosil-NH2
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 2.1
+    particle_um: null
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: temperature_gradient
+    isocratic:
+      A: 70
+      B: 30
+  flow_mL_min: 0.2
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The text and the Fig. 7 caption give no start temperature, rate or end temperature, so no temperature
+    programme is staged. The column was jacketed and thermostatted with a programmable bath/circulator.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Dissolved in a small volume of the eluent.
+detection:
+- type: ri
+  settings: Shodex RI-71
+results:
+  elution_order: Increasing molar mass (21, 45, 85, 270 kg/mol).
+  observations: Baseline separation of the four samples; Mn and Mw from a calibration of peak position
+    agree with the manufacturer's values, but the distribution found is narrower than the SEC value (Mw/Mn
+    = 1.07 is quoted for the narrower result).
+pitfalls: null
+references:
+- key: cho2003retention
+  locator: Section 2, Section 3.2, Fig. 7 caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

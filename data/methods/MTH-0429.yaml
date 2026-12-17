@@ -1,0 +1,70 @@
+id: MTH-0429
+title: LCCC of PDMS-b-PS at the critical point of polystyrene, n-hexane and THF on silica
+summary: At the critical composition of polystyrene the PS block is chromatographically invisible, so
+  the block copolymer elutes by the PDMS block in size exclusion mode. PS homopolymer elutes at the critical
+  volume and is separated from the copolymer. PDMS block length is read from a PDMS calibration under
+  the same conditions.
+analytes:
+- polymer: polydimethylsiloxane-block-polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Copolymer elutes before the void volume by the PDMS block length, with some samples bimodal.
+    PS homopolymer elutes at the critical volume, slightly later than PS standards.
+goals:
+- block_copolymer_analysis
+- molar_mass_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil Si 300
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: n-hexane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 55
+      B: 45
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The flow rate of 0.5 mL/min is given for LCCC in general in the experimental section.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebulizer 1.0 bar, evaporator 80 C, nebulizer 40 C
+- type: uv
+  settings: 254 nm, detects PS only
+results:
+  elution_order: Copolymer first (larger PDMS block earlier), then PS homopolymer at the critical volume
+    near 3.4 to 3.5 mL.
+  observations: Block lengths from LCCC agree with SEC. The PS homopolymer end group appears to interact
+    weakly with silica.
+pitfalls: Void volume reagents are UV-active but not seen by ELSD. PDMS has little RI contrast with THF
+  in the SEC comparison.
+references:
+- key: malik2011characterization
+  locator: Experimental p. 1223, Results and Discussion pp. 1224 to 1225, Figs. 3 to 6, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

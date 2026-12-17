@@ -1,0 +1,94 @@
+id: MTH-0473
+title: Gradient HPLC of EPDM, EPDM-g-PMMA and PMMA on cyano silica with THF and isooctane
+summary: A THF/isooctane step and ramp gradient on the same cyano silica column set resolves ungrafted
+  EPDM, graft copolymer and PMMA homopolymer completely, in order of rising polarity. The small peak near
+  5 min comes from EPDM that is not fully retained after injection.
+analytes:
+- polymer: ethylene-propene-diene-rubber
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes first, as the least polar component.
+- polymer: ethylene-propene-diene-rubber-graft-poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes second.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes last, as the most polar component.
+goals:
+- block_copolymer_analysis
+- chemical_composition_distribution
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: cyano-silica
+    product: Nucleosil CN
+    vendor: Knauer
+    length_mm: 250
+    id_mm: 4
+    particle_um: 7
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: 2-2-4-trimethylpentane
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 1
+        B: 99
+    - time_min: 1
+      percent:
+        A: 1
+        B: 99
+    - time_min: 5
+      percent:
+        A: 66
+        B: 34
+    - time_min: 11
+      percent:
+        A: 66
+        B: 34
+    - time_min: 13
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'Gradient times are accumulated from the stated durations: 1 min hold, 4 min ramp, 6 min hold,
+    2 min ramp. The experimental part writes 99:1 (v/v) and 34:66 as isooctane/THF, and the results section
+    says the gradient starts at 99 vol% isooctane. The column temperature is not stated for this separation.
+    The authors call the mechanism a combination of adsorption and precipitation, so the mode is the repository''s
+    gradient precipitation term.'
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: Alltech ELSD 500, used for the chromatograms in Fig. 5. ELSD response was calibrated for PMMA
+    and EPDM.
+results:
+  elution_order: EPDM, then EPDM-g-PMMA, then PMMA.
+  observations: A complete three-peak separation was obtained for samples 2, 6 and 9.
+pitfalls: Part of the EPDM is not fully retained after injection and gives a small early peak at about
+  5 min.
+references:
+- key: siewing2001two
+  locator: Experimental Part (Mobile Phase), Results and Discussion p. 2893, Figs. 4 and 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um

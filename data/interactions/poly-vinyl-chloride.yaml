@@ -1,0 +1,41 @@
+polymer: poly-vinyl-chloride
+records:
+  - id: int-poly-vinyl-chloride-001
+    stationary_phase: c18-silica
+    column: {product: Zorbax C18, vendor: Dupont, length_mm: 250, id_mm: 9.4, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: n-n-dimethylformamide, percent: 100}]
+    temperature_C: null
+    regime: adsorption
+    observation: >-
+      PVC is retained on C18 silica from pure DMF (a theta solvent for PVC with theta
+      temperature 36.5 C) and elutes later at lower temperature; the elution time falls as the
+      column temperature rises, which the authors read as exothermic sorption. The fractionation
+      used a temperature program from 25 to 48 C; no single temperature applies and the time
+      axis of the program is only in the figure. The 15 fractions (21.7 to 535 kg/mol) elute in
+      order of molar mass.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: park2006characterization, locator: "Section 3, paragraphs on Fig. 2 and Fig. 3; Fig. 2 and Fig. 3 captions."}
+
+  - id: int-poly-vinyl-chloride-002
+    stationary_phase: bare-silica
+    column: {product: Silica gel 60G (self-packed), vendor: Merck, length_mm: 300, id_mm: 21.4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: chlorobenzene, percent: 100}]
+    temperature_C: 90
+    regime: not_retained
+    observation: >-
+      PVC (Tosoh TH-1000, degree of polymerisation 1000) is not adsorbed on silica gel and about
+      95 percent of it is eluted by chlorobenzene alone. The paper does not say whether elution
+      is by exclusion or at a critical point, so the regime is not_retained. Flow 3 mL/min,
+      preparative column.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-03', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: okamura1994separation, locator: "Section 2.3 for the conditions, Section 3 and Table 1 for the 95 percent elution."}

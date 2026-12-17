@@ -1,0 +1,17 @@
+id: jiang2002breakthrough
+type: journal_article
+title: Breakthrough of polymers in interactive liquid chromatography
+authors:
+- Jiang, X.
+- van der Horst, A.
+- Schoenmakers, P. J.
+year: 2002
+container: Journal of Chromatography A
+volume: '982'
+pages: 55-68
+doi: 10.1016/s0021-9673(02)01483-8
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives no records. Not entered: The paper is about injection-solvent effects on the breakthrough peak. It states no regime for a named polymer, column, eluent and temperature beyond general statements (high molar mass PMMA eluting \"approximately at the critical composition\", SEC mode above the critical composition), and gives no critical composition, so no behaviour record is made; its gradient and isocratic runs are method-development experiments without a stated analytical goal and are not staged."

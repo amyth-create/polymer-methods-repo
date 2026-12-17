@@ -1,0 +1,156 @@
+polymer: poly-bisphenol-a-carbonate
+records:
+  - id: int-poly-bisphenol-a-carbonate-001
+    stationary_phase: bare-silica
+    column: {product: Inertsil platinum silica, vendor: Chrompack, length_mm: 150, id_mm: 3.2, particle_um: 5, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: chloroform, percent: 98.5}, {solvent: diethyl-ether, percent: 1.5}]
+    temperature_C: 33
+    regime: critical
+    observation: >-
+      Critical conditions for the polycarbonate, found with a small amount of diethyl ether in
+      chloroform. Virgin PC gives one intense peak near the void time, made up of tert-butyl
+      terminated chains and cyclic oligomers that are not separated. Hydrolytically aged PC
+      shows a second peak at 6 to 7 min from chains with one OH end group. The paper does not
+      describe how molar mass independence was checked. It gives the pore size as 300 um,
+      evidently a typing slip, so pore_A is left empty, and the surface is called silica only,
+      so bare silica is a reading to check.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: coulier2006towards, locator: "Section 2.2.2, Section 3.2, Fig. 2A."}
+
+  - id: int-poly-bisphenol-a-carbonate-002
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: ThermoFisher Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: chloroform, percent: 95.5}, {solvent: 1-2-4-trichlorobenzene, percent: 4.5}]
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [7.4, 57.7]
+    observation: >-
+      Critical point found with five PC standards (PC1 to PC5, peak molar masses 7.4 to 57.7
+      kg/mol by SEC with Mark-Houwink conversion) by stepping the eluent in 0.1 vol% steps at 25
+      degrees C. The standards split into several peaks by end group (hydroxyl-bearing chains
+      elute later). The critical diagram used the first peak of each sample. Recovery by IR
+      detection was close to 100 % (PC1, PC3, PC5) in 95.5/4.5 CHCl3/TCB.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: apel2017selective, locator: "Section 3.1, Fig. 1 (critical diagram) and Fig. 2; Conclusions."}
+
+  - id: int-poly-bisphenol-a-carbonate-003
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: ThermoFisher Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: chloroform, percent: 85}, {solvent: 1-2-dichlorobenzene, percent: 15}]
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [7.4, 57.7]
+    observation: >-
+      Critical point with dichlorobenzene as the desorption-promoting solvent, found with the
+      same standards as for trichlorobenzene. More DCB is needed than TCB, so TCB is the
+      stronger desorption-promoting solvent. Fractions of PC1 collected here were analysed by
+      MALDI-TOF-MS and confirmed separation by hydroxyl end groups. Using DCB later stopped the
+      drift of retention that appeared with TCB.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: apel2017selective, locator: "Section 3.1 and Section 3.3; Conclusions."}
+
+  - id: int-poly-bisphenol-a-carbonate-004
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: ThermoFisher Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: chloroform, percent: 96.6}, {solvent: 1-2-4-trichlorobenzene, percent: 3.4}]
+    temperature_C: 5
+    regime: critical
+    observation: >-
+      Critical composition at 5 degrees C, found in the same way as at 25 degrees C. Less TCB is
+      needed at low temperature. Sample PC7 gave the best end-group peak separation at this
+      temperature. The paper does not say which samples were used to locate this point.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: apel2017selective, locator: "Section 3.2, Fig. 5 and Fig. 6."}
+
+  - id: int-poly-bisphenol-a-carbonate-005
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: ThermoFisher Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: chloroform, percent: 88.1}, {solvent: 1-2-4-trichlorobenzene, percent: 11.9}]
+    temperature_C: 57.5
+    regime: critical
+    observation: >-
+      Critical composition at 57.5 degrees C. The TCB content must rise with temperature to stay
+      critical, and the end-group separation of PC7 was poorest here. The paper does not say
+      which samples were used to locate this point.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: apel2017selective, locator: "Section 3.2, Fig. 5 and Fig. 6."}
+
+  - id: int-poly-bisphenol-a-carbonate-006
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: ThermoFisher Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: chloroform, percent: 93}, {solvent: 1-2-4-trichlorobenzene, percent: 7}]
+    temperature_C: 25
+    regime: exclusion
+    molar_mass_range_kg_mol: [7.4, 57.7]
+    observation: >-
+      On the high-TCB side of the critical point (7 % TCB against 4.5 % at the critical point)
+      the standards elute in size exclusion order, higher molar mass first. The same behaviour
+      was reported for 50/50 CHCl3/TCB (separate record).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: apel2017selective, locator: "Section 3.1, Fig. 1."}
+
+  - id: int-poly-bisphenol-a-carbonate-007
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: ThermoFisher Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: chloroform, percent: 50}, {solvent: 1-2-4-trichlorobenzene, percent: 50}]
+    temperature_C: 25
+    regime: exclusion
+    molar_mass_range_kg_mol: [7.4, 57.7]
+    observation: >-
+      With half of the eluent TCB the standards PC1 to PC5 elute in size exclusion order, higher
+      molar mass first, at 25 degrees C.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: apel2017selective, locator: "Section 3.1, Fig. 1."}
+
+  - id: int-poly-bisphenol-a-carbonate-008
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: ThermoFisher Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: chloroform, percent: 96}, {solvent: 1-2-4-trichlorobenzene, percent: 4}]
+    temperature_C: 25
+    regime: adsorption
+    molar_mass_range_kg_mol: [7.4, 57.7]
+    observation: >-
+      On the low-TCB side of the critical point the dependence of elution volume on molar mass
+      is reversed compared with size exclusion, which the authors call adsorption (LAC) mode.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: apel2017selective, locator: "Section 3.1, Fig. 1."}

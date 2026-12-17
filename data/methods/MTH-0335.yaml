@@ -1,0 +1,100 @@
+id: MTH-0335
+title: Branched polystyrene by RP-TGIC x LCCC two-dimensional LC on C18 with dichloromethane and acetonitrile
+summary: Branched polystyrene with a broad molar mass distribution is fractionated by temperature gradient
+  interaction chromatography in the first dimension, mainly by molar mass, and each fraction goes to isothermal
+  critical-condition chromatography of polystyrene at 53.3 C, which separates by number of branches. Both
+  dimensions use the same eluent, so there is no breakthrough or solvent plug.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Branched polystyrenes BS49 and BS65 (Mw 8.5 and 13.6 kg/mol) from a precursor of Mw 3.9 kg/mol;
+    resolved by branch number in the second dimension and by molar mass in the first.
+goals:
+- branching_topology
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Kromasil C18
+    vendor: null
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: temperature_gradient
+    isocratic:
+      A: 53
+      B: 47
+  flow_mL_min: 0.02
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The temperature programme is shown only in a figure of the paper (Fig. 4 for the 1D-only run)
+    and not stated in the text, so it is not entered. The flow was 0.5 mL/min in the stand-alone RP-TGIC
+    run and 0.02 mL/min in the 2D set-up.
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Kromasil C18
+    vendor: null
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: isocratic
+    isocratic:
+      A: 53
+      B: 47
+  flow_mL_min: 1.2
+  temperature_C: 53.3
+  dwell_volume_mL: null
+  notes: Critical condition of linear polystyrene, as established on the same column type.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 100
+  cycle_time_min: 5
+  notes: Two-position 10-port valve with two 100 uL loops, filled and sampled alternately; valve switches
+    every 5 min.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Polymers dissolved in the eluent.
+detection:
+- type: uv
+  settings: 260 nm, UV detector also placed between the first column and the valve
+results:
+  elution_order: In the second dimension retention increases with the number of branches.
+  observations: Resolution is better than with LCCC x SEC because TGIC resolves molar mass better than
+    SEC. The branched polymers made with n-butyl lithium are less well resolved in the first dimension
+    because the precursor has a broad molar mass distribution.
+pitfalls: The cooling time of the column makes TGIC unsuitable as the fast second dimension; TGIC is the
+  first dimension. The first-dimension chromatogram depends on flow rate and temperature programme.
+references:
+- key: im2006separation
+  locator: Sections 2.3, 2.4 and 3, Figs. 6 to 9.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,74 @@
+id: MTH-0088
+title: PS-b-PMMA with PS and PMMA by LC LCD on bare silica, THF/toluene 80:20 eluent, neat toluene barrier
+  and THF/toluene 40:60 barrier
+summary: In an extension of earlier THF/toluene work, an eluent richer in THF is used with a neat toluene
+  first barrier and a THF/toluene 40:60 second barrier, giving PS, block copolymer and PMMA peaks. The
+  block copolymer peak starts to split as THF rises.
+analytes:
+- polymer: polystyrene-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 106
+  - 106
+  behaviour: Sample Nr. 3, middle peak B; peak splitting seen at higher THF.
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Peak A, first.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak C, last.
+goals:
+- block_copolymer_analysis
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: null
+    vendor: null
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: toluene
+    elution: isocratic
+    isocratic:
+      A: 80
+      B: 20
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'Fig. 8a: barrier 1 neat toluene, barrier 2 THF/toluene 40:60, time delays 0-3-5 min. The Fig.
+    8 caption names no column and no temperature; Kromasil 60 at 30 °C is only the general setting of
+    ''most experiments'', so these fields are left empty. ELSD evaporator 80 °C for THF/toluene (''Method
+    1'').'
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Sample Nr. 3, dissolved in mobile phase (general method).
+detection:
+- type: elsd
+  settings: Evaporator 80 °C ('Method 1')
+results:
+  elution_order: PS (A), block copolymer (B), PMMA (C).
+  observations: Peak splitting of the block copolymer increases with the THF share in the eluent.
+pitfalls: Peak splitting of polymers behind the barrier increases with eluent strength.
+references:
+- key: berek2010separation
+  locator: Section 4.3, pp. 3489-3490, Fig. 8a and caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

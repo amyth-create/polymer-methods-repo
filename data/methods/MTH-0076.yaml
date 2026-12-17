@@ -1,0 +1,75 @@
+id: MTH-0076
+title: Polystyrene end-group products by normal-phase temperature gradient interaction chromatography,
+  light petroleum and dichloromethane on bare silica
+summary: Air-terminated polystyryllithium contains H-terminated, ketone, alcohol and ether-linked or directly
+  coupled polystyrene chains. NP-TGIC on bare silica in light petroleum/dichloromethane 41:59 separates
+  them by end group, which neither SEC nor reversed-phase TGIC could do; fractions were identified by
+  MALDI-TOF-MS.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: 'Target molar mass 4.4 kg/mol. Peaks in the chromatogram: H-terminated with directly coupled
+    polystyrene together, then polystyryl ketone, polystyryl alcohol, and dipolystyryl ether (peak numbering
+    in Fig. 5). The coupled chains are enriched at the tail of the first peak.'
+goals:
+- end_group_functionality
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 100
+    count: 1
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: light-petroleum
+    - label: B
+      solvent: dichloromethane
+    elution: temperature_gradient
+    isocratic:
+      A: 41
+      B: 59
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The temperature programme is only shown in the plot of Fig. 5 and is not given in the text, so
+    no steps are entered. Flow rate not stated. Column temperature controlled by a programmable circulating
+    bath (Neslab RTE-111) through a laboratory-made jacket.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 100
+  dissolution: Polystyryllithium made in cyclohexane at 45 degrees C, then terminated by opening the vessel
+    to air. Sample solvent for the chromatography not stated.
+detection:
+- type: uv
+  settings: Variable-wavelength TSP Spectra 100 as concentration detector; wavelength not stated. Fractions
+    collected and analysed by MALDI-TOF-MS.
+results:
+  elution_order: Peak (1,4) H-terminated polystyrene with directly coupled polystyrene, then (2) ketone,
+    then (3) alcohol, consistent with the Rf order of an earlier thin-layer study; dipolystyryl ether
+    (5) is also resolved.
+  observations: Carboxylic acid and methoxy end-capped polystyrenes seen by MALDI-TOF-MS were not found
+    as peaks.
+pitfalls: H-terminated and directly coupled polystyrene co-elute as one peak. Carboxylic acid end-capped
+  chains are expected to be strongly retained and broad, and were not seen.
+references:
+- key: park2002temperature
+  locator: Section 2.1 (TGIC), Section 3 and Fig. 5 caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

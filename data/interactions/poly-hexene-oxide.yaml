@@ -1,0 +1,19 @@
+polymer: poly-hexene-oxide
+records:
+  - id: int-poly-hexene-oxide-001
+    stationary_phase: c18-silica
+    column: {product: Spherisorb ODS2 (semipreparative), vendor: PhaseSep, length_mm: 250, id_mm: 10, particle_um: 5, pore_A: 80}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 92}, {solvent: water, percent: 8}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical adsorption point of poly(hexene oxide) on the same semipreparative ODS column,
+      used to isolate the PEO-b-PHO copolymer from PHO homopolymer. The experimental section
+      gives 92 wt% THF, the Fig. 3 caption 92.23 wt%; the experimental value is entered.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2010characterization, locator: "Section 2 (semipreparative LCCC, temperature), Section 3.3, Fig. 3 caption."}

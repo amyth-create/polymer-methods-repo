@@ -1,0 +1,81 @@
+id: MTH-0496
+title: Temperature gradient interaction chromatography of polystyrene oligomers on C18 silica, THF/methanol
+  2/8 isocratic, 15 to 75 C
+summary: Polystyrene oligomer (Mw 2.63 kg/mol) is separated on a Nucleosil C18 column in THF/methanol
+  2/8 while the column is heated at 1 C/min from 15 to 75 C. Oligomers elute from low to high degree of
+  polymerisation, partly resolved into several peaks that do not reach the baseline, and fractions of
+  0.2 min were collected for MALDI-TOF MS.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Butyl and hydrogen terminated oligomers elute in order of degree of polymerisation, low to
+    high. Mw is 2.63 kg/mol, Mw/Mn 1.05.
+goals:
+- oligomer_separation
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil
+    vendor: Chemco
+    length_mm: 200
+    id_mm: 4.0
+    particle_um: 7
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: methanol
+    elution: temperature_gradient
+    isocratic:
+      A: 20
+      B: 80
+  flow_mL_min: 0.2
+  temperature_C: null
+  temperature_program:
+  - time_min: 0
+    temperature_C: 15
+  - time_min: 60
+    temperature_C: 75
+  dwell_volume_mL: null
+  notes: The column temperature was raised from 15 to 75 C at 1 C/min; the 60 min end time is calculated
+    from the stated rate. Column and a 2 m stainless pre-column tube (0.1 mm i.d.) were in a programmable
+    water bath. The particle size is printed as "7 mm" in the cached text, read as 7 um.
+sample:
+  solvent: null
+  concentration_mg_mL: 5
+  injection_volume_uL: 20
+  dissolution: Dissolved in tetrahydrofuran/methanol 4/6 (v/v). Filtered through a 0.5 um membrane filter.
+    The unit of the filter pore size is garbled in the text.
+detection:
+- type: uv
+  settings: 254 nm, Agilent G1314A
+- type: ms
+  settings: Offline MALDI-TOF MS of 0.2 min fractions collected from 14.6 min after the start.
+results:
+  elution_order: Low to high degree of polymerisation, also within a single chromatographic peak.
+  observations: Each peak top fraction held a main oligomer and a small amount of the oligomer one unit
+    longer. Fractions 0.2 min wide held at most two species. Mass of peak-top fractions measured about
+    45 lower than that of the unfractionated sample, which the authors link to the very small amount of
+    sample.
+pitfalls: Peaks are not resolved to the baseline.
+references:
+- key: matsumoto2007maldi
+  locator: Section 2 (Experimental), Fig. 1 and its caption, Section 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

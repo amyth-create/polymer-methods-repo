@@ -1,0 +1,21 @@
+id: poly-styrene-co-n-butyl-methacrylate
+name: Poly(styrene-co-n-butyl methacrylate)
+abbreviations: []
+synonyms: []
+class: styrenic
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [styrene, n-butyl-methacrylate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: The paper calls it a styrene-butyl methacrylate (50:50) copolymer from Scientific Polymer Products
+  and does not state the architecture or the butyl isomer. Statistical and n-butyl are assumptions of
+  the extractor.
+curation_status: draft

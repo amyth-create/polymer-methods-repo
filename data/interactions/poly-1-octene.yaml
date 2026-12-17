@@ -1,0 +1,20 @@
+polymer: poly-1-octene
+records:
+  - id: int-poly-1-octene-001
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: 35
+    regime: adsorption
+    observation: >-
+      Both poly-1-octene samples are adsorbed on the graphite from pure THF and desorbed by
+      adding TCB in a solvent gradient. Elution is shifted by tacticity, with isotactic-rich
+      material eluting earlier than atactic, and by molar mass for the lowest fractions. The
+      gradient itself is only given in Fig. 2, not in the text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: rode2019studying, locator: "Section 2.3, Section 3.3, Figs. 2 and 8 to 10."}

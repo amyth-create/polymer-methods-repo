@@ -1,0 +1,73 @@
+id: MTH-0326
+title: Blends of protonated and deuterated polystyrene, SEC mode for d-PS and adsorption mode for h-PS
+  by temperature, THF/acetonitrile 47:53 on C18
+summary: At a fixed THF/acetonitrile 47:53 on Nucleosil C18, raising the column temperature moves the
+  polymers between modes. At 45 C d-PS is in size exclusion order and h-PS adsorbs, which gave excellent
+  separation of the blends including the higher molar mass pair (baseline).
+analytes:
+- polymer: deuterated-polystyrene
+  molar_mass_range_kg_mol:
+  - 49
+  - 112
+  behaviour: Elutes first in SEC mode at 45 C.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 38.64
+  - 72.45
+  behaviour: Elutes later in adsorption mode at 45 C.
+goals:
+- blend_separation
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18 300Å
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: isocratic
+    isocratic:
+      A: 47
+      B: 53
+  flow_mL_min: 0.5
+  temperature_C: 45
+  dwell_volume_mL: null
+  notes: Instrument 2 (Agilent 1200). The same composition was also run at 41 C (d-PS critical, h-PS adsorption)
+    and 54 C (h-PS critical, d-PS SEC); blends were separated at all three temperatures.
+sample:
+  solvent: null
+  concentration_mg_mL: 2
+  injection_volume_uL: 50
+  dissolution: Each blend component 2 mg/mL, dissolved in the mobile phase composition (1 mg/mL for single
+    standards, 10 uL).
+detection:
+- type: elsd
+  settings: Agilent 1260 Infinity ELSD, nebulisation temperature 90 C
+results:
+  elution_order: d-PS (SEC) before h-PS (adsorption) at 45 C.
+  observations: The 112 kg/mol d-PS with 72.45 kg/mol h-PS blend was baseline separated at 41, 45 and
+    54 C; the 49 kg/mol d-PS with 38.64 kg/mol h-PS blend was not baseline separated.
+pitfalls: null
+references:
+- key: sinha2012comprehensive
+  locator: Sections 2.3 and 3.7, Figs. 7 to 9.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

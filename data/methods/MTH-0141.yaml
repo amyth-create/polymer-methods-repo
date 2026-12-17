@@ -1,0 +1,141 @@
+id: MTH-0141
+title: Triblock impurity in PEO-PBO diblock copolymer by comprehensive SEC x RPLC, THF SEC then water/acetonitrile
+  gradient on C4 with ASM
+summary: A PBO-PEO-PBO triblock diol impurity in an alkyl alcohol-initiated PEO-PBO diblock copolymer
+  is resolved by size in the first dimension and by hydrophobicity in the second, using an active solvent
+  modulation valve to dilute the THF fraction before it reaches the C4 column. ELSD and Q-TOF MS (after
+  a 10:1 flow split) identify the impurity from retention in both dimensions and exact mass.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-butylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Main product; lower molar mass in SEC (Mn 1.28 kg/mol, Mw 1.34 kg/mol against PEO standards)
+    and later in the RPLC dimension because of the long-chain alkyl end group; partly resolved by number
+    of BO units.
+- polymer: poly-butylene-oxide-block-poly-ethylene-oxide-block-poly-butylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Impurity; higher molar mass in SEC (Mn 2.48 kg/mol, Mw 2.54 kg/mol) and earlier in the RPLC
+    dimension, assumed to lack the alkyl end group.
+goals:
+- block_copolymer_analysis
+mode: two_dimensional
+dimensions:
+- mode: sec
+  columns:
+  - stationary_phase: ps-dvb
+    product: Shodex GPC KF-602.5
+    vendor: null
+    length_mm: 150
+    id_mm: 6.0
+    particle_um: 3.0
+    pore_A: 80
+    count: 1
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    additives:
+    - name: ammonium fluoride
+      amount: 50 µM
+      in: A
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: null
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Flow programmed: 0.2 mL/min for the first 5 min, decreased to 0.02 mL/min within 5 min, then
+    held at 0.02 mL/min for 50 min; the flow field is left null for that reason. The 1D column is described
+    as styrene divinylbenzene copolymer based. The thermal compartment setting of 30 °C is given once
+    for the system and is entered for both dimensions.'
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c4-bonded-phase
+    product: HALO 1000 Å C4
+    vendor: MAC-MOD
+    length_mm: 30
+    id_mm: 3.0
+    particle_um: 2.7
+    pore_A: 1000
+    count: 1
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: formic acid
+      amount: 0.1%
+      in: null
+    - name: ammonium fluoride
+      amount: 50 µM
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 95
+        B: 5
+    - time_min: 0.17
+      percent:
+        A: 95
+        B: 5
+    - time_min: 0.27
+      percent:
+        A: 50
+        B: 50
+    - time_min: 0.87
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 2
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Gradient times are cumulative, computed by the extractor from the stated 0.17 min hold at 5%
+    B, ramp to 50% B in 0.1 min and ramp to 100% B in 0.6 min (total 0.87 min, as the paper states). Modulation
+    time 1.12 min including 0.25 min re-equilibration. 2D flow 2 mL/min while sampling the 1D column (8
+    to 60 min of the 1D run) and 0.05 mL/min otherwise. The additive amounts are stated for both mobile
+    phase A and B. C8 and C18 columns were tried and gave wrap-around peaks (data not shown). Composition
+    basis is not stated.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 40
+  cycle_time_min: 1.12
+  notes: Active solvent modulation valve with 40 µL loop; ASM factor (nominal dilution) 3 with two loop
+    flushes, needed to prevent polymer breakthrough on the 2D column because the 1D eluent is THF. Without
+    ASM breakthrough was seen (data not shown).
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 5
+  injection_volume_uL: 5
+  dissolution: Block copolymer samples prepared in THF at 5 mg/mL; 5 µL injected for the 2D experiment
+    (0.1 µL for the 1D SEC run).
+detection:
+- type: elsd
+  settings: Agilent 1290 Infinity II ELSD; evaporator and nebulizer 80 °C, drying gas 1.0 L/min, 80 Hz;
+    2D flow split 10:1 to ELSD and MS
+- type: ms
+  settings: Agilent G6545 XT Q-TOF, positive ion Dual AJS ESI, m/z 100-3200, 5 spectra/s
+results:
+  elution_order: In the SEC dimension the impurity elutes first (higher molar mass); in the RPLC dimension
+    the impurity elutes before the main diblock product.
+  observations: Two distributions in both ELSD and MS maps. The 2D map greatly simplified the mass spectra
+    compared with SEC-HRMS alone; the impurity was assigned as hydroxyl-terminated PBO-PEO-PBO and confirmed
+    with a synthesised triblock reference run under the same 2D conditions (Supplemental Fig. 1).
+pitfalls: ELSD and MS responses are non-linear, so the 2D method is qualitative. The 1D THF is strong,
+  so ASM is required to avoid breakthrough. C8 and C18 columns gave wrap-around peaks.
+references:
+- key: yang2023identification
+  locator: Section 2.2 (instrumentation and method conditions), Section 3.1, Figs. 2 to 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

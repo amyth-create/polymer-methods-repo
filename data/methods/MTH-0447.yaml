@@ -1,0 +1,78 @@
+id: MTH-0447
+title: Composition separation of poly(styrene-co-n-butyl and tert-butyl methacrylate) on styrene gel,
+  dichloromethane/acetonitrile gradient
+summary: Copolymers of styrene with n-butyl or tert-butyl methacrylate, whose comonomers have similar
+  polarity, are separated by composition on the styrene gel in reversed-phase mode. The phenyl groups
+  of the gel seem to be necessary, since octadecyl methacrylate gel did not separate them.
+analytes:
+- polymer: poly-styrene-co-n-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Five samples of 21 to 77 mol % styrene separate, lower styrene content eluting first.
+- polymer: poly-styrene-co-tert-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Five samples of 13 to 72 mol % styrene separate into five peaks, lowest styrene content first.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: ps-dvb
+    product: St gel (styrene/divinylbenzene 64/36), prepared in house
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: dichloromethane
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 80
+        B: 20
+    - time_min: 25
+      percent:
+        A: 30
+        B: 70
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Gradient limits dichloromethane/acetonitrile 20/80 to 70/30 are from the Fig. 6 caption (n-butyl
+    copolymers); Fig. 7 (tert-butyl copolymers) says the conditions are the same as Fig. 6. The general
+    experimental text states a 25 min linear gradient, but Figs. 6 and 7 time axes run to about 20 min,
+    so the 25 min end point is taken from the general text and is doubtful.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: 10
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: elsd
+  settings: Applied Chromatography Systems evaporative mass detector Model 750/14, no settings given
+results:
+  elution_order: Lower styrene content elutes first for both copolymer series on the styrene gel.
+  observations: On the octadecyl methacrylate gel the five n-butyl methacrylate copolymers gave a single
+    peak and the tert-butyl ones also one peak, so separation depended on interaction with the styrene
+    gel's phenyl groups.
+pitfalls: null
+references:
+- key: sato1991separation
+  locator: Separation of Other Copolymers (pp. 1079-1080), Figs. 6b, 7 and 8, Table I.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient

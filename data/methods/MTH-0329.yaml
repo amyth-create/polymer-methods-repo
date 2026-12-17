@@ -1,0 +1,100 @@
+id: MTH-0329
+title: Two-dimensional LC of protonated and deuterated polystyrene blends, C18 THF/acetonitrile 47:53
+  at 45 C by SEC
+summary: With d-PS in size exclusion mode and h-PS in adsorption mode at 45 C in the first dimension,
+  followed by SEC in THF, both low and high molar mass blends and a four-component mixture were separated
+  excellently.
+analytes:
+- polymer: deuterated-polystyrene
+  molar_mass_range_kg_mol:
+  - 49
+  - 112
+  behaviour: SEC order, earlier in the first dimension.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 38.64
+  - 72.45
+  behaviour: Adsorption order, later in the first dimension.
+goals:
+- blend_separation
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18 300Å
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: isocratic
+    isocratic:
+      A: 47
+      B: 53
+  flow_mL_min: 0.02
+  temperature_C: 45
+  dwell_volume_mL: null
+  notes: Instrument 2 (Agilent 1200).
+- mode: sec
+  columns:
+  - stationary_phase: ps-dvb
+    product: PSS Linear M SDV
+    vendor: PSS
+    length_mm: 50
+    id_mm: 20
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 4.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The text prints 50 mm x 20 mm i.d., entered as printed. Agilent 1200 isocratic pump.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 50
+  cycle_time_min: null
+  notes: Eight-port VICI valve with two 50 uL loops. Cycle time is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: 10
+  injection_volume_uL: 50
+  dissolution: 10 mg/mL of each component dissolved in the mobile phase composition; 50 uL injected in
+    the first dimension.
+detection:
+- type: elsd
+  settings: Agilent ELSD in the second dimension, nebuliser temperature 90 C
+results:
+  elution_order: In a mixture of two d-PS (112 and 49 kg/mol) and two h-PS (38.64 and 72.45 kg/mol), d-PS
+    elutes first with the larger first, then h-PS with the smaller first.
+  observations: All four components resolved in the contour plot (Fig. 10c).
+pitfalls: null
+references:
+- key: sinha2012comprehensive
+  locator: Sections 2.4 and 3.8, Fig. 10.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.1.columns.0.id_mm

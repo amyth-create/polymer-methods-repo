@@ -1,0 +1,20 @@
+id: polyamide-6-6
+name: Polyamide-6,6 (nylon-6,6)
+abbreviations: []
+synonyms: []
+class: polyamide
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*NCCCCCCNC(=O)CCCCC(=O)*"
+repeat_units: [hexamethylene-adipamide]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Condensation product of adipic acid and 1,6-hexamethylenediamine; samples differ in amine, acid
+  and cyclic content.
+curation_status: draft

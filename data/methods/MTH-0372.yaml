@@ -1,0 +1,106 @@
+id: MTH-0372
+title: Gradient polymer elution chromatography of end-functional poly(butyl acrylate) on a DVB polyamine
+  column, heptane and THF
+summary: Poly(butyl acrylate) with different end groups (bromo, hydroxy, thioether, amine, silyl enol
+  ether derived) is separated by a heptane to THF gradient on a polyamine-bonded divinylbenzene column,
+  with elution time rising with the polarity or amine affinity of the end group. Evaporative light scattering
+  detection with calibration curves gave conversions and the final functionality.
+analytes:
+- polymer: poly-n-butyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: End-group products elute at different times. The TTPES-derived product at about 50 min and
+    the TTEPES-derived product at about 40 min, both later than hydroxy-functional polymer. The product
+    of 2-mercapto ethanol elutes with the hydroxy-functional polymer and the 5-aminopentanol product later
+    because the amine interacts with the column.
+goals:
+- end_group_functionality
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: dvb-polyamine
+    product: Jordi Gel DVB polyamine
+    vendor: Alltech
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: n-heptane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 80
+        B: 20
+    - time_min: 15
+      percent:
+        A: 65
+        B: 35
+    - time_min: 45
+      percent:
+        A: 43.6
+        B: 56.4
+    - time_min: 50
+      percent:
+        A: 0
+        B: 100
+    - time_min: 60
+      percent:
+        A: 0
+        B: 100
+    - time_min: 63
+      percent:
+        A: 80
+        B: 20
+    - time_min: 68
+      percent:
+        A: 80
+        B: 20
+  flow_mL_min: 0.5
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: Table 2 gives the flow rate per step. It is 0.5 mL/min at 0, 15, 45 and 68 min and 1.0 mL/min
+    at 50, 60 and 63 min, so the flow is raised during the THF wash and the re-equilibration. The percentages
+    in Table 2 are labelled vol %. The Alliance 2690 module was used.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: 10
+  injection_volume_uL: null
+  dissolution: Samples from the reactions were dried and dissolved in dichloromethane. The unit printed
+    as 10 mg mL has lost the exponent.
+detection:
+- type: elsd
+  settings: PL-EMD 960. Calibrated with PBA-Br and hydroxy-functional PBA-Br because the response is nonlinear.
+- type: uv
+  settings: Waters 2487 dual wavelength absorbance detector fitted, wavelength not stated. The authors
+    say UV and refractive index detection could not be used for quantification.
+results:
+  elution_order: Bromo-functional polymer before hydroxy-functional polymer, which is followed by products
+    with amine or phenolic silyl-derived end groups (about 40 to 50 min).
+  observations: The method distinguishes non-, mono- and multifunctional products and gave conversions
+    above 96 percent for nucleophilic substitution with 5-aminopentanol and with 2-mercapto ethanol plus
+    DABCO.
+pitfalls: ELSD response is nonlinear, so each product needs its own calibration curve. ATRA with slowly
+  homopolymerizing comonomers gives complex chromatograms with many side products.
+references:
+- key: snijder2002end
+  locator: Experimental, Characterization (GPEC paragraph), Table 2, Fig. 3, Fig. 4, Results pp. 2355
+    to 2358.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.concentration_mg_mL
+  - dimensions.0.mobile_phase.gradient

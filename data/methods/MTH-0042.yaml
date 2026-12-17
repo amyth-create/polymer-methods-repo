@@ -1,0 +1,74 @@
+id: MTH-0042
+title: Hydroxy functionality of low molar mass PMMA at critical conditions, THF and n-hexane on bare silica
+  with ELSD
+summary: Mono- and bi-hydroxy-functional PMMA from ATRP are separated by end group on two Nucleosil 50-5
+  columns at the critical point of adsorption in THF and n-hexane 83.2:16.8 by weight. Peaks were identified
+  by LC-ESI-MS with post-column potassium iodide and quantified by ELSD with a peak-width corrected response
+  curve; OH functionality agreed with NMR and titration.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Mono-functional PMMA elutes first and bi-functional PMMA second, with retention set by functionality.
+    Samples had Mn 2360 g/mol (Mw/Mn 1.29) by SEC against polystyrene.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 50-5
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: null
+    pore_A: null
+    count: 2
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-hexane
+    elution: isocratic
+    isocratic:
+      A: 83.2
+      B: 16.8
+  flow_mL_min: 0.5
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Mobile phase premixed; about 6 m of 0.25 mm i.d. stainless steel capillary thermostats the eluent
+    before the injector. For LC-ESI-MS the flow was split 1:3 after the DAD, with post-column KI in acetone.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 55
+  dissolution: Dissolved in the mobile phase at three concentrations between 0.9 and 1.2 mg/g (mass per
+    mass, not converted).
+detection:
+- type: elsd
+  settings: Sedex 55, nebuliser 1.9 bar air, drift tube at room temperature
+- type: ms
+  settings: Online API-ESI(+)-MS, 5.5 kV, fragmentor 200 V, m/z 250-2500, KI in acetone post-column
+results:
+  elution_order: Mono-functional PMMA, then bi-functional PMMA.
+  observations: ELSD quantification gave mean OH functionality 0.89 for the mono-functional sample and
+    1.19 mol OH per mol polymer for the end-capped sample. NMR gave 0.83 and 1.42, titration 0.87 and
+    1.20.
+pitfalls: Above 2 mg/g injected a third peak appeared. ESI-MS is not quantitative, so ELSD with peak-width
+  correction is used. Elution is very sensitive to temperature, eluent composition, stationary phase and
+  pore size.
+references:
+- key: peters2002quantitation
+  locator: Section 2 (Experimental), Section 3.1 to 3.2, Fig. 2 and Fig. 3 captions, Tables 1 and 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

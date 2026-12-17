@@ -1,0 +1,77 @@
+id: MTH-0115
+title: Thermal gradient interaction chromatography of ethylene-propylene rubbers by ethylene content on
+  Hypercarb in o-dichlorobenzene with IR detection
+summary: Samples are dissolved at 160 C, adsorbed on a Hypercarb column cooled to 40 C, and eluted in
+  o-dichlorobenzene by heating at 2 C/min with an infrared detector. Ethylene-propylene copolymers elute
+  in order of rising ethylene content and give a linear relation between ethylene content and elution
+  temperature only from 50 to 100 mol% ethylene. Lower ethylene contents co-elute, so the method does
+  not give the composition distribution of rubbers.
+analytes:
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol:
+  - 176
+  - 337
+  behaviour: Elute in order of rising ethylene content between 40 and 140 C when ethylene content is 50
+    mol% or more; EPR1 and EPR2 (26.8 and 32.5 mol%) are not adsorbed and co-elute. The range is the weight-average
+    molar mass of EPR1 to EPR6.
+goals:
+- chemical_composition_distribution
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: null
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-dichlorobenzene
+    elution: temperature_gradient
+    isocratic:
+      A: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'The temperature programme is not given in full in the text: adsorption at 40 C after cooling
+    at 20 C/min, elution step at 0.5 mL/min with a heating rate of 2 C/min; the final temperature and
+    any hold are not stated (details in Section 2 of the Supporting Information, not available), so no
+    temperature_program is entered. Elution peaks fall in the range 40 to 140 C (Fig. 1). The paper is
+    inconsistent on the start: Section 2.3 says 40 C, but the discussion refers to a standard protocol
+    starting at 30 C and to components eluting between 30 and 40 C. Column dimensions are not stated.
+    Eluent is written as ortho-dichlorobenzene (ODCB).'
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 100
+  dissolution: Dissolved at 160 C; injected with a 100 uL loop.
+detection:
+- type: ir
+  settings: IR5 infrared detector, monitors concentration and ethylene content of the eluate
+results:
+  elution_order: Rising ethylene content. Isotactic PP in sample EPR5 elutes at about 100 C. Homo-PP in
+    reactor blends elutes between 95 and 100 C and co-elutes with the rubber.
+  observations: Linear correlation of ethylene content with elution temperature at peak maximum for 50
+    to 100 mol% ethylene. Components of about 20 to 50 mol% ethylene elute between 30 and 40 C irrespective
+    of composition. Starting the gradient at subambient temperature did not help for EPR2.
+pitfalls: Not suitable for ethylene-propylene rubbers with less than about 50 mol% ethylene, which includes
+  most industrial rubbers, because they co-elute. Blends of PP and EPR co-elute.
+references:
+- key: ndiripo2018chemical
+  locator: Section 2.3, Section 3 (TGIC part), Fig. 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C

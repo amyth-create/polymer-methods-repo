@@ -1,0 +1,19 @@
+polymer: perfluoropolyether-cf2o-cf2cf2o
+records:
+  - id: int-perfluoropolyether-cf2o-cf2cf2o-001
+    stationary_phase: bare-silica
+    column: {product: Nucleosil, vendor: Macherey-Nagel, length_mm: 150, id_mm: 2.1, particle_um: 5, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-1-2-trichlorotrifluoroethane, percent: 100}]
+    temperature_C: 35
+    regime: full_retention
+    observation: >-
+      All three PFPE oils stayed on the silica column in pure freon 113, which the authors read
+      as retention through the polar end groups; freon is a good solvent but a weak eluent here.
+      A stronger eluent (MTBE or acetone) was needed to elute them.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: fitzpatrick2004characterisation, locator: "Section 3.1; column and temperature in Section 2.1 and Fig. 1 caption."}

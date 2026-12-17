@@ -1,0 +1,19 @@
+id: poly-ethylene-co-methyl-acrylate
+name: Poly(ethylene-co-methyl acrylate) (EMA)
+abbreviations: []
+synonyms: []
+class: polyolefin
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [ethylene, methyl-acrylate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Commercial copolymers with 9 to 29 wt-% methyl acrylate, from Exxon-Mobil, Arkema and DuPont.
+curation_status: draft

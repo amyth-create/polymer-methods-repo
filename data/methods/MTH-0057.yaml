@@ -1,0 +1,64 @@
+id: MTH-0057
+title: Critical conditions of statistical EP copolymers on porous graphitic carbon by temperature, single
+  eluent 2-chlorotoluene with ELSD
+summary: With the single solvent 2-chlorotoluene on a Hypercarb column, EP copolymers pass from size exclusion
+  at 140 C to adsorption at room temperature, and the ethylene/propylene 1.1 samples are critical at 96
+  C. A single eluent avoids the composition sensitivity of mixed eluents.
+analytes:
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: Size exclusion at 140 C, critical at 96 C for E/P 1.1, adsorption at lower temperatures.
+goals:
+- chemical_composition_distribution
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: ThermoFisher Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 2-chlorotoluene
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 0.8
+  temperature_C: 96
+  dwell_volume_mL: null
+  notes: 96 C is the critical temperature for ethylene/propylene 1.1; the calibration of critical temperature
+    against E/P ratio is in Fig. 4c and is not numeric in the text. Column heated in a Waters oven, which
+    the paper says goes up to 150 C.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebulizer 160 C, evaporation 260 C, nitrogen 1.5 L/min
+results:
+  elution_order: null
+  observations: Repeatability of the critical temperature over three runs is 0.42 C, 0.45 mol% ethylene.
+    1,2,4-TCB and 1-chloronaphthalene cannot give adsorption, toluene and xylene cannot give size exclusion
+    within the temperature range.
+pitfalls: null
+references:
+- key: deshmukh2023critical
+  locator: Section 3.2; Fig. 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

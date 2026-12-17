@@ -1,0 +1,89 @@
+id: MTH-0145
+title: Rapid polystyrene separation in about 1 min by precipitation/redissolution, 1.25 min nonlinear
+  THF in methanol gradient at 2 mL/min on a monolithic PS-DVB column
+summary: The five-step gradient is compressed to 1.25 min and the flow doubled to 2 mL/min. Eight polystyrene
+  standards are completely separated within 1 min.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3
+  - 980
+  behaviour: Eight standards elute in order of increasing molar mass within about 1 min.
+goals:
+- molar_mass_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: ps-dvb
+    product: Macroporous poly(styrene-co-divinylbenzene) monolith
+    vendor: null
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 0
+        B: 100
+    - time_min: 0.12
+      percent:
+        A: 35
+        B: 65
+    - time_min: 0.5
+      percent:
+        A: 50
+        B: 50
+    - time_min: 0.75
+      percent:
+        A: 55
+        B: 45
+    - time_min: 1
+      percent:
+        A: 59
+        B: 41
+    - time_min: 1.25
+      percent:
+        A: 60
+        B: 40
+  flow_mL_min: 2
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Cumulative times computed by the extractor from the stated ramp durations (0.12, 0.38, 0.25,
+    0.25 and 0.25 min). The flow rate of 2 mL/min comes from the running text, the Fig. 7 caption does
+    not give it. Basis and temperature not stated.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 16
+  injection_volume_uL: null
+  dissolution: Eight standards in THF, 2 mg/mL of each, 16 mg/mL overall; injection volume not given for
+    this figure.
+detection:
+- type: elsd
+  settings: Polymer Laboratories 950 EMD
+results:
+  elution_order: Increasing molar mass; standards of 3, 7, 12.9, 20.65, 50.4, 96, 214.5 and 980 kg/mol.
+  observations: Complete separation within 1 min.
+pitfalls: High flow rates and steep gradients are possible because of the low flow resistance of the monolith.
+references:
+- key: jano2000rapid
+  locator: Results and Discussion, Acceleration of the Separation; Fig. 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

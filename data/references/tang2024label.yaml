@@ -1,0 +1,28 @@
+id: tang2024label
+type: journal_article
+title: Label-Free Composition Analysis of Supramolecular Polymer–Nanoparticle Hydrogels by Reversed-Phase
+  Liquid Chromatography Coupled with a Charged Aerosol Detector
+authors:
+- Tang, S.
+- Pederson, Z.
+- Meany, E. L.
+- Yen, C.
+- Swansiger, A. K.
+- Prell, J. S.
+- Chen, B.
+- Grosskopf, A. K.
+- Eckman, N.
+- Jiang, G.
+- Baillet, J.
+- Pellett, J. D.
+- Appel, E. A.
+year: 2024
+container: Analytical Chemistry
+volume: '96'
+pages: 5860-5868
+doi: 10.1021/acs.analchem.3c05747
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0535. Not entered: The cached text is the bioRxiv preprint of this paper, not the journal version. HPMC-C12 (a cellulose derivative) and the SEC-CAD runs are not entered, and the generic gradient for the column comparison (5 to 95 % MeCN in 23 min at 30 C) is not staged as a method. No behaviour record, because all runs are gradients. Supporting Information was not available."

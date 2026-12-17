@@ -1,0 +1,63 @@
+id: MTH-0239
+title: PEO-b-PCL analysis at the critical conditions of PEO, THF and DMF on a bare silica column
+summary: The same block copolymers are run at the critical point of PEO on 300 A normal-phase silica with
+  97.5:2.5 THF/DMF, so the PEO block is invisible and the PCL block elutes in size exclusion mode. This
+  gives PCL block length and free PEO macro-initiator content.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-caprolactone
+  molar_mass_range_kg_mol: null
+  behaviour: Copolymers with more PCL elute earlier, ahead of the critical PEG elution volume, and a small
+    amount of free PEG appears when macro-initiator is in excess.
+goals:
+- block_copolymer_analysis
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: PerfectSil 300
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-n-dimethylformamide
+    elution: isocratic
+    isocratic:
+      A: 97.5
+      B: 2.5
+  flow_mL_min: null
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Flow rate is in the Supporting Information, which was not available.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: null
+results:
+  elution_order: PCL-containing copolymers in size exclusion order ahead of the critical PEG elution volume.
+  observations: PCL block lengths from a PCL calibration at these conditions; values in Table 1.
+pitfalls: Broad peaks and tailing are attributed to PCL homopolymer of different molar mass.
+references:
+- key: irfan2018chromatographic
+  locator: Results and discussion pp. 3356-3357, Figs. 4 and 5, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

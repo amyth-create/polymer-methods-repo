@@ -1,0 +1,16 @@
+id: schollenberger2011sec
+type: journal_article
+title: 'SEC-Gradients, an alternative approach to polymer gradient chromatography: 1. Proof of the concept'
+authors:
+- Schollenberger, M.
+- Radke, W.
+year: 2011
+container: Polymer
+volume: '52'
+pages: 3259-3262
+doi: 10.1016/j.polymer.2011.05.047
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0123, int-poly-methyl-methacrylate-055. Not entered: The PMMA standards at 70 and 40 percent end THF are described only through figure data (Figs. 2 and 3), so no separate method or record was made for them. Flow rate is not stated in the text. The curator dropped three records: size exclusion of PMMA and polystyrene in THF on a packing of unstated chemistry, and polystyrene in chloroform, whose elution mode the paper does not name."

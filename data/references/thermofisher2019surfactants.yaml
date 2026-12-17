@@ -1,0 +1,23 @@
+id: thermofisher2019surfactants
+type: application_note
+title: 'Surfactants and emulsifiers applications notebook: HPLC-Charged Aerosol Detection'
+authors:
+- Thermo Fisher Scientific
+year: 2019
+container: Thermo Fisher Scientific, applications notebook AN71101
+volume: null
+pages: null
+doi: null
+url: https://documents.thermofisher.com/TFS-Assets/CMD/Application-Notes/ai-71101-hplc-cad-surfactants-emulsifiers-ai71101-en.pdf
+open_access: true
+doi_verified: false
+mining_status: mined
+notes: >-
+  Vendor applications notebook, not peer reviewed, no authors named, copyright 2019. Read on 24
+  November 2026 as text of the PDF, retrieved through a search service. Each application is a
+  one-page card with conditions and a chromatogram; the chromatograms are images and were not
+  read, and no card states the detector settings or the sample solvent. Gives MTH-0487 (poloxamer
+  407), MTH-0488 (PEG 3000) and MTH-0489 (polysorbate 80). Not entered: cards whose gradient table
+  came through garbled (PEG 300 to 1000, silicone profiling, Zonyl FSO), cards that elute the
+  polymer as one peak for quantitation (poloxamers, polysorbate 80, Triton X-100, silicone oil),
+  product assays, and cards on small-molecule surfactants and lipids.

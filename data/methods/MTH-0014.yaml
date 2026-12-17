@@ -1,0 +1,75 @@
+id: MTH-0014
+title: Polystyrene block length in polystyrene-block-poly(tert-butyl methacrylate) at critical conditions
+  of the methacrylate block, tetrahydrofuran and dichloromethane on bare silica
+summary: 'The same separation with tetrahydrofuran as the desorbing component: bare wide-pore silica in
+  tetrahydrofuran and dichloromethane 5.5:94.5 by volume at 28 °C, the critical conditions of the poly(tert-butyl
+  methacrylate) block. The chromatograms of the block copolymers coincide with those of their polystyrene
+  precursors.'
+analytes:
+- polymer: polystyrene-block-poly-tert-butyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 70
+  - 130
+  behaviour: Elutes like its polystyrene precursor, in size exclusion mode of the polystyrene block.
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Precursor of the polystyrene block. Elutes in size exclusion mode.
+goals:
+- block_copolymer_analysis
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: SSX silica gel
+    vendor: Phase Separations
+    length_mm: 250
+    id_mm: 2
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: dichloromethane
+    elution: isocratic
+    isocratic:
+      A: 5.5
+      B: 94.5
+  flow_mL_min: null
+  temperature_C: 28
+  dwell_volume_mL: null
+  notes: 'The flow rate is not stated. Column length doubtful: 250 x 2 mm in the Experimental section,
+    350 x 2 mm in the caption of Fig. 2. The pore diameter lost its unit in the cached text and is entered
+    as ångström.'
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 1
+  dissolution: Dissolved in the mobile phase at about 0.1 % (w/v). The percent sign and the unit of the
+    injected 1 µL aliquot are garbled in the cached text.
+detection:
+- type: uv
+  settings: LDC Analytical Model 3000 spectrophotometer. The wavelength is not given in the text.
+results:
+  elution_order: null
+  observations: Good coincidence of the chromatograms of polystyrene and of the related block copolymers.
+pitfalls: The authors state that the absolute eluent composition can vary within 5 to 10 % with the water
+  content of the solvent and the state of the silica, so the critical point has to be re-established.
+  Tetrahydrofuran slightly changes the polystyrene calibration, which the authors neglected.
+references:
+- key: zimina1992analysis
+  locator: Experimental, pp. 235 to 236. Chromatography of block copolymers under critical conditions,
+    p. 240, Fig. 9 and Table I.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,98 @@
+id: MTH-0230
+title: Composition distribution of PMMA-graft-PS by normal-phase gradient on cyano silica, tetrahydrofuran
+  in n-heptane
+summary: 'The same graft copolymer samples are fractionated by composition with a THF gradient in n-heptane
+  on a cyano-modified silica column. The elution order is the reverse of the reversed-phase mode: samples
+  with less polystyrene macromonomer elute later.'
+analytes:
+- polymer: poly-methyl-methacrylate-graft-polystyrene
+  molar_mass_range_kg_mol:
+  - 64
+  - 138
+  behaviour: Elution volume falls with polystyrene macromonomer content. Chromatograms are broad. The
+    range is Mn of the five samples by osmometry (Table 1).
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: cyano-silica
+    product: TSK-Gel CN-80TS
+    vendor: Tosoh
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 80
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-heptane
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 5
+        B: 95
+    - time_min: 1
+      percent:
+        A: 40
+        B: 60
+    - time_min: 16
+      percent:
+        A: 80
+        B: 20
+    - time_min: 21
+      percent:
+        A: 80
+        B: 20
+    - time_min: 22
+      percent:
+        A: 100
+        B: 0
+    - time_min: 32
+      percent:
+        A: 100
+        B: 0
+    - time_min: 47
+      percent:
+        A: 5
+        B: 95
+  flow_mL_min: 1.0
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'THF is given in vol% and n-heptane is the balance. The paper says the fractionation took place
+    in the linear gradient from 40 to 80 vol% THF (1 to 16 min). Temperature and particle size are read
+    from damaged text as in the reversed-phase method ("was 30,", "5 #m").'
+sample:
+  solvent: null
+  concentration_mg_mL: 0.3
+  injection_volume_uL: 100
+  dissolution: null
+detection:
+- type: uv
+  settings: 254 nm
+results:
+  elution_order: The lower the polystyrene macromonomer content, the later the graft copolymer elutes.
+  observations: The calibration of elution volume against composition was not linear and a quadratic equation
+    was needed (converged after eight iterations).
+pitfalls: Same limits as the reversed-phase mode; composition distributions from the two modes were in
+  good agreement.
+references:
+- key: tanaka1995determination
+  locator: Experimental, H.p.l.c. measurements, p. 2221. Fig. 3, 4 and 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.columns.0.particle_um

@@ -1,0 +1,114 @@
+id: MTH-0010
+title: Comprehensive two-dimensional normal-phase gradient and ultra-high-pressure size exclusion chromatography of propoxylates by functionality and molar mass
+summary: >-
+  The normal-phase gradient of MTH-0009, slowed down to 40 uL/min, separates propoxylates by
+  their number of hydroxyl end groups in the first dimension. Every 30 s a fraction is transferred
+  to a fast size exclusion separation in tetrahydrofuran, which resolves species of equal
+  functionality by molar mass. Ten propoxylates with one to eight hydroxyl groups and 0.5 to
+  10 kg/mol are separated in 45 min, or in 25 min with a faster variant.
+analytes:
+  - polymer: poly-propylene-oxide
+    molar_mass_range_kg_mol: [0.45, 10]
+    behaviour: >-
+      Propoxylates started from butanol, water, glycerol, sorbitol and sucrose, with one, two,
+      three, six and eight hydroxyl end groups.
+goals: [end_group_functionality, molar_mass_separation]
+mode: two_dimensional
+dimensions:
+  - mode: gradient_adsorption
+    columns:
+      - stationary_phase: polyhydroxy-silica
+        product: Ascentis Express OH5
+        vendor: Sigma-Aldrich
+        length_mm: 50
+        id_mm: 2.1
+        particle_um: 2.7
+        pore_A: null
+        count: 1
+    mobile_phase:
+      basis: v/v
+      components:
+        - {label: A, solvent: 2-2-4-trimethylpentane}
+        - {label: B, solvent: tetrahydrofuran}
+      elution: solvent_gradient
+      gradient:
+        - {time_min: 0, percent: {A: 65, B: 35}}
+        - {time_min: 5.0, percent: {A: 65, B: 35}}
+        - {time_min: 25.0, percent: {A: 3.25, B: 96.75}}
+        - {time_min: 30.0, percent: {A: 3.25, B: 96.75}}
+        - {time_min: 30.01, percent: {A: 65, B: 35}}
+        - {time_min: 45.0, percent: {A: 65, B: 35}}
+    flow_mL_min: 0.04
+    temperature_C: 22
+    dwell_volume_mL: null
+    notes: >-
+      Percentages are converted to the neat solvents as in MTH-0009. The pump runs from a premixed
+      channel of 35 % v/v tetrahydrofuran in isooctane to 95 % of a tetrahydrofuran channel.
+  - mode: sec
+    columns:
+      - stationary_phase: sec-packing-unspecified
+        product: APC XT 45 A
+        vendor: Waters
+        length_mm: 150
+        id_mm: 4.6
+        particle_um: 1.7
+        pore_A: 45
+        count: 1
+    mobile_phase:
+      basis: null
+      components:
+        - {label: A, solvent: tetrahydrofuran}
+      elution: isocratic
+    flow_mL_min: 1.8
+    temperature_C: 50
+    dwell_volume_mL: null
+    notes: >-
+      1.8 mL/min is the maximum flow allowed by the column manufacturer. The separation is finished
+      within 0.9 min and uses only the window after 0.5 min, so injections are overlapped and the
+      column holds two modulations at a time.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 40
+  cycle_time_min: 0.5
+  notes: >-
+    Two multiple heart-cutting valves with 40 uL loops, operated in comprehensive mode. A cycle of
+    30 s at 40 uL/min gives a modulation volume of 20 uL. Fast variant: first-dimension flow
+    80 uL/min, modulation volume 40 uL, gradient break points at 2.5, 12.5, 15.0, 15.01 and
+    20.0 min, total time 25 min.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: >-
+    Mixture of all ten samples in 35 % v/v tetrahydrofuran in isooctane, each at 2.0 to 15 mg/mL
+    chosen to give comparable detector signals. The injection volume of the two-dimensional runs
+    is not stated.
+detection:
+  - type: elsd
+    settings: Agilent G7102A. Evaporator 60 C, nebuliser 60 C, gas flow 1.60 SLM, 40 Hz, smoothing 0.1.
+results:
+  elution_order: >-
+    First dimension: mono-ols and diols before the onset of the gradient, then triols, hexols
+    and octols in the gradient. Second dimension: by size, largest first.
+  observations: >-
+    Mono-ols and diols elute at near-critical conditions in the first dimension, so their molar
+    mass series overlap there and are resolved only by the size exclusion dimension. Triols,
+    hexols and octols elute with retention rising with the number of hydroxyl groups and falling
+    with molar mass. Sorbitol- and sucrose-started propoxylates overlap in the first dimension
+    and are separated by size.
+pitfalls: >-
+  Size exclusion resolution is slightly lower with 40 uL than with 20 uL transferred. In the
+  25 min variant the butanol-started propoxylate of 3 kg/mol and the diol of 2 kg/mol are not
+  completely resolved. The authors suggest a slightly longer isocratic hold. Injecting the sample
+  in the starting eluent instead of tetrahydrofuran did not change the size exclusion retention.
+references:
+  - {key: groeneveld2021fast, locator: "Sections 2.2 and 2.3 for conditions, Table 1 for samples, Section 3.2 and Figs. 3 to 5 for results."}
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: "2026-11-18"
+  extractor: Claude, from the full text (published version in the University of Amsterdam repository)
+  reviewed_by: null
+  reviewed_on: null
+  unverified_fields: []

@@ -1,0 +1,139 @@
+id: MTH-0219
+title: Comprehensive HT HPLC x SEC of polyolefin blends, 1-decanol to TCB gradient on graphitic carbon,
+  then SEC, 160 C
+summary: Blends of polyethylene, polypropylenes of different tacticity, ethylene/propylene rubbers and
+  ethylene/1-hexene copolymers are separated by chemical composition on Hypercarb with a gradient from
+  1-decanol to 1,2,4-trichlorobenzene, and each fraction is then sized by SEC in trichlorobenzene. The
+  method also works for amorphous copolymers that TREF x SEC cannot handle.
+analytes:
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Retained in 1-decanol, desorbed in the gradient. Low molar mass PE (below about 14 kg/mol)
+    shifts with molar mass.
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Mostly elutes in 1-decanol, but the higher molar mass part is partly retained and elutes
+    in the gradient. The authors suspect batch-dependent impurities in the 1-decanol.
+- polymer: atactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Fully retained in 1-decanol, desorbed in the gradient.
+- polymer: syndiotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Fully retained in 1-decanol, desorbed in the gradient.
+- polymer: poly-ethylene-co-1-hexene
+  molar_mass_range_kg_mol: null
+  behaviour: Retained, elutes in the gradient, earlier with more hexene.
+- polymer: poly-1-hexene
+  molar_mass_range_kg_mol: null
+  behaviour: Not retained, elutes in 1-decanol.
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: EP rubber shows a bimodal composition distribution and elutes before low molar mass PE.
+- polymer: poly-ethylene-co-propylene-co-enb
+  molar_mass_range_kg_mol: null
+  behaviour: Baseline resolved from iPP and low molar mass PE.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 40
+      percent:
+        A: 100
+        B: 0
+    - time_min: 120
+      percent:
+        A: 0
+        B: 100
+    - time_min: 200
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.1
+  temperature_C: 160
+  dwell_volume_mL: 1.44
+  notes: Gradient times are the pump programme (40 min hold, 80 min ramp, 80 min hold), with the end of
+    the gradient taken as 200 min by adding these stated durations. Because of void and dwell volume the
+    gradient reached the detector 48.4 min later. The basis of the volume fraction is stated as volume
+    fraction, entered as v/v. System void volume 3.4 mL.
+- mode: sec
+  columns:
+  - stationary_phase: ps-dvb
+    product: PL Rapide H
+    vendor: Polymer Laboratories
+    length_mm: 150
+    id_mm: 7.5
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-4-trichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 2.5
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: Calibrated with polyethylene standards passed through the whole 2D system. The injection solvent
+    (1-decanol or TCB) shifts the iPP calibration but hardly the PE one.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 200
+  cycle_time_min: 2
+  notes: An eight-port valve with two 200 uL loops was switched every 2 min after injection. Both ovens
+    and transfer lines were at 160 C.
+sample:
+  solvent: 1-decanol
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: Dissolved in 1-decanol at 160 C for 30 to 180 min, about 2 to 3 mg/mL for each component
+    of a blend. The 50 uL is the injection loop volume.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, air flow 1.5 L/min, nebulizer 160 C, evaporation 260 C
+results:
+  elution_order: In the first dimension low molar mass iPP, polyhexene and (in part) other low-retention
+    material elute in 1-decanol, followed in the gradient by EP rubber, ethylene copolymers and PE; the
+    SEC dimension then separates by molar mass.
+  observations: Blends of iPP, aPP, sPP and PE are baseline separated. Higher molar mass iPP (above about
+    60 kg/mol) partly elutes in the gradient, which differs from earlier reports of this system.
+pitfalls: The iPP behaviour changed with the batch of 1-decanol, according to the authors' hypothesis.
+  PS standards cannot be used for SEC calibration here because PS above 30 kg/mol is insoluble in 1-decanol.
+  ELSD response may depend on composition and is not calibrated.
+references:
+- key: ginzburg2011characterization
+  locator: Section 2.1 and 2.1.1 to 2.1.4, Section 3, Figs. 1 to 11.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

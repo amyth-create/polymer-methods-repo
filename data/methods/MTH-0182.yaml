@@ -1,0 +1,84 @@
+id: MTH-0182
+title: 4-Miktoarm star PS(PS-b-PI)3 and by-products by TGIC on C18 silica with 1,4-dioxane eluent
+summary: Temperature gradient interaction chromatography on a C18 column in neat 1,4-dioxane separates
+  the target miktoarm star from star by-products with a different number of block copolymer arms. Polystyrene
+  is eluted by size exclusion in these conditions and polyisoprene by interaction, so retention follows
+  the polyisoprene content. Peak composition and molar mass are found by fraction NMR and UV, RI and light
+  scattering detection.
+analytes:
+- polymer: polystyrene-miktoarm-polyisoprene
+  molar_mass_range_kg_mol: null
+  behaviour: Five species resolved; the major peak is the PS(PS-b-PI)3 star (49 wt percent PS, 169 kg/mol,
+    91.1 percent), with minor peaks identified as PS(PS-b-PI)2, (PS-b-PI)4 and a five-arm coupled structure.
+- polymer: polystyrene-block-polyisoprene
+  molar_mass_range_kg_mol: null
+  behaviour: The 51.4 kg/mol arm precursor elutes in the interaction regime and contains a small amount
+    of polystyrene precursor.
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: The 21.5 kg/mol arm elutes at low retention time in the size exclusion region.
+goals:
+- branching_topology
+- chemical_composition_distribution
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18
+    vendor: Alltech
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+    count: 1
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-4-dioxane
+    elution: temperature_gradient
+    isocratic:
+      A: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The temperature programme is shown in the plots of Figs. 2 and 3 only. The text says the column
+    temperature was raised linearly from 16 to 49 C in Fig. 2 and from 16 to 45 C in Fig. 3, without a
+    rate or times, so no temperature_program is entered. Temperature was controlled by circulating water
+    from a bath through a home-made column jacket. Detector order MALLS, UV 260 nm, RI. The sample contains
+    the antioxidant 2,6-di-tert-butyl-p-cresol, whose peak appears at about 8.2 min.
+sample:
+  solvent: 1-4-dioxane
+  concentration_mg_mL: 3
+  injection_volume_uL: 100
+  dissolution: Dissolved in a portion of the elution solvent.
+detection:
+- type: uv
+  settings: 260 nm (TSP, UV 100); only PS absorbs at this wavelength
+- type: ri
+  settings: Wyatt Optilab DSP
+- type: mals
+  settings: Wyatt mini-DAWN; dn/dc of PS and PI in 1,4-dioxane 0.174 and 0.104 mL/g
+results:
+  elution_order: Polystyrene arm (about 6 min), a shoulder at about 27 min, the main star at about 33
+    min, then minor peaks at about 43 and 53 min.
+  observations: Peaks A to D were assigned as PS(PS-b-PI)2, PS(PS-b-PI)3, (PS-b-PI)4 and a five-arm coupled
+    structure, with amounts 2.9, 91.1, 3.7 and 2.3 percent. The two composition methods agree reasonably;
+    differences are put down to the small amounts of by-products.
+pitfalls: The by-products are present in small amounts and a large part had already been removed by fractional
+  precipitation, so TGIC before purification would be more accurate. SEC cannot resolve the species. The
+  Mw/Mn of the PS arm by TGIC is broader than by SEC because only one column was used.
+references:
+- key: cho2003characterization
+  locator: Section 2.2; Section 3, Figs. 2 and 3 with captions, Tables 1 and 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

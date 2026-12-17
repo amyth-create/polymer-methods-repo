@@ -1,0 +1,74 @@
+id: MTH-0509
+title: Gradient adsorption chromatography of PPO/P(POPA) copolymers on a PS-DVB column, THF in acetonitrile
+  0 to 35 percent in 25 min
+summary: The same copolymers and homopolymers are eluted from a PLRP-S PS-DVB column with a linear gradient
+  of THF in acetonitrile. Molar mass has a much stronger effect on homopolymer retention than on C18,
+  and the copolymers elute in order of gradient strength between the homopolymers.
+analytes:
+- polymer: poly-propylene-phthalate-co-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Elute between P(POPA) and PPO homopolymers in order of gradient strength. G1 shows pronounced
+    tailing on the early side.
+goals:
+- chemical_composition_distribution
+- block_copolymer_analysis
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: ps-dvb
+    product: PLRP-S
+    vendor: Agilent Technologies
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 25
+      percent:
+        A: 65
+        B: 35
+  flow_mL_min: 1
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: The paper gives no basis for the percentages and no re-equilibration programme.
+sample:
+  solvent: acetonitrile
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Dissolved in pure acetonitrile and stirred overnight. Injected mass 10 to 25 ug.
+detection:
+- type: uv
+  settings: 283 nm
+- type: elsd
+  settings: null
+results:
+  elution_order: P(POPA) homopolymers, then copolymers, then PPO homopolymers.
+  observations: Desorption of the homopolymers needed about 53 vol % THF in ACN on this column according
+    to the text.
+pitfalls: Resolution between G1 and G2 and between G3 and B is poor.
+references:
+- key: zdovc2022influence
+  locator: Experimental, Gradient Liquid Adsorption Chromatography; Fig. 4a.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

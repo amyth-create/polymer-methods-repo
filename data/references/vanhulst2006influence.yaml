@@ -1,0 +1,16 @@
+id: vanhulst2006influence
+type: journal_article
+title: Influence of pore size on the separation of random and block copolymers by interactive liquid chromatography
+authors:
+- van Hulst, M.
+- Schoenmakers, P.
+year: 2006
+container: Journal of Chromatography A
+volume: '1130'
+pages: 54-63
+doi: 10.1016/j.chroma.2006.07.039
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0277, MTH-0278. Not entered: Gradient flow rate, temperature, injection volume and sample concentration are not stated. Elution compositions are given only in figures and in the supplementary table, which is not available. Size exclusion calibrations in 100 % THF are not staged as behaviour records."

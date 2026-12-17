@@ -1,0 +1,19 @@
+id: poly-ethylene-oxide-block-poly-caprolactone
+name: Poly(ethylene oxide)-block-poly(epsilon-caprolactone)
+abbreviations: []
+synonyms: []
+class: polyester
+architecture: block_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [ethylene-oxide, caprolactone]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Diblock made from PEG monomethyl ether initiators of 2000 and 5000 g/mol.
+curation_status: draft

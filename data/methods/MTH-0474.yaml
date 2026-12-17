@@ -1,0 +1,123 @@
+id: MTH-0474
+title: Two-dimensional gradient HPLC x SEC of EPDM-g-PMMA graft product, THF and isooctane on cyano silica,
+  then THF on SDV
+summary: 'On-line coupling of gradient HPLC on a cyano silica column (composition) with SEC on a linear
+  SDV column (molar mass) gives a contour plot with three fractions: EPDM, EPDM-g-PMMA and PMMA. Molar
+  masses are relative to PMMA standards.'
+analytes:
+- polymer: ethylene-propene-diene-rubber
+  molar_mass_range_kg_mol: null
+  behaviour: First fraction in the HPLC dimension.
+- polymer: ethylene-propene-diene-rubber-graft-poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Second fraction.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Third fraction.
+goals:
+- block_copolymer_analysis
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: cyano-silica
+    product: CN
+    vendor: Phenomenex
+    length_mm: 125
+    id_mm: 4
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: 2-2-4-trimethylpentane
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 1
+        B: 99
+    - time_min: 1
+      percent:
+        A: 1
+        B: 99
+    - time_min: 5
+      percent:
+        A: 66
+        B: 34
+    - time_min: 11
+      percent:
+        A: 66
+        B: 34
+    - time_min: 13
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 1
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: The paper does not say explicitly that the gradient of the one-dimensional run was used unchanged
+    in the 2D set-up, so the gradient and flow rate are the chromatograph 1 values and are flagged as
+    unverified. The pore size of the Phenomenex CN column is garbled in the text and not entered. The
+    cartridge temperature is written as 408C, read as 40 C.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: SDV lin XL
+    vendor: PSS
+    length_mm: null
+    id_mm: null
+    particle_um: 10
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Column size is printed as 20 N 50 mm I.D., which is garbled, so length and diameter are not entered.
+    Flow rate not stated. The two dimensions are coupled by an eight-port valve with two storage loops
+    of 200 uL each (micro sign lost in the text), run by PSS 2D software. The paper does not name the
+    modulation type.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 100
+  dissolution: 'Injection loop of chromatograph 1: 100 uL (micro sign lost in the text).'
+detection:
+- type: uv
+  settings: 254 nm, after the SEC dimension
+- type: elsd
+  settings: Alltech ELSD 500, after the SEC dimension
+results:
+  elution_order: In the first dimension EPDM, then EPDM-g-PMMA, then PMMA.
+  observations: Molar masses of the three components are of similar size, so SEC alone does not separate
+    them. Table 2 lists Mw and mass fractions for samples 2 and 6.
+pitfalls: null
+references:
+- key: siewing2001two
+  locator: Experimental Part (Columns, Mobile Phase, Detectors), p. 2893 to 2894, Fig. 6 and Table 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.flow_mL_min
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

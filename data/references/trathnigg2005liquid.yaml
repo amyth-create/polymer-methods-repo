@@ -1,0 +1,18 @@
+id: trathnigg2005liquid
+type: journal_article
+title: 'Liquid chromatography of polyoxyethylenes under critical conditions: A thermodynamic study'
+authors:
+- Trathnigg, B.
+- Rappel, C.
+- Fraydl, S.
+- Gorbunov, A.
+year: 2005
+container: Journal of Chromatography A
+volume: '1085'
+pages: 253-261
+doi: 10.1016/j.chroma.2005.06.028
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0069, MTH-0070, int-poly-ethylene-oxide-029. Not entered: Thermodynamic parameters (enthalpy and entropy terms, interaction parameters) are given in figures only and are not entered. Fatty alcohol ethoxylate and diester behaviour at the PEG critical point is described in the methods but not as records, since the retention of those polymers is governed by the end group, not the regime of the oxyethylene chain, and no distinct polymer ids exist for them. The wide column list the paper tested for other mobile phases is not named. The curator did not enter a second acetone-water record at 25 C on the Prodigy column: Section 4.3 says ln K is close to zero there, which the paper does not reconcile with the critical temperature of 11.0 C it reports for the same system."

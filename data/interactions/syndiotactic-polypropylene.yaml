@@ -1,0 +1,154 @@
+polymer: syndiotactic-polypropylene
+records:
+  - id: int-syndiotactic-polypropylene-001
+    stationary_phase: porous-graphitic-carbon
+    column: null
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: full_retention
+    observation: >-
+      Syndiotactic polypropylene is fully adsorbed on the porous carbon-based stationary phase from 1-decanol at 160 C.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: "2026-11-18", extractor: "Claude, from the publisher abstract"}
+    references:
+      - {key: macko2009separation, locator: "Abstract. Full text not yet consulted."}
+
+  - id: int-syndiotactic-polypropylene-002
+    stationary_phase: porous-graphitic-carbon
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 250, product: Hypercarb, vendor: ThermoFisher Scientific}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 63, solvent: 2-octanol}, {percent: 37, solvent: 1-2-dichlorobenzene}]
+    temperature_C: 160
+    regime: critical
+    observation: >-
+      Critical composition found by the recovery procedure with one syndiotactic polypropylene
+      standard of 196.8 kg/mol weight average and dispersity 2.44. Syndiotactic polypropylene
+      needs more 1,2-dichlorobenzene than the isotactic polymer because it adsorbs more strongly
+      on graphite. Table 2 lists 65/35, 64.2/35.8 and 63.5/36.5 from three older procedures for
+      the same pair. No recovery figure is given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhati2016estimation, locator: "Section 2.2 for the column, Section 2.3 for the temperature, Section 3.2 with Fig. 3g and Table 2 for the composition."}
+
+  - id: int-syndiotactic-polypropylene-003
+    stationary_phase: porous-graphitic-carbon
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 250, product: Hypercarb, vendor: ThermoFisher Scientific}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 64, solvent: 2-ethyl-1-hexanol}, {percent: 36, solvent: 1-2-dichlorobenzene}]
+    temperature_C: 160
+    regime: critical
+    observation: >-
+      Critical composition by the recovery procedure, given only as a value in Table 2. No
+      chromatograms are shown for this pair. Table 2 lists 65/35 and 66.8/33.2 from two older
+      procedures. The table names only the column brand. The column dimensions entered are those
+      of the one column described in the experimental part, on the assumption that the new
+      values were measured on it.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhati2016estimation, locator: "Table 2 for the composition, column brand and temperature. Section 2.2 for the column dimensions."}
+
+  - id: int-syndiotactic-polypropylene-004
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      Seen at every column temperature tested from 120 to 180 C (7 runs), so no single
+      temperature is entered. Syndiotactic PP is retained from 1-decanol and elutes only after
+      the gradient to TCB has started, with the peak at 4.25 mL (Table 3), after the TCB front
+      at 2.8 mL. The paper does not show an isocratic run in pure 1-decanol, so full retention
+      is read from the elution after the start of the gradient. Retention falls as the column
+      temperature rises. Sample Mw 130.0 kg/mol (polystyrene equivalent).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ndiripo2020retention, locator: "Section 2.2 for column and temperature range, Section 3.1 with Fig. 4 and Table 3."}
+
+  - id: int-syndiotactic-polypropylene-005
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: decalin, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      Seen at every column temperature tested from 120 to 170 C (6 runs), so no single
+      temperature is entered. Syndiotactic PP injected from decalin in a decalin to TCB
+      gradient. Most of the sample (all but less than 2 percent) is retained and elutes after
+      the start of the gradient, with the peak at 3.05 mL (Table 5). The unretained part elutes
+      in size exclusion mode. No isocratic run in pure decalin is shown. Sample Mw 130.0 kg/mol
+      (polystyrene equivalent).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ndiripo2020retention, locator: "Section 3.2 with Fig. 9b-d and Table 5."}
+
+  - id: int-syndiotactic-polypropylene-006
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: full_retention
+    observation: >-
+      Syndiotactic polypropylene (Mw 196 kg/mol) is held in 1-decanol and desorbed only by the
+      gradient with trichlorobenzene.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ginzburg2011characterization, locator: "Section 3, Fig. 2 and Fig. 3."}
+
+  - id: int-syndiotactic-polypropylene-007
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Fisher Scientific, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-ethyl-1-hexanol, percent: 65}, {solvent: 1-2-dichlorobenzene, percent: 35}]
+    temperature_C: 160
+    regime: critical
+    observation: >-
+      sPP samples of different molar mass coelute at this composition, which needs far more
+      desorbing solvent than iPP because sPP adsorbs more strongly on graphitic carbon. The sPP
+      samples in Table 1 span Mw 32.7 to 348 kg/mol, but the text does not say which were run
+      here. Full recovery in the tested range was reported.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhati2015liquid, locator: "Section 3.3, Fig. 7; Table 1 for the samples."}
+
+  - id: int-syndiotactic-polypropylene-008
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: full_retention
+    molar_mass_range_kg_mol: [18.8, 193]
+    observation: >-
+      sPP is fully retained from 1-decanol and elutes only when the gradient to trichlorobenzene
+      is applied. Within the sPP series, elution volume still rises with molar mass, but the
+      separation is mainly by tacticity.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2009separationb, locator: "Section 3 and Fig. 1; Table 1 for the molar masses."}

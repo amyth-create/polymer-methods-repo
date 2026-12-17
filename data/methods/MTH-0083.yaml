@@ -1,0 +1,86 @@
+id: MTH-0083
+title: Parent homopolymers from PS-b-PMMA by LC LCD on Kromasil 60 bare silica, THF/DCM 60:40 eluent with
+  two dichloromethane barriers
+summary: PS, block copolymer and PMMA from PS-b-PMMA samples are separated in one run. Barrier 1 is neat
+  dichloromethane and barrier 2 is THF/DCM 10:90, both injected ahead of the sample dissolved in the eluent.
+  PS elutes first in the exclusion mode, the block copolymer next, and PMMA, held back by barrier 2, last;
+  small molecules such as toluene or tri-p-tolyl phosphate come out at the end.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Present as a minor homopolymer in the copolymer samples; elutes first (peak A) in the exclusion
+    mode, not slowed by the barriers.
+- polymer: polystyrene-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 39
+  - 140
+  behaviour: Elutes in the middle (peak B), passing barrier 2; samples 2 and 4 have total molar masses
+    39 and 140 kg/mol.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Minor homopolymer; held back by barrier 2 and elutes last (peak C), before the small molecules.
+goals:
+- block_copolymer_analysis
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil 60
+    vendor: Eka Chemicals
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: 10
+    pore_A: 60
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: dichloromethane
+    elution: isocratic
+    isocratic:
+      A: 60
+      B: 40
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Barrier 1 neat DCM; barrier 2 THF/DCM 10:90 (8 to 12 wt% THF gave similar results). Barrier
+    loop 1000 µL (loop printed as mL with the micro sign lost). Time delays (Section 3.1 notation, minutes
+    from the first barrier injection to barrier 2 and to the sample): 0-3-5 min for the UV chromatograms
+    and 0-4-5:30 min for the ELSD chromatogram. Temperature is the general thermostat setting of the Materials
+    section. Particle size printed as ''10 mm'' for the Fig. 1 column, entered as 10 µm. Samples 2 and
+    4 shown (Figs. 2 and 3).'
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 50
+  dissolution: Dissolved and injected in the mobile phase; concentration given as about 1 mg/mL; loop
+    printed as 50 mL with the micro sign lost.
+detection:
+- type: uv
+  settings: 260 nm; PMMA is transparent there so only PS chains are seen
+- type: elsd
+  settings: Polymer Laboratories-Agilent; evaporator temperature for THF/DCM not stated
+results:
+  elution_order: PS homopolymer (A), block copolymer (B), PMMA homopolymer (C), then added small molecules
+    (D, toluene or tri-p-tolyl phosphate).
+  observations: Spiking with PS or PMMA confirmed the peak assignment. ELSD shows a larger block copolymer
+    peak than UV because the PMMA chains are also detected.
+pitfalls: Much more dichloromethane (about 90 wt%) than toluene (30 wt%) is needed in barrier 2, so the
+  usable barrier range is narrow. Injection of the 1000 µL barrier causes visible baseline disturbance
+  in UV. ELSD peaks tail for unknown reasons. Sample recovery in THF/DCM is below complete.
+references:
+- key: berek2010separation
+  locator: Section 4.1, pp. 3485-3487, Figs. 2 and 3; Section 3 for columns and flow.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

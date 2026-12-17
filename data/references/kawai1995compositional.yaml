@@ -1,0 +1,16 @@
+id: kawai1995compositional
+type: journal_article
+title: Compositional fractionation of poly(methyl methacrylate)-graft-polydimethylsiloxane by reversed-phase
+  high-performance liquid chromatography
+authors:
+- Kawai, T.
+year: 1995
+container: Polymer
+volume: '36'
+pages: 2851-2852
+doi: 10.1016/0032-3861(95)93667-b
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0212. Not entered: No behaviour records: only the gradient run is reported, with no stated regime at a fixed eluent. The scan has OCR errors (injection volume \"100 pl\", particle \"5pm\", temperatures without units)."

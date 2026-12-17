@@ -1,0 +1,28 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: Reference
+description: One file per source in data/references/<id>.yaml. The file name must equal the id.
+type: object
+additionalProperties: false
+required: [id, type, title, year]
+properties:
+  id:
+    description: "firstauthor + year + first title word, lower case, for example macko2009separation."
+    type: string
+    pattern: "^[a-z0-9-]+$"
+  type: {x-vocab: reference_type}
+  title: {type: string}
+  authors: {type: array, items: {type: string}}
+  year: {type: integer, minimum: 1900, maximum: 2100}
+  container: {type: ["string", "null"], description: "Journal, book series or publisher."}
+  volume: {type: ["string", "null"]}
+  pages: {type: ["string", "null"]}
+  doi: {type: ["string", "null"], pattern: "^10\\.[0-9]{4,9}/.+$"}
+  url: {type: ["string", "null"]}
+  open_access: {type: ["boolean", "null"]}
+  doi_verified:
+    description: True once the DOI has been resolved and the title matched.
+    type: boolean
+  mining_status:
+    description: Where this source stands in the literature mining pipeline.
+    enum: [not_started, in_progress, mined, background_only]
+  notes: {type: ["string", "null"]}

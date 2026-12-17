@@ -1,0 +1,17 @@
+id: augenstein1990gradient
+type: journal_article
+title: Gradient high performance liquid chromatography of polymers, 2. Characterization of block copolymers
+  of decyl and methyl methacrylate synthesized via group transfer polymerization
+authors:
+- Augenstein, M.
+- Müller, M. A.
+year: 1990
+container: Die Makromolekulare Chemie
+volume: '191'
+pages: 2151-2172
+doi: 10.1002/macp.1990.021910917
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0266. Not entered: No behaviour records, because the paper describes elution only in a gradient and states no isocratic regime. The column temperature is garbled in the cached text and the sample injection unit reads as pL (taken as µL)."

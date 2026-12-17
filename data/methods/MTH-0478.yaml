@@ -1,0 +1,84 @@
+id: MTH-0478
+title: Composition separation of poly(styrene-co-ethyl acrylate) by gradient HPLC, THF and acetonitrile
+  on C18 silica, with online 1H NMR
+summary: Random styrene-ethyl acrylate copolymers of high conversion are separated on a Nucleosil RP-18
+  column with a linear THF/acetonitrile gradient, in order of rising styrene content. The eluate was also
+  sent online to a 500 MHz NMR spectrometer with a 60 uL flow cell to read the styrene content along each
+  elution curve. The results agreed with a retention-time calibration made with narrow composition standards.
+analytes:
+- polymer: poly-styrene-co-ethyl-acrylate
+  molar_mass_range_kg_mol:
+  - 70
+  - 215
+  behaviour: Ethyl acrylate-rich fractions elute earlier than styrene-rich ones. The range is the weight-average
+    molar mass of the five samples in Table 1.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil RP-18
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 10
+        B: 90
+    - time_min: 25
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 0.7
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The flow rate comes from the caption of Fig. 1. The experimental text gives the gradient as THF/ACN
+    10/90 to 100/0 v/v, while the Fig. 1 caption writes ACN/THF 10/90 to 100/0; the experimental value
+    is used, which also fits the elution by rising THF. Column size is printed as 25064.6 mm I.D., read
+    as 250 x 4.6 mm. Column temperature for HPLC is not stated. The NMR runs were at room temperature
+    and their flow rate is not given.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: Dissolved in THF/ACN 50/50 v/v. The concentration is printed as 100 mg/mL, which is implausible
+    for an HPLC sample, so it is not entered. Injection printed as 10 lL, read as 10 uL.
+detection:
+- type: elsd
+  settings: Alltech model 500
+results:
+  elution_order: Ethyl acrylate-rich copolymers first, styrene-rich copolymers later.
+  observations: Online NMR gave 9.6 % styrene at 558 s and 23.0 % at 603 s for the SEA 10/90 sample. The
+    styrene content along the peaks agrees with the calibration-curve method.
+pitfalls: Solvent signals of THF and acetonitrile overlap with copolymer resonances, so WET solvent suppression
+  and 13C decoupling were needed. Impurities of the eluent leave residual signals.
+references:
+- key: kramer2000line
+  locator: Experimental part (HPLC, On-line HPLC/1H NMR), p. 1663. Fig. 1 caption and Results and discussion
+    p. 1663 to 1665, Tab. 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.length_mm
+  - dimensions.0.columns.0.id_mm
+  - sample.injection_volume_uL

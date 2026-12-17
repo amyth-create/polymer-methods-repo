@@ -1,0 +1,19 @@
+id: poly-glycidyl-methacrylate
+name: Poly(glycidyl methacrylate)
+abbreviations: []
+synonyms: []
+class: acrylic
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*CC(*)(C)C(=O)OCC1CO1"
+repeat_units: [glycidyl-methacrylate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Anionic PGMA homopolymers, Mn 19.2 and 37.7 kg/mol (Table 1).
+curation_status: draft

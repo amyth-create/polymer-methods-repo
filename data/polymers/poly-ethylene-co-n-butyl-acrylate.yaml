@@ -1,0 +1,19 @@
+id: poly-ethylene-co-n-butyl-acrylate
+name: Poly(ethylene-co-n-butyl acrylate) (EBA)
+abbreviations: []
+synonyms: []
+class: polyolefin
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [ethylene, n-butyl-acrylate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Commercial copolymers with 7 to 59 wt-% butyl acrylate, from Arkema and DuPont.
+curation_status: draft

@@ -1,0 +1,19 @@
+id: poly-propylene-co-1-octadecene
+name: Poly(propene-co-1-octadecene)
+abbreviations: []
+synonyms: []
+class: polyolefin
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [propylene, 1-octadecene]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: isotactic backbone, 1.5 to 7.6 mol% 1-octadecene
+curation_status: draft

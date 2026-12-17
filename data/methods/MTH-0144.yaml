@@ -1,0 +1,94 @@
+id: MTH-0144
+title: Polystyrene molar mass separation by precipitation/redissolution, five-step nonlinear THF in methanol
+  gradient on a monolithic PS-DVB column
+summary: A gradient shaped to the THF content at which each polystyrene dissolves (from cloud point titration)
+  gives a linear calibration curve. Nine standards are separated within 6.5 min at 1 mL/min, against 18
+  min by SEC on two columns.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3
+  - 980
+  behaviour: Elute in order of increasing molar mass; Mw and Mn from the HPLC trace agree with SEC for
+    standards (Table I) and for broad commercial polystyrenes (Table II).
+goals:
+- molar_mass_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: ps-dvb
+    product: Macroporous poly(styrene-co-divinylbenzene) monolith
+    vendor: null
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 0
+        B: 100
+    - time_min: 0.5
+      percent:
+        A: 35
+        B: 65
+    - time_min: 2
+      percent:
+        A: 50
+        B: 50
+    - time_min: 3
+      percent:
+        A: 55
+        B: 45
+    - time_min: 4
+      percent:
+        A: 59
+        B: 41
+    - time_min: 5
+      percent:
+        A: 60
+        B: 40
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'Cumulative times computed by the extractor from the stated ramp durations: 0 to 35 percent THF
+    in 0.5 min, 35 to 50 in 1.5, 50 to 55 in 1, 55 to 59 in 1, 59 to 60 in 1 (5 min gradient, as Fig.
+    8 states). Run time to the last peak is about 6.5 min. Composition basis and column temperature are
+    not stated.'
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 18
+  injection_volume_uL: null
+  dissolution: Nine standards in THF, 2 mg/mL of each, 18 mg/mL overall. The Fig. 6 caption gives no injection
+    volume; the injector has a 10 µL loop (printed 10 mL, micro sign lost).
+detection:
+- type: elsd
+  settings: Polymer Laboratories 950 EMD
+results:
+  elution_order: Increasing molar mass, nearly a mirror image of the SEC chromatogram.
+  observations: The HPLC calibration is linear over the whole range. Binary mixtures of standards gave
+    molar masses close to nominal values (Table I).
+pitfalls: Standards of the same chemistry are needed for calibration; no universal calibration exists
+  for this gradient technique.
+references:
+- key: jano2000rapid
+  locator: Results and Discussion, Nonlinear Gradient; Fig. 3, Fig. 5, Fig. 6(a), Tables I and II.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

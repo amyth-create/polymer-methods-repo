@@ -1,0 +1,17 @@
+id: ndiripo2020retention
+type: journal_article
+title: Retention of polypropylene stereoisomers in solvent gradient interaction chromatography on porous
+  graphitic carbon as influenced by temperature and mobile phase composition
+authors:
+- Ndiripo, A.
+- Pasch, H.
+year: 2020
+container: Journal of Chromatography A
+volume: '1618'
+pages: '460865'
+doi: 10.1016/j.chroma.2020.460865
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0116, MTH-0117, MTH-0118, int-atactic-polypropylene-002, int-syndiotactic-polypropylene-004, int-syndiotactic-polypropylene-005, int-isotactic-polypropylene-004. Not entered: No record was made for iPP in 1-decanol or for aPP above 150 C in 1-decanol, because the paper shows a mixture of unretained and retained fractions there. No record for aPP and iPP in decalin at 140 C and above, where fractions split between exclusion and retention. Values of retention volumes of those fractions are in Tables 2 to 5. The curator merged records that differed only in column temperature into one per polymer and solvent, and dropped the n-decane records, whose regime was inferred from elution after the solvent front and not stated by the paper."

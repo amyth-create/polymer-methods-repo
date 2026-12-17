@@ -1,0 +1,84 @@
+id: MTH-0140
+title: Parent homopolymers from PS-b-PEO diblock by LC LCD on bare silica, DMF/1-chlorobutane 40:60 eluent
+  with CLB barrier and DMF30/CLB70 barrier
+summary: The stronger desorption eluent DMF40/CLB60 narrows the PEO adsorption so that 3.87 kg/mol PEO
+  reaches barrier 2 and gives a focused peak. With shortened delays the low molar mass block copolymer
+  PS2.3K-b-PEO3.1K is separated from both homopolymers.
+analytes:
+- polymer: polystyrene-block-poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: PS2.3K-b-PEO3.1K (Mn 4.4 kg/mol, 42.6 wt% PS) is retained at B1 and separated from PS and
+    PEO.
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: 3.87 kg/mol PEO reaches B2 and accumulates as a focused peak; 1.48, 1.01 and 0.615 kg/mol
+    PEO still elute beyond B2.
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in the SEC mode ahead of the block copolymer; shortening the delays lets PS below
+    3.40 kg/mol be separated.
+goals:
+- block_copolymer_analysis
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil 60Å–10μm
+    vendor: null
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: 10
+    pore_A: 60
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: n-n-dimethylformamide
+    - label: B
+      solvent: 1-chlorobutane
+    elution: isocratic
+    isocratic:
+      A: 40
+      B: 60
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Eluent DMF40/CLB60 by weight. B1 is neat 1-chlorobutane (CLB100) and B2 is DMF30/CLB70 for this
+    sample (Fig. 8); B2 DMF23/CLB77 was too efficient for this low molar mass block copolymer. Barriers
+    injected through a manual 1000 µL loop. Time delays printed as 0–2–3′10; the text defines the notation
+    only for the form 0-3-5 minutes, and the meaning of the prime (probably minutes and seconds) is not
+    explained. The paper's Conclusion recommends eluent DMF40/CLB60, B1 CLB100, B2 from DMF23/CLB77 to
+    DMF30/CLB70 according to block lengths, delays 0–2–3′10, but a later sentence in the same Conclusion
+    quotes delays 0–3–5 for the triblock with this eluent.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Dissolved in the eluent at 0.25 wt% and filtered through a 0.2 µm PTFE filter; injection
+    volume not stated.
+detection:
+- type: elsd
+  settings: PL-ELS 2100; evaporation 70 °C, nebulisation 40 °C, nitrogen 1.2 L/min
+results:
+  elution_order: PS homopolymer in SEC mode, block copolymer retained at B1 (expected between 9.5 and
+    10.8 mL), PEO focused at B2.
+  observations: Block copolymer separated from both parent homopolymers; residual PEO is more obvious
+    than with DMF30/CLB70. The improvement only matters when PEO is between 2.50 and 5.00 kg/mol; outside
+    that range both eluents give the same result.
+pitfalls: No effective barrier was found for DMF50/CLB50 or DMF70/CLB30 eluents. Barrier compositions
+  must be re-adjusted whenever the eluent or the PEO block length changes.
+references:
+- key: rollet2015separation
+  locator: Section 3.1 with Fig. 5, Section 3.2.1 with Figs. 7 and 8, Section 4 (Conclusion), abstract.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.notes

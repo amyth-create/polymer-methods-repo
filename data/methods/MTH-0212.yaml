@@ -1,0 +1,101 @@
+id: MTH-0212
+title: Compositional fractionation of PMMA-graft-PDMS by acetonitrile to THF gradient on octyl silica
+  with ELSD
+summary: Graft copolymers of PMMA with PDMS side chains and three different PDMS contents are separated
+  by chemical composition on a C8 column in a reversed-phase gradient from acetonitrile to THF. The more
+  polar, PMMA-rich chains elute first and the PDMS-rich chains later. Quantitative composition distributions
+  were not obtained because of the ELSD response.
+analytes:
+- polymer: poly-methyl-methacrylate-graft-polydimethylsiloxane
+  molar_mass_range_kg_mol: null
+  behaviour: Elute from higher to lower PMMA content, as expected for reversed-phase adsorption. The PDMS
+    macromonomer was run for comparison.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c8-silica
+    product: TSK-gel Octyl-80Ts
+    vendor: null
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 80
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 3
+      percent:
+        A: 100
+        B: 0
+    - time_min: 4
+      percent:
+        A: 70
+        B: 30
+    - time_min: 34
+      percent:
+        A: 20
+        B: 80
+    - time_min: 40
+      percent:
+        A: 0
+        B: 100
+    - time_min: 50
+      percent:
+        A: 0
+        B: 100
+    - time_min: 60
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 1.0
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The column temperature is printed as "30" without a unit in the cached text, so it is left null.
+    Gradient from the Fig. 1 caption, THF vol % at 0, 3, 4, 34, 40, 50 and 60 min is 0, 0, 30, 80, 100,
+    100, 0; acetonitrile is the balance. Particle diameter is garbled ("5pm") and read as 5 um; pore size
+    read as 80 A.
+sample:
+  solvent: null
+  concentration_mg_mL: 0.2
+  injection_volume_uL: 100
+  dissolution: null
+detection:
+- type: elsd
+  settings: Varex Mk II. Evaporator tube temperature printed as 121.2 without unit, air pressure 14 psi,
+    attenuation range 2.
+results:
+  elution_order: PMMA-rich samples first, PDMS-rich later; the macromonomer sample was run alongside.
+  observations: Three samples with 49.24, 39.59 and 27.80 wt % PDMS were separated by composition. The
+    ELSD response depends on particle size and refractive index, so the chromatograms could not be converted
+    directly to composition distributions.
+pitfalls: ELSD signals are not proportional to concentration and composition, so quantification needs
+  calibration; UV detection is not possible because the samples do not absorb.
+references:
+- key: kawai1995compositional
+  locator: Experimental section, Fig. 1 caption and Results and discussion.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL
+  - dimensions.0.temperature_C

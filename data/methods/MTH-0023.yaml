@@ -1,0 +1,112 @@
+id: MTH-0023
+title: Poly(alkyl acrylate)s and poly(alkyl methacrylate)s by normal-phase gradient elution, n-hexane
+  to tetrahydrofuran on bare silica
+summary: Eight acrylate and methacrylate polymers of similar molar mass, among them a styrene-butyl methacrylate
+  copolymer, are separated in a linear gradient from n-hexane to tetrahydrofuran on bare silica. Replacing
+  toluene by the less polar n-hexane improves the selectivity, so that even poly(isobutyl methacrylate),
+  poly(n-butyl methacrylate) and their copolymer differ in retention.
+analytes:
+- polymer: poly-lauryl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 1 in Fig. 15.
+- polymer: poly-n-butyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 2 in Fig. 15.
+- polymer: poly-n-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 3 in Fig. 15. Also in Fig. 16.
+- polymer: poly-styrene-co-n-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 4 in Fig. 15.
+- polymer: poly-ethyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 5 in Fig. 15.
+- polymer: poly-ethyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 6 in Fig. 15.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 7 in Fig. 15.
+- polymer: poly-methyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 8 in Fig. 15.
+- polymer: poly-isobutyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Curve 1 in Fig. 16.
+- polymer: poly-isobutyl-methacrylate-co-n-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Curve 2 in Fig. 16.
+goals:
+- blend_separation
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Nova-Pak silica
+    vendor: Waters
+    length_mm: 300
+    id_mm: 3.9
+    particle_um: 4
+    pore_A: 60
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: n-hexane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 5
+      percent:
+        A: 100
+        B: 0
+    - time_min: 25
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 35
+  dwell_volume_mL: 0.6
+  notes: The paper gives a hold of 5 min in the initial eluent for all normal-phase gradients and a linear
+    gradient over 20 min. Placing the hold before the 20 min ramp is the reading of the extractor. The
+    dwell volume is the lag volume to the column inlet given in the paper.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: Unstabilised tetrahydrofuran. Concentration 0.2 % (v/v as printed).
+detection:
+- type: elsd
+  settings: Alltech Model 500 with LTA module, drift tube 40 °C, nitrogen 1.75 L/min
+- type: dad
+  settings: Waters 996, used to monitor the eluent composition online
+results:
+  elution_order: 'As the peaks are numbered in Fig. 15: lauryl methacrylate, n-butyl acrylate, n-butyl
+    methacrylate, styrene-butyl methacrylate copolymer, ethyl acrylate, ethyl methacrylate, methyl methacrylate,
+    methyl acrylate polymer. The paper does not say in words that the numbers follow the elution order.'
+  observations: The weight average molar masses of the kit polymers lie between 101000 and 470000 g/mol.
+    Fig. 16 shows normalised chromatograms of the two butyl methacrylate isomers and their 50:50 copolymer
+    with distinct retention times. The retention order of these three is visible only in the figure.
+pitfalls: The hold in the initial eluent is needed to separate the polymers from the band of the injection
+  solvent.
+references:
+- key: brun2002gradient
+  locator: Section 2 for system, columns, flow, hold time, sample and detectors. Figs. 15 and 16 and Section
+    4.2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,106 @@
+id: MTH-0291
+title: Comonomer content of ethylene/1-alkene copolymers by 1-decanol to TCB gradient on porous graphitic
+  carbon at 160 C
+summary: Ethylene copolymers are adsorbed on a Hypercarb column from 1-decanol and desorbed with a 10
+  min linear gradient to 1,2,4-trichlorobenzene. Elution volume falls linearly with comonomer content
+  for propene, 1-hexene, 1-octene and 1-octadecene and does not follow molar mass, so the chromatogram
+  reflects the chemical composition distribution.
+analytes:
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol:
+  - 50
+  - 72
+  behaviour: Largest elution volumes of the series at equal comonomer content; elution volume decreases
+    linearly with propene content (2.3 to 9.1 mol%).
+- polymer: poly-ethylene-co-1-hexene
+  molar_mass_range_kg_mol:
+  - 43
+  - 134
+  behaviour: Elution volume decreases linearly with 1-hexene content; no correlation with molar mass.
+- polymer: poly-ethylene-co-1-octene
+  molar_mass_range_kg_mol:
+  - 57
+  - 116
+  behaviour: Elution volume decreases linearly with 1-octene content; close to the 1-hexene series.
+- polymer: poly-ethylene-co-1-octadecene
+  molar_mass_range_kg_mol:
+  - 65
+  - 82
+  behaviour: Elution volume decreases linearly with content; slightly more retained than the 1-octene
+    copolymers at equal branch content, attributed to partial adsorption of the C16 branches.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 3
+      percent:
+        A: 100
+        B: 0
+    - time_min: 13
+      percent:
+        A: 0
+        B: 100
+    - time_min: 15
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: 'Times were calculated from the stated programme: 3 min of pure alcohol after injection, a linear
+    gradient over 10 min, then 2 min of pure TCB. Afterwards the column was purged for 20 min with the
+    pure alcohol before the next injection. The column temperature is taken from the statement that the
+    separation was run at 160 C; the experimental section gives 160 C for the sample block, needle, port
+    and transfer line. Mobile phase composition basis is not stated.'
+sample:
+  solvent: 1-decanol
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: 1 to 2 mg/mL in the alcohol, 2 to 5 h at 160 C; the paper names 1-decanol, 2-ethyl-1-hexanol
+    or 2-octanol as sample solvent without tying one to each run.
+detection:
+- type: elsd
+  settings: PL-ELS 1000; nebulizer 160 C, evaporator 260 C, gas flow 1.5 L/min
+results:
+  elution_order: Retention falls as comonomer content rises; ethylene/propene copolymers elute latest,
+    then 1-octadecene, 1-hexene and 1-octene at equal content.
+  observations: Peaks are narrow and nearly symmetrical. Elution volume of linear polyethylene of 260
+    kg/mol agrees with extrapolation of the calibration lines to 100 mol% ethylene. Peak width grows with
+    comonomer content. The paper gives linear calibration equations (Table 3).
+pitfalls: The calibrations were made on this catalyst series; the authors say they should not be applied
+  to copolymers from other catalysts or conditions, because monomer sequence also affects retention.
+references:
+- key: chitta2015characterization
+  locator: Section 2.3, Section 3.2.1, Fig. 3 to 6, Table 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

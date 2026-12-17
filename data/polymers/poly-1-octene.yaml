@@ -1,0 +1,19 @@
+id: poly-1-octene
+name: Poly(1-octene)
+abbreviations: []
+synonyms: []
+class: polyolefin
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*CC(*)CCCCCC"
+repeat_units: [1-octene]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Amorphous polyalphaolefin; two samples, one isotactic-rich (B) and one atactic (D).
+curation_status: draft

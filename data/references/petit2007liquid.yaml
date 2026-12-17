@@ -1,0 +1,20 @@
+id: petit2007liquid
+type: journal_article
+title: 'Liquid chromatography at the critical conditions in pure eluent: An efficient tool for the characterization
+  of functional polystyrenes'
+authors:
+- Petit, C.
+- Luneau, B.
+- Beaudoin, E.
+- Gigmes, D.
+- Bertin, D.
+year: 2007
+container: Journal of Chromatography A
+volume: '1163'
+pages: 128-137
+doi: 10.1016/j.chroma.2007.06.039
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0235, int-polystyrene-104. Not entered: Curator: dropped an exclusion record at 120 C, because the paper does not say that measurement used the same columns."

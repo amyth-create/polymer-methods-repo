@@ -1,0 +1,103 @@
+id: MTH-0535
+title: PEG-b-PLA nanoparticles in a hydrogel with HPMC-C12 and bimatoprost, acetonitrile/water gradient
+  with TFA on wide-pore C4, CAD
+summary: A wide-pore superficially porous C4 column with a water-TFA to acetonitrile gradient at 60 C
+  resolves bimatoprost, the cellulose derivative HPMC-C12 and the PEG-b-PLA nanoparticles in one run.
+  A hold at 80 percent acetonitrile elutes HPMC-C12 quickly, and the higher temperature lowers carryover
+  of the nanoparticles. Quantification is by charged aerosol detection.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-lactide
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes as the last, strongly retained component; carryover into a blank was 6.2 % on the
+    400 A C4 column at 30 C and below 2 % at 50 C and above. The stated mechanism is a mix of exclusion
+    and interaction on the 400 A pore.
+goals:
+- block_copolymer_analysis
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c4-silica
+    product: Halo C4 400 A
+    vendor: Advanced Materials Technology
+    length_mm: 150
+    id_mm: 2.1
+    particle_um: null
+    pore_A: 400
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: trifluoroacetic acid
+      amount: 0.05% (v/v)
+      in: A
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 75
+        B: 25
+    - time_min: 2
+      percent:
+        A: 75
+        B: 25
+    - time_min: 5
+      percent:
+        A: 20
+        B: 80
+    - time_min: 10
+      percent:
+        A: 20
+        B: 80
+    - time_min: 11
+      percent:
+        A: 2
+        B: 98
+    - time_min: 15
+      percent:
+        A: 2
+        B: 98
+  flow_mL_min: 0.5
+  temperature_C: 60
+  dwell_volume_mL: null
+  notes: The E-beam study was run at 50 C. Return to initial conditions is mentioned but no times are
+    given. Particle size is not stated, the column is called superficially porous. The acetonitrile percentages
+    are stated; the water share is their complement.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Hydrogel dissolved in two steps (organic part first, then water) to MeCN/water 25/75 (v/v).
+detection:
+- type: cad
+  settings: Thermo Dionex Corona Veo RS, evaporation temperature 35 C, 5 Hz, filter 3.6 s.
+- type: ms
+  settings: Agilent 6545XT qTOF for the degradant study, with iFAMS deconvolution.
+results:
+  elution_order: Bimatoprost, then HPMC-C12, then PEG-b-PLA nanoparticles; a PEG degradant (about 5 kDa)
+    elutes near 6 min, before HPMC-C12.
+  observations: A 1000 A C4 column gave 23.0 % PEG-b-PLA carryover at 30 C against 6.2 % on 400 A. Raising
+    the temperature to 50 C or above brought carryover below 2 % on both. Four columns (SB-CN 80 A, SB-C8
+    300 A, Halo C4 400 A and 1000 A) were compared with a generic gradient, the C4 phases gave the best
+    peak shapes.
+pitfalls: PEG-b-PLA aggregates on column in aqueous diluent, so the aggregate standard is used for quantitation.
+  Bimatoprost peak splits if the diluent is stronger than the initial eluent. HPMC-C12 gels on column
+  with rising temperature, which broadens its peak and is why the step to 80 % acetonitrile was added.
+references:
+- key: tang2024label
+  locator: Section 4 (Chromatographic Conditions for RPLC-CAD Methods), Sections 2.1 to 2.4, Table 1,
+    Fig. 3a.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,78 @@
+id: MTH-0303
+title: HT gradient HPLC of EP and EPDM on carbon-clad zirconia, 2-ethyl-1-hexanol to trichlorobenzene
+  gradient
+summary: On ZirChrom-CARB with a 2-ethyl-1-hexanol to TCB gradient at 160 C, EP copolymers are separated
+  mainly by ethylene content, with weaker ENB selectivity. Low-ethylene samples are not retained.
+analytes:
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: Elution volume rises with ethylene, 73.7 wt% E eluting at 8 mL, after about 15 vol% TCB.
+- polymer: poly-ethylene-co-propylene-co-enb
+  molar_mass_range_kg_mol: null
+  behaviour: Very small increase with ENB.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: carbon-clad-zirconia
+    product: ZirChrom-CARB
+    vendor: ZirChrom Separations
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-ethyl-1-hexanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 3
+      percent:
+        A: 100
+        B: 0
+    - time_min: 13
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: Gradient delay to detector 3.5 min. Times calculated as 3 min isocratic plus 10 min ramp.
+sample:
+  solvent: 1-decanol
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: Dissolved 2 h at 160 C in 1-decanol, 1-3 mg/mL.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, gas 1.5 L/min, nebuliser 160 C, evaporator 260 C
+results:
+  elution_order: By rising ethylene content.
+  observations: Molar mass and long chain branching have no effect on elution volume.
+pitfalls: Samples with low ethylene content elute before the gradient.
+references:
+- key: chitta2011separation
+  locator: ZirChromCARB/2-Ethyl-1-hexanol/TCB System, Figs. 5-7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

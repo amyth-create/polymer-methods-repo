@@ -1,0 +1,74 @@
+id: MTH-0016
+title: Molar-mass-independent elution of PMMA under limiting conditions of desorption, acetonitrile/dichloromethane
+  on bare silica, sample injected in dichloromethane
+summary: PMMA of any molar mass elutes in one narrow peak from bare silica when the eluent is a desorption-promoting
+  acetonitrile/dichloromethane mixture and the sample is injected in pure dichloromethane, which adsorbs
+  the polymer. The slowly moving zone of injection solvent acts as a barrier at which the excluded chains
+  pile up. The paper shows the effect only for PMMA homopolymers; no mixture was separated.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes independently of molar mass, behind the barrier of dichloromethane. Chromatograms
+    are shown for 1.1, 65 and 461 kg/mol; the sample series spans 1.1 to 613 kg/mol.
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Biospher SI-100
+    vendor: Labio
+    length_mm: 250
+    id_mm: 4
+    particle_um: null
+    pore_A: 100
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: dichloromethane
+    elution: isocratic
+    isocratic:
+      A: 60
+      B: 40
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The same behaviour is shown with 50 wt.% acetonitrile on this column and with 60 and 45 wt.%
+    acetonitrile on Biospher SI-300 (30 nm pores, same dimensions). Eluents were made up by weighing.
+    Particle size is not given. Dichloromethane contained 0.015 vol.% amylene.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: 1
+  injection_volume_uL: 50
+  dissolution: Dissolved and injected in pure dichloromethane. Solutions were pre-heated before the column.
+detection:
+- type: elsd
+  settings: DDL-21, Eurosep. No settings given.
+results:
+  elution_order: null
+  observations: Retention is independent of molar mass over a range of about 10 wt.% in eluent composition,
+    where the same samples injected in the eluent elute in exclusion order. Peaks have a sharp front and
+    a tail and are much narrower than the peaks at the critical point, most clearly for high molar mass.
+pitfalls: 'The goal entered is the use the author names for limiting conditions in general; this paper
+  does not separate a blend. The injected zone of adsorbing solvent must be large enough to hold the polymer
+  back along the whole column: the author doubts that 10 µL on a 150 x 4.6 mm column, as used by others,
+  is sufficient. Split peaks from break-through are reported for other systems with 6 nm pores but were
+  not seen here. All retention times in the paper are about 10 % too long because of a data system fault.
+  The injection loop is printed as "50 mL" in the cached text, the micro sign being lost.'
+references:
+- key: berek2005critical
+  locator: Experimental Part, pp. 136-137. Figs. 4, 6 and 12a, p. 139 and p. 141.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

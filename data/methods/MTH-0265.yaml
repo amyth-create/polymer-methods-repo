@@ -1,0 +1,94 @@
+id: MTH-0265
+title: Two-dimensional LCCC by SEC of a PEtOx-containing block copolymer, 2-propanol and water on cyano,
+  THF on SEC column
+summary: A P(EtOx-b-oDFOx) diblock copolymer is first separated at the PEtOx critical point on a cyano
+  column, then fractions are transferred through an eight-port valve to a fast SEC column. The 2D plot
+  separates the block copolymer from two PEtOx homopolymer by-products with different end groups.
+analytes:
+- polymer: poly-2-ethyl-2-oxazoline-block-poly-2-2-6-difluorophenyl-2-oxazoline
+  molar_mass_range_kg_mol: null
+  behaviour: Block copolymer main signal near 4.5 mL in the 2D run; PEtOx homopolymers with ester end
+    group and with hydroxy end group are separate spots.
+goals:
+- block_copolymer_analysis
+- end_group_functionality
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: cyano-silica
+    product: Discovery Cyano
+    vendor: Supelco
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 180
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-propanol
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 91
+      B: 9
+  flow_mL_min: 0.1
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: The paper gives the first-dimension flow rate as 0.1 or 0.05 mL/min; 0.1 is the value named in
+    the results text for the 2D run.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: SDV HighSpeed linear S
+    vendor: PSS
+    length_mm: 50
+    id_mm: 20
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    additives:
+    - name: triethylamine
+      amount: 0.07%
+      in: A
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 3
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: ELSD in the second dimension.
+sample:
+  solvent: null
+  concentration_mg_mL: 7
+  injection_volume_uL: 50
+  dissolution: null
+detection:
+- type: elsd
+  settings: Softa Corporation Model 400; evaporator temperature 70 °C given for the LCCC dimension
+results:
+  elution_order: In the first dimension the ester-ended PEtOx comes first, then the copolymer, then hydroxy-ended
+    PEtOx.
+  observations: Semi-quantitative composition about 87.6 % block copolymer and 7.5 % and 4.5 % PEtOx homopolymer
+    fractions; ELSD response factors were not determined.
+pitfalls: The PoDFOx homopolymer is insoluble in the eluent and is not seen, so the total by-product amount
+  is understated.
+references:
+- key: baumgaertel2011characterization
+  locator: Section 2.4.3, Section 3.3, Figs. 5 to 8.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,19 @@
+id: poly-glycidol
+name: Poly(glycidol)
+abbreviations: []
+synonyms: []
+class: polyether
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*CC(CO)O*"
+repeat_units: [glycidol]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Nonylphenoxy-terminated oligomers (nonylphenoxypolyglycidol) are the analyte in the paper.
+curation_status: draft

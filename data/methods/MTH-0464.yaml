@@ -1,0 +1,72 @@
+id: MTH-0464
+title: Isocyanate prepolymer urea derivatives by isocratic RP-HPLC, acetonitrile and ammonium acetate
+  on ODS-Hypersil
+summary: Prepolymers are derivatised with 1-(2-pyridyl)piperazine and the ureas are resolved on a C18
+  column with acetonitrile and 0.1 M aqueous ammonium acetate 1:1. The excess reagent elutes first and
+  the prepolymer components follow, detected by UV at 254 nm.
+analytes:
+- polymer: isocyanate-prepolymer-urea-derivatives
+  molar_mass_range_kg_mol: null
+  behaviour: The main components of each prepolymer are resolved (Figs. 1 to 5); excess reagent elutes
+    first.
+goals:
+- oligomer_separation
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: ODS-Hypersil
+    vendor: Shandon Southern Products
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    additives:
+    - name: ammonium acetate
+      amount: 0.1 M in the aqueous part, pH 6.2 adjusted with acetic acid
+      in: B
+    elution: isocratic
+    isocratic:
+      A: 50
+      B: 50
+  flow_mL_min: 2.0
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'The ratio is given as (1:1) without a stated basis. Temperature is stated only as ambient. Particle
+    size is printed "5/tm" in the text and "5 #m" in the caption, read as 5 micrometres.'
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Urea derivatives made in a dry water-miscible solvent, precipitated in water and not recrystallised.
+    Standard solutions of 50 per mL, unit garbled in the text.
+detection:
+- type: uv
+  settings: 254 nm
+results:
+  elution_order: Excess 1-(2-pyridyl)piperazine reagent first, then the prepolymer urea components.
+  observations: Chromatograms are shown for crude MDI and Desmodur N, L, IL and HL derivatives.
+pitfalls: The method suits slow-curing processes only; in fast-curing systems partial reaction with polyol
+  gives species that do not match the standard derivative peaks.
+references:
+- key: walker1984separation
+  locator: Experimental, chromatographic apparatus and mobile phase; Fig. 1 caption; Results and Discussion.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um

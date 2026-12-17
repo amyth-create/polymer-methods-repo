@@ -1,0 +1,136 @@
+id: MTH-0334
+title: Polymeric dispersants in detergents by SEC x reversed-phase gradient two-dimensional LC on C18
+  with ELSD
+summary: Five acrylic dispersants (poly(acrylic acid) and four statistical copolymers) overlap in size
+  exclusion, so the SEC fractions are sent to a fast acetonitrile gradient on a C18 column at pH 3. The
+  two dimensions together separate by molar mass and by composition and identify the dispersants in nine
+  commercial detergents. Only 40 uL of each 100 uL 1D fraction is sampled.
+analytes:
+- polymer: poly-acrylic-acid
+  molar_mass_range_kg_mol: null
+  behaviour: Dispersant B (Mn 1.9 kDa) and a PAA standard; separated from the copolymers in the second
+    dimension.
+- polymer: poly-acrylic-acid-co-sulfonated-monomer
+  molar_mass_range_kg_mol: null
+  behaviour: Dispersant A (Mn 10.9 kDa), resolved from the other dispersants in the 2D plot.
+- polymer: poly-methacrylic-acid-co-ethyl-acrylate-co-butyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Dispersant C (Mn 23.2 kDa), the only standard retained on C18 at pH 6.9 with a fully aqueous
+    start.
+- polymer: poly-acrylic-acid-co-sulfonated-monomer-co-ethyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Dispersant D (Mn 14.1 kDa).
+- polymer: poly-acrylic-acid-co-maleic-acid
+  molar_mass_range_kg_mol: null
+  behaviour: Dispersant E (Mn 26.7 kDa).
+goals:
+- blend_separation
+- chemical_composition_distribution
+mode: two_dimensional
+dimensions:
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: Shodex OH pak SB-804HQ
+    vendor: null
+    length_mm: 300
+    id_mm: 8
+    particle_um: 10
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    additives:
+    - name: ammonium acetate
+      amount: 20 mM, pH 9
+      in: A
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 0.1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The column is polymer based. 30 C is the stated setting of the column thermal compartment for
+    the SEC x RPLC set-up; the stand-alone SEC runs were at ambient temperature and 1.0 mL/min. A lower
+    flow of 0.033 mL/min was used once for comparison. The paper names Amuza Inc. as the supplier, not
+    the manufacturer, so the vendor is left empty.
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Agilent Zorbax Eclipse C18
+    vendor: Agilent
+    length_mm: 50
+    id_mm: 3
+    particle_um: 1.8
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: ammonium formate
+      amount: 100 mM, pH 3 (adjusted with formic acid)
+      in: A
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 0.6
+      percent:
+        A: 60
+        B: 40
+    - time_min: 0.75
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 2
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Gradient times are cumulative from the stated ramp of 0 to 40% B in 0.6 min and then to 100%
+    B in 0.15 min, within a 0.75 min gradient and 0.25 min re-equilibration of the 1 min cycle. The flow
+    is 2 mL/min from 48 to 100 min and idle at 0.05 mL/min otherwise. Mobile phase A is the 100 mM ammonium
+    formate buffer itself, entered as water with the additive. A 2.1 mm internal diameter column at 1
+    mL/min gave breakthrough.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 40
+  cycle_time_min: 1
+  notes: 'The authors call it nearly comprehensive: 100 uL of 1D effluent per minute reaches the valve,
+    the 40 uL loop is filled and the remaining 60% goes to waste. A run with 0.033 mL/min 1D flow transferred
+    all effluent and gave the same 2D picture.'
+sample:
+  solvent: water
+  concentration_mg_mL: 4
+  injection_volume_uL: 10
+  dissolution: Dispersant mixtures and detergents in 20 mM ammonium acetate at pH 9. 10 uL for the polymer
+    standards, 20 uL for detergent samples; sample S1 was also run at 20 mg/mL.
+detection:
+- type: elsd
+  settings: Agilent 1290 Infinity II ELSD, evaporator and nebulizer 80 C, drying gas 1.0 L/min, 80 Hz
+results:
+  elution_order: null
+  observations: At 2D pH 6.9 all standards except C were unretained even with a 100% aqueous start. A
+    linear gradient did not resolve A, B, D and E; a start at 5% acetonitrile gave breakthrough. The pH
+    3 step-type programme from 0% acetonitrile separated all five dispersants.
+pitfalls: A 2D start above 0% acetonitrile causes polymer breakthrough. ELSD response is non-linear, so
+  the method identifies but does not quantify. Neutral 2D buffer gives no retention.
+references:
+- key: yang2018separation
+  locator: Sections 2.2.2, 2.4 and 3.2, Table 1 and Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

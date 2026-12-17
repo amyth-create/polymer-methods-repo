@@ -1,0 +1,81 @@
+id: MTH-0537
+title: PEF oligomers from solvent extracts, methanol/water gradient with formic acid on a CSH fluoro-phenyl
+  column, ESI-QTOF-MS
+summary: Oligomers extracted from PEF with acetonitrile or dichloromethane are separated on a sub-2 um
+  fluorophenyl column with a methanol-water gradient containing formic acid and identified by accurate
+  mass and MS/MS. Twenty oligomers are found, mainly cyclic ones.
+analytes:
+- polymer: poly-ethylene-furanoate
+  molar_mass_range_kg_mol: null
+  behaviour: 'Four oligomer groups: cyclic EG oligomers about 87 %, cyclic with one DEG about 12 %, cyclic
+    with two DEG about 1 %, linear below 0.05 %.'
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: pentafluorophenyl-silica
+    product: Acquity CSH Fluoro-Phenyl
+    vendor: Waters
+    length_mm: 75
+    id_mm: 2.1
+    particle_um: 1.7
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    additives:
+    - name: formic acid
+      amount: 0.1%
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 20
+        B: 80
+    - time_min: 8
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 0.35
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Re-equilibration at 20 % A for 3 min, total run time 13 min. The percentage basis is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: About 1 g granulate extracted with 10 mL acetonitrile (40 C, 24 h) or dichloromethane (room
+    temperature, 24 h); residue redissolved in DCM and diluted with acetonitrile/water 2:8 (v/v) to 1
+    or 10 ug/mL.
+detection:
+- type: ms
+  settings: Waters Synapt G2Si QTOF, ESI positive or negative, MSE mode.
+results:
+  elution_order: null
+  observations: All intense MS signals were cyclic PEF oligomers (identification level 2). Retention times
+    are in the figures.
+pitfalls: null
+references:
+- key: hoppe2018oligomers
+  locator: Chromatographic conditions, p. 2245 to 2246; Fig. 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

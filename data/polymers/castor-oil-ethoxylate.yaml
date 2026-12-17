@@ -1,0 +1,21 @@
+id: castor-oil-ethoxylate
+name: Castor oil ethoxylate
+abbreviations: []
+synonyms: []
+class: polyether
+architecture: blend
+cas: null
+repeat_unit_smiles: "*CCO*"
+repeat_units: [ethylene-oxide]
+structure_note: "Only the repeating unit is drawn. The end groups that make up the rest of this product (the hydrophobe or the core) are described by the name, not drawn."
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Castor oil reacted with 20 (COE-20) or 40 (COE-40) mole equivalents of ethylene oxide, a complex
+  mixture of ethoxylated free fatty acids and glycerol mono- to penta-esters.
+curation_status: draft

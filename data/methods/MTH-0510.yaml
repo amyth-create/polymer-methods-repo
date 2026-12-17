@@ -1,0 +1,114 @@
+id: MTH-0510
+title: Stereochemical heterogeneity of polylactide on a Nucleosil silica column, hexane and ethanol-modified
+  chloroform to THF gradient
+summary: Poly(L-lactide) standards are adsorbed on silica from 70:30 hexane and chloroform containing
+  1 vol % ethanol, then desorbed with a linear gradient to chloroform with ethanol and finally THF. Samples
+  with trace meso-lactide units from racemisation show a second peak, and chains with acid end groups
+  elute late in the THF step.
+analytes:
+- polymer: poly-l-lactide
+  molar_mass_range_kg_mol:
+  - 0.93
+  - 53.85
+  behaviour: Most standards give two peaks. The first, in the chloroform ramp at 9 to 11 mL, falls with
+    molar mass and levels off above about 20 kg/mol. A second set elutes at the start of the THF ramp
+    near 12.15 mL. PLA 18 K and PLA 28 K split into two peaks in the first set.
+- polymer: poly-dl-lactide
+  molar_mass_range_kg_mol:
+  - 178.88
+  - 178.88
+  behaviour: The racemic standard (209 K) is mostly retained until the THF ramp, with a small peak near
+    10.33 mL.
+goals:
+- tacticity_microstructure
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 100
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: n-hexane
+    - label: B
+      solvent: chloroform
+    - label: C
+      solvent: tetrahydrofuran
+    additives:
+    - name: ethanol
+      amount: 1 vol % in the chloroform
+      in: B
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 70
+        B: 30
+        C: 0
+    - time_min: 5
+      percent:
+        A: 0
+        B: 100
+        C: 0
+    - time_min: 6
+      percent:
+        A: 0
+        B: 100
+        C: 0
+    - time_min: 11
+      percent:
+        A: 0
+        B: 0
+        C: 100
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Time zero here is the start of the first linear ramp. The text says the run begins isocratically
+    at 70:30 hexane/chloroform with ethanol but does not give the length of that hold, and the full programme
+    is only in Fig. 3a. Flow rate and column temperature of this gradient are not stated in the text.
+    The ethanol is from the stabiliser-containing chloroform, and the authors found its content varied
+    between commercial batches, which shifted elution. A recovery of about 98 % is stated for THF and
+    the chloroform with ethanol at a 60:40 ratio.
+sample:
+  solvent: chloroform
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: Samples dissolved in chloroform at 1 to 1.2 mg/mL.
+detection:
+- type: uv
+  settings: null
+- type: elsd
+  settings: Agilent ELSD 1260 Infinity II
+results:
+  elution_order: 'Two sets of peaks: 9 to 11 mL in the chloroform ramp, then about 12.15 mL at the start
+    of the THF ramp.'
+  observations: PLA 18 K and 28 K show two peaks with elution volumes 9.64 and 10.21 mL, and 9.53 and
+    9.91 mL. Fractions of PLA 18 K analysed by NMR showed meso-lactide-type sequences in the later eluting
+    fraction. Low molar mass enantiopure chains co-elute with low-enantiopurity chains, which complicates
+    interpretation.
+pitfalls: Ethanol content of the commercial chloroform varied between batches and altered elution of one
+  fraction. Retention depends on stereochemistry, end groups and, for polydisperse samples, molar mass.
+references:
+- key: eselembungu2024stereochemical
+  locator: Experimental, Interaction Chromatography; Results and Discussion, Fig. 3 and associated text,
+    pp. 4719-4721.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.columns.0.stationary_phase

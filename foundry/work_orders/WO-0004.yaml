@@ -1,0 +1,20 @@
+id: WO-0004
+type: extract
+title: Mine the Macko and Hunkeler survey of critical and limiting conditions into behaviour records
+status: blocked
+priority: 1
+targets:
+  references: [macko2003liquid]
+acceptance: >-
+  Every row of the survey tables that names a polymer, a column and an eluent has been followed
+  to its primary paper. The primary paper is registered under data/references and the behaviour
+  record cites it with a locator. Composition basis, temperature and column are filled in from
+  the primary paper or left null. Rows whose primary paper could not be obtained are listed in
+  the notes of this order.
+depends_on: []
+blocked_by: Full text of the survey is behind a paywall.
+assigned_to: null
+created_on: "2026-11-18"
+closed_on: null
+outputs: {runs: [], methods: [], records: [], references: []}
+notes: Expected to be the largest single source of critical points. Split into one order per polymer class if it grows too large.

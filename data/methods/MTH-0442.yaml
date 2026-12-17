@@ -1,0 +1,92 @@
+id: MTH-0442
+title: Gradient adsorption HPLC of PE, iPP and ethylene-propylene copolymers at 160 degrees, 1-decanol
+  to TCB on Hypercarb
+summary: Samples dissolved in 1-decanol at 160 degrees are injected onto a Hypercarb column. Isotactic
+  polypropylene elutes before the gradient in size exclusion mode, polyethylene is adsorbed and elutes
+  in a linear gradient to trichlorobenzene, and ethylene-propylene copolymers elute by composition, with
+  elution volume rising with ethylene content.
+analytes:
+- polymer: polyethylene
+  molar_mass_range_kg_mol:
+  - 1
+  - 100
+  behaviour: Fully adsorbed in 1-decanol and desorbed by the gradient.
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol:
+  - 1
+  - 200
+  behaviour: Not adsorbed, elutes before the gradient in size exclusion mode.
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: Elution volume increases with average ethylene content; EP-2 and EP-4 elute mostly before
+    the gradient, EP-15 to EP-99 in the gradient.
+goals:
+- blend_separation
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Fisher Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 200
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.5
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: The gradient times are counted from the start of the gradient, which is marked at 3 mL elution
+    volume (about 6 min at 0.5 mL/min, calculated). Before it the eluent is 1-decanol. The temperature
+    is printed as 160C without the degree sign. Quaternary Agilent 1200 pump, Polymer Laboratories HT
+    GPC 210 oven.
+sample:
+  solvent: 1-decanol
+  concentration_mg_mL: null
+  injection_volume_uL: 13
+  dissolution: In 1-decanol at 160 degrees, 1 to 2 mg/mL. Injected at the column temperature.
+detection:
+- type: elsd
+  settings: Polymer Laboratories; air flow 1.5 L/min; nebulizer 160, evaporator 260 and transfer line
+    160 degrees; exhaust condensed at 10 degrees
+results:
+  elution_order: iPP before the gradient, then polyethylene and copolymers in the gradient with copolymer
+    elution volume rising with ethylene content.
+  observations: iPP and PE are baseline separated even at about 1 kg/mol. Oligomers of low molar mass
+    evaporate in the ELSD at 260 degrees and give no signal. Elution volume correlates linearly with ethylene
+    content, with samples of different molar mass.
+pitfalls: EP-2 and EP-4 are not adsorbed from 1-decanol and elute before the gradient. The ELSD response
+  may depend on composition and eluent, so quantitation needs calibration.
+references:
+- key: macko2011characterization
+  locator: Experimental; Figs. 1, 3, 4 and 8.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.mobile_phase.gradient

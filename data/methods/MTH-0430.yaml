@@ -1,0 +1,67 @@
+id: MTH-0430
+title: LCCC of PDMS-b-PS at the critical point of PDMS, methanol and THF on an octadecyl column
+summary: At the critical composition of PDMS on a C18 column the PDMS block is invisible, so the copolymer
+  elutes by PS block length in size exclusion mode and PDMS homopolymer elutes at the critical volume.
+  PS block length is read from a PS calibration under these conditions.
+analytes:
+- polymer: polydimethylsiloxane-block-polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Copolymer elutes before the column void volume by the PS block length. PDMS homopolymer elutes
+    at the critical volume (3.7 mL), with a shoulder from a second end group.
+goals:
+- block_copolymer_analysis
+- molar_mass_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Jupiter Octadecyl
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 41
+      B: 59
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The flow rate of 0.5 mL/min is given for LCCC in general in the experimental section.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebulizer 1.0 bar, evaporator 80 C, nebulizer 40 C
+- type: uv
+  settings: 254 nm, detects PS only
+results:
+  elution_order: Copolymer first (larger PS block earlier), then PDMS homopolymer at the critical volume.
+  observations: PDMS homopolymer in the samples carries hydrophobic end groups and elutes later than PDMS
+    standards. Block lengths agree with SEC.
+pitfalls: Void volume reagents give a UV signal not seen by ELSD.
+references:
+- key: malik2011characterization
+  locator: Experimental p. 1223, Results and Discussion pp. 1225 to 1226, Figs. 7 to 10, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

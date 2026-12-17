@@ -1,0 +1,70 @@
+id: MTH-0439
+title: Isothermal interaction chromatography of oligoisoprene on C18 silica with dichloromethane and acetonitrile
+  50/50
+summary: An oligoisoprene of average molar mass 900 is resolved into individual oligomers on C18 silica
+  in an eluent that is richer in acetonitrile than the standard TGIC eluent, under isothermal conditions.
+  Fractions were identified by MALDI-TOF mass spectrometry as 8-mers and 9-mers.
+analytes:
+- polymer: polyisoprene
+  molar_mass_range_kg_mol:
+  - 0.9
+  - 0.9
+  behaviour: Oligomers appear as separate peaks with rapidly growing retention and broadening, hardly
+    visible beyond the 25-mer.
+goals:
+- oligomer_separation
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: isocratic
+    isocratic:
+      A: 50
+      B: 50
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Temperature printed as 308C, read as 30 degrees Celsius. Column details beyond the product, pore
+    size and flow are taken from the Experimental part (home-packed 250 x 4.6 mm).
+sample:
+  solvent: null
+  concentration_mg_mL: 2
+  injection_volume_uL: 20
+  dissolution: Sample solutions were prepared as in the general procedure.
+detection:
+- type: uv
+  settings: 235 nm
+results:
+  elution_order: Retention rises with oligomer size.
+  observations: A strong peak near 5 min comes from impurities (probably antioxidant) and the injection
+    solvent and disappears with ELS detection.
+pitfalls: Oligomers above about 25 repeat units are hardly observable because of strong interaction with
+  the stationary phase.
+references:
+- key: lee2000characterization
+  locator: IC separation of oligomeric PI, Fig. 3a.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C

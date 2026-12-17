@@ -1,0 +1,74 @@
+id: MTH-0178
+title: Polystyrene with H or OH end groups by normal-phase TGIC on bare silica, isooctane/THF 55:45
+summary: Two pairs of polystyrene of identical molar mass (11 and 105 kg/mol) that differ only by a hydroxyl
+  end group are resolved in one normal-phase TGIC run, which reversed-phase TGIC and SEC cannot do. The
+  conditions are those of the Fig. 2a separation with a different temperature programme.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 11
+  - 105
+  behaviour: H-terminated and OH-terminated chains of each molar mass are fully resolved; a single OH
+    group is enough to separate the 105 kg/mol pair.
+goals:
+- end_group_functionality
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: null
+    length_mm: 250
+    id_mm: 2.1
+    particle_um: null
+    pore_A: 100
+    count: 1
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: temperature_gradient
+    isocratic:
+      A: 55
+      B: 45
+  flow_mL_min: 0.1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Conditions are given by reference to Fig. 2 (the Fig. 5 caption says the experimental conditions
+    are as in Fig. 2 except for the temperature program). The temperature programme of this run is shown
+    in Fig. 5 only, so no temperature_program is entered. The molar masses are 1.1e4 and 1.05e5 g/mol.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Mixture of PS and PS-OH at both molar masses; PS-OH made by reacting the living anion with
+    ethylene oxide, the H-terminated by methanol termination. The concentration is not stated for this
+    run.
+detection:
+- type: uv
+  settings: variable-wavelength UV-Vis detector (TSP, SC-100); wavelength not stated
+results:
+  elution_order: Each PS elutes separately from its OH-terminated counterpart; the order of the two is
+    not stated in the text.
+  observations: Four samples fully resolved in a single NP-TGIC run, while RP-TGIC separates only by molar
+    mass; SEC cannot distinguish the pairs.
+pitfalls: The conditions come from a cross-reference to the Fig. 2 caption.
+references:
+- key: lee2001characterization
+  locator: Section 3.3; Fig. 5 caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.isocratic
+  - dimensions.0.columns.0.pore_A

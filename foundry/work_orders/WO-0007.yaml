@@ -1,0 +1,28 @@
+id: WO-0007
+type: extract
+title: Complete the four sources so far mined from their abstracts only
+status: blocked
+priority: 2
+targets:
+  references: [janco1995liquid, janco2000discrimination, berek2015liquid, trathnigg2005liquid]
+  methods: [MTH-0002]
+  records:
+    - int-polystyrene-001
+    - int-poly-methyl-methacrylate-001
+    - int-poly-methyl-methacrylate-002
+    - int-syndiotactic-poly-ethyl-methacrylate-001
+    - int-isotactic-poly-ethyl-methacrylate-001
+    - int-poly-ethylene-oxide-001
+    - int-poly-ethylene-oxide-002
+acceptance: >-
+  Each record names the column and the temperature with a locator in the full text. The four
+  critical points, of poly(ethyl methacrylate) and of poly(ethylene oxide), carry their temperature. MTH-0002 states column,
+  flow, temperature, barrier volumes and timing, sample preparation, detection and the elution
+  order. Further regimes and methods reported in the four papers are added.
+depends_on: []
+blocked_by: Full texts are behind a paywall.
+assigned_to: null
+created_on: "2026-11-18"
+closed_on: null
+outputs: {runs: [], methods: [], records: [], references: []}
+notes: null

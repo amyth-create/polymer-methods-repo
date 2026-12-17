@@ -1,0 +1,75 @@
+id: MTH-0100
+title: Minor polystyrene in a PMMA or PVAC matrix on bare silica by LC under limiting conditions of desorption,
+  THF/toluene 70/30 with a toluene barrier
+summary: 'Same system as for minor polar constituents, used the other way round: the neat toluene barrier
+  holds back large amounts of PMMA or PVAC matrix on bare silica, and a minor polystyrene constituent
+  passes in size exclusion mode and is detected free of the matrix.'
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Minor constituent (PS 498, 100 and 4 kg/mol shown), not held by the barrier; low molar mass
+    PS peaks are broadened by pore permeation.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Matrix (108 kg/mol and broad sample shown), held back by the toluene barrier.
+- polymer: poly-vinyl-acetate
+  molar_mass_range_kg_mol: null
+  behaviour: Matrix (broad 101 and 275 kg/mol shown), held back by the toluene barrier.
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil 60
+    vendor: Eka Chemicals
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: 10
+    pore_A: 60
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: toluene
+    elution: isocratic
+    isocratic:
+      A: 70
+      B: 30
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Experimental conditions "as in Fig. 2" for Figs. 10 to 12: neat toluene barrier of 1000 uL;
+    the delay between barrier and sample is printed only for Fig. 2 (3 min). Matrix concentrations 22
+    to 60 mg/mL, minor PS 0.05 to 0.25 mg/mL. Fig. 12 compares 50 and 1000 uL injected.'
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: Dissolved and injected in the mobile phase. Fig. 12b uses 1000 uL.
+detection:
+- type: elsd
+  settings: Polymer Laboratories ELSD, evaporator 180 C (Method 6), gas flow 1.5 mL/min.
+results:
+  elution_order: Minor PS first (size exclusion), then the matrix polymer held back by the barrier.
+  observations: A small part of the PMMA or PVAC matrix stays on the column and was shown by DMF displacer
+    injections; recovery is better than in LC LCA.
+pitfalls: Large injected volumes broaden the PS peak strongly. Low molar mass PS peaks broaden by permeation
+  into the 6 nm pores. Columns need cleaning with DMF after about 40 to 50 analyses with large matrix
+  loads.
+references:
+- key: berek2009separation
+  locator: Section 4.1, Figs. 10 to 12 and captions; Section 3.3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

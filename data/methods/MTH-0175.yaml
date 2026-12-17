@@ -1,0 +1,75 @@
+id: MTH-0175
+title: Polyisoprene by normal-phase TGIC on diol-bonded silica with isooctane/THF 98.5:1.5 eluent
+summary: Five anionic polyisoprene standards are separated in order of molar mass by raising the column
+  temperature at constant eluent composition on a diol silica column. Resolution is comparable to reversed-phase
+  TGIC and Mw agrees with SEC. Bare silica at the critical adsorption composition of PI gave good resolution
+  but poor reproducibility.
+analytes:
+- polymer: polyisoprene
+  molar_mass_range_kg_mol:
+  - 20.0
+  - 208
+  behaviour: Elute in order of increasing molar mass as temperature rises, in the adsorption interaction
+    mode; both eluent components are good solvents so precipitation is excluded.
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: diol-silica
+    product: Nucleosil
+    vendor: null
+    length_mm: 250
+    id_mm: 2.1
+    particle_um: null
+    pore_A: 100
+    count: 1
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: temperature_gradient
+    isocratic:
+      A: 98.5
+      B: 1.5
+  flow_mL_min: 0.1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The temperature programme is drawn on the right ordinate of Fig. 1 and is not given as numbers
+    in the text, so no temperature_program is entered. Column temperature is controlled by circulating
+    fluid from a programmable bath through a laboratory-made jacket. Isooctane is read as 2,2,4-trimethylpentane.
+    The text calls the THF content 1.5 percent (v/v).
+sample:
+  solvent: null
+  concentration_mg_mL: 1.0
+  injection_volume_uL: null
+  dissolution: Polymer dissolved in the corresponding mobile phase at 1.0 mg/mL; the injected amount was
+    adjusted so the peak absorbance was 0.02 to 0.05.
+detection:
+- type: uv
+  settings: variable-wavelength UV-Vis detector (TSP, SC-100); wavelength not stated
+results:
+  elution_order: Increasing molar mass.
+  observations: Mw from NP-TGIC (51.8, 99.5 and 153.1 kg/mol for PI-4 to PI-6) agrees with SEC-light scattering,
+    and Mw/Mn values from TGIC are far smaller than from SEC.
+pitfalls: The critical adsorption condition on bare silica (0.88 percent THF in isooctane, from earlier
+  work) gave good resolution but poor reproducibility because adsorbed THF changes with temperature and
+  equilibration takes more than 12 h; a diol phase avoided this.
+references:
+- key: lee2001characterization
+  locator: Section 2; Section 3.1; Fig. 1 with caption; Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.pore_A

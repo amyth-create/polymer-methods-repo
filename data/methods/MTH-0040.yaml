@@ -1,0 +1,89 @@
+id: MTH-0040
+title: Propylene oxide block length of poloxamers at critical conditions of the ethylene oxide block,
+  acetone-water on a diol column
+summary: On a silica-based diol phase the ethylene oxide unit is at its critical point in acetone-water
+  with 78.54 wt% acetone, and the propylene oxide block elutes in size exclusion mode. The block copolymers
+  are separated by the length of the propylene oxide block, and poly(ethylene glycol) homopolymer is detected
+  as a separate peak. Together with the two systems that are critical for propylene oxide this gives both
+  block lengths independently.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in size exclusion order according to the propylene oxide block.
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 0.4
+  - 12
+  behaviour: Homopolymer at its critical point. All molar masses coincide in one peak, clearly behind
+    the solvent peak.
+- polymer: poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolymer elutes in size exclusion mode.
+goals:
+- block_copolymer_analysis
+- blend_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: diol-silica
+    product: Nucleosil 100-5 OH
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 78.54
+      B: 21.46
+  flow_mL_min: 0.5
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Mobile phases were mixed by mass and checked by density measurement. The captions of the chromatograms
+    on this column (Figs. 9 and 10) do not name the detector. The detectors listed are those of the two
+    systems on which all three columns were used, each together with the DDS70 density detector.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: ri
+  settings: Bischoff 8110 on the system with manual injection (50 µL loop). Not confirmed for this column
+    by a figure caption.
+- type: elsd
+  settings: SEDEX 45 on the system with the autosampler (20 µL loop), nitrogen, 1.0 bar, evaporator 30
+    °C. Not confirmed for this column by a figure caption.
+results:
+  elution_order: Block copolymers by falling size of the propylene oxide block, then the solvent peak,
+    then poly(ethylene glycol).
+  observations: Samples with a similar propylene oxide centre block gave similar chromatograms and showed
+    traces of poly(ethylene glycol), which size exclusion with density and refractive index detection
+    confirmed. Weight-average molar masses of the propylene oxide blocks from this column are compared
+    with the producers' specifications in Table 4.
+pitfalls: The critical homopolymer elutes clearly behind the solvent peak, not at it. The averages are
+  sensitive to the low molar mass end of the distribution, where the column separates poorly. The abstract
+  misprints the eluent ratio as 78:12. The sample solvent and the concentration for these runs are not
+  stated.
+references:
+- key: trathnigg2005characterization
+  locator: Section 3 for system, column, flow and temperature. Section 4 with Figs. 8 to 10 and Table
+    4 for the separation.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

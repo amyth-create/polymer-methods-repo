@@ -1,0 +1,91 @@
+id: MTH-0454
+title: LCCC of PS-b-PEO diblock copolymers and PS/PEO blends at the critical point of polystyrene, THF
+  and water on C18
+summary: At the critical composition of PS on a C18 column (THF-water 88.5:11.5 v/v, 30 C) the PS block
+  does not contribute to retention, so PS-b-PEO elutes by the size of its PEO block while free PS homopolymer
+  elutes at the critical volume. This separates PS homopolymer by-product from the diblock and resolves
+  PS/PEO blends.
+analytes:
+- polymer: polystyrene-block-poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 4.67
+  - 60
+  behaviour: Copolymer elutes before the PS homopolymer at critical conditions, separated by PEO block
+    length in SEC mode. Range is Mw of samples 1 to 3 in Table 1 (4.67, 7.09, 60 kg/mol).
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 0.58
+  - 33
+  behaviour: Elutes at the critical volume (2.91 mL in the blends), independent of molar mass, later than
+    the copolymer.
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 0.44
+  - 23.6
+  behaviour: Elutes in SEC order, before the PS in the blends.
+goals:
+- block_copolymer_analysis
+- blend_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Symmetry C18
+    vendor: Waters
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 88.5
+      B: 11.5
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Eluent premixed by volume. Particle size is read from "5 mm", a lost micro sign. Sample 3 gave
+    three peaks with poor resolution between the PS homopolymer and the PS-rich part of the copolymer.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Blends were prepared in the mobile phase THF/water 88.5:11.5 v/v. The autosampler loop
+    was 100 uL, injection volume not stated.
+detection:
+- type: uv
+  settings: 254 nm, Agilent 1100 variable wavelength; sees PS only
+- type: elsd
+  settings: Polymer Laboratories ELS 1000, nebulisation 40 C, evaporation 80 C, nitrogen gas flow 1.0;
+    sees PS and PEO
+results:
+  elution_order: PS-b-PEO (by PEO block length) first, PS homopolymer at the critical volume later; in
+    blends PEO standards (SEC order) before PS.
+  observations: Sample 1 shows PS homopolymer as a minor late peak, confirmed by spiking with PS 10210.
+    Sample 2 shows no PS homopolymer, with a shoulder at lower elution volume attributed to dianion initiation.
+    Sample 3 gives three peaks, the later one being PS homopolymer.
+pitfalls: 'Solubility of higher molar mass samples in THF-water limits the method: PEO above about 24000
+  g/mol did not dissolve at 88.5:11.5.'
+references:
+- key: sinha2012characterization
+  locator: Experimental, High Performance Liquid Chromatography (p. 164); Results and Discussion pp. 164-167;
+    Figs. 1-6, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - dimensions.0.flow_mL_min

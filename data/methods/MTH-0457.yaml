@@ -1,0 +1,79 @@
+id: MTH-0457
+title: PEG 1000 oligomers by inverse temperature programming, acetonitrile-water 30:70 on capillary C18
+  with ELSD
+summary: PEG oligomers are retained more strongly at high temperature in this aqueous reversed-phase system,
+  so a temperature programme that starts at 80 C and falls to 25 C acts as a gradient. On a packed capillary
+  C18 column this gave more than 26 resolved oligomers in about 43 min, against more than 80 min isothermally
+  at 80 C.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: PEG 1000 oligomers elute in order of size, with sharper late peaks and about 48 percent shorter
+    analysis time than the 80 C isothermal run.
+goals:
+- oligomer_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Hypersil ODS
+    vendor: Hypersil
+    length_mm: 300
+    id_mm: 0.32
+    particle_um: 3
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: temperature_gradient
+    isocratic:
+      A: 30
+      B: 70
+  flow_mL_min: 0.003
+  temperature_C: null
+  temperature_program:
+  - time_min: 0
+    temperature_C: 80
+  - time_min: 6
+    temperature_C: 80
+  - time_min: 42.67
+    temperature_C: 25
+  dwell_volume_mL: null
+  notes: The programme is 80 C for 6 min, then minus 1.5 C/min to 25 C. The end time of 42.67 min is calculated
+    from the stated rate (55 C divided by 1.5 C/min plus the 6 min hold); the paper reports about 43 min.
+    Flow is 3 uL/min. The column was packed in the laboratory (pore size 100 A stated for the particles)
+    and run on a prototype oven.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 0.55
+  dissolution: 11 ug of PEG 1000 dissolved in the mobile phase, injected by timed split for an injection
+    volume of 550 nl.
+detection:
+- type: elsd
+  settings: Modified Varex Mark III, drift tube 55 C, nebulising nitrogen 2.20 l/min.
+results:
+  elution_order: Oligomers elute in increasing size.
+  observations: More than 26 peaks in about 43 min, intra-day retention time precision 0.5 to 5.8 percent
+    (n=5). The isothermal run at 80 C gave at least 22 peaks and exceeded 80 min.
+pitfalls: Elevated temperature with aqueous eluent shortens silica column life, although the column was
+  used for about a month at 30 to 80 C without a drop in retention. The actual oven temperatures deviated
+  slightly from the setpoints.
+references:
+- key: andersen2001separation
+  locator: Sections 2.1 to 2.3, Section 3, Fig. 2 and its caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,73 @@
+id: MTH-0108
+title: Fractionation and molar mass distribution of poly(vinyl chloride) by temperature gradient on C18
+  silica with DMF as single eluent
+summary: A commercial PVC of wide molar mass distribution is separated on a C18 silica column in pure
+  DMF while the column temperature is raised from 25 to 48 C. Fifteen fractions of narrow distribution
+  were collected and re-injected, and the light scattering and RI signals gave a calibration curve and
+  the molar mass averages of the PVC.
+analytes:
+- polymer: poly-vinyl-chloride
+  molar_mass_range_kg_mol:
+  - 21.7
+  - 535
+  behaviour: Elutes in order of increasing molar mass as the temperature rises; the 15 fractions have
+    Mw 21.7 to 535 kg/mol (Table 1) and the mother sample Mw 189 (TGIC) or 181 kg/mol (SEC-LALLS).
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Zorbax C18
+    vendor: Dupont
+    length_mm: 250
+    id_mm: 9.4
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: n-n-dimethylformamide
+    elution: temperature_gradient
+    isocratic:
+      A: 100
+  flow_mL_min: 1.0
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The temperature programme is shown only in Fig. 3 (and Fig. 2 for two trial programmes); the
+    text states only that the column temperature was changed from 25 to 48 C, with no heating rate or
+    times, so no temperature_program is entered. Temperature was set by a circulating bath through a home-made
+    column jacket. Fractions were collected every 1 min from 20 to 35 min of elution time.
+sample:
+  solvent: n-n-dimethylformamide
+  concentration_mg_mL: 25
+  injection_volume_uL: 500
+  dissolution: null
+detection:
+- type: ri
+  settings: Shodex RI-71 as concentration detector; dn/dc of PVC in DMF 0.087 mL/g
+- type: lals
+  settings: Low angle laser light scattering (Chromatix KMX-6, 632.8 nm), placed before the RI detector;
+    low angle, not multi-angle
+results:
+  elution_order: Increasing molar mass; fractions elute at the retention time at which they were collected.
+  observations: Fractions have narrow distributions (Mw/Mn about 1.02 to 1.04). The calibration curve
+    of log M against retention is almost linear, and TGIC Mw and Mw/Mn of the mother sample agree with
+    SEC.
+pitfalls: Fraction peaks are broader than the 1 min collection interval; a smaller injected volume at
+  lower concentration would reduce broadening at the cost of sample amount.
+references:
+- key: park2006characterization
+  locator: Section 2; Section 3 paragraphs on Figs. 2 to 4; Fig. 2 and Fig. 3 captions; Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

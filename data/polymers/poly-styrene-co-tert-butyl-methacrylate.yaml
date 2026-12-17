@@ -1,0 +1,19 @@
+id: poly-styrene-co-tert-butyl-methacrylate
+name: Poly(styrene-co-tert-butyl methacrylate)
+abbreviations: []
+synonyms: []
+class: styrenic
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [styrene, tert-butyl-methacrylate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Radical copolymers with 24 to 86 mass % tert-butyl methacrylate.
+curation_status: draft

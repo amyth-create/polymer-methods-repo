@@ -1,0 +1,20 @@
+id: poly-decamethylene-dodecanedioate
+name: Poly(decamethylene dodecanedioate)
+abbreviations: []
+synonyms: []
+class: polyester
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*OCCCCCCCCCCOC(=O)CCCCCCCCCCC(=O)*"
+repeat_units: [decamethylene-dodecanedioate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Sample CP2, dodecanedioic acid with decanediol, laboratory-made, PS-equivalent Mn 4400 and Mw 11400
+  g/mol (Table 1).
+curation_status: draft

@@ -1,0 +1,85 @@
+id: MTH-0476
+title: HT-SGIC of impact polypropylene copolymer on porous graphitic carbon, 1-decanol to 1,2,4-trichlorobenzene
+  gradient at 160 C
+summary: The bulk impact copolymer is run on a Hypercarb column with a linear gradient from 1-decanol
+  to TCB at 160 C. The sample elutes in two regions that match low and high molar mass iPP, and the minor
+  ethylene-propylene copolymer and PE components are not seen in the bulk sample.
+analytes:
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Two elution regions, assigned to low and high molar mass iPP from iPP standards run with
+    the same gradient.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+    - time_min: 30
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.5
+  temperature_C: 160
+  dwell_volume_mL: 1.7
+  notes: Times are counted from injection and are calculated from the stated 10 min ramp and 20 min hold.
+    The dwell volume of 1.7 mL means about 3.4 min of isocratic 1-decanol at 0.5 mL/min before the gradient
+    reaches the column. The void volume is 1.1 mL. The column is then returned to 100% 1-decanol. Particle
+    size is printed as 5mm and read as 5 um. The temperature is printed as 160 C with the degree sign
+    lost. Fig. 3 is the chromatogram of the bulk sample.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Samples injected at 1 to 1.2 mg/mL. Injection volume printed as 20 mL, read as 20 uL. The
+    paper does not give the sample solvent or the dissolution conditions for this run.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, gas flow 1.5 SLM, nebuliser 160 C, evaporator 270 C
+results:
+  elution_order: null
+  observations: Two regions, both assigned to iPP (low and high molar mass). No peaks for EP copolymer
+    or PE homopolymer in the bulk sample, because of their low concentration.
+pitfalls: Minor components of the impact copolymer are too dilute to see in the bulk sample. The authors
+  use preparative TREF fractions to enrich them.
+references:
+- key: cheruthazhekatt2014fractionation
+  locator: Experimental Part, High Temperature Solvent Gradient Interaction Chromatography, p. 53. Results
+    and Discussion p. 55, Fig. 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

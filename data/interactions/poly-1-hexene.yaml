@@ -1,0 +1,19 @@
+polymer: poly-1-hexene
+records:
+  - id: int-poly-1-hexene-001
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: not_retained
+    observation: >-
+      Polyhexene (60 kg/mol sample with a bimodal molar mass distribution) is not retained and
+      comes out in 1-decanol, while the ethylene/1-hexene copolymer in the same blend is
+      retained.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ginzburg2011characterization, locator: "Section 3, Fig. 4 and Table 1."}

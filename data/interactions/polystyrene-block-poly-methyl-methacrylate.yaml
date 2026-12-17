@@ -1,0 +1,172 @@
+polymer: polystyrene-block-poly-methyl-methacrylate
+records:
+  - id: int-polystyrene-block-poly-methyl-methacrylate-001
+    stationary_phase: c18-silica
+    column: {product: TSKgel ODS-100V, vendor: Tosoh, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 30.8}, {solvent: acetonitrile, percent: 69.2}]
+    temperature_C: 40
+    regime: critical
+    observation: >-
+      Block copolymer with 13 mol% styrene and a weight-average molar mass of 82 kg/mol. The
+      composition is the eluent composition at which the copolymer elutes in a linear gradient
+      from acetonitrile to tetrahydrofuran in 10 min at 1.0 mL/min (MTH-0003). The author takes
+      it to be the critical adsorption point. It was not confirmed isocratically with a molar
+      mass series in this paper. A random copolymer of nearly the same composition elutes at
+      18.3 % tetrahydrofuran.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: "2026-11-18", extractor: "Claude, from the full text"}
+    references:
+      - {key: kagawa2013characterization, locator: "Section 3.2, p. 329, and Fig. 4. Paper is in Japanese."}
+
+  - id: int-polystyrene-block-poly-methyl-methacrylate-002
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 70}, {solvent: toluene, percent: 30}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Block copolymer samples Nr. 2 and Nr. 4 (39 and 140 kg/mol total) in the THF/toluene 70/30
+      eluent without the effect of barriers; the paper states that eluents promote SEC or
+      SEC-like elution of the block copolymers.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separationb, locator: "Section 3 (Experimental) for eluent role, temperature, samples; Fig. 4 caption for column size and eluent composition."}
+
+  - id: int-polystyrene-block-poly-methyl-methacrylate-003
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 70}, {solvent: toluene, percent: 30}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Block copolymer samples 2 and 4 (39 and 140 kg/mol total) are covered by the statement
+      that all samples elute in SEC mode in this eluent; the barriers then decelerate the block
+      copolymer only when barrier 1 (neat toluene) is present. The column temperature is not
+      entered: the cached text is garbled where the paper gives it.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2008separation, locator: "Experimental Part (p. 2215-2216); Fig. 4 caption (p. 2219)."}
+
+  - id: int-polystyrene-block-poly-methyl-methacrylate-004
+    stationary_phase: bare-silica
+    column: {product: Silpearl, vendor: Kavalier, length_mm: 250, id_mm: 4, particle_um: null, pore_A: 50}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 50}, {solvent: toluene, percent: 50}]
+    temperature_C: 30
+    regime: exclusion
+    molar_mass_range_kg_mol: [39, 140]
+    observation: >-
+      The two block copolymers tested on Silpearl, sample 2 (39 kg/mol) and sample 4 (140
+      kg/mol), eluted at the exclusion volume of the column in THF/toluene 50/50 together with
+      the homopolymers. Their elution volumes without barrier are not shown in the paper.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2008separationb, locator: "Results and Discussion p. 700 (first paragraph)."}
+
+  - id: int-polystyrene-block-poly-methyl-methacrylate-005
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 60}, {solvent: toluene, percent: 40}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      The PS-b-PMMA block copolymers elute in the exclusion mode on the Kromasil 60 column in
+      THF/toluene 60/40; the data are not shown. Which of the 13 copolymers were run without
+      barrier is not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2008separationb, locator: "Experimental Part, Polymers and Eluent, p. 699."}
+
+  - id: int-polystyrene-block-poly-methyl-methacrylate-006
+    stationary_phase: c18-silica
+    column: {product: Kromasil Si C-18, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: n-n-dimethylformamide, percent: 100}]
+    temperature_C: 30
+    regime: full_retention
+    molar_mass_range_kg_mol: [39, 140]
+    observation: >-
+      Block copolymer samples 2 (39 kg/mol) and 4 (140 kg/mol) were fully retained on the C18
+      column in neat DMF, which is why a plain DMF barrier can hold back the PS-containing
+      species. The column dimensions come from the Experimental Part, which gives 300 x 7.5 mm
+      for the Kromasil C-18 column. The pore size is not stated. Temperature is the general 30 C
+      setting.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2008separationb, locator: "Experimental Part p. 698; Results and Discussion p. 702."}
+
+  - id: int-polystyrene-block-poly-methyl-methacrylate-007
+    stationary_phase: bare-silica
+    column: {product: Kromasil silica, vendor: Sigma-Aldrich, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 60}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: toluene, percent: 40}, {solvent: tetrahydrofuran, percent: 60}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      The diblock copolymers (PMMA 26 and 50 wt percent studied) elute in size exclusion mode in
+      this eluent, as do the homopolymers. The paper attributes this to the eluent being strong
+      enough to suppress PMMA adsorption. Samples with 90 wt percent of either block were run
+      only with barriers.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: li2016fundamental, locator: "Section 2.2.1 for column, temperature and eluent; Section 3.1 for the behaviour."}
+
+  - id: int-polystyrene-block-poly-methyl-methacrylate-008
+    stationary_phase: c18-silica
+    column: {product: null, vendor: Supelco, length_mm: null, id_mm: null, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: acetonitrile, percent: 51.5}, {solvent: tetrahydrofuran, percent: 48.5}]
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      The PS-b-PMMA (62 kg/mol PS, 62 kg/mol PMMA) eluted in exclusion mode in the first
+      dimension, at the PS critical composition, although the PS homopolymer is critical there;
+      elution depended on both blocks.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: vanhulst2010comprehensive, locator: "Section 3.2, p. 1417, Fig. 3."}
+
+  - id: int-polystyrene-block-poly-methyl-methacrylate-009
+    stationary_phase: bare-silica
+    column: {product: Hypersil, vendor: Supelco, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: 120}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 76.5}, {solvent: n-hexane, percent: 23.5}]
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      In the second dimension, at the PMMA critical conditions on bare silica, the PS-b-PMMA
+      also eluted in exclusion mode; the PMMA block affected exclusion, so block sizes could not
+      be calibrated from homopolymers.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: vanhulst2010comprehensive, locator: "Section 3.2, p. 1417, Fig. 3."}

@@ -1,0 +1,20 @@
+id: fatty-alcohol-ethoxylate
+name: Fatty alcohol ethoxylate (Brij 30, C10-C14 alkyl, tetraethylene glycol dodecyl ether major component)
+abbreviations: []
+synonyms: []
+class: polyether
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*CCO*"
+repeat_units: [ethylene-oxide]
+structure_note: "Only the repeating unit is drawn. The end groups that make up the rest of this product (the hydrophobe or the core) are described by the name, not drawn."
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Nonionic surfactant with a distribution in both alkyl and ethylene oxide chain length.
+curation_status: draft

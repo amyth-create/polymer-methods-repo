@@ -1,0 +1,70 @@
+id: MTH-0089
+title: PS-b-PMMA with PS and PMMA by LC LCD on bare silica in neat THF eluent, THF/toluene 5:95 barrier
+  and THF/toluene 30:70 barrier
+summary: The eluent is pure THF, the strongest desorption-promoting liquid of the series, and the barriers
+  still block PMMA while letting the block copolymer through. Barrier 1 is THF/toluene 5:95 and barrier
+  2 THF/toluene 30:70.
+analytes:
+- polymer: polystyrene-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 106
+  - 106
+  behaviour: Sample Nr. 3, middle peak with visible splitting.
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Peak A, first.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak C, last.
+goals:
+- block_copolymer_analysis
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: null
+    vendor: null
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'Fig. 8d: time delays 0-4-5 min. The caption names no column and no temperature, so they are
+    left empty. The text states that a barrier of THF/toluene 30:70 blocks PMMA-containing copolymers
+    even from a pure desorli eluent.'
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Sample Nr. 3, dissolved in mobile phase (general method).
+detection:
+- type: elsd
+  settings: Evaporator 80 °C ('Method 1')
+results:
+  elution_order: PS (A), block copolymer (B), PMMA (C).
+  observations: Barrier composition that just holds PMMA is essentially independent of the eluent composition.
+pitfalls: Strong eluents narrow the barrier window and increase peak splitting.
+references:
+- key: berek2010separation
+  locator: Section 4.3, pp. 3489-3490, Fig. 8d and caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

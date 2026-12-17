@@ -1,0 +1,129 @@
+id: MTH-0344
+title: Gradient RP-HPLC of polyester oligomers on C18 silica, acetonitrile-THF-aqueous acetic acid gradient
+  system I
+summary: Four commercial polyester resins are separated on a C18 column with a ternary gradient in which
+  THF rises to 20 percent as solubility-enhancing co-solvent. Alftalat 3352 shows about sixty resolved
+  oligomers; the Crylcoat resins and higher oligomers form a broad envelope. ELSD is preferred over UV
+  because THF causes baseline drift at 230 nm.
+analytes:
+- polymer: alftalat-3258-polyester
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers resolved, high-mass oligomers less well separated.
+- polymer: alftalat-3352-polyester
+  molar_mass_range_kg_mol: null
+  behaviour: About sixty oligomers visible in ELSD and UV.
+- polymer: crylcoat-430-polyester
+  molar_mass_range_kg_mol: null
+  behaviour: High-mass oligomers elute as a broad envelope.
+- polymer: crylcoat-801-polyester
+  molar_mass_range_kg_mol: null
+  behaviour: High-mass oligomers elute as a broad envelope.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil 5C18
+    vendor: Macherey-Nagel
+    length_mm: 125
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    - label: C
+      solvent: water
+    - label: D
+      solvent: acetic-acid
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 10
+        B: 0
+        C: 89
+        D: 1
+    - time_min: 25
+      percent:
+        A: 75
+        B: 0
+        C: 24
+        D: 1
+    - time_min: 35
+      percent:
+        A: 94
+        B: 5
+        C: 0
+        D: 1
+    - time_min: 60
+      percent:
+        A: 79
+        B: 20
+        C: 0
+        D: 1
+    - time_min: 75
+      percent:
+        A: 79
+        B: 20
+        C: 0
+        D: 1
+    - time_min: 76
+      percent:
+        A: 10
+        B: 0
+        C: 89
+        D: 1
+    - time_min: 90
+      percent:
+        A: 10
+        B: 0
+        C: 89
+        D: 1
+  flow_mL_min: 1.5
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Gradient is Table 1 of the paper as read from OCR text (some digits garbled, for example l for
+    1); time unit assumed to be minutes, as in the chromatogram axes. Column D is the acetic acid stock
+    of 50 percent w/v, giving a final 0.5 percent w/v acetic acid. The degree sign of the column temperature
+    was lost in the text, so 40 is read as 40 C.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 50
+  injection_volume_uL: 10
+  dissolution: Solutions of 5 percent w/v in THF. The discussion says about 10 mg/mL is needed for discrimination
+    of polyester batches, which conflicts with 5 percent w/v (50 mg/mL); the experimental value is entered.
+detection:
+- type: uv
+  settings: 230 nm; baseline drifts because THF absorbs (UV mismatch).
+- type: elsd
+  settings: Sedex 45; nebulisation chamber 40 (unit lost in text), nitrogen 4.5 L/min, 200 kPa.
+results:
+  elution_order: null
+  observations: Gradient system I gave excellent but not baseline resolution; the modified gradient II
+    resolved about thirty oligomers to baseline.
+pitfalls: Without THF only a few low-mass oligomers elute from C18 and the rest is trapped. C8 and phenyl
+  columns gave almost no oligomer resolution. A precipitation contribution for the highest masses cannot
+  be excluded.
+references:
+- key: rissler1997separation
+  locator: Section 2.1, 2.2, 2.3, Table 1, Section 3, Figs. 1 to 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.mobile_phase.gradient
+  - detection.1.settings

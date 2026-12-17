@@ -1,0 +1,75 @@
+id: MTH-0289
+title: Styrene oligomer separation on nitrile-bonded silica, linear isooctane-dichloromethane gradient
+summary: Oligomers of PS730 are resolved on a nitrile-bonded silica column with a 15-min linear gradient
+  from 0 to 15 % dichloromethane in isooctane. The gradient resolves one more oligomer (degree of polymerization
+  12) than the isocratic run.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 0.73
+  - 0.73
+  behaviour: Oligomers elute with resolution better at the front end.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: cyano-silica
+    product: CN-Micropak
+    vendor: Varian
+    length_mm: 250
+    id_mm: 2
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: dichloromethane
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 15
+      percent:
+        A: 85
+        B: 15
+  flow_mL_min: 0.77
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Run on a Micromeritics 7500 LC system. The column is implied by the figure caption saying conditions
+    are as for Fig. 1; the paper names the 25 cm x 2 mm column only for the Varian system. Temperature
+    not stated for the gradient.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: 0.002
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: uv
+  settings: 254 nm
+results:
+  elution_order: null
+  observations: Convex gradients gave slight further improvements in resolution; a far wider degree-of-polymerization
+    range can be handled than isocratically.
+pitfalls: null
+references:
+- key: lai1982separation
+  locator: Results and discussion, Fig. 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns
+  - sample.concentration_mg_mL

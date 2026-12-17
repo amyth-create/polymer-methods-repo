@@ -1,0 +1,89 @@
+id: MTH-0002
+title: Four-component polymer blend on bare silica by limiting conditions of desorption, DMF/THF/toluene
+  eluent with three liquid barriers
+summary: Polystyrene, poly(methyl methacrylate), poly(ethylene oxide) and poly(2-vinyl pyridine) are separated
+  in one run on a home-packed bare silica column. In the eluent all four elute by exclusion; three narrow
+  barrier zones injected before the sample (toluene, THF, and a DMF/THF/toluene mixture) each slow one
+  polar component, while polystyrene passes unretarded.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Not retarded by any barrier; elutes first in size exclusion mode (Mw 97 kg/mol used; a 4
+    kg/mol sample is also described).
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Slowed by barrier B#1, neat toluene (Mw 65.5 kg/mol).
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Slowed by barrier B#2, neat THF (Mw 50 kg/mol).
+- polymer: poly-2-vinylpyridine
+  molar_mass_range_kg_mol: null
+  behaviour: Slowed by barrier B#3, DMF/THF/toluene 15:55:30 (Mw 68 kg/mol).
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil 60A
+    vendor: Eka Chemicals
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: 10
+    pore_A: 60
+    count: 1
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: n-n-dimethylformamide
+    - label: B
+      solvent: tetrahydrofuran
+    - label: C
+      solvent: toluene
+    elution: isocratic
+    isocratic:
+      A: 30
+      B: 50
+      C: 20
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'Column home-packed. Flow stated as a linear velocity of 1 mL/min. Temperature ambient, 22 to
+    24 degrees C (a range, so left null). Barriers: B#1 neat toluene, B#2 neat THF, B#3 DMF/THF/toluene
+    15:55:30 (w/w); barrier loop 1000 uL, sample loop 20 uL. Injection code 0-2-4-5 min (Fig. 2A): B#1
+    at 0, B#2 at 2, B#3 at 4, sample at 5 min. Fig. 2B uses 0-1.5-4-5 min, which shifts the PEO peak towards
+    PMMA.'
+sample:
+  solvent: null
+  concentration_mg_mL: 6
+  injection_volume_uL: 20
+  dissolution: Stock solutions of each polymer in the eluent. 6 mg/mL of each polymer in Fig. 2; 0.5 to
+    30 mg/mL across the figures, with minor components at about 1 percent of the major one.
+detection:
+- type: elsd
+  settings: PL-Agilent Model 1000; nebulizer 40 and evaporator 80 degrees C, gas flow 1.0 mL/min. Response
+    is not linear and depends on the surrounding liquid.
+results:
+  elution_order: PS first (unretarded), then PMMA, PEO and P2VP behind barriers B#1, B#2, B#3.
+  observations: Baseline separation in about 13 min. Minor components at about 1 percent could be identified
+    (Figs. 3 to 5). Retention volumes largely independent of concentration and relative amounts. The P2VP
+    peak is skewed by a low molar mass tail.
+pitfalls: Toluene is a poor solvent for PEO and a nonsolvent for P2VP, so solubility in barriers was checked
+  in static tests. A broad peak of the unretarded polymer can use up much of the eluent volume available
+  for the barrier-retarded ones. The introductory runs showed PEO and P2VP fully retained from neat THF,
+  hence the DMF in the eluent.
+references:
+- key: berek2015liquid
+  locator: Abstract, Sections 2.1, 2.2 and 3, Figs. 1 to 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

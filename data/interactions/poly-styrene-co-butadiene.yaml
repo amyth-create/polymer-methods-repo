@@ -1,0 +1,22 @@
+polymer: poly-styrene-co-butadiene
+records:
+  - id: int-poly-styrene-co-butadiene-001
+    stationary_phase: acrylonitrile-ethylene-dimethacrylate-gel
+    column: {product: Home-packed crosslinked acrylonitrile copolymer beads, vendor: null, length_mm: 500, id_mm: null, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: n-hexane, percent: 85}, {solvent: chloroform, percent: 15}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      With hexane/chloroform 85/15 by volume only the copolymer with 11 mol-% styrene eluted
+      (after about 10 min); the copolymers with 21 and 33 mol-% styrene were not eluted
+      completely within 60 min. The authors attribute this to adsorption on the gel, not to
+      partial dissolution, because the samples dissolve in mixtures with 15 vol-% chloroform or
+      more. Table 2 marks the 85/15 run with more than 60 ml for the 21 and 33 % samples.
+      Temperature and flow rate are not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sato1984determination, locator: "Results and discussion, p. 720, and Tab. 2; column in Experimental part, p. 719."}

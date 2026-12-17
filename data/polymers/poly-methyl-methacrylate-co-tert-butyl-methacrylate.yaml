@@ -1,0 +1,19 @@
+id: poly-methyl-methacrylate-co-tert-butyl-methacrylate
+name: Poly(methyl methacrylate-co-tert-butyl methacrylate)
+abbreviations: []
+synonyms: []
+class: acrylic
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [methyl-methacrylate, tert-butyl-methacrylate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Random copolymers with 12 compositions, 12.9 to 100 mol% TBMA incl. homopolymer ends.
+curation_status: draft

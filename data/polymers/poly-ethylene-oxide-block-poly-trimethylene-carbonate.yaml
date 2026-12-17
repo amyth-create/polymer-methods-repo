@@ -1,0 +1,21 @@
+id: poly-ethylene-oxide-block-poly-trimethylene-carbonate
+name: Poly(ethylene oxide)-block-poly(trimethylene carbonate)
+abbreviations: []
+synonyms: []
+class: polyether
+architecture: block_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [ethylene-oxide, trimethylene-carbonate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: One id for both products of the paper, the diblock from methoxy poly(ethylene glycol) (MeO-PEO-b-PTMC)
+  and the triblock from poly(ethylene glycol) (PTMC-b-PEO-b-PTMC). The class is a choice of the extractor,
+  the second block is an aliphatic polycarbonate.
+curation_status: draft

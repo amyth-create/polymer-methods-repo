@@ -1,0 +1,97 @@
+id: MTH-0393
+title: Grafting efficiency of styrene-grafted epoxidized natural rubber by normal-phase gradient, dichloromethane
+  and THF on cyanopropyl silica
+summary: Styrene-grafted ENR50 is separated on a cyanopropyl column by a gradient from dichloromethane
+  to THF. Free polystyrene elutes first, near 2.3 min, then the grafted rubber near 4.67 min, then ENR50
+  near 6 min.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 0.5
+  - 700
+  behaviour: Free polystyrene elutes first and its retention matches high molar mass PS standards.
+- polymer: epoxidized-natural-rubber-graft-polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Grafted rubber elutes at about 4.67 min, between free PS and ENR50.
+- polymer: epoxidized-natural-rubber
+  molar_mass_range_kg_mol: null
+  behaviour: Ungrafted ENR50 elutes at about 6 min, followed by humps attributed to microgels.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: cyano-silica
+    product: Bondapak CN
+    vendor: null
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: 10
+    pore_A: 125
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 5
+      percent:
+        A: 100
+        B: 0
+    - time_min: 15
+      percent:
+        A: 0
+        B: 100
+    - time_min: 20
+      percent:
+        A: 0
+        B: 100
+    - time_min: 25
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 0.5
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: A Nova-Pak CN HP precolumn was used. The gradient was read from Table I, whose cached text is
+    a flattened list of numbers, so the assignment of values to rows is a reading; all changes were linear
+    and the total runtime was 35 min. Particle size reads "10 m" in the cached text (micro sign lost).
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Rubber precipitated from latex with methanol and dried; only the soluble fraction is analysed.
+detection:
+- type: elsd
+  settings: Polymer Laboratories PL-EMD960, 70 °C, N2 flow 4.9 SLM
+results:
+  elution_order: Free polystyrene, then grafted ENR50, then ENR50, then microgel humps.
+  observations: Free PS was prominent in all samples, so much of the styrene formed homopolymer. Samples
+    S3 and S8 gave the largest graft peaks and S6 the smallest, and the authors judge the grafting efficiency
+    not very high.
+pitfalls: Microgels in the injected solution produce humps after the rubber peak.
+references:
+- key: graef2003use
+  locator: Experimental, Gradient HPLC and Table I; Results, Analysis of ENR grafted with styrene, Figs.
+    2 and 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.columns.0.particle_um

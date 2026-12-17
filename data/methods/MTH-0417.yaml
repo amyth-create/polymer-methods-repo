@@ -1,0 +1,95 @@
+id: MTH-0417
+title: Statistical and block styrene/t-butyl methacrylate copolymers by methanol/THF gradient on a phenyl
+  column
+summary: On a phenyl bonded silica column a gradient from 90 % methanol to 70 % THF separates S/TBMA statistical
+  copolymers by composition with a steeper elution characteristic than on silica. Block copolymers with
+  80 and 92 % TBMA are baseline separated, also from admixed polystyrene or PTBMA homopolymer.
+analytes:
+- polymer: poly-styrene-co-tert-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Retention increases with styrene content.
+- polymer: polystyrene-block-poly-tert-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Retention of a block copolymer is somewhat higher than that of a statistical copolymer of
+    the same composition; blocks with 80 and 92 % TBMA elute at about 6.5 and 5.2 min.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 110
+  - 2000
+  behaviour: PS 110K elutes at about 10 min and is separated from the block copolymers.
+- polymer: poly-tert-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolymer elutes earliest and is separated from the block copolymer with 92 % TBMA.
+goals:
+- chemical_composition_distribution
+- block_copolymer_analysis
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: phenyl-silica
+    product: Nucleosil C6H5
+    vendor: Knauer
+    length_mm: 60
+    id_mm: 4
+    particle_um: 7
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 90
+        B: 10
+    - time_min: 12
+      percent:
+        A: 30
+        B: 70
+    - time_min: 14
+      percent:
+        A: 30
+        B: 70
+  flow_mL_min: 0.5
+  temperature_C: 50
+  dwell_volume_mL: null
+  notes: Gradient no. 4 of Table II, 5 % per minute. The cached table is scrambled; the row is assigned
+    by the stated 5 %/min and by the text "90% methanol in the starting eluent". The phenyl packing name
+    is printed as C,H,, and read as C6H5, and the particle size reads 7 pm for 7 µm. Dwell time of 2.3
+    min, not a volume. Injection was 40 µL for the statistical copolymers and 20 µL for most block copolymer
+    runs, so a single value is left null in the sample.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 0.4
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: dad
+  settings: 259 or 240 nm; 230 nm for the block copolymers in Figs. 7, 9 and 10
+results:
+  elution_order: Increasing styrene content; TBMA homopolymer first, polystyrene last.
+  observations: Block copolymers G and H, differing by 12 % in composition, were baseline separated. A
+    block copolymer sample with about 15 % polystyrene showed a broad band and extra peaks.
+pitfalls: Below 259 nm a rising THF content raises the baseline. Sample A (23.9 % TBMA) shows a broad
+  peak, interpreted as a wider composition distribution.
+references:
+- key: glockner1989gradient
+  locator: Experimental (p. 1764), Table II, Figs. 3, 4, 9 and 10 (pp. 1768 to 1772).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.product
+  - dimensions.0.columns.0.particle_um
+  - dimensions.0.mobile_phase.gradient

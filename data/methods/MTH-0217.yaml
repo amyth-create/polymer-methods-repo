@@ -1,0 +1,97 @@
+id: MTH-0217
+title: Comprehensive 2D-LC of PS-b-PEO, LCCC of PS on C18 silica by SEC in DMF
+summary: The first dimension is LCCC at the critical point of PS (THF and DMF 18:82, C18 column). Fractions
+  pass through an eight-port valve to a PSS GRAM SEC column in DMF, giving molar mass of every first-dimension
+  fraction. PS homopolymer was seen as a late fraction with larger hydrodynamic volume.
+analytes:
+- polymer: polystyrene-block-poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Separated by PEO block in the first dimension and by size in the second.
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: PS homopolymer elutes late in the first dimension (after about 100 min in the figure).
+goals:
+- block_copolymer_analysis
+- blend_separation
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Symmetry 300
+    vendor: Waters
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-n-dimethylformamide
+    elution: isocratic
+    isocratic:
+      A: 18
+      B: 82
+  flow_mL_min: 0.02
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The first-dimension composition is that of the one-dimensional PS-LCCC runs; the 2D section states
+    only the flow rates.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PSS GRAM
+    vendor: null
+    length_mm: 50
+    id_mm: 20
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: n-n-dimethylformamide
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 2.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The oven temperature of 30 C is stated for all columns used for LCCC; whether the SEC column
+    was in it is not stated. The vendor is not stated beyond the product name.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 100
+  cycle_time_min: null
+  notes: Eight-port valve with two 100 uL sample loops. Cycle time not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Sample concentrations between 15.0 and 20.0 g/L for the two-dimensional runs.
+detection:
+- type: elsd
+  settings: 'Second dimension: nitrogen 1.5 L/min, evaporator 230 C, nebuliser 130 C'
+results:
+  elution_order: null
+  observations: PS-b-PEO
+pitfalls: PS and PEO of equal molar mass have different hydrodynamic volumes in DMF, so a single SEC calibration
+  misstates the copolymer molar mass.
+references:
+- key: malik2012two
+  locator: Section 3.4, Section 4.1, Figs. 5 and 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.isocratic

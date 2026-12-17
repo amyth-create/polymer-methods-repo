@@ -1,0 +1,403 @@
+polymer: polyisoprene
+records:
+  - id: int-polyisoprene-001
+    stationary_phase: c18-silica
+    column: {product: Nucleosil, vendor: null, length_mm: 100, id_mm: 2.1, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-4-dioxane, percent: 100}]
+    temperature_C: null
+    regime: adsorption
+    observation: >-
+      In the same first-dimension run, PI is separated in the interaction (IC) mode on the C18
+      column in 1,4-dioxane, so PI-rich species elute later. Temperature program not given in
+      the text or caption.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: im2009two, locator: "Section 3, p. 4610, text on Fig. 5, and Fig. 5 caption."}
+
+  - id: int-polyisoprene-002
+    stationary_phase: c18-silica
+    column: {product: Kromasil C18, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 60}, {solvent: n-hexane, percent: 40}]
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      Industrial cis-1,4-polyisoprene (Mw 6 kg/mol, dispersity 2.6, supplier values) eluted in
+      size exclusion mode in the barrier-free introductory test. No retention volume is given
+      for that run.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2017separation, locator: "Section 2.2, Section 2.3, Section 3 (p. 3, introductory chromatographic tests)."}
+
+  - id: int-polyisoprene-003
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: null, id_mm: null, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 25}, {solvent: cyclohexane, percent: 75}]
+    temperature_C: 35
+    regime: exclusion
+    observation: >-
+      PI homopolymer eluted in SEC mode in THF/cyclohexane 25/75 on Kromasil 60. A barrier of
+      THF/cyclohexane 20/80 let PI break through while holding back PS, but the system was too
+      sensitive to barrier composition.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separationb, locator: "Section 4.5, p. 595."}
+
+  - id: int-polyisoprene-004
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: null, id_mm: null, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: dichloromethane, percent: 30}, {solvent: cyclohexane, percent: 70}]
+    temperature_C: 35
+    regime: exclusion
+    observation: >-
+      PI homopolymer eluted in SEC mode in DCM/cyclohexane 30/70 on Kromasil 60. Column
+      dimensions not given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separationb, locator: "Section 4.5, p. 595."}
+
+  - id: int-polyisoprene-005
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: null, id_mm: null, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: toluene, percent: 80}, {solvent: cyclohexane, percent: 20}]
+    temperature_C: 35
+    regime: exclusion
+    observation: >-
+      PI homopolymer eluted in SEC mode in toluene/cyclohexane 80/20 on Kromasil 60. Column
+      dimensions not given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separationb, locator: "Section 4.5, p. 595."}
+
+  - id: int-polyisoprene-006
+    stationary_phase: bare-silica
+    column: {product: 'Nucleosil, three columns in series with pore sizes 1000, 500 and 100 A', vendor: null, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-2-4-trimethylpentane, percent: 55}, {solvent: tetrahydrofuran, percent: 45}]
+    temperature_C: null
+    regime: exclusion
+    molar_mass_range_kg_mol: [2.7, 208]
+    observation: >-
+      In the simultaneous SEC-TGIC run on bare silica the isooctane/THF 55/45 mobile phase is a
+      good solvent for polyisoprene, and four PI standards (2.7 to 208 kg/mol) are separated by
+      the size exclusion mechanism before the solvent peak, while polystyrene is retained. The
+      column temperature is programmed during the run, so no single temperature is entered. The
+      text states five PI samples for this run and the caption four. Isooctane is read as
+      2,2,4-trimethylpentane.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: lee2001characterization, locator: "Section 3.4 and Fig. 7a with caption; Section 2 for the three columns."}
+
+  - id: int-polyisoprene-007
+    stationary_phase: c18-silica
+    column: {product: 'Nucleosil C18, three columns in series with pore sizes 1000, 500 and 100 A', vendor: null, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: dichloromethane, percent: 80}, {solvent: acetonitrile, percent: 20}]
+    temperature_C: null
+    regime: adsorption
+    molar_mass_range_kg_mol: [2.7, 208]
+    observation: >-
+      The figure caption states that polyisoprene is favourably adsorbed compared with
+      polystyrene in the reversed-phase mode and the elution order is reversed relative to the
+      normal-phase run, so PI is retained by interaction and resolved by the temperature
+      gradient. The temperature programme is not given in the text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: lee2001characterization, locator: "Section 3.4 and Fig. 7b with caption."}
+
+  - id: int-polyisoprene-008
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 300-5, vendor: Macherey & Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 18}, {solvent: cyclohexane, percent: 82}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      At the critical composition of polystyrene on silica, polyisoprene (and the polyisoprene
+      block of the diblock copolymer) elutes in size exclusion mode, which allows its molar mass
+      to be read from a polyisoprene calibration. Temperature is not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mass2008two, locator: "Results and Discussion, Analyses at Critical Conditions for PS, Figs. 1a, 2, 3."}
+
+  - id: int-polyisoprene-009
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300-5, vendor: Macherey & Nagel, length_mm: 250, id_mm: 4, particle_um: 5, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 91.5}, {solvent: cyclohexane, percent: 8.5}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical point of polyisoprene on a set of two C18 columns (Fig. 1b). Polystyrene then
+      elutes in size exclusion mode, so the polystyrene block of the copolymer is analysed.
+      Methylethylketone is taken as 2-butanone. Temperature is not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mass2008two, locator: "Results and Discussion, Fig. 1b; Experimental Part, Columns."}
+
+  - id: int-polyisoprene-010
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300 (two columns in series), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 91.5}, {solvent: cyclohexane, percent: 8.5}]
+    temperature_C: 30
+    regime: critical
+    molar_mass_range_kg_mol: [11.0, 60]
+    observation: >-
+      Critical point of adsorption of polyisoprene found with homopolymers of 11 to 60 kg/mol,
+      all eluting at one retention volume. The text says the other conditions, including 30
+      degrees C and 0.5 mL/min, were as for polystyrene; the micro sign is lost in the cached
+      text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012analysis, locator: "Section 2.2 for the column, Section 3.3 and Fig. 1B for the critical diagram."}
+
+  - id: int-polyisoprene-011
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300 (two columns in series), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 70}, {solvent: cyclohexane, percent: 30}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Size exclusion order of polyisoprene homopolymers at 70 percent MEK, lower molar mass
+      eluting later.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012analysis, locator: "Section 3.3 and Fig. 1B."}
+
+  - id: int-polyisoprene-012
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300 (two columns in series), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 95}, {solvent: cyclohexane, percent: 5}]
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      Adsorption mode at 95 percent MEK. The 60 kg/mol homopolymer was strongly adsorbed and did
+      not elute.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012analysis, locator: "Section 3.3 and Fig. 1B."}
+
+  - id: int-polyisoprene-013
+    stationary_phase: bare-silica
+    column: {product: YMC-Pack SIL AP, vendor: YMC Europe, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 200}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-2-4-trimethylpentane, percent: 99.12}, {solvent: tetrahydrofuran, percent: 0.88}]
+    temperature_C: 35
+    regime: critical
+    molar_mass_range_kg_mol: [0.56, 98.2]
+    observation: >-
+      Critical composition of polyisoprene-1,4 standards in isooctane with 0.88 % THF. All
+      samples elute at the same retention time, and a mixture of three standards (Mn 0.56, 10.5
+      and 39 kg/mol) gives one narrow peak. The range is that of the standards in the table (Mn
+      0.56 to 98.2 kg/mol), the critical test mixture used 0.56 to 39. Temperature is given as
+      308 K. Flow 0.5 mL/min, evaporative light scattering detection.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: czichocki1997liquid, locator: "Sections 2 and 3.3, Figs. 2 to 4, Table 1."}
+
+  - id: int-polyisoprene-014
+    stationary_phase: bare-silica
+    column: {product: YMC-Pack SIL AP, vendor: YMC Europe, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 200}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 90}, {solvent: 2-2-4-trimethylpentane, percent: 10}]
+    temperature_C: 35
+    regime: exclusion
+    molar_mass_range_kg_mol: [0.56, 39]
+    observation: >-
+      In THF-isooctane 90:10 a mixture of three polyisoprene standards is separated in size
+      exclusion mode. The paper states that every mixture with more than 0.88 % THF gives
+      retention falling with molar mass.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: czichocki1997liquid, locator: "Section 3.3, Fig. 2 and Fig. 4a."}
+
+  - id: int-polyisoprene-015
+    stationary_phase: bare-silica
+    column: {product: YMC-Pack SIL AP, vendor: YMC Europe, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 200}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-2-4-trimethylpentane, percent: 99.5}, {solvent: tetrahydrofuran, percent: 0.5}]
+    temperature_C: 35
+    regime: adsorption
+    molar_mass_range_kg_mol: [0.56, 39]
+    observation: >-
+      In isooctane with 0.5 % THF the three-standard mixture is separated in the adsorption mode
+      with retention rising with molar mass, so the order is the inverse of the size exclusion
+      run. The paper states that below 0.88 % THF retention increases with molar mass.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: czichocki1997liquid, locator: "Section 3.3, Fig. 4c."}
+
+  - id: int-polyisoprene-016
+    stationary_phase: bare-silica
+    column: {product: YMC-Pack SIL AP, vendor: YMC Europe, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 200}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-2-4-trimethylpentane, percent: 99.35}, {solvent: methyl-tert-butyl-ether, percent: 0.65}]
+      additives: [{name: acetic acid, amount: 0.5 % (v/v) in the MTBE component}]
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      Critical composition in a ternary system. The polar part is a 0.5 % (v/v) solution of
+      acetic acid in MTBE and it makes up 0.65 % of the eluent, with 99.35 % isooctane. The 0.65
+      percent is therefore the share of the acid-containing MTBE solution, entered here as MTBE.
+      The paper gives no molar mass range for this critical point; standards of Table 1 were
+      used as for the THF system.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: czichocki1997liquid, locator: "Section 3.4, Fig. 5, abstract."}
+
+  - id: int-polyisoprene-017
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 (home-packed), vendor: Alltech, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: dichloromethane, percent: 80}, {solvent: acetonitrile, percent: 20}]
+    temperature_C: null
+    regime: adsorption
+    molar_mass_range_kg_mol: [0.9, 308]
+    observation: >-
+      In this eluent polyisoprene is retained by interaction with the stationary phase and the
+      retention rises with molar mass, so low molar mass elutes first, opposite to the SEC
+      order. The column temperature was ramped (about 5 to 34 degrees in five linear segments)
+      rather than held, hence no single temperature is entered. The two highest molar mass
+      samples have a cloud temperature near 18 degrees but elute well above it. The molar mass
+      range is that of the 11 samples (Mw 900 to 308000).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: lee2000characterization, locator: "Abstract, Results (TGIC separation of polyisoprene), Fig. 1, Table 1."}
+
+  - id: int-polyisoprene-018
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18, vendor: null, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: dichloromethane, percent: 50}, {solvent: acetonitrile, percent: 50}]
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      An oligoisoprene of average molar mass 900 is resolved into individual oligomers under
+      isothermal conditions, with retention rising exponentially and peaks broadening with chain
+      length. Oligomers above about 25 repeat units are hardly seen. The temperature is printed
+      as 308C, read as 30 degrees Celsius with the degree sign lost. The range entry repeats the
+      single sample molar mass.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: lee2000characterization, locator: "IC separation of oligomeric PI, Fig. 3a."}
+
+  - id: int-polyisoprene-019
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Si 300-5, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 17.8}, {solvent: cyclohexane, percent: 82.2}]
+    temperature_C: 30
+    regime: exclusion
+    molar_mass_range_kg_mol: [1.1, 58.8]
+    observation: >-
+      At the critical composition of PS on silica, PI standards eluted in size exclusion order,
+      highest molar mass first. The range is the Mp of the PI standards listed in Section 2.1.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2010characterisation, locator: "Section 3 p. 3496, Section 2.1 and 2.2."}
+
+  - id: int-polyisoprene-020
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300-5, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 91.5}, {solvent: cyclohexane, percent: 8.5}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical composition of PI on C18, adjusted for the column used from an earlier published
+      value. In the blends PI (21.6 kg/mol) eluted at 11.0 min regardless of the PS partner. The
+      text hedges that all PI homopolymers "should" co-elute, and only the 21.6 kg/mol PI is
+      shown in this section, so no range is given. The temperature is taken from the statement
+      that other conditions were similar to the PS experiments.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2010characterisation, locator: "Section 2.2 for the column, Section 3 p. 3498 for the composition and 11.0 min."}
+
+  - id: int-polyisoprene-021
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300 Å-5 µm and C18 1000 Å-7 µm, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-4-dioxane, percent: 100}]
+    temperature_C: 54
+    regime: critical
+    molar_mass_range_kg_mol: [2.6, 94.4]
+    observation: >-
+      Critical conditions of polyisoprene were reached with pure 1,4-dioxane by adjusting the
+      column oven temperature; eight PI standards from 2.6 to 94.4 kg/mol (Mw) eluted at one
+      elution volume. The two columns (300 and 1000 Å pore) are described as a set, so the paper
+      does not say whether they were used in series or one after the other; the particle sizes
+      printed as "mm" are read as µm. The degree sign of the temperature is missing in the
+      cached text and is read as °C.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2014hplc, locator: "Experimental Part, Critical Conditions of PI (p. 45); Results and Discussion p. 47 and Fig. 1."}

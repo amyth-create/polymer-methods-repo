@@ -1,0 +1,20 @@
+id: perfluoropolyether-cf2o-cf2cf2o
+name: Perfluoropolyether (random CF2O/CF2CF2O copolymer)
+abbreviations: []
+synonyms: []
+class: fluoropolymer
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [difluoromethylene-oxide, tetrafluoroethylene-oxide]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Hydroxy (CF2CH2OH) terminated oils HF2000, BL0420 and 1603RG; average molar mass about 3000 Da
+  by SEC.
+curation_status: draft

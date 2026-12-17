@@ -1,0 +1,656 @@
+notes: >-
+  The solvents that appear in the behaviour records and methods. Identity only for now. A
+  property value (Hansen parameters, boiling point, viscosity, refractive index, UV cutoff)
+  must be read from a cited source and listed under the solvent's `references` with a locator.
+  The validator rejects a property value on a solvent without references.
+
+solvents:
+  - id: n-hexane
+    name: n-Hexane
+    abbreviations: [Hex]
+    cas: 110-54-3
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: n-heptane
+    name: n-Heptane
+    abbreviations: [Hep]
+    cas: 142-82-5
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: cyclohexane
+    name: Cyclohexane
+    abbreviations: [CHX]
+    cas: 110-82-7
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: toluene
+    name: Toluene
+    abbreviations: [Tol]
+    cas: 108-88-3
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: chloroform
+    name: Chloroform
+    abbreviations: [CHCl3, TCM]
+    cas: 67-66-3
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: dichloromethane
+    name: Dichloromethane
+    abbreviations: [DCM, CH2Cl2]
+    cas: 75-09-2
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: tetrahydrofuran
+    name: Tetrahydrofuran
+    abbreviations: [THF]
+    cas: 109-99-9
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: ethyl-acetate
+    name: Ethyl acetate
+    abbreviations: [EtOAc]
+    cas: 141-78-6
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 2-butanone
+    name: 2-Butanone
+    abbreviations: [MEK]
+    cas: 78-93-3
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: acetone
+    name: Acetone
+    abbreviations: [ACE]
+    cas: 67-64-1
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: acetonitrile
+    name: Acetonitrile
+    abbreviations: [ACN, MeCN]
+    cas: 75-05-8
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 2-propanol
+    name: 2-Propanol
+    abbreviations: [IPA, iPrOH]
+    cas: 67-63-0
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: methanol
+    name: Methanol
+    abbreviations: [MeOH]
+    cas: 67-56-1
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: water
+    name: Water
+    abbreviations: [H2O]
+    cas: 7732-18-5
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: n-n-dimethylformamide
+    name: N,N-Dimethylformamide
+    abbreviations: [DMF]
+    cas: 68-12-2
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: n-n-dimethylacetamide
+    name: N,N-Dimethylacetamide
+    abbreviations: [DMAc]
+    cas: 127-19-5
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: hexafluoroisopropanol
+    name: 1,1,1,3,3,3-Hexafluoro-2-propanol
+    abbreviations: [HFIP]
+    cas: 920-66-1
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 1-2-4-trichlorobenzene
+    name: 1,2,4-Trichlorobenzene
+    abbreviations: [TCB]
+    cas: 120-82-1
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 1-decanol
+    name: 1-Decanol
+    abbreviations: [DecOH]
+    cas: 112-30-1
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 2-2-4-trimethylpentane
+    name: 2,2,4-Trimethylpentane (isooctane)
+    abbreviations: [iOct]
+    cas: 540-84-1
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 1-4-dioxane
+    name: 1,4-Dioxane
+    abbreviations: []
+    cas: 123-91-1
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 1-2-dichlorobenzene
+    name: 1,2-Dichlorobenzene
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: n-decane
+    name: n-Decane
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 2-ethyl-1-hexanol
+    name: 2-Ethyl-1-hexanol
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 2-octanol
+    name: 2-Octanol
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: triethylamine
+    name: Triethylamine
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 1-propanol
+    name: 1-Propanol
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: formic-acid
+    name: Formic acid
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: diethyl-ether
+    name: Diethyl ether
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 1-3-5-trimethylbenzene
+    name: 1,3,5-Trimethylbenzene
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 2-chlorotoluene
+    name: 2-Chlorotoluene
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: ethanol
+    name: Ethanol
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: light-petroleum
+    name: Light petroleum
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 1-chlorobutane
+    name: 1-Chlorobutane
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: decalin
+    name: Decalin (cis and trans mixture)
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: dichloroethane
+    name: Dichloroethane (isomer not stated; abbreviated DCE)
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 1-2-dimethoxyethane
+    name: 1,2-Dimethoxyethane (DME)
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 1-1-2-trichlorotrifluoroethane
+    name: 1,1,2-Trichlorotrifluoroethane (Freon 113)
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: methyl-tert-butyl-ether
+    name: Methyl tert-butyl ether
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: cyclohexanone
+    name: Cyclohexanone
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 1-octanol
+    name: 1-Octanol
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: acetic-acid
+    name: Acetic acid
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 1-dodecanol
+    name: 1-Dodecanol
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: tetralin
+    name: Tetralin
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: ethylene-glycol-monobutyl-ether
+    name: Ethylene glycol monobutyl ether (2-butoxyethanol)
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: carbon-dioxide
+    name: Carbon dioxide (liquefied)
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: 1-2-4-trimethylbenzene
+    name: 1,2,4-Trimethylbenzene
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: dibutoxymethane
+    name: Dibutoxymethane (butylal)
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: n-tetradecane
+    name: n-Tetradecane
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft
+
+  - id: chlorobenzene
+    name: Chlorobenzene
+    abbreviations: []
+    cas: null
+    hansen: null
+    boiling_point_C: null
+    viscosity_mPas_25C: null
+    refractive_index_20C: null
+    uv_cutoff_nm: null
+    notes: null
+    references: []
+    curation_status: draft

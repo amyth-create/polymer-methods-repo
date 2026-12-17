@@ -1,0 +1,82 @@
+id: MTH-0174
+title: HDPE oligomers by TGIC on silica plus short porous graphitic carbon columns in series, 1,2-dichlorobenzene/decane
+  70:30 eluent
+summary: The same two-column set-up as with pure ODCB, but with a 70:30 v/v ODCB:decane eluent whose lower
+  strength shifts the oligomers slightly and makes the C50 to C86 range more visible. Oligomers up to
+  C114 are identified, which the authors attribute to easier evaporation of decane in the ELSD.
+analytes:
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers resolved up to C114 with the evaporative light scattering detector; HDPE 1 has
+    Mn 1.1 kg/mol and Mw 1.9 kg/mol, doped with C50.
+goals:
+- oligomer_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+    count: 1
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+    count: 1
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-2-dichlorobenzene
+    - label: B
+      solvent: n-decane
+    elution: temperature_gradient
+    isocratic:
+      A: 70
+      B: 30
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Flow 0.5 mL/min except during the cooling stage; the dynamic cooling flow used for Fig. 9 is
+    not stated. The temperature programme is only described as linear gradients with 10 for cooling and
+    4 for heating (units not printed), with start and end temperatures only in Fig. 3, so no temperature_program
+    is entered. The text names decane without an isomer descriptor and it is entered as n-decane, which
+    is the only decane id in the repository; the curator should confirm. Injection and detector settings
+    as in the pure ODCB method.
+sample:
+  solvent: 1-2-dichlorobenzene
+  concentration_mg_mL: 1.2
+  injection_volume_uL: 200
+  dissolution: Dissolved in 1,2-dichlorobenzene (ODCB), not in the mixed eluent.
+detection:
+- type: elsd
+  settings: PL-ELS 1000; gas flow 1.5 L/min, nebulizer 160 C, evaporator 230 C
+results:
+  elution_order: Oligomers by increasing carbon number; a slight shift to later elution of oligomers above
+    40 carbons relative to pure ODCB.
+  observations: Oligomers C50 to C86 become more visible with the mixture, and up to C114 are identified
+    in the two-column set-up with the 50 mm carbon column.
+pitfalls: The apparent gain in the number of identified oligomers is attributed to detector response,
+  not only to chromatography.
+references:
+- key: ndiripo2021improving
+  locator: Section 3, Fig. 6 and Fig. 9 with captions.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.components

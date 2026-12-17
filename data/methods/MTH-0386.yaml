@@ -1,0 +1,95 @@
+id: MTH-0386
+title: Gradient HPLC of EPDM-g-PMMA grafting products, isooctane to THF on cyano silica with ELSD
+summary: A THF solution of the grafting product is injected onto a short cyano silica cartridge equilibrated
+  in isooctane/THF 99:1 and eluted with a gradient to pure THF. Ungrafted EPDM leaves first, the graft
+  copolymer next as a broad peak, and PMMA last. Evaporative light scattering detection gives a flat baseline
+  and allows quantification.
+analytes:
+- polymer: ethylene-propene-diene-rubber
+  molar_mass_range_kg_mol: null
+  behaviour: Ungrafted rubber is neither precipitated nor adsorbed and elutes first, in the early part
+    of the run.
+- polymer: ethylene-propene-diene-rubber-graft-poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes between EPDM and PMMA as a broad peak, with retention rising with MMA content.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Retained until the THF volume fraction reaches 0.66, elutes last.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: cyano-silica
+    product: Nucleosil 5 CN cartridge
+    vendor: Knauer
+    length_mm: 60
+    id_mm: 4
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 99
+        B: 1
+    - time_min: 1
+      percent:
+        A: 99
+        B: 1
+    - time_min: 7
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: The paper gives a 1 min hold and a linear change to "0 100" within 6 min; the 7 min end time
+    is calculated as hold plus ramp, and the ratio is printed without its separator in the cached text.
+    Particle size comes from the product name "5 CN" and is not stated as a size. The injection volume
+    should stay near 1 percent of the pore volume (about 4 to 7 microlitres for this 0.75 mL column) to
+    avoid sweep-through of unprecipitated polymer.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 5
+  injection_volume_uL: 5
+  dissolution: null
+detection:
+- type: elsd
+  settings: Mass Detector 750 (Zinsser-ACS), temperature setting 75 (unit lost in the cached text), compressed
+    air about 20 L/min at 20 psi.
+- type: dad
+  settings: Built-in diode array detector of the HP 1090, 215 nm trace shown.
+results:
+  elution_order: Ungrafted EPDM, then graft copolymer EPDM-g-MMA, then PMMA homopolymer.
+  observations: With ELSD the three groups are visible and quantifiable. An extra peak at the column total
+    volume is polymer swept through unprecipitated, and it grows with injection volume. The graft and
+    PMMA peaks overlap somewhat.
+pitfalls: Large injection volumes make part of the polymer sweep through with the solvent plug, which
+  UV detection hides behind the solvent peak. ELSD response is non-linear with injected mass.
+references:
+- key: augenstein1990gradientb
+  locator: Experimental part, Gradient HPLC; Results sections on gradient HPLC with UV and ELS detection,
+    Figs. 3 and 6 to 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - sample.injection_volume_uL
+  - dimensions.0.columns.0.particle_um

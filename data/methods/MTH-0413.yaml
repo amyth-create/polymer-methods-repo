@@ -1,0 +1,80 @@
+id: MTH-0413
+title: Polyether surfactants by 15 min linear methanol/water gradient on a C18 column with ESI-MS
+summary: The same surfactant mixture is run on the ODS Hypersil column with a 15 minute linear gradient
+  from 20:80 to 90:10 methanol/water. Separation again follows alkyl chain length, but the gradient causes
+  baseline drift.
+analytes:
+- polymer: fatty-alcohol-ethoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: Separation by alkyl chain length observed in the gradient run.
+- polymer: oligoethylene-glycol-nonylphenyl-ether
+  molar_mass_range_kg_mol: null
+  behaviour: Included in the mixture; no separate result stated.
+- polymer: octanoyl-amide-ethoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: Included in the mixture; no separate result stated.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: HP ODS Hypersil
+    vendor: Hewlett-Packard
+    length_mm: 125
+    id_mm: 4
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 20
+        B: 80
+    - time_min: 15
+      percent:
+        A: 90
+        B: 10
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The gradient is given only as "20:80 to 90:10 MeOH/H2O", read as methanol to water. Temperature
+    is not stated. No chromatogram of the gradient run is shown.
+sample:
+  solvent: methanol
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: dad
+  settings: 210 nm
+- type: ms
+  settings: ESI positive, m/z 100 to 900
+results:
+  elution_order: null
+  observations: Separation by alkyl chain length with baseline drift; the authors advise avoiding the
+    gradient for quantitative work.
+pitfalls: Baseline drift in the gradient makes quantification harder.
+references:
+- key: zhu2003esi
+  locator: Section 2.2 and Section 3.4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.columns.0.vendor

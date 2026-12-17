@@ -1,0 +1,76 @@
+id: MTH-0313
+title: End group separation of polyamide-6,6 at critical conditions, HFIP and 10 mM phosphoric acid on
+  Nucleosil 300-5C18
+summary: Polyamide-6,6 of molar mass about 0.7 to 10 kg/mol is separated by end groups (cyclic, diacid,
+  acid-amine, diamine) at the critical point of its backbone on two C18 columns in series. The eluent
+  is hexafluoroisopropanol with 10 mM phosphoric acid in water, 89.5:10.5 by weight, at 39 degrees C.
+  Amine interaction with the C18 phase gives the baseline separation.
+analytes:
+- polymer: polyamide-6-6
+  molar_mass_range_kg_mol: null
+  behaviour: Cyclic oligomers, diacid chains, acid-amine chains and diamine chains elute as separate groups
+    independent of chain length. The samples shown have Mw 700 (cyclic), 3000 (acid-rich) and 10 000 (amine-rich).
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil 300-5C18
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: null
+    pore_A: 300
+    count: 2
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: hexafluoroisopropanol
+    - label: B
+      solvent: water
+    additives:
+    - name: phosphoric acid
+      amount: 10 mM
+      in: B
+    elution: isocratic
+    isocratic:
+      A: 89.5
+      B: 10.5
+  flow_mL_min: 0.3
+  temperature_C: 39
+  dwell_volume_mL: null
+  notes: The critical point depends on pressure drop, so flow cannot be changed alone. Raising temperature
+    or HFIP content, or lowering flow, moves the system toward exclusion. The paper gives a general optimisation
+    chart (Fig. 7). Mobile phase was premixed.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: uv
+  settings: Diode-array detector; the wavelength for Fig. 3 is not stated (200 nm for Figs. 9 and 10).
+results:
+  elution_order: In Fig. 8c the cyclic structures elute first, then diacid, acid-amine and diamine linear
+    chains.
+  observations: Baseline separation by end group at critical conditions for samples of different end group
+    content.
+pitfalls: Critical conditions disappeared when the flow was lowered and reappeared when a column behind
+  the detector restored the pressure drop. Different pore sizes of Nucleosil C18 need different HFIP content,
+  and a recovery problem was seen on the C8 phase near the cloud point of the polymer.
+references:
+- key: mengerink2002endgroup
+  locator: Section 2, Section 3.1, Fig. 3 and its caption, Fig. 7 and Fig. 8c.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

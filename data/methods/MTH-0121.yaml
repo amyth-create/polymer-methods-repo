@@ -1,0 +1,91 @@
+id: MTH-0121
+title: Separation of PMMA and polystyrene by LC under limiting conditions of desorption on bare silica,
+  THF/toluene 50/50 w/w with toluene barrier
+summary: A narrow zone of toluene, which adsorbs PMMA on bare silica, is injected just ahead of a PMMA
+  and polystyrene mixture dissolved in a 50/50 w/w THF/toluene eluent. Polystyrene is not retained and
+  elutes in size exclusion mode, while PMMA of similar molar mass elutes later behind the barrier, independent
+  of its molar mass.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes after the toluene barrier, independent of molar mass (PMMA 461 kg/mol in the blend
+    of Fig. 7; eight samples in Fig. 5 with most abundant molar masses from 6.5 to 1600 kg/mol available).
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Not held by the barrier, elutes in size exclusion mode at lower retention volume (PS 498
+    kg/mol in Fig. 7).
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: 'Silpearl (column #1)'
+    vendor: Glasswork
+    length_mm: 250
+    id_mm: 4
+    particle_um: 7
+    pore_A: 60
+    count: 1
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: toluene
+    additives:
+    - name: butylated p-crezol
+      amount: 0.02 wt.% in THF immediately after distillation
+      in: A
+    elution: isocratic
+    isocratic:
+      A: 50
+      B: 50
+  flow_mL_min: null
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Barrier liquid: neat toluene (the adsorption promoting liquid), injected as a separate zone
+    immediately before the sample solution in tandem injection, by micro-litre pick-up injection of the
+    autosampler. The paper gives the barrier volume as 20 to 100 uL over its experiments (100 uL for Fig.
+    5, 50 uL for Fig. 6) but not for Fig. 7, and no time delay beyond "immediately before". Pumps ran
+    at 0.5 and 1 mL/min in the paper, without saying which was used for the blend. THF is the desorption
+    promoting component. Eluents were prepared by weighing. The mixture of PMMA 461 kg/mol and PS 498
+    kg/mol was run on column #1, a poorly packed column of low efficiency, which the author uses to show
+    robustness.'
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 50
+  dissolution: Samples were dissolved either in pure toluene or in the eluent; which was used for the
+    blend of Fig. 7 is not stated. Polymer mixtures were made by mixing the original polymer solutions.
+detection:
+- type: elsd
+  settings: Polymer Laboratories PL 1000, used only for retention volumes
+- type: density
+  settings: DDS 70 (Chroma, Graz), monitored the barrier zones
+results:
+  elution_order: Polystyrene first, in size exclusion mode in the interstitial volume, then PMMA behind
+    the toluene barrier at a much higher retention volume.
+  observations: Good repeatability and high sample recovery are stated. Peaks of PMMA were narrower than
+    polystyrene peaks at the baseline. Tandem injection avoids the break-out of excluded PMMA from the
+    barrier that occurs when the barrier is only the sample solvent on a narrow-pore column.
+pitfalls: 'With a narrow-pore packing and the adsorptive solvent used only as the sample solvent, part
+  of the PMMA breaks out of the zone and elutes unretained in size exclusion mode, giving a second peak
+  and distorted LC LCD peaks. The eluent must stay weak: 50 wt.% THF or somewhat more, and the paper states
+  that the authors kept to 50/50.'
+references:
+- key: snauko2005liquidc
+  locator: Section 2.1 to 2.4, Section 3, Figs. 3 to 7, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.concentration_mg_mL

@@ -1,0 +1,107 @@
+id: MTH-0392
+title: Grafting efficiency of PMMA-grafted epoxidized natural rubber by reversed-phase gradient, water,
+  acetonitrile and THF on C18 silica
+summary: Emulsion-grafted ENR50 is separated on a C18 column by a gradient from water/acetonitrile 50/50
+  through acetonitrile to THF. Free PMMA elutes first, then the grafted rubber, then ungrafted ENR50,
+  so the peak areas indicate the grafting efficiency of each sample.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 0.625
+  - 62.6
+  behaviour: PMMA homopolymer elutes first in this gradient, for example PMMA 62.6 kg/mol at 19.0 min.
+- polymer: epoxidized-natural-rubber-graft-poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Grafted rubber elutes between PMMA and ENR50, at about 27.3 min in samples M1, M4 and M5.
+- polymer: epoxidized-natural-rubber
+  molar_mass_range_kg_mol: null
+  behaviour: Ungrafted ENR50 elutes last, at about 29 min.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Symmetry C18
+    vendor: null
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    - label: C
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 50
+        B: 50
+        C: 0
+    - time_min: 12.5
+      percent:
+        A: 0
+        B: 100
+        C: 0
+    - time_min: 37.5
+      percent:
+        A: 0
+        B: 0
+        C: 100
+    - time_min: 40
+      percent:
+        A: 0
+        B: 0
+        C: 100
+    - time_min: 45
+      percent:
+        A: 50
+        B: 50
+        C: 0
+  flow_mL_min: 0.5
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: A Nova-Pak C18 precolumn was used with the Symmetry column. The gradient rows were read from
+    Table I, whose cached text is a flattened list of numbers, so the assignment of values to rows and
+    solvents is a reading; all changes were linear and the total runtime was 60 min. The steps given end
+    at 45 min and the remaining time is not described. Particle size reads "5 m" in the cached text (micro
+    sign lost).
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Rubber precipitated from latex with methanol and dried; only the soluble fraction is analysed.
+detection:
+- type: elsd
+  settings: Polymer Laboratories PL-EMD960, 70 °C, N2 flow 4.9 SLM
+- type: uv
+  settings: Waters 486 tunable absorbance detector present; wavelength not stated for gradient runs
+results:
+  elution_order: BEROL 291 surfactant near 9.7 min, PMMA, grafted ENR50, then ENR50.
+  observations: Samples M1, M4 and M5 show a strong graft peak and little free PMMA, so grafting was efficient;
+    M6, M8 and M10 show mainly free PMMA and ENR50 with only a small shoulder, so grafting was poor.
+pitfalls: Partly insoluble (crosslinked) rubber means only the soluble part is analysed, and microgels
+  give humps in the chromatogram.
+references:
+- key: graef2003use
+  locator: Experimental, Gradient HPLC and Table I; Results, Gradient analysis, Figs. 1 and 3, Table III.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.columns.0.particle_um

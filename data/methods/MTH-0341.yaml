@@ -1,0 +1,74 @@
+id: MTH-0341
+title: Amino end-group separation of PEG at near critical conditions, acetonitrile-water with ammonium
+  acetate on phenyl silica
+summary: PEGs with zero, one or two amino end groups are separated by the number of amino groups at the
+  critical composition for the PEG backbone, with a low ammonium acetate concentration that leaves silanol
+  ion-exchange sites active. Molar mass has no obvious effect on retention.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 1.9
+  - 7.0
+  behaviour: Non-amino PEG elutes first, mono-amino PEG next, bi-amino PEG last, independent of molar
+    mass.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: phenyl-silica
+    product: XB-Phenyl
+    vendor: Welch Materials
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    additives:
+    - name: ammonium acetate
+      amount: 2 mmol/L
+      in: B
+    elution: isocratic
+    isocratic:
+      A: 45
+      B: 55
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Buffer concentration of 2 mmol/L judged optimal; at 7 and 10 mmol/L the end-group separation
+    is lost. The flow rate is from the figure captions. The additive is stated as dissolved in the water
+    before mixing.
+sample:
+  solvent: null
+  concentration_mg_mL: 0.2
+  injection_volume_uL: 20
+  dissolution: Samples in acetonitrile-water 35:65 (volume ratio); acetone as t0 marker.
+detection:
+- type: elsd
+  settings: Drift tube 80 C, spray chamber 50 C, air carrier gas.
+results:
+  elution_order: PEGs without amino groups, then mono-amino PEG, then bi-amino PEGs.
+  observations: Retention times of non-amino PEGs 2k to 6k are nearly identical; amino PEGs elute later
+    and more strongly with lower buffer concentration. At 42 percent acetonitrile molar mass effects appear.
+pitfalls: Higher buffer concentration (7 to 10 mmol/L) removes the end-group separation; the separation
+  depends on ion-exchange sites that vary between columns.
+references:
+- key: wei2016separationb
+  locator: Sections 2.2, 3.1, 3.3 and 3.5, Fig. 9.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

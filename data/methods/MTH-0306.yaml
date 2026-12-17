@@ -1,0 +1,87 @@
+id: MTH-0306
+title: Gradient separation of lower oligostyrenes on silica with an optimised linear dioxane in n-heptane
+  gradient
+summary: Thirty lower oligostyrenes are separated on two silica columns in series with a gradient of dioxane
+  in n-heptane. The initial dioxane content and the gradient volume were chosen by calculation from isocratic
+  retention data so that all neighbouring peaks have a resolution of at least 1.5 in minimum time. A non-linear
+  (curved) gradient shortened the run from 27 to 22 min.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers with 1 to 30 styrene units elute in order of increasing size. Resolution is highest
+    around the 9th and 10th oligomer. The paper identifies the sample as a mixture of thirty lower oligostyrenes,
+    and separately names a polystyrene standard of nominal molar mass 2350.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Separon SGX
+    vendor: Tessek
+    length_mm: 150
+    id_mm: 3.3
+    particle_um: 5
+    pore_A: null
+    count: 2
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-4-dioxane
+    - label: B
+      solvent: n-heptane
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 7
+        B: 93
+    - time_min: 40
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 1
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: 'Optimised linear gradient from Table 2: initial dioxane concentration c0 = 0.07 (7 %), slope
+    B = 0.0232 per mL, gradient volume 40 mL. With the flow of 1 mL/min the volume equals the time. The
+    final composition is not printed in the text; 100 % dioxane at 40 min is my calculation from c0 +
+    B x Vg (0.998). The authors say Vg is only an auxiliary quantity and the real gradient ended about
+    0.5 mL after the last peak (retention volume of the 30th oligomer 25.7 mL, run about 27 min). The
+    optimised non-linear gradient used c0 = 0.01, B = 0.0217, K = 0.58 and Vg = 46 mL in c = (A^(1/K)
+    + B V)^K, with the last peak at 21.3 mL (22 min run); it is not staged as a separate method because
+    the curve is not given as points. Two columns in series, total hold-up volume 2.35 mL. A 5 min reverse
+    gradient and 5 min equilibration followed each run.'
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 5
+  dissolution: Polystyrene standard of nominal molar mass 2350 (Waters) dissolved in dioxane/n-heptane
+    50:50; no concentration given.
+detection:
+- type: dad
+  settings: UV diode-array detector operated at 230 nm, Hewlett-Packard 1090M system
+results:
+  elution_order: Oligostyrenes elute by increasing number of styrene units, first to 30th.
+  observations: Optimised linear gradient resolved all 30 oligomers in about 27 min, the non-linear one
+    in about 22 min, roughly 20 % faster. Peak spacing in normal-phase gradient mode is irregular and
+    depends on the polar solvent.
+pitfalls: The conditions were obtained by calculation from isocratic retention data and the gradient volume
+  is not the real run length. The oligomer series and the 2350 standard are not explicitly connected in
+  the text, so the exact sample behind the 30-peak chromatogram is unclear.
+references:
+- key: jandera1999simultaneous
+  locator: Section 3 (Experimental), Section 4, Table 2 (system II) and Fig. 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient

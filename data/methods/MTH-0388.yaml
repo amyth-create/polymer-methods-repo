@@ -1,0 +1,77 @@
+id: MTH-0388
+title: Stereochemical composition of polylactides by precipitation-redissolution gradient, CHCl3, hexane
+  and THF on silica
+summary: Polylactides injected in chloroform are precipitated on a bare silica column with n-hexane and
+  then eluted by a gradient to THF, with a final step back to chloroform. Retention rises with enantiomeric
+  excess up to about 80 % e.e., so pure PLLA and PDLA elute last and amorphous low-purity samples earlier.
+  Blends of PLAs of different purity separate into their components.
+analytes:
+- polymer: poly-l-lactide
+  molar_mass_range_kg_mol: null
+  behaviour: Pure PLLA (semicrystalline, insoluble in THF as pellets) elutes late in the hexane to THF
+    step, at the same volume as PDLA. Elution volume rises with molar mass below about 10 kg/mol and then
+    levels off.
+- polymer: poly-dl-lactide
+  molar_mass_range_kg_mol: null
+  behaviour: Amorphous, THF-soluble polylactides of lower optical purity elute earlier in the hexane to
+    THF step. Samples below about 80 % enantiomeric excess elute at nearly the same volume.
+goals:
+- blend_separation
+- tacticity_microstructure
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 1000 Å
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 7
+    pore_A: 1000
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: n-hexane
+    - label: C
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+  flow_mL_min: null
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: The gradient (CHCl3, then hexane, then THF, then back to CHCl3) is given only as Fig. 3 and its
+    times and percentages are not in the text, so no gradient steps are entered. The flow rate is not
+    stated. The text names the sequence but gives no step times; read them from Fig. 3 before use.
+sample:
+  solvent: chloroform
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Samples dissolved in CHCl3 (amorphous ones also dissolve in THF after 1 to 2.5 h at room
+    temperature).
+detection:
+- type: elsd
+  settings: ELS 1000, Polymer Laboratories
+results:
+  elution_order: Amorphous PLAs of low optical purity first, then PLAs of higher e.e., pure PLLA and PDLA
+    last at about 21 mL.
+  observations: Elution volume levels off below about 80 % enantiomeric excess. Mixtures of PLLA and PDLA
+    gave an extra peak at about 25 mL, which the authors attribute to stereocomplex formation.
+pitfalls: A simple CHCl3 to THF gradient did not separate by composition, probably because of polar end
+  groups. Pure PLLA and PDLA eluted in the hexane to THF step, not in the final THF to CHCl3 step as expected.
+references:
+- key: li2011chromatographic
+  locator: Section 2.4 for the column and temperature, Section 3 and Figs. 3 to 8 for the gradient and
+    results.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

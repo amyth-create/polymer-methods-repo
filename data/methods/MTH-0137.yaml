@@ -1,0 +1,83 @@
+id: MTH-0137
+title: Three SMMA copolymers on Polygosil silica, 2-2-4-trimethylpentane to pure THF gradient starting at 44 percent
+  THF
+summary: Three copolymers (23.8, 49.5 and 76.2 percent MMA by mass) are injected into an initial eluent
+  of 44 percent THF in 2-2-4-trimethylpentane and eluted by a very flat gradient followed by a steep one. At this
+  start all three are retained and separated; at 45 or 46 percent the first copolymer is lost.
+analytes:
+- polymer: poly-styrene-co-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Samples II, IV, VI (23.8, 49.5, 76.2 percent MMA by mass) are retained and separated at 44
+    percent THF start; the 23.8 percent sample diminished or disappeared with 45 or 46 percent THF, and
+    part of it was not recovered.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Polygosil 60-5
+    vendor: Macherey-Nagel
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 56
+        B: 44
+    - time_min: 10
+      percent:
+        A: 54
+        B: 46
+    - time_min: 16
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Steps are those of the Fig. 5 caption with i = 44 (initial THF content i, then i + 2 percent
+    at 10 min, 100 percent at 16 min). Runs with i = 45 and 46 are the same programme. Gradient slopes
+    of 0.2 and 9.0 percent B per minute are quoted in the text. The caption names equipment HPLC II, whose
+    column compartment is thermostated; no temperature is given for this run, and the general column temperature
+    is printed without a unit. Flow 1 mL/min is the paper's default. The injection volume is garbled in
+    the cached text and is not entered.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Dissolved in THF containing 0.025 percent butylated hydroxytoluene stabiliser.
+detection:
+- type: uv
+  settings: 259 nm
+results:
+  elution_order: Increasing methyl methacrylate content; the first peak elutes at 13.2 min, just after
+    the gradient steepens.
+  observations: Perfect retention and separation at 44 percent initial THF.
+pitfalls: At 45 or 46 percent initial THF the 23.8 percent MMA copolymer is partly or wholly lost, either
+  hidden in the solvent peak or left on the column, which changes the silica activity.
+references:
+- key: glockner1986precipitation
+  locator: Fig. 5 and caption; Results, pp. 517 to 519.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C

@@ -1,0 +1,20 @@
+id: poly-ethylene-oxide-block-poly-lactide
+name: Poly(ethylene oxide)-block-poly(lactide) (PEG-b-PLA)
+abbreviations: []
+synonyms: []
+class: polyester
+architecture: block_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [ethylene-oxide, lactic-acid]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: 5 kg/mol PEG block and 18 kg/mol PLA block by NMR, Mw 22.5 kg/mol by DMF GPC; analysed as self-assembled
+  nanoparticles.
+curation_status: draft

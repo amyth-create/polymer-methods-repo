@@ -1,0 +1,89 @@
+id: MTH-0116
+title: Gradient HPLC of polypropylene stereoisomers on porous graphitic carbon, 1-decanol to 1,2,4-trichlorobenzene,
+  120 to 180 C
+summary: Isotactic, syndiotactic and atactic polypropylene are injected in 1-decanol and eluted by a 10
+  min linear gradient to TCB on Hypercarb at fixed column temperatures between 120 and 180 C. Syndiotactic
+  PP is retained and separates from iPP and aPP, which coelute in part before and after the gradient start.
+analytes:
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: null
+- polymer: syndiotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: null
+- polymer: atactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: null
+goals:
+- tacticity_microstructure
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+    count: 1
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+    - time_min: 35
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'The column temperature was varied in steps and is not a single value: 120 to 180 C (Fig. 4 to
+    8, Tables 2 and 3, which also list 175 C). A 15 to 20 C margin to the boiling point of the adsorption
+    promoting solvent was kept. The gradient runs from 100 percent 1-decanol to 100 percent TCB in 10
+    min (5 mL) after injection, is held for 25 min, then the start conditions are restored; the hold time
+    of 25 min gives the third step. The text calls the volume fraction of TCB, so the basis is read as
+    v/v. The flow rate of 0.5 mL/min is stated for all experiments. Sample dissolution conditions and
+    solvent are not given for the HPLC runs (molar masses were measured from TCB solution at 150 C by
+    SEC). Triplicate runs, error of elution volume 0.01 mL.'
+sample:
+  solvent: null
+  concentration_mg_mL: 1.2
+  injection_volume_uL: 50
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 1000, gas flow 1.5 L/min, nebuliser 160 C, evaporator 270 C
+results:
+  elution_order: Syndiotactic PP elutes last, in the gradient (peak 3.60 to 4.25 mL). Atactic and isotactic
+    PP elute partly before the gradient front and partly just after the start of the gradient.
+  observations: Retention of sPP falls with temperature. The retained fraction of iPP falls from 120 to
+    160 C, and that of aPP rises above 150 C.
+pitfalls: null
+references:
+- key: ndiripo2020retention
+  locator: Section 2.2, Section 3.1, Figs. 4 to 8, Tables 2 and 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

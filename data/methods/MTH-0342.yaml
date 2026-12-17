@@ -1,0 +1,70 @@
+id: MTH-0342
+title: Amino end-group separation of PEG at near critical conditions, acetonitrile-water with ammonium
+  acetate on C18 silica
+summary: Same approach as on the phenyl column, using a Shodex C18 column at the critical composition
+  for PEG. Non-, mono- and bi-amino PEGs are separated by end group without obvious molar mass effect.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 1.9
+  - 7.0
+  behaviour: Separated by the number of amino end groups.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Shodex-C18
+    vendor: Showa Denko
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    additives:
+    - name: ammonium acetate
+      amount: 2 mmol/L
+      in: B
+    elution: isocratic
+    isocratic:
+      A: 40
+      B: 60
+  flow_mL_min: 0.5
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: The 25 C is stated for the 40 percent acetonitrile near-critical condition in Section 3.3; flow
+    rate from the Fig. 10 caption.
+sample:
+  solvent: null
+  concentration_mg_mL: 0.2
+  injection_volume_uL: 20
+  dissolution: Samples in acetonitrile-water 35:65 (volume ratio).
+detection:
+- type: elsd
+  settings: Drift tube 80 C, spray chamber 50 C, air carrier gas.
+results:
+  elution_order: null
+  observations: Separation by number of amino groups without an obvious molar mass effect.
+pitfalls: Ion-exchange sites on this column are active only at buffer concentrations of 2 mmol/L or lower
+  according to the alpha(A/P) values.
+references:
+- key: wei2016separationb
+  locator: Sections 3.1, 3.3 and 3.5, Fig. 5 and Fig. 10.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

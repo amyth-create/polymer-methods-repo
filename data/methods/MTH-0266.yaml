@@ -1,0 +1,102 @@
+id: MTH-0266
+title: Gradient HPLC of DMA and MMA block copolymers and precursor homopolymer, isooctane to THF on a
+  cyano column with ELSD
+summary: A linear isooctane to THF gradient on a short cyano cartridge column separates poly(decyl methacrylate)
+  and poly(methyl methacrylate) homopolymers from their block copolymers. The homopolymer content is quantified
+  by ELSD calibration to give the block yield. The block copolymer is retained according to the length
+  of its MMA block rather than its overall composition.
+analytes:
+- polymer: poly-decyl-methacrylate-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes later than statistical copolymers of the same composition, at a higher THF fraction.
+    Retention follows the length of the MMA block. Precursor homopolymer elutes as a separate smaller
+    peak.
+- polymer: poly-decyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Soluble in isooctane, retained by adsorption, and elutes early in the gradient as a sharp
+    peak at a retention time of about 2.8 min for a 5 g/L sample.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Not soluble in isooctane; elutes later than PDMA, with solubility an important contribution
+    to retention.
+goals:
+- block_copolymer_analysis
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: cyano-silica
+    product: Nucleosil 5 CN
+    vendor: Knauer
+    length_mm: 60
+    id_mm: 4
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 99
+        B: 1
+    - time_min: 1
+      percent:
+        A: 99
+        B: 1
+    - time_min: 9
+      percent:
+        A: 19
+        B: 81
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Gradient is 99:1 isooctane to THF held for 1 min, then linear to 19:81 within 8 min. The end
+    time of 9 min is calculated from the stated hold and ramp. The column temperature is printed in garbled
+    form in the cached text and is left empty. Delay times about 1.05 min for the DAD and 1.18 min for
+    the ELSD. Column also run on silica for comparison. Injection volumes above 5 µL gave sweep-through
+    peaks.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 5
+  injection_volume_uL: 5
+  dissolution: null
+detection:
+- type: elsd
+  settings: Zinsser-ACS Mass Detector 750, about 20 L/min compressed air at 20 psi, temperature setting
+    75 with the unit lost in the cached text
+- type: dad
+  settings: Hewlett Packard 1090 built-in diode array; poor for PDMA because the baseline rises with THF
+results:
+  elution_order: Retention rises with the MMA content of the copolymer. PDMA elutes first and PMMA last.
+    In block copolymer samples the PDMA or PMMA precursor shows as a smaller extra peak.
+  observations: Homopolymer fraction of one DMA-b-MMA sample (75:25 mol-%) was 0.106 by weight, giving
+    a block yield of 0.878. Mixtures of block copolymers showed no change in peak position, which argued
+    against aggregation.
+pitfalls: Block copolymers can aggregate into micelles in a solvent for only one block, which would hide
+  homopolymer. Injection volume above 5 µL caused part of the sample to elute early. UV detection is unsuitable
+  for these polymers with THF in the gradient.
+references:
+- key: augenstein1990gradient
+  locator: Experimental part, gradient HPLC paragraph (p. 2153); Figs. 2, 3, 6 to 9 and Tab. 4; Gradient
+    elution sections, pp. 2158 to 2166.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.product
+  - dimensions.0.temperature_C
+  - sample.injection_volume_uL
+  - detection.0.settings

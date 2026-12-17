@@ -1,0 +1,88 @@
+id: MTH-0039
+title: Ethylene oxide block length of poloxamers at critical conditions of the propylene oxide block,
+  acetone-water on a silica-based poly(ethylene glycol) phase
+summary: On a silica-based phase with attached poly(ethylene glycol) chains the propylene oxide unit is
+  at its critical point in acetone-water with about 45 wt% acetone, and the block copolymers elute like
+  poly(ethylene glycol)s of the molar mass of their ethylene oxide blocks. The column resolves the low
+  molar mass range better than the poly(divinylbenzene) column and suits samples with short propylene
+  oxide blocks. Weight-average molar masses of the ethylene oxide blocks were taken from these runs.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes at the position of poly(ethylene glycol) with the molar mass of its ethylene oxide
+    blocks.
+- polymer: poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolymer elutes roughly at the void volume, almost together with the water peak.
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolymer elutes in size exclusion mode.
+goals:
+- block_copolymer_analysis
+- blend_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: peg-silica
+    product: Discovery HS-PEG
+    vendor: Supelco
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 120
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 44.52
+      B: 55.48
+  flow_mL_min: 0.5
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: The block copolymers were run at 44.52 wt% acetone (Figs. 6 and 7, Table 4). The homopolymer
+    chromatograms of Fig. 5 were run at 45.58 wt% acetone, and a footnote of Table 4 gives 44 %. Mobile
+    phases were mixed by mass and checked by density measurement. Injection through a 50 µL loop on the
+    system with the refractive index detector and through a 20 µL loop on the system with the evaporative
+    light scattering detector. Both systems carried the DDS70 density detector.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: ri
+  settings: Bischoff 8110, coupled to the DDS70 density detection system (Fig. 6)
+- type: elsd
+  settings: SEDEX 45, nitrogen, 1.0 bar at the nebulizer, evaporator 30 °C (Fig. 7)
+results:
+  elution_order: Block copolymers by falling size of the ethylene oxide blocks, then poly(propylene glycol)
+    at the void volume.
+  observations: The evaporative light scattering traces show that the EO-PO-EO samples contain no poly(propylene
+    glycol). Only the PO-EO-PO sample reaches into the region where it would elute, and that sample contains
+    traces of it. Shoulders on two samples are attributed to diblock copolymer or to a bimodal starting
+    material.
+pitfalls: With refractive index detection a peak at the void volume can be poly(propylene glycol) or a
+  solvent peak from preferential solvation, so the homopolymer has to be checked with the evaporative
+  light scattering detector, which gives broader peaks. Higher poly(propylene glycol)s are not soluble
+  in this eluent. Averages are distorted by the poor separation below a molar mass of 1000. The sample
+  solvent and the concentration for these runs are not stated.
+references:
+- key: trathnigg2005characterization
+  locator: Section 3 for system, column, flow and temperature. Section 4 with Figs. 4 to 7 and Table 4
+    for the separation.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

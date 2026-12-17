@@ -1,0 +1,98 @@
+id: MTH-0221
+title: Oligomer and end-group fingerprint of co-polyester resin by GPEC, THF-water 35:65 to 85:15 on Nova-Pak
+  C18
+summary: Laboratory polyester resins made from adipic acid, isophthalic acid and dipropoxylated bisphenol
+  A are resolved into about twenty oligomers by a linear THF-water gradient at 1 %/min on a Nova-Pak C18
+  column. In the low-molar-mass range the oligomers are also split by end groups, so the chromatogram
+  serves as a fingerprint and gives oligomer distribution and average molar masses.
+analytes:
+- polymer: poly-adipate-isophthalate-bisphenol-a-dipropoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: Sample PE1, about twenty oligomers resolved. At low molar mass the species with none, one
+    and two acid end groups appear as repeating three-peak patterns; the authors assign these peaks by
+    comparison with the diol monomer, PE4 and a sodium-salt extract.
+- polymer: poly-bisphenol-a-dipropoxylate-adipate
+  molar_mass_range_kg_mol: null
+  behaviour: Sample PE4, homopolyester, fewer peaks than the copolyester PE1.
+- polymer: poly-bisphenol-a-dipropoxylate-maleate
+  molar_mass_range_kg_mol: null
+  behaviour: Sample PE5, homopolyester, fewer peaks than the copolyester PE1.
+goals:
+- oligomer_separation
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: NovaPak C18
+    vendor: Waters
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: 4
+    pore_A: 60
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    additives:
+    - name: acetic acid
+      amount: 200 uL per litre of each solvent
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 35
+        B: 65
+    - time_min: 50
+      percent:
+        A: 85
+        B: 15
+  flow_mL_min: 1.0
+  temperature_C: 35
+  dwell_volume_mL: 4.0
+  notes: The 50 min end time is calculated from the stated steepness of 1 %/min over 35 to 85 % THF; Fig.
+    5 states 0 to 50 min for the same gradient. The Fig. 5 caption prints the start as 35 to 85 (a typing
+    error for 35:65), while Figs. 1 and 2 give 35:65 and this is used. Column lengths of 75, 150 and 300
+    mm (all 3.9 mm i.d.) were compared with gradient time scaled to column length. The particle size is
+    printed as dp=4 mm in the text, read as 4 um. Pore size printed as 60 A. Solvents were mixed by the
+    pump, with no premixes.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 40
+  injection_volume_uL: 10
+  dissolution: Injection volume above 10 uL gave extra band broadening (sample solvent effect); no effect
+    of load up to 1 mg.
+detection:
+- type: uv
+  settings: 277 nm, Waters variable wavelength detector 484, at the absorption maximum of the diol
+results:
+  elution_order: Oligomers elute in order of increasing number of repeat units; at low molar mass peak
+    groups follow the order of none, one, then two acid end groups, with the diol monomer first.
+  observations: About 20 oligomers resolved for PE1 at 1 %/min. Steeper gradients resolve fewer (12 at
+    3 %/min), slower ones (0.2 %/min) add little. A longer column improves only the low-molar-mass region.
+    Higher temperature moves the distribution to shorter retention and sharpens peaks. A linear relation
+    between percent solvent at elution and 1/sqrt(M) gave Mw in agreement with absolute methods.
+pitfalls: Injection volumes above 10 uL broaden early peaks, and 50 uL distorts them. Fresh THF is needed
+  because aged THF gives small interfering peaks. Retention shifts slightly with a new column, so a reference
+  sample is run in each sequence. THF is the only possible strong solvent since the high-molar-mass parts
+  are insoluble in methanol and acetonitrile.
+references:
+- key: philipsen1996characterization
+  locator: Sections 2.1, 2.3 to 2.5 and 3, Figs. 1 and 5, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - dimensions.0.mobile_phase.gradient

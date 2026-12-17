@@ -1,0 +1,80 @@
+id: MTH-0132
+title: Polystyrene held behind a neat methanol barrier on silica monoliths, toluene/methanol 85:15 eluent,
+  LC LCI
+summary: Narrow and broad polystyrenes are injected behind a 100 uL pulse of neat methanol into a tandem
+  of two silica monoliths with toluene/methanol 85:15 by weight. The barrier holds back polystyrene of
+  about 100 to 2000 kg/mol so that it elutes at a retention volume independent of molar mass, while the
+  lowest molar masses partly break through.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 100
+  - 2000
+  behaviour: Held back by the methanol barrier between about 100 and 2000 kg/mol; a 9 kg/mol PS and the
+    low molar mass part of a broad PS partly break through.
+goals:
+- molar_mass_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Chromolith Performance SI / Chromolith SI
+    vendor: Merck
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: null
+    count: 2
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: toluene
+    - label: B
+      solvent: methanol
+    elution: isocratic
+    isocratic:
+      A: 85
+      B: 15
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Barrier: 100 uL of neat methanol injected first, sample within one second (volume printed as
+    mL with the micro sign lost). Injected sample volumes 20, 50, 100 and 200 uL were compared in Fig.
+    2; Fig. 5 used 20 uL with 2 to 50 mg/mL. Flow 1 mL/min is the default stated for the paper. Samples:
+    PS of 9 and 498 kg/mol and a broad PS (Mw 180, Mn 67 kg/mol). Without the barrier PS elutes by exclusion
+    in this eluent (Fig. 3).'
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Polystyrene dissolved and injected in the eluent (Fig. 3 caption). Concentration and volume
+    vary between figures.
+detection:
+- type: ri
+  settings: Erma ERC 7515A differential refractometer, or
+- type: elsd
+  settings: Eurosep DDL-21; the paper does not say which detector was used for these figures
+results:
+  elution_order: Barrier-held PS elutes at about the same retention volume whatever its molar mass; unhindered
+    chains elute earlier by exclusion.
+  observations: Even 0.67 kg/mol PS was largely stopped by neat methanol, which the author cannot explain.
+    At 5 wt% concentration a barrier of 100 uL still slowed most of the PS.
+pitfalls: Break-through of low and of very high molar mass PS; the small mesopore volume (about 0.7 mL
+  for the peaks of unretained polymer in two monoliths) limits the preparative use.
+references:
+- key: berek2007liquid
+  locator: Section Liquid Chromatography Under Limiting Conditions of Insolubility, Figs. 2, 3 and 5;
+    Experimental Part.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.notes

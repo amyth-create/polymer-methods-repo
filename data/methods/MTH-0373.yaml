@@ -1,0 +1,84 @@
+id: MTH-0373
+title: LCCC of polyMA-polystyrene block copolymers at the critical point of poly(methyl acrylate), MEK
+  and cyclohexane on bare silica
+summary: At the critical composition of polyMA on bare silica the polyMA block is chromatographically
+  invisible and the block copolymers elute in size exclusion order of their polystyrene block, well separated
+  from the polyMA-Br macroinitiator. Polystyrene block molar mass is read from a polystyrene calibration,
+  and star-star coupling products are resolved.
+analytes:
+- polymer: poly-methyl-acrylate-block-polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Linear copolymer eluted at 4.50 mL against 5.37 mL for the polyMA-Br macroinitiator, and
+    the 3-arm star copolymer at 4.40 mL, with a star-star coupling product at 4.16 mL. Retention volumes
+    for copolymers with the same polystyrene block and different polyMA block were unchanged, which the
+    authors read as invisibility of polyMA over the range tested.
+goals:
+- block_copolymer_analysis
+- molar_mass_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 100-5
+    vendor: Macherey & Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: 5
+    pore_A: 100
+  - stationary_phase: bare-silica
+    product: Nucleosil 300-5
+    vendor: Macherey & Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-butanone
+    - label: B
+      solvent: cyclohexane
+    elution: isocratic
+    isocratic:
+      A: 86
+      B: 14
+  flow_mL_min: 0.5
+  temperature_C: 32
+  dwell_volume_mL: null
+  notes: The text says "2 sets of" columns for each pore size, which is read as one column of each pore
+    size, so the count is not given. The micro and degree signs are lost in the cached text.
+sample:
+  solvent: null
+  concentration_mg_mL: 2
+  injection_volume_uL: 5
+  dissolution: Dilute solutions in 25 vol-% cyclohexane in MEK.
+detection:
+- type: elsd
+  settings: Polymer Laboratories PL-ELS 1000, nitrogen flow 1.2 L/min, evaporator temperature 90 C
+results:
+  elution_order: Copolymer with the longer polystyrene block elutes earlier. Copolymer before polyMA-Br
+    macroinitiator.
+  observations: Polystyrene block molar mass of the linear copolymer from calibration was Mn 5.1 kg/mol,
+    against 4.9 kg/mol by SEC. Retention volume of the polystyrene-Br macroinitiator and copolymers with
+    a fixed polystyrene length was about 4.32 mL for linear and 4.41 mL for 3-arm star systems.
+pitfalls: Invisibility of the polyMA block was shown only for Mn,polyMA up to about 5 times Mn,polySt.
+  The authors note others reported an effect of the invisible block with larger pores.
+references:
+- key: gao2006characterization
+  locator: Experimental, LCCC for PolyMA. Results, pp. 1711 to 1715, Figs. 1 to 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.columns.0.particle_um
+  - dimensions.0.columns.1.particle_um
+  - sample.injection_volume_uL

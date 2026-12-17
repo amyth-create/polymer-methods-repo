@@ -1,0 +1,15 @@
+id: berek2016critical
+type: journal_article
+title: Critical assessment of “critical” liquid chromatography of block copolymers
+authors:
+- Berek, D.
+year: 2016
+container: Journal of Separation Science
+volume: '39'
+pages: 93-101
+doi: 10.1002/jssc.201500956
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives int-poly-methyl-methacrylate-078, int-polystyrene-139. Not entered: The paper is mostly a review of difficulties in critical-condition LC of block copolymers and cites other work for conditions. Only the two experimental examples are staged as records; no complete method is described."

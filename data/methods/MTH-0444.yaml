@@ -1,0 +1,94 @@
+id: MTH-0444
+title: Group separation of PEG 20 000 and PEG 35 000 by temperature gradient on C18, acetonitrile-THF-water,
+  ELSD
+summary: PEG 20 000 extracted into water from LDPE is concentrated on a short C18 enrichment column, back-flushed
+  and separated from PEG 35 000 (internal standard) on a packed capillary C18 column. Retention of PEG
+  rises with temperature, so a falling two-step temperature programme at constant acetonitrile-THF-water
+  eluent separates the high molar mass groups.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 16
+  - 35
+  behaviour: PEG 20 000 (stated Mr 16 000 to 24 000) and PEG 35 000 are resolved to baseline as groups,
+    not as oligomers. The 16 to 35 kg/mol range is the nominal span of the two PEGs in the LDPE method.
+    The PEG 20 000 peak shows a shoulder that the authors attribute to its oligomer distribution.
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Kromasil C18 100 Å, packed in house
+    vendor: Eka Chemicals
+    length_mm: 100
+    id_mm: 0.5
+    particle_um: 3.5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    - label: C
+      solvent: water
+    elution: temperature_gradient
+    isocratic:
+      A: 40
+      B: 5
+      C: 55
+  flow_mL_min: 0.02
+  temperature_C: null
+  temperature_program:
+  - time_min: 0
+    temperature_C: 68
+  - time_min: 8.67
+    temperature_C: 55
+  - time_min: 11.67
+    temperature_C: 55
+  - time_min: 18.33
+    temperature_C: 45
+  - time_min: 19.33
+    temperature_C: 45
+  dwell_volume_mL: null
+  notes: 'Temperature programme of Fig. 3 and the abstract: 68 °C, ramp of -1.5 °C/min to 55 °C, hold
+    3 min, ramp of -1.5 °C/min to 45 °C, hold 1 min. The times are calculated from the stated ramp rate
+    (13 K and 10 K) and holds; the paper gives no explicit initial hold. Loading of the sample ran on
+    a separate 3 cm enrichment column (0.5 mm i.d., same C18 material, outside the oven) with acetonitrile-water
+    3:97 v/v at 0.075 mL/min for 3 min, then the enrichment column was back-flushed onto the analytical
+    column by column switching. The paper also separates a mixture of PEG 4000, 8000, 10 000, 20 000 and
+    35 000 with a different programme (75 °C for 1 min, then -1.5 °C/min to 47 °C, Fig. 2); its eluent
+    is not restated for that figure, so it is not staged as its own method.'
+sample:
+  solvent: water
+  concentration_mg_mL: null
+  injection_volume_uL: 100
+  dissolution: About 1 g LDPE with PEG 35 000 internal standard was refluxed in 25 mL toluene at 110 °C
+    for 20 to 30 min, cooled, shaken with 25 mL water, the water phase was filtered through 0.2 µm and
+    100 µL loaded.
+detection:
+- type: elsd
+  settings: Alltech Varex MKIII modified for low flow, nebulizer gas 2.2 L/min, drift tube 105 °C
+results:
+  elution_order: Lower molar mass PEGs elute before higher ones in the mixture of five PEGs; PEG 20 000
+    elutes before PEG 35 000.
+  observations: Recovery of PEG 20 000 from LDPE was 65.1 % (RSD 2.8 %), mass limit of detection 1.25
+    µg, linear over 25 to 125 µg/mL, run time 20 min.
+pitfalls: Silica C18 degrades in aqueous eluent at high temperature, so the authors kept the column at
+  or below 75 °C. The aqueous loading eluent contained 3 % acetonitrile to avoid collapse of the C18 chains.
+references:
+- key: skuland2003determination
+  locator: Abstract, Sections 2.2 and 2.4, Section 3.1 to 3.3, Fig. 3 caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

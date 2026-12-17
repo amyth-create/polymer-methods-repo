@@ -1,0 +1,20 @@
+id: poly-vinyl-butyral
+name: Poly(vinyl butyral-co-vinyl alcohol-co-vinyl acetate) (PVB)
+abbreviations: []
+synonyms: []
+class: vinyl
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [vinyl-butyral, vinyl-alcohol, vinyl-acetate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Random terpolymer of vinyl butyral, vinyl alcohol and residual vinyl acetate; commercial PVB has
+  about 10 to 30 percent vinyl alcohol.
+curation_status: draft

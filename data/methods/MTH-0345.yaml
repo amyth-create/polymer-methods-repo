@@ -1,0 +1,113 @@
+id: MTH-0345
+title: Gradient RP-HPLC of Alftalat 3352 polyester oligomers on C18 silica, modified acetonitrile-THF-aqueous
+  acetic acid gradient system II
+summary: A modified gradient with a higher initial acetonitrile content and a slower rise improves the
+  baseline resolution of Alftalat 3352 to about thirty oligomers. Detection by ELSD is used for the fingerprint.
+analytes:
+- polymer: alftalat-3352-polyester
+  molar_mass_range_kg_mol: null
+  behaviour: About thirty oligomers baseline resolved.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil 5C18
+    vendor: Macherey-Nagel
+    length_mm: 125
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    - label: C
+      solvent: water
+    - label: D
+      solvent: acetic-acid
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 80
+        B: 5
+        C: 14
+        D: 1
+    - time_min: 30
+      percent:
+        A: 94
+        B: 5
+        C: 0
+        D: 1
+    - time_min: 50
+      percent:
+        A: 89
+        B: 10
+        C: 0
+        D: 1
+    - time_min: 75
+      percent:
+        A: 79
+        B: 20
+        C: 0
+        D: 1
+    - time_min: 90
+      percent:
+        A: 79
+        B: 20
+        C: 0
+        D: 1
+    - time_min: 91
+      percent:
+        A: 80
+        B: 5
+        C: 14
+        D: 1
+    - time_min: 110
+      percent:
+        A: 80
+        B: 5
+        C: 14
+        D: 1
+  flow_mL_min: 1.5
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Gradient is Table 2 as read from OCR text (a 30 min entry printed as 3O). The degree sign of
+    the temperature was lost; Fig. 5 caption gives 40 as well. Column D is the 50 percent w/v acetic acid
+    stock.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 50
+  injection_volume_uL: 10
+  dissolution: Solutions of 5 percent w/v in THF.
+detection:
+- type: elsd
+  settings: Sedex 45; nebulisation chamber 40 (unit lost in text), nitrogen 4.5 L/min.
+- type: uv
+  settings: 230 nm, same resolution as ELSD but with baseline drift from THF.
+results:
+  elution_order: null
+  observations: Alftalat 3352, about thirty oligomers resolved to baseline in the ELSD trace.
+pitfalls: null
+references:
+- key: rissler1997separation
+  locator: Section 2.3, Table 2, Section 3, Fig. 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.mobile_phase.gradient
+  - detection.0.settings

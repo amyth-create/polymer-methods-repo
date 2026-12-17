@@ -1,0 +1,19 @@
+id: netopilik2021fast
+type: journal_article
+title: Fast and efficient single step liquid chromatography separation of parent homopolymers from block
+  copolymers
+authors:
+- Netopilík, M.
+- Janata, M.
+- Trhlíková, O.
+- Berek, D.
+year: 2021
+container: Journal of Chromatography A
+volume: '1653'
+pages: '462441'
+doi: 10.1016/j.chroma.2021.462441
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0232, int-polystyrene-102, int-poly-2-vinylpyridine-005, int-polystyrene-block-poly-2-vinylpyridine-001, int-polystyrene-103. Not entered: SEC runs of the block copolymers in neat DMF on PLgel (Fig. 4) are size exclusion only and were not staged."

@@ -1,0 +1,21 @@
+id: poly-butylene-oxide-block-poly-ethylene-oxide-block-poly-butylene-oxide
+name: Poly(butylene oxide)-block-poly(ethylene oxide)-block-poly(butylene oxide)
+abbreviations: []
+synonyms: []
+class: polyether
+architecture: block_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [butylene-oxide, ethylene-oxide]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Water-initiated, hydroxyl-terminated triblock diol found as an impurity in the diblock product
+  and confirmed with a synthesised reference. The paper writes PBO-PEO-PBO in most places and PEO-PBO-PEO
+  once in Section 3.2.
+curation_status: draft

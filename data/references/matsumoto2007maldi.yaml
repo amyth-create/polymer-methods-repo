@@ -1,0 +1,18 @@
+id: matsumoto2007maldi
+type: journal_article
+title: MALDI-TOFMS Characterization of Polystyrene Oligomer Fractionated by Temperature Gradient Interaction
+  Chromatography
+authors:
+- MATSUMOTO, H.
+- KAWAI, T.
+- TERAMACHI, S.
+year: 2007
+container: KOBUNSHI RONBUNSHU
+volume: '64'
+pages: 735-739
+doi: 10.1295/koron.64.735
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0496. Not entered: No behaviour record: only a temperature gradient at fixed composition. Mass spectra and the 45 mass-unit shift are not entered."

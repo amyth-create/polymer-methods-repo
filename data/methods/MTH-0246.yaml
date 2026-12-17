@@ -1,0 +1,67 @@
+id: MTH-0246
+title: Purity check of cyclic polystyrene at its own critical point, THF and n-hexane on bare silica at
+  58.3 C
+summary: The same analytical bare silica column and THF/n-hexane 41/59 eluent at 58.3 C, the critical
+  point of cyclic polystyrene. Linear contaminants elute earlier in size exclusion order, which gave higher
+  resolution from the cyclic peak for samples below 10 kg/mol.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3.3
+  - 13.4
+  behaviour: Cyclic chains elute independent of molar mass, linear chains earlier in size exclusion order.
+goals:
+- branching_topology
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 50
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-hexane
+    elution: isocratic
+    isocratic:
+      A: 41
+      B: 59
+  flow_mL_min: 0.5
+  temperature_C: 58.3
+  dwell_volume_mL: null
+  notes: Same system as at 44.0 C with only the temperature raised.
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 100
+  dissolution: null
+detection:
+- type: uv
+  settings: 260 nm, Younglin UV7300
+results:
+  elution_order: Linear contaminants and precursors first, cyclic polystyrene last.
+  observations: Calculated resolution between cyclic and linear peaks was about 3.0 for all molar masses,
+    against 2.0 to 2.95 at the linear critical point (Table 1).
+pitfalls: Cyclic dimers may not be separated from monocyclic chains at this condition, according to the
+  authors.
+references:
+- key: gao2018preparation
+  locator: Section 3, Fig. 3, Fig. 6b, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,20 @@
+id: farsang2019analysis
+type: journal_article
+title: Analysis of Non-Ionic Surfactant Triton X-100 Using Hydrophilic Interaction Liquid Chromatography
+  and Mass Spectrometry
+authors:
+- Farsang, E.
+- Gaál, V.
+- Horváth, O.
+- Bárdos, E.
+- Horváth, K.
+year: 2019
+container: Molecules
+volume: '24'
+pages: '1223'
+doi: 10.3390/molecules24071223
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0529. Not entered: Isocratic runs at 50 to 96 percent acetonitrile are mentioned but their results are not shown, so no behaviour records. The fitted retention parameters (kw, S1, S2) are in figures."

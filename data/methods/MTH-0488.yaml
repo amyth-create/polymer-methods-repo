@@ -1,0 +1,113 @@
+id: MTH-0488
+title: Reversed-phase gradient UHPLC of PEG 3000, water to acetonitrile on a C18 column, charged aerosol
+  detection (vendor note)
+summary: 'A card in a vendor applications notebook, headed characterization of PEG 3000. A shallow multi-segment
+  gradient from 6 to 33 % acetonitrile in water over 43 minutes on a short sub-2-micrometre C18 column.
+  The card shows a chromatogram but does not say in words what is resolved.'
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: PEG 3000 standard, 29 micrograms on column. What is resolved is shown only in the figure.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: UHPLC C18 (product not named)
+    vendor: null
+    length_mm: 50
+    id_mm: 2.1
+    particle_um: 1.7
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 94
+        B: 6
+    - time_min: 1
+      percent:
+        A: 88
+        B: 12
+    - time_min: 3
+      percent:
+        A: 83
+        B: 17
+    - time_min: 12
+      percent:
+        A: 74
+        B: 26
+    - time_min: 17
+      percent:
+        A: 72.5
+        B: 27.5
+    - time_min: 25
+      percent:
+        A: 71.5
+        B: 28.5
+    - time_min: 32
+      percent:
+        A: 70.5
+        B: 29.5
+    - time_min: 43
+      percent:
+        A: 67
+        B: 33
+    - time_min: 47
+      percent:
+        A: 50
+        B: 50
+    - time_min: 48
+      percent:
+        A: 20
+        B: 80
+    - time_min: 49
+      percent:
+        A: 20
+        B: 80
+    - time_min: 50
+      percent:
+        A: 94
+        B: 6
+  flow_mL_min: 0.6
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: The card names the column only as UHPLC C18, 1.7 um, 2.1 x 50 mm, without product, vendor or
+    pore size. Mobile phase A is deionised water.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: 29 micrograms on column. The blank is distilled water; the sample solvent is not stated.
+detection:
+- type: cad
+  settings: null
+results:
+  elution_order: null
+  observations: The chromatogram runs to 50 minutes. Nothing about resolution or elution order is stated
+    in words.
+pitfalls: null
+references:
+- key: thermofisher2019surfactants
+  locator: Card "Characterization of PEG 3000", nonionic surfactants section.
+evidence: vendor_note
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-24'
+  extractor: Claude, from the text of the vendor's notebook PDF, read without the quote-checking script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - goals
+  - dimensions.0.columns.0.stationary_phase

@@ -1,0 +1,180 @@
+polymer: poly-n-butyl-acrylate
+records:
+  - id: int-poly-n-butyl-acrylate-001
+    stationary_phase: bare-silica
+    column: {product: Si-300 + Si-1000 (two-column set), vendor: Knauer, length_mm: 250, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 15.5}, {solvent: cyclohexane, percent: 84.5}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical point of adsorption of poly(butyl acrylate) on silica, established with narrow
+      standards and used as the first dimension of the 2D separation. PBA eluted at about 5 mL.
+      The paper does not state the temperature, flow rate or the range of molar masses of the
+      standards.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: adrian2000two, locator: "Section 2.2, 2.3 and Section 3, Fig. 1 caption."}
+
+  - id: int-poly-n-butyl-acrylate-002
+    stationary_phase: sec-packing-unspecified
+    column: {product: Proteema, vendor: PSS Polymer Standards Service GmbH, length_mm: null, id_mm: 8, particle_um: 3, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: 35
+    regime: exclusion
+    observation: >-
+      Poly(n-butyl acrylate) of Mn 51.6 kg/mol elutes by size exclusion in isocratic THF at a
+      retention volume similar to PMMA and poly(tert-butyl acrylate), so the three cannot be
+      separated by SEC.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: schollenberger2011size, locator: "Section 3.1; Fig. 1 caption; Table 1."}
+
+  - id: int-poly-n-butyl-acrylate-003
+    stationary_phase: bare-silica
+    column: {product: 'Hypersil silica, laboratory packed', vendor: Shandon, length_mm: 150, id_mm: 4.6, particle_um: 3, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 6.6}, {solvent: dichloromethane, percent: 93.4}]
+      percent_is_approximate: true
+      additives: [{name: acetic acid, amount: 0.5 %}]
+    temperature_C: 55
+    regime: critical
+    observation: >-
+      Near-critical composition for non-functional PnBA, found as the crossing point of
+      retention time against ACN content for samples of different molar mass (Fig. 1a). The
+      authors call the point near-critical and give a typical error of about 0.3 % in
+      composition. Acetic acid at 0.5 % is in the eluent. The sentence gives the ACN share in
+      DCM, so DCM is taken as the remainder, and the acid is listed as an additive.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: jiang2004separation, locator: "Section 3.1, p. 125 (text), Fig. 1a, Table 3."}
+
+  - id: int-poly-n-butyl-acrylate-004
+    stationary_phase: bare-silica
+    column: {product: 'Hypersil silica, laboratory packed', vendor: Shandon, length_mm: 150, id_mm: 4.6, particle_um: 3, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 5.8}, {solvent: dichloromethane, percent: 94.2}]
+      percent_is_approximate: true
+      additives: [{name: acetic acid, amount: 0.5 %}]
+    temperature_C: 55
+    regime: critical
+    observation: >-
+      Near-critical composition for PnBA chains carrying one carboxyl end group
+      (monofunctional), from Fig. 1b. It differs from the non-functional and difunctional
+      series, which the authors call unusual and relate to theory for strongly attracting end
+      groups. DCM is taken as the remainder.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: jiang2004separation, locator: "Section 3.1, p. 125 (text), Fig. 1b, Table 3."}
+
+  - id: int-poly-n-butyl-acrylate-005
+    stationary_phase: bare-silica
+    column: {product: 'Hypersil silica, laboratory packed', vendor: Shandon, length_mm: 150, id_mm: 4.6, particle_um: 3, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 5.5}, {solvent: dichloromethane, percent: 94.5}]
+      percent_is_approximate: true
+      additives: [{name: acetic acid, amount: 0.5 %}]
+    temperature_C: 55
+    regime: critical
+    observation: >-
+      Near-critical composition for PnBA chains with two carboxyl end groups (difunctional),
+      from Fig. 1c. The text gives the same value for 55 degrees C in a later comparison with 25
+      degrees C. DCM is taken as the remainder.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: jiang2004separation, locator: "Section 3.1, pp. 125-126, Fig. 1c, Table 3."}
+
+  - id: int-poly-n-butyl-acrylate-006
+    stationary_phase: bare-silica
+    column: {product: 'Hypersil silica, laboratory packed', vendor: Shandon, length_mm: 150, id_mm: 4.6, particle_um: 3, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 6.7}, {solvent: dichloromethane, percent: 93.3}]
+      percent_is_approximate: true
+      additives: [{name: acetic acid, amount: 0.5 %}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Approximate critical composition for difunctional (two COOH) PnBA at 25 degrees C, quoted
+      in the text as the contrast to 55 degrees C. The critical ACN share rises as temperature
+      falls. DCM is taken as the remainder.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: jiang2004separation, locator: "Section 3.1, p. 126, Table 3."}
+
+  - id: int-poly-n-butyl-acrylate-007
+    stationary_phase: bare-silica
+    column: {product: 'Hypersil silica, laboratory packed', vendor: Shandon, length_mm: 150, id_mm: 4.6, particle_um: 3, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 6}, {solvent: dichloromethane, percent: 94}]
+      additives: [{name: acetic acid, amount: 0.5 %}]
+    temperature_C: 25
+    regime: adsorption
+    observation: >-
+      With the eluent that was near-critical at 55 degrees C, difunctional (di-COOH) PnBA showed
+      ordinary adsorption behaviour at 25 degrees C, with retention rising with molar mass. At
+      55 degrees C the same eluent gave a slight fall in retention with molar mass. DCM is taken
+      as the remainder.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: jiang2004separation, locator: "Section 3.1, p. 126."}
+
+  - id: int-poly-n-butyl-acrylate-008
+    stationary_phase: bare-silica
+    column: {product: 'Hypersil silica, laboratory packed', vendor: Shandon, length_mm: 150, id_mm: 4.6, particle_um: 3, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 11}, {solvent: dichloromethane, percent: 89}]
+      percent_is_approximate: true
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Approximate critical point of non-functional PnBA at 25 degrees C without acid in the
+      eluent. Samples with one or two COOH end groups were fully retained under these
+      conditions, and adding more ACN up to pure ACN did not elute them, which is why acid was
+      added later.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: jiang2004separation, locator: "Section 3.1, p. 125, Table 3 (first row)."}
+
+  - id: int-poly-n-butyl-acrylate-009
+    stationary_phase: bare-silica
+    column: {product: 'Hypersil silica, laboratory packed', vendor: Shandon, length_mm: 150, id_mm: 4.6, particle_um: 3, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 11}, {solvent: dichloromethane, percent: 89}]
+      percent_is_approximate: true
+    temperature_C: 25
+    regime: full_retention
+    observation: >-
+      PnBA with one or two carboxyl end groups was not eluted from the silica column with the
+      eluent that is critical for non-functional PnBA, without acid. Even pure acetonitrile did
+      not elute it.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: jiang2004separation, locator: "Section 3.1, p. 125."}

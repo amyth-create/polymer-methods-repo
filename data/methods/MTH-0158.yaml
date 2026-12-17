@@ -1,0 +1,75 @@
+id: MTH-0158
+title: Hydroxyl-terminated polybutadiene by normal-phase temperature gradient interaction chromatography
+  on diol silica, isooctane/THF 96/4
+summary: PBd30-OH, PBd70-OH and PBd140-OH are run under a rising column temperature at constant isooctane/THF
+  96/4 on diol silica. All peaks come after the solvent peak, and the functionalised chains elute in order
+  of increasing molar mass, the reverse of the isothermal order at 50 degrees.
+analytes:
+- polymer: polybutadiene
+  molar_mass_range_kg_mol:
+  - 29.7
+  - 138.2
+  behaviour: Functionalised chains elute at high retention volume (about 20 mL for PBd30-OH, 24.6 mL for
+    PBd70-OH), in order of increasing molar mass; non-functionalised chains elute early (4.7 mL for PBd70,
+    7.3 mL for PBd140).
+goals:
+- end_group_functionality
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: diol-silica
+    product: Nucleosil
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: temperature_gradient
+    isocratic:
+      A: 96
+      B: 4
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: No temperature programme is given in the text. Only a heating rate of 0.2 degrees per minute
+    appears in the Fig. 10 caption; the start and end temperatures are not stated (the profile is drawn
+    in Fig. 10), so no programme is entered. Isooctane is entered as 2,2,4-trimethylpentane.
+sample:
+  solvent: null
+  concentration_mg_mL: 2.5
+  injection_volume_uL: 100
+  dissolution: About 2.5 mg/mL dissolved in the eluent mixture.
+detection:
+- type: lals
+  settings: Right angle light scattering detector
+- type: uv
+  settings: 215.1 nm for polybutadiene
+results:
+  elution_order: Increasing molar mass among the functionalised chains (PBd30-OH, PBd70-OH, PBd140-OH).
+  observations: Baseline is noisy because the detectors react to the temperature change. PBd70-OH shows
+    three peaks, attributed to non-functionalised chains, chains coupled to double molar mass, and functionalised
+    chains.
+pitfalls: The chromatograms were recorded with a heating rate of 0.2 degrees per minute, but the starting
+  temperature is not stated, so the method cannot be repeated from the text alone.
+references:
+- key: hutchings2015normal
+  locator: Section 2.1; Section 3.2, Fig. 10 and its caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

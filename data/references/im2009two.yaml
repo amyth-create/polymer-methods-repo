@@ -1,0 +1,19 @@
+id: im2009two
+type: journal_article
+title: Two-dimensional liquid chromatography analysis of synthetic polymers using fast size exclusion
+  chromatography at high column temperature
+authors:
+- Im, K.
+- Park, H.
+- Lee, S.
+- Chang, T.
+year: 2009
+container: Journal of Chromatography A
+volume: '1216'
+pages: 4606-4610
+doi: 10.1016/j.chroma.2009.03.072
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0095, MTH-0096, MTH-0097, MTH-0098, int-polystyrene-041, int-polystyrene-042, int-polystyrene-043, int-polystyrene-044, int-polyisoprene-001. Not entered: Temperature programs of the three TGIC methods are only in the figure ordinates (Figs. 3 to 5) and are not entered. Injection volume 50 uL is the loop of the first-dimension valve."

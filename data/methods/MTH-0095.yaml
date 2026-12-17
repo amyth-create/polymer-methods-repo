@@ -1,0 +1,102 @@
+id: MTH-0095
+title: PS-H and PS-OH by on-line NPLC x HT-SEC, isocratic THF/2-2-4-trimethylpentane 55/45 on bare silica near critical
+  conditions, second dimension SEC at 110 C
+summary: End-group functionality (H versus CH2CH2OH terminated PS) is separated in the first dimension
+  on a small bare silica column at a composition and temperature near the LCCC condition of PS, then every
+  fraction is run through a 1.6 min SEC at 110 °C in THF. Six well resolved spots appear for three molar
+  masses of each end group; SEC alone cannot separate PS-H from PS-OH.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 2
+  - 113
+  behaviour: H-terminated and hydroxyl-terminated PS (2, 10 and 113 kg/mol pairs); the polar silica retains
+    PS-OH longer than PS-H, with a weak molar mass dependence because the condition is slightly off critical.
+goals:
+- end_group_functionality
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: null
+    length_mm: 50
+    id_mm: 2.1
+    particle_um: 3
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: 2-2-4-trimethylpentane
+    elution: isocratic
+    isocratic:
+      A: 55
+      B: 45
+  flow_mL_min: 0.015
+  temperature_C: 34.2
+  dwell_volume_mL: null
+  notes: The paper writes 2-2-4-trimethylpentane, entered as 2,2,4-trimethylpentane. The condition is described as
+    near but slightly off the LCCC condition of PS, hence mode critical is the closest vocabulary term.
+    Injection loop 50 µL (Rheodyne).
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PolyPore
+    vendor: Polymer Laboratories
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 1.7
+  temperature_C: 110
+  dwell_volume_mL: null
+  notes: A SEC run takes 1.5 min and is repeated every 1.6 min. Narrow-bore tubing after the column controls
+    back pressure and cools the effluent before the detector. The vendor is printed as Polymer Lab. in
+    the paper.
+modulation:
+  type: comprehensive
+  loop_volume_uL: null
+  cycle_time_min: 1.6
+  notes: A 2-position 10-port valve with two sample loops alternately samples the first-dimension effluent;
+    loop volume not given. The whole 2D separation takes about 1 hr.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: Pairs of PS-H and PS-OH (2k, 10k, 113k) prepared from the same anionic batch; sample solvent
+    and concentration not stated.
+detection:
+- type: uv
+  settings: 260 nm, second-dimension detector
+results:
+  elution_order: 'First dimension: PS-H before PS-OH; second dimension: high molar mass first.'
+  observations: Six peaks resolved for the three PS-H/PS-OH pairs, where SEC alone co-elutes PS-H with
+    PS-OH of the same molar mass.
+pitfalls: The first-dimension condition is slightly off critical, so a weak molar mass dependence shows
+  along the SEC axis.
+references:
+- key: im2009two
+  locator: Section 2, Section 3 (Fig. 2) and Fig. 2 caption, pp. 4607-4608.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

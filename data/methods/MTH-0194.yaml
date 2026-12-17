@@ -1,0 +1,83 @@
+id: MTH-0194
+title: Gradient RPLC of perfluoroalkyl-terminated poly(ethylene oxide) surfactant on C8 silica, acetonitrile-water
+summary: A perfluoroalkyl-terminated PEO oligomer surfactant is separated by the same 5 to 100 percent
+  acetonitrile gradient on RP8 silica. Hydroxyl-terminated PEO elutes first and the perfluoroalkyl chains
+  are resolved in groups by terminal chain length.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Hydroxyl-terminated PEO elutes at 16 min with partial oligomer resolution; perfluoroalkyl-terminated
+    chains elute later in groups by perfluoroalkyl length.
+goals:
+- end_group_functionality
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c8-silica
+    product: Brownlee RP8
+    vendor: Brownlee
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 10
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 5
+        B: 95
+    - time_min: 30
+      percent:
+        A: 100
+        B: 0
+    - time_min: 40
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 1.0
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The 40 min point is calculated from the 10-min hold at 100 percent acetonitrile after the 30-min
+    ramp, which the Experimental section states for the gradient runs in general. The flow rate and the
+    column dimensions are likewise taken from that general gradient description. Column temperature not
+    stated.
+sample:
+  solvent: null
+  concentration_mg_mL: 10
+  injection_volume_uL: 100
+  dissolution: Dissolved in acetonitrile-water 5:95. Samples from DuPont.
+detection:
+- type: elsd
+  settings: temperature =110 and pressure = 20 p.s.i.g. filtered nitrogen (temperature printed without
+    unit)
+- type: ms
+  settings: Thermospray RPLC-MS with a Hewlett-Packard 5989 for identification of components.
+results:
+  elution_order: Hydroxyl-terminated PEO first, then perfluoroalkyl-terminated groups in order of terminal
+    chain length.
+  observations: Component identity was verified by molecular ion masses from thermospray RPLC-MS.
+pitfalls: null
+references:
+- key: schunk1993chemical
+  locator: Section 6 (Experimental), Section 7.3, Fig. 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

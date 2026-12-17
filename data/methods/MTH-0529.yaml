@@ -1,0 +1,81 @@
+id: MTH-0529
+title: Triton X-100 octylphenol ethoxylate oligomers by gradient HILIC, acetonitrile to water on Kinetex
+  HILIC silica, 4 min gradient
+summary: A 4 min linear gradient from pure acetonitrile to 50 percent aqueous eluent on a core-shell HILIC
+  silica column at 20 C resolves 28 ethoxylate oligomers of Triton X-100 with UV detection at 200 nm.
+  The 4 min gradient time was chosen as optimum from a retention model fitted to runs at gradient times
+  of 3 to 6 min. Isocratic runs could not resolve all oligomers in reasonable time.
+analytes:
+- polymer: ethoxylated-octylphenol
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers elute in order of rising number of ethylene oxide units (3 to 16 identified by
+    LC-MS); retention first falls and then rises again as water content passes about 40 percent (U-shaped
+    ln k against composition).
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Kinetex HILIC Silica (core-shell)
+    vendor: Phenomenex
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 2.6
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 4
+      percent:
+        A: 50
+        B: 50
+  flow_mL_min: 1.0
+  temperature_C: 20
+  dwell_volume_mL: 0.17
+  notes: Eluent B is 2 percent acetonitrile in 98 percent water, so the true end composition is slightly
+    richer in acetonitrile than shown. The sample injection was delayed by 0.17 min to match the gradient
+    delay time. The 4 min gradient is the optimum found; gradient times of 3.0 to 6.0 min were run in
+    0.5 min steps for model fitting. The LC-MS run used a Waters system with 100 uL/L formic acid in both
+    eluents and the same gradient and column (not entered separately).
+sample:
+  solvent: acetonitrile
+  concentration_mg_mL: null
+  injection_volume_uL: 2
+  dissolution: 10 uL of Triton X-100 mixed with 1000 uL acetonitrile.
+detection:
+- type: dad
+  settings: UV at 200, 223 and 275 nm; 200 nm used for the chromatograms of the optimised gradient
+- type: ms
+  settings: Single quadrupole ESI positive mode, [M+Na]+ ions, cone voltage +20 V, on the Waters LC-MS
+    system
+results:
+  elution_order: Oligomers elute in order of increasing number of ethylene oxide units.
+  observations: Resolution of adjacent oligomer pairs was at least 1.1 for the 4 min gradient; 28 oligomers
+    detected.
+pitfalls: Water content above 40 percent in the eluent raises retention again and broadens peaks, so the
+  gradient should stay below that.
+references:
+- key: farsang2019analysis
+  locator: Section 3.2 and 3.3, Section 4.2 and 4.3, Fig. 10.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

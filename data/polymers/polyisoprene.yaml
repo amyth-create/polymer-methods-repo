@@ -1,0 +1,19 @@
+id: polyisoprene
+name: Polyisoprene
+abbreviations: []
+synonyms: []
+class: polydiene
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*CC(C)=CC*"
+repeat_units: [isoprene]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Appears as the PI arms and PI homopolymer of a miktoarm star block copolymer sample.
+curation_status: draft

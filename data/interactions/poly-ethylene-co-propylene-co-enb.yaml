@@ -1,0 +1,21 @@
+polymer: poly-ethylene-co-propylene-co-enb
+records:
+  - id: int-poly-ethylene-co-propylene-co-enb-001
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: adsorption
+    observation: >-
+      EPDM injected in 1-decanol is adsorbed on the graphite and later desorbed by the gradient
+      to trichlorobenzene; retention rises with ENB content and falls with rising ethylene
+      content. The paper states 160 C for the column compartment as the general setting; no
+      molar mass dependence was seen from 1200 to 1450 kg/mol. This record describes the
+      gradient starting solvent only.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: chitta2011separating, locator: "Section 2.2 and Section 2.4 (column and temperature), Section 3.1."}

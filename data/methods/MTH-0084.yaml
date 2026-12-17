@@ -1,0 +1,75 @@
+id: MTH-0084
+title: Parent homopolymers from PS-b-PMMA by LC LCD on bare silica, THF/1-chlorobutane 80:20 eluent with
+  two barriers
+summary: Same barrier principle as with THF/DCM but with 1-chlorobutane as the adsorption-promoting liquid.
+  Barrier 1 holds 5 percent THF and barrier 2 is THF/CLB 50:50, which let the block copolymer through
+  but blocks PMMA. The usable range of barrier 2 composition is narrow.
+analytes:
+- polymer: polystyrene-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 106
+  - 106
+  behaviour: Sample Nr. 3 (106 kg/mol) passes barrier 2.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolymer blocked by barrier 2.
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolymer passes the barriers (barrier 1 carries 5 percent THF to let PS through).
+goals:
+- block_copolymer_analysis
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil 60
+    vendor: Eka Chemicals
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: 10
+    pore_A: 60
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: 1-chlorobutane
+    elution: isocratic
+    isocratic:
+      A: 80
+      B: 20
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Barrier 1 contains 5 percent THF in 1-chlorobutane (read as THF/CLB 5:95); barrier 2 THF/CLB
+    50:50, optimum range about 3 percent. Time delays are not given for this system. Column from the Fig.
+    4 caption (Kromasil 60), temperature from the general thermostat statement.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Dissolved and injected in the mobile phase.
+detection:
+- type: uv
+  settings: 260 nm
+results:
+  elution_order: Not stated for this system beyond the text that the chromatogram shape resembles THF/toluene.
+  observations: Optimum barrier 2 composition lies in a narrow range; sample recovery is slightly lower
+    than in THF/toluene.
+pitfalls: Needs a high THF share in the eluent to elute PMMA and block copolymer in the SEC mode, which
+  narrows the barrier window. The text prints the barrier composition 35:75 once; the sum is not 100.
+references:
+- key: berek2010separation
+  locator: Section 4.1, p. 3487, Fig. 4 and its caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

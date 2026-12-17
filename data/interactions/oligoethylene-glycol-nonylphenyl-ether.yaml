@@ -1,0 +1,22 @@
+polymer: oligoethylene-glycol-nonylphenyl-ether
+records:
+  - id: int-oligoethylene-glycol-nonylphenyl-ether-001
+    stationary_phase: bare-silica
+    column: {product: LiChrosphere Si 100, vendor: E. Merck, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: acetonitrile, percent: 100}]
+    temperature_C: 25
+    regime: adsorption
+    molar_mass_range_kg_mol: [0.396, 0.792]
+    observation: >-
+      Oligomers of NP-4, NP-8 and NP-13 are resolved on underivatised silica, with retention
+      rising with ethoxylate chain length, which the authors attribute to adsorption on silica.
+      The molar mass range is the average values of the three samples (396, 572, 792 g/mol). The
+      temperature is printed as 25 with the degree sign lost. No particle size is stated for
+      this packing.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: alexander1985liquid, locator: "Experimental (Chemicals, Apparatus, Analytical procedures, Table I column A), Results, Normal phase HPLC, Fig. 1."}

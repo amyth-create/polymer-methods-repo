@@ -1,0 +1,83 @@
+id: MTH-0381
+title: Combined methanol gradient and temperature programme for Slovanik EO-PO-EO surfactant on Zr-carbon
+  C18
+summary: Slovanik is separated by propylene oxide unit number on a zirconia carbon C18 column with a 30
+  to 50% methanol/water gradient over 60 min while the column is heated from 40 to 80 degrees C at 2 degrees
+  C/min. Oligomers with different EO numbers co-elute in common peaks.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide-block-poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Resolved by PO unit number; species with different numbers of EO units coelute.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: zirconia-carbon-c18
+    product: Discovery Zr-carbon C18
+    vendor: Supelco
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 70
+        B: 30
+    - time_min: 60
+      percent:
+        A: 50
+        B: 50
+  flow_mL_min: 0.75
+  temperature_C: null
+  temperature_program:
+  - time_min: 0
+    temperature_C: 40
+  - time_min: 20
+    temperature_C: 80
+  dwell_volume_mL: null
+  notes: Temperature ramp is 2 degrees C/min from 40 to 80 degrees C; the 20 min end time is calculated
+    from the stated rate and range. The text says "2 C/min in 20 min". What happens to the temperature
+    after 20 min is not stated. The column dimensions come from a table that lists the three zirconia
+    columns together. Preheating with a Polaratherm 9000 unit.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: Sedex 75, 70 C. Nitrogen pressure is 3.4 bar in the text and 2.8 bar in the Fig. 1 caption.
+results:
+  elution_order: By increasing number of PO units.
+  observations: Combined gradient and temperature programme gave more resolved peaks than the 30 to 50%
+    methanol gradient alone or an isocratic temperature programme. A 1 degree C/min ramp over 40 min gave
+    longer analysis time and less symmetric peaks.
+pitfalls: Retention on this phase falls with rising temperature in aqueous methanol, so an inverse temperature
+  gradient is not suitable. Methanol gave better resolution than acetonitrile.
+references:
+- key: welerowicz2006solvent
+  locator: Section 3.3, Fig. 7A and its caption, Table 1 for the column.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.length_mm
+  - dimensions.0.columns.0.id_mm
+  - dimensions.0.columns.0.particle_um

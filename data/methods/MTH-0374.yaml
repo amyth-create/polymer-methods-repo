@@ -1,0 +1,106 @@
+id: MTH-0374
+title: Two-dimensional LCCC x SEC of polyMA-polystyrene block copolymers, critical conditions of polyMA
+  then THF size exclusion
+summary: The first dimension is LCCC at the critical point of polyMA at a reduced flow rate. The eluate
+  is transferred through an eight-port valve with two loops to a fast SEC column in THF. The contour map
+  shows composition on one axis and molar mass on the other, and shows initiation efficiency and star-star
+  coupling.
+analytes:
+- polymer: poly-methyl-acrylate-block-polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Linear polyMA-Br macroinitiator contour at 5.40 mL, apparent molar mass about 8.4 kg/mol.
+    The copolymer contour sits at smaller LCCC volume. For the star, the apparent molar masses were about
+    19.2 kg/mol for star copolymer and 36.8 kg/mol for the coupling product, about 15 percent of the volume
+    by integration.
+goals:
+- block_copolymer_analysis
+- branching_topology
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 100-5
+    vendor: Macherey & Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: 5
+    pore_A: 100
+  - stationary_phase: bare-silica
+    product: Nucleosil 300-5
+    vendor: Macherey & Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-butanone
+    - label: B
+      solvent: cyclohexane
+    elution: isocratic
+    isocratic:
+      A: 86
+      B: 14
+  flow_mL_min: 0.08
+  temperature_C: 32
+  dwell_volume_mL: null
+  notes: Analytical conditions as in the one-dimensional method except the flow rate. Fractions were transferred
+    automatically through a VICI Valco EHC8W eight-port valve with two 200 uL loops (the unit is printed
+    mL in the cached text and read as uL). The paper does not use the word comprehensive, heart-cut or
+    stop-flow for the transfer.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PSS SDV linear M, high-speed
+    vendor: PSS
+    length_mm: 50
+    id_mm: 20
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Calibrated with polystyrene homopolymer standards. The text prints pore size 5 mm for this column,
+    which is not entered. The SEC dimension temperature is not stated for this separation.
+sample:
+  solvent: null
+  concentration_mg_mL: 5
+  injection_volume_uL: 5
+  dissolution: More concentrated solutions than in one-dimensional runs.
+detection:
+- type: elsd
+  settings: Polymer Laboratories PL-ELS 1000, same settings as in the LCCC runs
+results:
+  elution_order: null
+  observations: The macroinitiator contour disappears for the block copolymer, which the authors read
+    as high initiation efficiency, and the star sample showed a second contour from star-star coupling.
+pitfalls: null
+references:
+- key: gao2006characterization
+  locator: Experimental, LCCC x SEC 2D-LC. Results pp. 1714 to 1716, Figs. 6 to 8.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.columns.0.particle_um
+  - dimensions.0.columns.1.particle_um
+  - sample.injection_volume_uL
+  - dimensions.1.flow_mL_min

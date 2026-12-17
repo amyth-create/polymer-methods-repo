@@ -1,0 +1,19 @@
+id: poly-propylene-oxide-block-poly-ethylene-oxide-block-poly-propylene-oxide
+name: Poly(propylene oxide)-block-poly(ethylene oxide)-block-poly(propylene oxide) (Novanik)
+abbreviations: []
+synonyms: []
+class: polyether
+architecture: block_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [propylene-oxide, ethylene-oxide]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Nonionic surfactant (PO)n(EO)m(PO)n; broader EO distribution than Slovanik.
+curation_status: draft

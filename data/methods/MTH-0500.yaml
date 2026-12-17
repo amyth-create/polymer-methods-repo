@@ -1,0 +1,105 @@
+id: MTH-0500
+title: HT-SGIC of polyolefins on Hypercarb, butylal to tetralin gradient, ELSD
+summary: 'Polyolefins are separated by high-temperature solvent gradient interaction chromatography on
+  porous graphitic carbon. The gradient runs from butylal as the adsorption-promoting solvent to tetralin
+  as the non-chlorinated desorption-promoting solvent. Tetralin is a slightly weaker desorli: polyethylene
+  up to 72 kg/mol and EP copolymers up to 42.5 wt% ethylene are desorbed, and iPP is resolved slightly
+  better from aPP than with 1,2,4-trimethylbenzene.'
+analytes:
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Highest molar mass PE desorbed was 72 kg/mol; the 1 kg/mol sample elutes in size exclusion
+    mode.
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Adsorbed, then desorbed; elutes first of the three stereoisomers.
+- polymer: atactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Adsorbed, then desorbed; elutes between iPP and sPP.
+- polymer: syndiotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Adsorbed, then desorbed; elutes last.
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: EP copolymers elute by composition up to 42.5 wt% ethylene; more ethylene-rich ones are not
+    desorbed.
+goals:
+- chemical_composition_distribution
+- tacticity_microstructure
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Fisher Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dibutoxymethane
+    - label: B
+      solvent: tetralin
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 3
+      percent:
+        A: 100
+        B: 0
+    - time_min: 13
+      percent:
+        A: 0
+        B: 100
+    - time_min: 15
+      percent:
+        A: 0
+        B: 100
+    - time_min: 17
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 0.8
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The column, injector and mobile phase were held between 130 and 170 C depending on the solvent
+    system, chosen per system to dissolve the polymer; the temperature of this particular system is not
+    given, so it is null. Component A is butylal, written dibutoxymethane in the introduction; the experimental
+    solvent list calls it n-butylal and "n-butyl alcohol", which looks like an error. The gradient is
+    as stated in the text (0 vol% desorli to 3 min, linear to 100 vol% at 13 min, 100 vol% to 15 min,
+    back to 0 at 17 min). Sample concentration 1 to 2 mg/mL.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 1000; nebulizer at column temperature, evaporator 260 C, nitrogen 1.5 L/min
+results:
+  elution_order: Polypropylene stereoisomers elute iPP, then aPP, then sPP.
+  observations: 'Tetralin is a slightly weaker desorli: polyethylene up to 72 kg/mol and EP copolymers
+    up to 42.5 wt% ethylene are desorbed, and iPP is resolved slightly better from aPP than with 1,2,4-trimethylbenzene.'
+pitfalls: 'Desorption strength is limited: high molar mass polyethylene, polyethylene copolymers with
+  little branching and ethylene-rich EP copolymers stay adsorbed and do not elute. HDPE of about 200 kg/mol
+  was not desorbed by any non-chlorinated desorli.'
+references:
+- key: deshmukh2026polyolefin
+  locator: Experimental, HT-SGIC (p. 688); Results and Discussion, Figs. 2 to 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,19 @@
+id: poly-butylene-adipate
+name: Poly(butylene adipate)
+abbreviations: []
+synonyms: []
+class: polyester
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*OCCCCOC(=O)CCCCC(=O)*"
+repeat_units: [butylene-adipate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: PBAd from Sigma Aldrich, Mw 12 kg/mol as given by the source.
+curation_status: draft

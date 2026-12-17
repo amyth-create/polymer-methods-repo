@@ -1,0 +1,106 @@
+id: MTH-0343
+title: High-temperature comprehensive 2D-LC of EVA copolymers, gradient adsorption on bare silica (TCB
+  to cyclohexanone) by SEC in TCB
+summary: Ethylene-vinyl acetate copolymers, polyethylene and PVAc are separated by chemical composition
+  on bare silica using a TCB to cyclohexanone gradient at 140 C, and the fractions are analysed by on-line
+  SEC in TCB. Both axes were calibrated using PS and PE standards and a measured void and dwell volume.
+analytes:
+- polymer: poly-ethylene-co-vinyl-acetate
+  molar_mass_range_kg_mol: null
+  behaviour: Elute between polyethylene and PVAc in order of vinyl acetate content.
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Least polar, elutes first.
+- polymer: poly-vinyl-acetate
+  molar_mass_range_kg_mol: null
+  behaviour: Most polar, elutes last.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 500
+    vendor: MZ Analysentechnik
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  - stationary_phase: bare-silica
+    product: Perfecsil 300
+    vendor: MZ Analysentechnik
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-4-trichlorobenzene
+    - label: B
+      solvent: cyclohexanone
+    elution: solvent_gradient
+  flow_mL_min: 0.1
+  temperature_C: 140
+  dwell_volume_mL: 1.44
+  notes: Gradient profile (times and percentages) not stated in the text; it starts in TCB and runs to
+    cyclohexanone. Both silica columns are named, without saying which was used for the blend. Void volume
+    of the 2D system 3.00 mL. A 100 uL injection loop was used. The dwell volume is the value found by
+    the modified abrupt-change procedure; the first approach gave 3.54 mL.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PL Rapide H
+    vendor: Polymer Laboratories
+    length_mm: 150
+    id_mm: 7.5
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-4-trichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 2.5
+  temperature_C: 140
+  dwell_volume_mL: null
+  notes: The 140 C is the temperature stated for the 2D-LC; the SEC oven temperature itself is not given
+    separately.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 200
+  cycle_time_min: 2
+  notes: Eight-port valve with two 200 uL loops switched every 2 min.
+sample:
+  solvent: 1-2-4-trichlorobenzene
+  concentration_mg_mL: 2
+  injection_volume_uL: 100
+  dissolution: Dissolved in TCB at 160 C.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebulisation 140 C, evaporation 260 C, air flow 1.5 L/min.
+results:
+  elution_order: Polyethylene first, then EVA copolymers by increasing VA content, PVAc last.
+  observations: Only the EVA with 6.5 and 20 mol% VA are not baseline separated. TREF x SEC of the same
+    blend gave no selective separation.
+pitfalls: ELSD sensitivity limits detection of the gradient front when determining the dwell volume; the
+  dwell volume from the gradient-front onset was overestimated.
+references:
+- key: ginzburg2010high
+  locator: Sections 2.1, 2.2, 2.4, 3; Figs. 3, 6, 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

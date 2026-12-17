@@ -1,0 +1,128 @@
+id: MTH-0285
+title: Offline LCCC at PBO critical point on ODS, then gradient LAC methanol-water on C18, of PEO-b-PBO
+  oligomers
+summary: The copolymer and homopolymer fractions from the semipreparative LCCC are run by gradient LAC
+  on a wide-pore C18 column in methanol-water, where PEO is near-critical, so the oligomers are resolved
+  by their butylene oxide block. Fractions showed two oligomer series, assigned to diols and to chains
+  with unsaturated end groups, in agreement with MALDI-TOF.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-butylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Fraction 1 shows a block copolymer series of comparatively higher molar mass.
+- polymer: poly-butylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Fraction 2 has a very broad distribution, with diol and unsaturated-end-group series.
+goals:
+- oligomer_separation
+- end_group_functionality
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Spherisorb ODS2
+    vendor: PhaseSep
+    length_mm: 250
+    id_mm: 10
+    particle_um: 5
+    pore_A: 80
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 88
+      B: 12
+  flow_mL_min: 2.0
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Same first dimension as the SEC method.
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil 4000-7 C18
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: 7
+    pore_A: 4000
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 20
+        B: 80
+    - time_min: 10
+      percent:
+        A: 10
+        B: 90
+    - time_min: 30
+      percent:
+        A: 5
+        B: 95
+    - time_min: 40
+      percent:
+        A: 2
+        B: 98
+    - time_min: 55
+      percent:
+        A: 2
+        B: 98
+    - time_min: 56
+      percent:
+        A: 20
+        B: 80
+    - time_min: 60
+      percent:
+        A: 20
+        B: 80
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The paper states the thermostat but gives the column temperature only for LCCC (25.0 °C) and
+    SEC (30.0 °C), so it is null here. Step times are read as cumulative (10, 30, 40 min) from "in 10min
+    to 90vol%... in 30min 95vol%... in 40min 98vol%, 15min constant"; this reading is uncertain.
+modulation:
+  type: offline
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: Injection volume depended on the volume of the first-dimension fraction.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 2100
+results:
+  elution_order: null
+  observations: The raw sample contains two oligomer series; traces of unreacted MeO-PEO elute at the
+    void volume and show up with the ELSD. The PHO copolymer could not be done this way because its interaction
+    parameter in this eluent is too high.
+pitfalls: Not applicable to the PHO block copolymers under these conditions.
+references:
+- key: malik2010characterization
+  locator: Section 2, Section 3.6, Fig. 9.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.1.mobile_phase.gradient

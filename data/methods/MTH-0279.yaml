@@ -1,0 +1,66 @@
+id: MTH-0279
+title: Oligomer separation of poly(ethylene glycol) 900 by reversed-phase adsorption LC, methanol and
+  water on Spherisorb C18
+summary: PEG 900 spiked with the EO16 oligomer is separated into individually resolved oligomers by isocratic
+  reversed-phase adsorption chromatography in methanol/water 35:65 by mass on a wide-pore C18 column.
+  Sixteen oligomers could be resolved and measured.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers elute in adsorption order, individual peaks resolved up to 16 repeat units.
+goals:
+- oligomer_separation
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Spherisorb S5X C18
+    vendor: Phase Separations
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 35
+      B: 65
+  flow_mL_min: 0.5
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Temperature 25.0 degrees C is the general value of the Experimental section. The caption of Fig.
+    1 gives the pore diameter as 30 nm (300 A).
+sample:
+  solvent: null
+  concentration_mg_mL: 5
+  injection_volume_uL: 50
+  dissolution: null
+detection:
+- type: elsd
+  settings: SEDEX 45; the paper also used a density detector with a refractive index detector for other
+    work
+results:
+  elution_order: Oligomers elute in order of increasing number of ethylene oxide units.
+  observations: Resolution is good and the elution volumes of the 16 oligomer peak maxima could be read
+    accurately.
+pitfalls: null
+references:
+- key: gorbunov1998reversed
+  locator: Fig. 1 caption and Section 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

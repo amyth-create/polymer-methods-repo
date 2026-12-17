@@ -1,0 +1,70 @@
+# Copy to foundry/runs/RUN-NNNN.yaml (next free number). Schema: schemas/run.schema.yaml
+# One run = one experimental session on one column. Write it only for work that was carried out.
+# The run is the source of every record it produces and of every validation it supports.
+
+id: RUN-0000
+work_order: WO-0000
+purpose: replicate                  # replicate | develop
+date: "2026-01-01"
+operator: Name or initials
+laboratory: Institution and group
+
+protocol:
+  name: scouting-protocol           # docs/methodology/scouting-protocol.md
+  version: "1"
+  steps: [2, 3]                     # which steps of the protocol were run
+
+instrument:
+  vendor: Vendor
+  model: Model
+  dwell_volume_mL: null             # measure it. Needed to transfer gradient methods
+  detectors:
+    - {type: elsd, settings: "Nebuliser and evaporator temperatures, gas flow"}
+
+column:
+  stationary_phase: c18-silica      # id from data/stationary_phases.yaml
+  product: Brand and product name
+  vendor: Vendor
+  lot: null
+  serial: null
+  length_mm: 150
+  id_mm: 4.6
+  particle_um: 5
+  pore_A: 100
+
+eluents:
+  - {solvent: tetrahydrofuran, supplier: null, grade: HPLC, stabiliser: none, water_ppm: null}
+  - {solvent: acetonitrile, supplier: null, grade: HPLC, stabiliser: null, water_ppm: null}
+
+samples:
+  - {polymer: polystyrene, supplier: null, product: null, lot: null, molar_mass_kg_mol: 5, dispersity: 1.03}
+  - {polymer: polystyrene, supplier: null, product: null, lot: null, molar_mass_kg_mol: 50, dispersity: 1.03}
+  - {polymer: polystyrene, supplier: null, product: null, lot: null, molar_mass_kg_mol: 500, dispersity: 1.03}
+
+temperature_C: 25
+temperature_tolerance_C: 0.1
+
+# Replicate runs only: what was tested and what counted as reproduced.
+targets: [MTH-0000, int-polymer-id-001]
+tolerance: Same elution regime and order. Retention volumes within 5 percent of the published values.
+
+deviations: Every difference from the published or planned conditions, for example another column brand or lot.
+
+summary: >-
+  What was done and what was found, in your own words. The numbers go into the records, not here.
+
+raw_data:
+  location: DOI, URL, or path inside the foundry's data store
+  doi: null
+  format: Vendor format and exported format
+  checksum_sha256: null
+
+notes: null
+
+# After writing the run:
+#   develop    add the new records or method to data/ with evidence in_house and  runs: [RUN-0000]
+#   replicate  add to each tested record or method:
+#                validations:
+#                  - {run: RUN-0000, outcome: confirmed, note: null}
+#              outcome: confirmed | confirmed_with_shift | not_reproduced. A note is required unless confirmed.
+#              With a confirming outcome the record's curation_status may be set to replicated.

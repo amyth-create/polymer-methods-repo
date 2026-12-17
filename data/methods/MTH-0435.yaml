@@ -1,0 +1,87 @@
+id: MTH-0435
+title: High-temperature TGIC of ethylene/1-octene copolymers on Hypercarb porous graphitic carbon in o-dichlorobenzene
+summary: Copolymers are dissolved at 160 degrees, injected onto a Hypercarb column and adsorbed by cooling
+  to 35 degrees at 5 degrees per minute. They are eluted by heating at 3 degrees per minute in o-dichlorobenzene
+  at constant composition, so retention is governed by temperature and fractionation follows the 1-octene
+  content. Column length and particle size were varied.
+analytes:
+- polymer: poly-ethylene-co-1-octene
+  molar_mass_range_kg_mol: null
+  behaviour: Twelve single-site copolymers with 1.93 to 25.92 mol% 1-octene elute at desorption peak temperatures
+    from 132.64 degrees (1.93 mol%) to 50.52 degrees (25.92 mol%) on Column 1. Peak temperature does not
+    depend on particle size. A 250 mm column shifts the peaks up by 9 to 11 degrees and broadens them
+    slightly. Binary blends co-desorb to some extent.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb (Column 1)
+    vendor: null
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-dichlorobenzene
+    elution: temperature_gradient
+    isocratic:
+      A: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  temperature_program:
+  - time_min: 0
+    temperature_C: 160
+  - time_min: 10
+    temperature_C: 160
+  - time_min: 35
+    temperature_C: 35
+  - time_min: 38
+    temperature_C: 35
+  - time_min: 43
+    temperature_C: 35
+  - time_min: 84.67
+    temperature_C: 160
+  dwell_volume_mL: null
+  notes: 'The temperature programme is calculated from the stated steps with time zero at injection at
+    160 degrees: 10 min thermal stabilisation, cooling to 35 degrees at 5 degrees/min (25 min) at a solvent
+    flow of 0.02 mL/min, 3 min hold at 35, 5 min at the elution flow of 0.5 mL/min to wash out unadsorbed
+    polymer, then heating to 160 at 3 degrees/min (41.67 min). The degree sign is missing in the cached
+    text. A purge with fresh solvent at 1 mL/min for 10 min follows. Columns 2 (100 mm, 3 um) and 3 (250
+    mm, 5 um) are the other two Hypercarb columns studied, all 4.6 mm i.d., 250 A pores, 120 m2/g. Vendor
+    is not stated. Column 1 is entered; the paper recommends short columns with larger particles.'
+sample:
+  solvent: 1-2-dichlorobenzene
+  concentration_mg_mL: 1
+  injection_volume_uL: 100
+  dissolution: 8 mL o-dichlorobenzene in a 10 mL vial in the autosampler at 160 degrees for 60 min. Individual
+    resins 1 mg/mL, blends 2 mg/mL.
+detection: []
+results:
+  elution_order: Higher 1-octene content desorbs at lower temperature.
+  observations: Peak temperature falls with comonomer content (Table 1). Column 2 with 3 um particles
+    gave the same peak temperatures and widths as Column 1. In blends of E/O-5.64 and E/O-16.45 the co-desorption
+    index rises from 0.13 to 0.31 as the share of the higher octene copolymer grows.
+pitfalls: Peak temperatures shift upward on a longer column because the detector is reached later in the
+  heating ramp, which is not a change in desorption temperature. Co-desorption in blends shifts the high-temperature
+  peak towards lower temperature. Smaller particles risk plugging.
+references:
+- key: alkhazaal2015effect
+  locator: Experimental pp. 11 to 13, Tables 1 and 2, Figs. 1 to 9.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_program

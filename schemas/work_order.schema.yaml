@@ -1,0 +1,56 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: Foundry work order
+description: >-
+  One file per work order in foundry/work_orders/WO-NNNN.yaml. A work order is a unit of work for
+  the data foundry: mine a source, review drafts, replicate a published record in the laboratory,
+  or develop a new record for a gap. It is planning information, not data, so it needs no citation.
+type: object
+additionalProperties: false
+required: [id, type, title, status, priority, acceptance, created_on]
+properties:
+  id: {type: string, pattern: "^WO-[0-9]{4}$"}
+  type: {x-vocab: work_order_type}
+  title: {type: string, minLength: 10}
+  status: {x-vocab: work_order_status}
+  priority: {type: integer, minimum: 1, maximum: 3, description: "1 is highest."}
+  targets:
+    description: What the order works on. Existing ids, or a gap in the tables.
+    type: object
+    additionalProperties: false
+    properties:
+      references: {type: array, items: {type: string}}
+      methods: {type: array, items: {type: string}}
+      records: {type: array, items: {type: string}, description: "Behaviour record ids."}
+      gaps:
+        type: array
+        items:
+          type: object
+          additionalProperties: false
+          required: [polymer]
+          properties:
+            polymer: {type: string}
+            stationary_phase: {type: ["string", "null"]}
+            goal: {type: ["string", "null"], description: "What is missing, in a few words."}
+  hypothesis:
+    description: >-
+      Develop orders only. The expected outcome and where the expectation comes from. A hypothesis
+      is a hint to plan the experiment. It is never copied into a record.
+    type: ["string", "null"]
+  acceptance:
+    description: What done looks like. Which records must exist or change when the order closes.
+    type: string
+  depends_on: {type: array, items: {type: string, pattern: "^WO-[0-9]{4}$"}}
+  blocked_by: {type: ["string", "null"]}
+  assigned_to: {type: ["string", "null"]}
+  created_on: {type: string, pattern: "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}
+  closed_on: {type: ["string", "null"], pattern: "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}
+  outputs:
+    description: Filled in when the order closes.
+    type: object
+    additionalProperties: false
+    properties:
+      runs: {type: array, items: {type: string}}
+      methods: {type: array, items: {type: string}}
+      records: {type: array, items: {type: string}}
+      references: {type: array, items: {type: string}}
+  notes: {type: ["string", "null"]}

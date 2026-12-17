@@ -1,0 +1,74 @@
+id: MTH-0538
+title: PEF oligomers, ethanol/water gradient on a pentafluorophenyl column with UV detection at 259 nm
+  for quantification
+summary: The same extracts are separated on a Luna PFP(2) column with an ethanol-water gradient, so that
+  oligomers can be quantified by UV against dimethyl furan-2,5-dicarboxylate as an external standard.
+  Group I and II oligomers share the same absorption maxima.
+analytes:
+- polymer: poly-ethylene-furanoate
+  molar_mass_range_kg_mol: null
+  behaviour: Cyclic and linear oligomers resolved; quantified as dimethyl furandicarboxylate equivalents.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: pentafluorophenyl-silica
+    product: Luna PFP(2)
+    vendor: Phenomenex
+    length_mm: 150
+    id_mm: 3.0
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: ethanol
+    - label: B
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 20
+        B: 80
+    - time_min: 15
+      percent:
+        A: 100
+        B: 0
+    - time_min: 20
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 0.5
+  temperature_C: 45
+  dwell_volume_mL: null
+  notes: Re-equilibration at 20 % A for 5 min, total run time 25 min. The percentage basis is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: As for the LC-MS method.
+detection:
+- type: uv
+  settings: Surveyor PDA Plus, 259 nm for quantification, 200 to 400 nm recorded; LOD 35 ng/mL, LOQ 120
+    ng/mL.
+results:
+  elution_order: null
+  observations: null
+pitfalls: null
+references:
+- key: hoppe2018oligomers
+  locator: Chromatographic conditions, p. 2246; Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

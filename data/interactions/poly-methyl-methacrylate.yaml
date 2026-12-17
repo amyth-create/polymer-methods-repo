@@ -1,0 +1,1933 @@
+polymer: poly-methyl-methacrylate
+records:
+  - id: int-poly-methyl-methacrylate-001
+    stationary_phase: bare-silica
+    column: {product: SGX-500, vendor: Tessek, length_mm: 250, id_mm: 6, particle_um: null, pore_A: 500}
+    mobile_phase:
+      basis: null
+      components: [{solvent: toluene, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      Narrow and broad PMMA fractions are fully retained by the silica from toluene at ambient
+      temperature and pressures of several MPa. A broad PMMA of 8 kg/mol was used for the
+      capacity test. The calibration of polystyrene was unaffected until more than 10 mg PMMA
+      was adsorbed, and PMMA began to elute with poor peak shape at saturation, 28.5 mg per gram
+      of silica. Flushing with 25 mL tetrahydrofuran gave a recovery that the paper calls almost
+      100 percent, so no number is entered. The temperature is stated only as ambient.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: janco1995liquid, locator: "Abstract (Synopsis); Results and Discussion p. 395 and p. 396, Fig. 2."}
+
+  - id: int-poly-methyl-methacrylate-002
+    stationary_phase: bare-silica
+    column: {product: SGX-500, vendor: Tessek, length_mm: 250, id_mm: 6, particle_um: null, pore_A: 500}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      In tetrahydrofuran PMMA and polystyrene fall on one universal calibration curve on the
+      silica column, so PMMA elutes in the size exclusion mode and tetrahydrofuran acts as the
+      desorbing liquid that removes PMMA retained from toluene. This corrects the abstract-only
+      entry, which gave not_retained. Temperature not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: janco1995liquid, locator: "Results and Discussion p. 395, Fig. 1; Abstract."}
+
+  - id: int-poly-methyl-methacrylate-003
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 81.8}, {solvent: n-hexane, percent: 18.2}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical adsorption point of PMMA as stated in the abstract. It was used to detect PMMA
+      homopolymer and multiblock fractions in a crude poly(tetrahydrofuran)-block-poly(methyl
+      methacrylate) copolymer. The abstract names the stationary phase only as bare silica gel
+      and gives no pore size or molar mass range.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: "2026-11-18", extractor: "Claude, from the publisher abstract"}
+    references:
+      - {key: janco1997separation, locator: "Abstract. Full text not yet consulted."}
+
+  - id: int-poly-methyl-methacrylate-004
+    stationary_phase: bare-silica
+    column: {id_mm: 0.5, length_mm: 350, particle_um: 5, pore_A: 300, product: LiChrospher Si-300, vendor: Merck}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 43.0, solvent: acetonitrile}, {percent: 57.0, solvent: dichloromethane}]
+    temperature_C: null
+    regime: critical
+    molar_mass_range_kg_mol: [27.7, 107]
+    observation: >-
+      Critical composition for poly(methyl methacrylate) standards of 27.7, 60 and 107 kg/mol on
+      a microbore column of wide-pore silica, read from the caption of Fig. 3A. Compositions 0.1
+      to 0.3 % away on either side are called near-critical, which shows how narrow the window
+      is. The caption gives no temperature. The authors note that the acetonitrile content
+      needed is close to the solubility limit of the polymer, that standards above about 100
+      kg/mol show zone splitting and tailing near the critical point, and that the absolute
+      composition depends on the water content of the solvent and the state of the silica. The
+      cached text lost the unit of the pore diameter, 300 is entered as ångström.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: zimina1992analysis, locator: "Experimental, Columns, p. 235 for the column. Caption of Fig. 3A, p. 237 for the composition."}
+
+  - id: int-poly-methyl-methacrylate-005
+    stationary_phase: bare-silica
+    column: {id_mm: 0.5, length_mm: 350, particle_um: 5, pore_A: 300, product: LiChrospher Si-300, vendor: Merck}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 46.0, solvent: acetonitrile}, {percent: 54.0, solvent: dichloromethane}]
+    temperature_C: null
+    regime: exclusion
+    molar_mass_range_kg_mol: [27.7, 107]
+    observation: >-
+      With 3 % more acetonitrile than the critical composition the same poly(methyl
+      methacrylate) standards elute in size exclusion order (labelled GPC in the caption of Fig.
+      3A). No temperature is given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: zimina1992analysis, locator: "Caption of Fig. 3A, p. 237."}
+
+  - id: int-poly-methyl-methacrylate-006
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: null
+      components: [{percent: 100, solvent: dichloromethane}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      In pure dichloromethane poly(methyl methacrylate) is totally adsorbed on silica. A
+      desorbing component (acetonitrile, tetrahydrofuran or methanol) has to be added to elute
+      it. No column, temperature or molar mass range is tied to the statement.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: zimina1992analysis, locator: "Chromatography of polymers under critical conditions, p. 236."}
+
+  - id: int-poly-methyl-methacrylate-007
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 100, product: Biospher SI-100, vendor: Labio}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 45, solvent: acetonitrile}, {percent: 55, solvent: dichloromethane}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical adsorption point of anionically made PMMA of low stereoregularity, given as
+      "about" 45 wt.% acetonitrile, with the sample dissolved in the eluent. Eluents were made
+      up by weighing. The change from adsorption to exclusion takes about 2 to 3 wt.% of
+      composition. Peaks broaden and peak area falls as molar mass rises; points with recovery
+      reduced by more than about 25 % are marked in Fig. 1 but the molar masses concerned are
+      only readable from the figure. Samples covered 1.1 to 613 kg/mol. Particle size of the
+      packing is not given. Pore size is the nominal 10 nm.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "Experimental Part, pp. 136-137, for column and temperature. Results and Discussion, p. 138, and Fig. 1 for the composition."}
+
+  - id: int-poly-methyl-methacrylate-008
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 100, product: Biospher SI-100, vendor: Labio}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 45, solvent: acetonitrile}, {percent: 55, solvent: dichloromethane}]
+      percent_is_approximate: true
+    temperature_C: 20
+    regime: critical
+    observation: >-
+      The critical elution found at 30 °C is practically unchanged at 20 °C in the same eluent.
+      The paper calls the system unusually insensitive to temperature. Peak widths change little
+      with temperature, and recovery is lower at the lower temperature.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "Fig. 7 and p. 139; Fig. 11 and p. 141 for peak shapes."}
+
+  - id: int-poly-methyl-methacrylate-009
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 100, product: Biospher SI-100, vendor: Labio}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 45, solvent: acetonitrile}, {percent: 55, solvent: dichloromethane}]
+      percent_is_approximate: true
+    temperature_C: 40
+    regime: critical
+    observation: >-
+      The critical elution found at 30 °C is practically unchanged at 40 °C in the same eluent.
+      Recovery rises with temperature while peak width changes little.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "Fig. 7 and p. 139; Fig. 11 and p. 141 for peak shapes."}
+
+  - id: int-poly-methyl-methacrylate-010
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 300, product: Biospher SI-300, vendor: Labio}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 43, solvent: acetonitrile}, {percent: 57, solvent: dichloromethane}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical adsorption point on the 30 nm silica, given as "about" 43 wt.% acetonitrile,
+      sample dissolved in the eluent. The vertical course of log M against retention volume is
+      better defined than on the 10 nm silica. The slightly lower acetonitrile content than on
+      SI-100 is read as slightly lower adsorptivity of this packing. Peak area falls and peak
+      width grows with molar mass (6.5, 65 and 461 kg/mol shown in Fig. 10). Particle size is
+      not given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "Experimental Part, pp. 136-137. Results and Discussion, p. 138, Fig. 2 and Fig. 10."}
+
+  - id: int-poly-methyl-methacrylate-011
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 300, product: Biospher SI-300, vendor: Labio}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 43, solvent: acetonitrile}, {percent: 57, solvent: dichloromethane}]
+      percent_is_approximate: true
+    temperature_C: 20
+    regime: critical
+    observation: >-
+      Critical elution is practically the same at 20 °C as at 30 °C in the same eluent on the 30
+      nm silica.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "Fig. 8 and p. 139."}
+
+  - id: int-poly-methyl-methacrylate-012
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 300, product: Biospher SI-300, vendor: Labio}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 43, solvent: acetonitrile}, {percent: 57, solvent: dichloromethane}]
+      percent_is_approximate: true
+    temperature_C: 40
+    regime: critical
+    observation: >-
+      Critical elution is practically the same at 40 °C as at 30 °C in the same eluent on the 30
+      nm silica.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "Fig. 8 and p. 139."}
+
+  - id: int-poly-methyl-methacrylate-013
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 100, product: Biospher SI-100, vendor: Labio}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 60, solvent: acetonitrile}, {percent: 40, solvent: dichloromethane}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      With the sample dissolved in the eluent, exclusion prevails and the higher molar masses
+      are separated with high selectivity (the author's "enthalpy assisted SEC"). If the same
+      sample is injected in dichloromethane instead, elution becomes independent of molar mass
+      (limiting conditions of desorption); that case is staged as a method.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "p. 138 and p. 139; Figs. 1 and 4."}
+
+  - id: int-poly-methyl-methacrylate-014
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 100, product: Biospher SI-100, vendor: Labio}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 50, solvent: acetonitrile}, {percent: 50, solvent: dichloromethane}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      With the sample dissolved in the eluent, exclusion prevails, with a highly selective
+      SEC-like separation of the higher molar masses close to the critical point. Injected in
+      dichloromethane the same samples elute independently of molar mass.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "p. 138 and p. 139; Figs. 1 and 4."}
+
+  - id: int-poly-methyl-methacrylate-015
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 300, product: Biospher SI-300, vendor: Labio}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 60, solvent: acetonitrile}, {percent: 40, solvent: dichloromethane}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      With the sample dissolved in the eluent, exclusion prevails on the 30 nm silica. Injected
+      in dichloromethane the same samples elute independently of molar mass.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "p. 139; Figs. 2 and 6."}
+
+  - id: int-poly-methyl-methacrylate-016
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 300, product: Biospher SI-300, vendor: Labio}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 45, solvent: acetonitrile}, {percent: 55, solvent: dichloromethane}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Only 2 wt.% above the critical composition of this column. With the sample dissolved in
+      the eluent, exclusion prevails, with a highly selective SEC-like separation of the higher
+      molar masses. Injected in dichloromethane the same samples elute independently of molar
+      mass.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "p. 138 and p. 139; Figs. 2 and 6."}
+
+  - id: int-poly-methyl-methacrylate-017
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 300, product: Biospher SI-300, vendor: Labio}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 46, solvent: acetonitrile}, {percent: 54, solvent: dichloromethane}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Three wt.% above the critical composition of this column, sample dissolved in the eluent.
+      The text names this eluent as one showing a highly selective SEC-like separation of the
+      higher molar masses. The behaviour of the low molar masses is only readable from Fig. 2.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "p. 138 and Fig. 2."}
+
+  - id: int-poly-methyl-methacrylate-018
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 100, product: Biospher SI-100, vendor: Labio}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 41, solvent: acetonitrile}, {percent: 59, solvent: dichloromethane}]
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      With the sample dissolved in the eluent, adsorption prevails; the higher molar masses are
+      retained completely, but the text does not say from which molar mass on. Injected in
+      acetonitrile the same samples elute independently of molar mass (limiting conditions of
+      adsorption); that case is staged as a method.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "p. 138; Figs. 1 and 3."}
+
+  - id: int-poly-methyl-methacrylate-019
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 100, product: Biospher SI-100, vendor: Labio}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 36, solvent: acetonitrile}, {percent: 64, solvent: dichloromethane}]
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      With the sample dissolved in the eluent, adsorption prevails; the higher molar masses are
+      retained completely, the limit being readable only from the figures. Injected in
+      acetonitrile the same samples elute independently of molar mass.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "p. 138; Figs. 1 and 3."}
+
+  - id: int-poly-methyl-methacrylate-020
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 300, product: Biospher SI-300, vendor: Labio}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 41, solvent: acetonitrile}, {percent: 59, solvent: dichloromethane}]
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      Two wt.% below the critical composition of this column. With the sample dissolved in the
+      eluent, adsorption prevails. Injected in acetonitrile the same samples elute independently
+      of molar mass.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "p. 138; Figs. 2 and 5."}
+
+  - id: int-poly-methyl-methacrylate-021
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 100, product: Biospher SI-100, vendor: Labio}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 30, solvent: acetonitrile}, {percent: 70, solvent: dichloromethane}]
+    temperature_C: 30
+    regime: full_retention
+    observation: >-
+      With the sample dissolved in the eluent, only the lowest molar mass sample (1.1 kg/mol)
+      elutes; all higher samples of the series (up to 613 kg/mol) stay on the column. The next
+      higher molar mass of the series is not named in the text. Injected in acetonitrile the
+      samples elute independently of molar mass. Retained polymer was removed overnight with
+      tetrahydrofuran.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "Fig. 3 caption and p. 137."}
+
+  - id: int-poly-methyl-methacrylate-022
+    stationary_phase: bare-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: null, pore_A: 300, product: Biospher SI-300, vendor: Labio}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 30, solvent: acetonitrile}, {percent: 70, solvent: dichloromethane}]
+    temperature_C: 30
+    regime: full_retention
+    observation: >-
+      With the sample dissolved in the eluent, only the lowest molar mass sample (1.1 kg/mol)
+      elutes from the 30 nm silica; the higher samples stay on the column. Injected in
+      acetonitrile the samples elute independently of molar mass.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "Fig. 5 caption."}
+
+  - id: int-poly-methyl-methacrylate-023
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: null
+      components: [{percent: 100, solvent: dichloromethane}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      Pure dichloromethane promotes adsorption of PMMA on bare silica so strongly that all
+      samples are retained, whatever their molar mass. The sentence follows a passage on earlier
+      work by the same author and does not say on which of the two columns, or at which
+      temperature, this was seen, so column and temperature are left open. The dichloromethane
+      was stabilised with amylene.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2005critical, locator: "Results and Discussion, first paragraph, p. 137."}
+
+  - id: int-poly-methyl-methacrylate-024
+    stationary_phase: bare-silica
+    column: {id_mm: 3.9, length_mm: 300, particle_um: 4, pore_A: 60, product: Nova-Pak silica, vendor: Waters}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 59, solvent: toluene}, {percent: 41, solvent: tetrahydrofuran}]
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      Critical point of adsorption of poly(methyl methacrylate), given as a tetrahydrofuran
+      volume fraction of 0.41 from a series of isocratic runs with narrow standards of 1020 to
+      1100000 g/mol. The isocratic chromatograms are not shown and the paper does not say over
+      which of these molar masses the molar mass independence was verified. The toluene percent
+      is the complement of the stated fraction. In a gradient all standards of 50000 g/mol and
+      above elute close to this composition.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: brun2002gradient, locator: "Section 4.2 and Fig. 13. Section 2 for the column and temperature. Section 3.1 for the definition of the composition."}
+
+  - id: int-poly-methyl-methacrylate-025
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 120, product: Bakerbond C18, vendor: null}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 90, solvent: acetonitrile}, {percent: 9, solvent: tetrahydrofuran}, {percent: 1, solvent: triethylamine}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical point of PMMA used for the PEO-PMMA block copolymers of Fig. 1A. The amine is in
+      the eluent to suppress silanol interaction of the PEO block. The figure caption calls it
+      TEA, the running text calls it trimethylamine. The product name is assigned from the pore
+      size, because the caption gives only the dimensions and 120 Å and the column list has one
+      such column. The paper says the critical composition was adjusted for each column within
+      about 5 % and that one value is quoted for all, so the composition is approximate. The 30
+      °C is the general oven setting of the Experimental part. No molar mass range of the PMMA
+      standards is given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2020critical, locator: "Fig. 1 caption and Section 3.1.1 for the eluent, Section 2.2 for column, temperature and mixing by volume."}
+
+  - id: int-poly-methyl-methacrylate-026
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 300, product: Jupiter RP-C18, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 90, solvent: acetonitrile}, {percent: 9, solvent: tetrahydrofuran}, {percent: 1, solvent: triethylamine}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Same critical eluent for PMMA on the 300 Å octadecyl column of Fig. 1B. The product name
+      is assigned from the pore size. The paper quotes one composition for both columns although
+      it says each column was adjusted individually, so the value is approximate.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2020critical, locator: "Fig. 1 caption and Section 3.1.1, Section 2.2 for the column and temperature."}
+
+  - id: int-poly-methyl-methacrylate-027
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 300, product: Jupiter RP-C18, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 85, solvent: acetone}, {percent: 14, solvent: water}, {percent: 1, solvent: triethylamine}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Second critical eluent for PMMA, on the same 300 Å octadecyl column (Fig. 2A). In this
+      eluent the attached critical PMMA block shifts the block copolymer to later elution than
+      its PEO macroinitiator, an effect that was small in the acetonitrile and tetrahydrofuran
+      eluent. Fig. 2B shows off-critical compositions, but their values are only in the figure.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2020critical, locator: "Fig. 2 caption and Section 3.1.2, Section 2.2 for the column and temperature."}
+
+  - id: int-poly-methyl-methacrylate-028
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 50-5 (two columns in series), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 83.2}, {solvent: n-hexane, percent: 16.8}]
+    temperature_C: 40
+    regime: critical
+    observation: >-
+      Critical point of adsorption for hydroxy-terminated low molar mass PMMA (Mn about 2.1 to
+      2.4 kg/mol by SEC against polystyrene). Mono-functional and bi-functional chains elute as
+      two peaks in order of functionality, almost independent of molar mass, just after the
+      column volume. At sample concentrations above 2 mg/g a third peak appeared, possibly from
+      initiator or end-capping reagent. The paper does not state a molar mass range over which
+      the critical behaviour was checked, and the stationary phase is called non-modified
+      silica.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: peters2002quantitation, locator: "Section 2 for the column and eluent, Fig. 2 caption, Section 3.1 for the behaviour."}
+
+  - id: int-poly-methyl-methacrylate-029
+    stationary_phase: bare-silica
+    column: {product: Nucleosil bare silica, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.0, particle_um: 7, pore_A: 1000}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 37}, {solvent: toluene, percent: 63}]
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      Critical composition found by isocratic runs of four PMMA standards (Mp 3.5 to 700 kg/mol
+      in Fig. 5) and the intersection of Cools plots. Text says about 37 % THF in toluene; Table
+      2 lists 37.20 % as the found value, and the gradient estimate was 37.00 %. The composition
+      basis is not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bashir2005fast, locator: "Section 2.2 for conditions, Section 3, Figs. 4 and 5, Table 2."}
+
+  - id: int-poly-methyl-methacrylate-030
+    stationary_phase: bare-silica
+    column: {product: Nucleosil bare silica, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.0, particle_um: 7, pore_A: 1000}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 38}, {solvent: toluene, percent: 62}]
+    temperature_C: 35
+    regime: exclusion
+    observation: >-
+      One percent more THF than the critical composition gives size exclusion order for the PMMA
+      standards (Fig. 4).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bashir2005fast, locator: "Section 3, Fig. 4."}
+
+  - id: int-poly-methyl-methacrylate-031
+    stationary_phase: bare-silica
+    column: {product: Nucleosil bare silica, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.0, particle_um: 7, pore_A: 1000}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 36}, {solvent: toluene, percent: 64}]
+    temperature_C: 35
+    regime: adsorption
+    observation: >-
+      One percent less THF than the critical composition gives adsorption (LAC) mode. The 700
+      kg/mol PMMA did not elute at all in this weaker eluent.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bashir2005fast, locator: "Section 3, Fig. 4."}
+
+  - id: int-poly-methyl-methacrylate-032
+    stationary_phase: bare-silica
+    column: {product: Chromolith Si, vendor: Merck, length_mm: 100, id_mm: 4.6, particle_um: null, pore_A: 130}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-butanone, percent: 70.6}, {solvent: cyclohexane, percent: 29.4}]
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      Critical composition from isocratic runs on the monolithic silica column, for PMMA with Mp
+      296 kg/mol in the gradient test. Gradient estimate 70.40 %. Pore size 130 A is the
+      mesopore size; macropores 2 um. Composition is given as percent of the strong eluent MEK;
+      basis not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bashir2005fast, locator: "Section 2.2 (column C), Table 1, Table 2."}
+
+  - id: int-poly-methyl-methacrylate-033
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 70}, {solvent: cyclohexane, percent: 30}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical point of adsorption of PMMA, found by lowering the MEK content until the molar
+      mass calibration curve ran parallel to the molar mass axis. Table 1 gives 70.0/30.0. The
+      column set is two self-packed silica columns of 300 and 1000 Å pores. The paper gives no
+      temperature and no flow rate. The companion paper (macp 1996) gives 72:28 on the same
+      packing, so the composition is not exactly transferable.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographic, locator: "Experimental p. 4079 for the columns. Results p. 4080, Table 1 and Fig. 1."}
+
+  - id: int-poly-methyl-methacrylate-034
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-butanone, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      In pure MEK the polymethacrylates, PMMA among them, elute in size exclusion mode and the
+      calibration curves of different polymethacrylates lie close together. Fig. 1 gives the
+      curves. No temperature or flow rate is stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographic, locator: "Results p. 4080, Fig. 1."}
+
+  - id: int-poly-methyl-methacrylate-035
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 68}, {solvent: cyclohexane, percent: 32}]
+    temperature_C: null
+    regime: adsorption
+    observation: >-
+      Slight adsorption mode for PMMA, used so that the PMMA peak is moved clear of the negative
+      solvent peak. The paper says only that the shift is slight.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographic, locator: "Results p. 4081, Fig. 4a."}
+
+  - id: int-poly-methyl-methacrylate-036
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 72}, {solvent: cyclohexane, percent: 28}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical conditions of adsorption of PMMA, used for all blend runs. PMMA elutes near the
+      dead volume while the less polar PnBMA elutes earlier in size exclusion mode. Standards of
+      several molar masses are shown in Fig. 3 and the critical diagram in Fig. 5A. The paper
+      gives no temperature and no flow rate. The earlier paper by the same group (Polymer 1996,
+      37, 4079) gives 70/30 for the same packing.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographicb, locator: "Experimental part p. 2692 for the columns. Results pp. 2693 to 2697, Figs. 2, 3 and 5."}
+
+  - id: int-poly-methyl-methacrylate-037
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-butanone, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Pure MEK is the size exclusion mode in Fig. 5, used to compare the Mark-Houwink diagram of
+      PMMA with the one at the critical composition. The paper does not say it in a sentence but
+      names it in the caption. No temperature or flow rate is stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographicb, locator: "Fig. 5 caption, p. 2697."}
+
+  - id: int-poly-methyl-methacrylate-038
+    stationary_phase: c18-silica
+    column: {product: 'Nucleosil 5C18, 300 and 1000 Å (two-column set)', vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 78.5}, {solvent: acetonitrile, percent: 21.5}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      At the PDMA critical composition the more polar PMMA is eluted by size exclusion, in order
+      of decreasing molar mass, and its molar mass could be read from a PMMA calibration. The
+      paper also states that the PMMA calibration curve does not change between 78.5 and 49.4
+      per cent THF.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1998chromatographic, locator: "Section 3, Fig. 2, Fig. 3a and Fig. 6a."}
+
+  - id: int-poly-methyl-methacrylate-039
+    stationary_phase: bare-silica
+    column: {product: Separon SGX, vendor: Tessek, length_mm: 250, id_mm: 4, particle_um: 10, pore_A: 1000}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: null}, {solvent: toluene, percent: null}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      On the macroporous 100 nm silica the PMMA calibration curve became vertical, the sign of
+      the critical adsorption point, between 60 and 64 weight per cent toluene in THF. Curves
+      were measured at 40:60 and 36:64 THF/toluene. Elution was regular and recovery fairly
+      high, and the retention volume of the n-hexane probe matched that of the polymer near the
+      critical point. The paper gives a range, not a single composition, so the percentages are
+      left null. The temperature and flow rate are not stated. The columns were 250 x 4 mm with
+      10 um particles.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek1998liquid, locator: "Experimental p. 1365 and Table I. Results p. 1367 and p. 1368, Fig. 2."}
+
+  - id: int-poly-methyl-methacrylate-040
+    stationary_phase: bare-silica
+    column: {product: Biospher, vendor: Labio, length_mm: 250, id_mm: 4, particle_um: 10, pore_A: 120}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 36}, {solvent: toluene, percent: 64}]
+      percent_is_approximate: true
+    temperature_C: null
+    regime: critical
+    observation: >-
+      On the 12 nm silica the critical adsorption area lay near 64 weight per cent toluene and
+      was still fairly well defined, but the data scattered more and polymer recovery dropped
+      sharply for molar masses excluded from the pores. The paper gives no recovery value. The
+      composition is read from the Fig. 3 and Fig. 7 captions (36:64 THF/toluene) and from the
+      text (about 64 per cent toluene). Temperature and flow rate are not stated. The text
+      elsewhere writes the same mixture as THF and toluene 64/36 wt/wt, which looks like a
+      reversed order.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek1998liquid, locator: "Table I. Results p. 1367, Fig. 3, and p. 1368."}
+
+  - id: int-poly-methyl-methacrylate-041
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: null
+      components: [{solvent: toluene, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      PMMA is fully retained in bare silica packings in pure toluene, so toluene is the
+      adsorption promoting component of the mixtures. The paper does not name the column for
+      this statement and gives no temperature.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek1998liquid, locator: "Results p. 1367."}
+
+  - id: int-poly-methyl-methacrylate-042
+    stationary_phase: bare-silica
+    column: {product: 'Biospher, dehydroxylated by firing', vendor: Labio, length_mm: 250, id_mm: 4, particle_um: 10, pore_A: 120}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 36}, {solvent: toluene, percent: 64}]
+      percent_is_approximate: true
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      On the dehydroxylated 12 nm silica the PMMA showed little adsorption in the near-critical
+      eluent and its retention followed the size exclusion mechanism. The untreated and fully
+      rehydroxylated silicas gave similar retention patterns to each other with more adsorption,
+      but the paper gives no regime for them. The composition is read from the Fig. 7 caption.
+      The text writes THF and toluene as 64/36 wt/wt, which conflicts in order with the caption.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek1998liquid, locator: "Results pp. 1368 to 1370, Fig. 7."}
+
+  - id: int-poly-methyl-methacrylate-043
+    stationary_phase: c18-silica
+    column: {product: 'Kromasil 100, C-18', vendor: Eka Chemicals, length_mm: 300, id_mm: 7.8, particle_um: 10, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 95}, {solvent: tetrahydrofuran, percent: 5}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Minor component (1 percent) in a polystyrene matrix, sample injected in neat THF into the
+      95 percent DMF eluent (LC LCP, Fig. 12). It is a non-partitioning polymer and runs in size
+      exclusion mode, ahead of the polystyrene that is held in the THF zone. The Fig. 12 caption
+      gives Mw 103 kg/mol, the Materials section 110 kg/mol for broad PMMA.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquid, locator: "Fig. 12 caption, p. 2081; conclusions p. 2083."}
+
+  - id: int-poly-methyl-methacrylate-044
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 60}, {solvent: dichloromethane, percent: 40}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      PMMA elutes in a size-exclusion-like order in THF/DCM 60:40, but the log M versus
+      retention volume plot differs from that of PS, which the author reads as some adsorption
+      of PMMA that grows with the share of dichloromethane and with falling molar mass. Particle
+      size in the caption is printed as "10 mm" with the micro sign lost, entered here as 10 µm.
+      The basis is weight parts as stated for all mobile phases in Section 3.1.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separation, locator: "Section 4.1, p. 3485, Fig. 1 caption for column and temperature; Section 3.1 for the weight basis."}
+
+  - id: int-poly-methyl-methacrylate-045
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 50}, {solvent: dichloromethane, percent: 50}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Same reading as for THF/DCM 60:40, with a stronger adsorption effect at the higher
+      dichloromethane share. PMMA still elutes in the SEC-like mode.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separation, locator: "Section 4.1, p. 3485, Fig. 1 caption."}
+
+  - id: int-poly-methyl-methacrylate-046
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: null
+      components: [{solvent: dichloromethane, percent: 100}]
+    temperature_C: 30
+    regime: full_retention
+    observation: >-
+      In preliminary tests PMMA homopolymers were not eluted from bare silica gel with neat
+      dichloromethane. The column and the molar masses of these tests are not given; the
+      temperature is the general thermostat setting of the experimental section.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separation, locator: "Section 4.1, p. 3485; temperature from Section 3, p. 3483."}
+
+  - id: int-poly-methyl-methacrylate-047
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-chlorobutane, percent: 100}]
+    temperature_C: 30
+    regime: full_retention
+    observation: >-
+      In preliminary tests PMMA homopolymers were not eluted from bare silica gel with neat
+      1-chlorobutane. Column and molar masses are not given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separation, locator: "Section 4.1, p. 3485; temperature from Section 3, p. 3483."}
+
+  - id: int-poly-methyl-methacrylate-048
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 10}, {solvent: toluene, percent: 90}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      PMMA elutes in the SEC mode from bare silicas in DMF/toluene 10:90. Column not singled out
+      in the text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separation, locator: "Section 4.2, p. 3488; basis Section 3.1; temperature Section 3."}
+
+  - id: int-poly-methyl-methacrylate-049
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 20}, {solvent: toluene, percent: 80}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      PMMA elutes in the SEC mode from bare silicas in DMF/toluene 20:80. Column not singled out
+      in the text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separation, locator: "Section 4.2, p. 3488; basis Section 3.1; temperature Section 3."}
+
+  - id: int-poly-methyl-methacrylate-050
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 30}, {solvent: dichloromethane, percent: 70}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      PMMA elutes in SEC mode in DMF/DCM 30:70. Column not stated for this sentence.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separation, locator: "Section 4.2, p. 3488; basis Section 3.1; temperature Section 3."}
+
+  - id: int-poly-methyl-methacrylate-051
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 50}, {solvent: dichloromethane, percent: 50}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      PMMA elutes in SEC mode in DMF/DCM 50:50. Column not stated for this sentence.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separation, locator: "Section 4.2, p. 3488; basis Section 3.1; temperature Section 3."}
+
+  - id: int-poly-methyl-methacrylate-052
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60A, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 30}, {solvent: tetrahydrofuran, percent: 50}, {solvent: toluene, percent: 20}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Sample Mw 65.5 kg/mol, no barrier. Practically fully excluded and a narrow peak (Fig. 1B).
+      Temperature was ambient, 22 to 24 degrees C.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2015liquid, locator: "Section 2.2, Section 3 and Fig. 1B."}
+
+  - id: int-poly-methyl-methacrylate-053
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 70}, {solvent: toluene, percent: 30}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      PMMA samples injected in the eluent THF/toluene 70/30 elute in size exclusion mode when no
+      barrier is applied; the barrier of neat toluene is what holds them back in the LC LCD
+      experiments. The paper gives no molar mass range for this statement. Composition in weight
+      parts; temperature is the general oven setting.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2009separation, locator: "Section 3.3 (LC LCD eluent, All samples were SEC eluted), Section 3.1.1, Section 3.4."}
+
+  - id: int-poly-methyl-methacrylate-054
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 30}, {solvent: toluene, percent: 70}]
+    temperature_C: 30
+    regime: full_retention
+    observation: >-
+      The eluent THF/toluene 30/70 acts as an adsorption-promoting eluent (adsorli) for PMMA on
+      bare silica and holds the polymer back completely. Samples are therefore injected in neat
+      THF (LC LCA), where PMMA moves inside the THF zone. The paper also reports that DMF
+      injected afterwards released retained PMMA, so recovery in this system was incomplete.
+      Temperature is the general oven setting; composition in weight parts.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2009separation, locator: "Fig. 1 caption; Section 3.3 (LC LCA eluent); Section 3.4."}
+
+  - id: int-poly-methyl-methacrylate-055
+    stationary_phase: sec-packing-unspecified
+    column: {product: Proteema, vendor: PSS Polymer Standards Service GmbH, length_mm: 300, id_mm: 8, particle_um: 3, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: chloroform, percent: 100}]
+    temperature_C: 30
+    regime: full_retention
+    observation: >-
+      A PMMA standard of Mn 54 kg/mol dissolved and run isocratically in chloroform is
+      completely adsorbed on the narrow-pore column and needs rinsing with THF to elute.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: schollenberger2011sec, locator: "Section 2.2, Section 4 (first paragraph)."}
+
+  - id: int-poly-methyl-methacrylate-056
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 70}, {solvent: toluene, percent: 30}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Same general statement as for PS, covering the PMMA homopolymer of the PS-b-PMMA sample.
+      The paper does not show a separate chromatogram of PMMA without barriers; behind the
+      barriers PMMA is held back independently of molar mass, which is a barrier effect and not
+      entered here.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separationb, locator: "Section 3 (Experimental) for eluent role, temperature and column; Fig. 4 caption for column size and eluent composition."}
+
+  - id: int-poly-methyl-methacrylate-057
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 70}, {solvent: toluene, percent: 30}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      PMMA (16 to 613 kg/mol samples were available) belongs to the samples that the paper says
+      elute in SEC mode in the THF/toluene 70/30 eluent; it is held back only when a
+      toluene-rich barrier precedes it. No separate chromatogram without barriers is described.
+      The column temperature is not entered: the cached text is garbled where the paper gives
+      it.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2008separation, locator: "Experimental Part (p. 2216) for eluent role; Fig. 4 caption (p. 2219)."}
+
+  - id: int-poly-methyl-methacrylate-058
+    stationary_phase: bare-silica
+    column: {product: 'FAD5 minicolumn, nonporous silica (agglutinated Silpearl)', vendor: null, length_mm: 45, id_mm: 2, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: toluene, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      Toluene is the adsorption-promoting liquid for PMMA on nonporous bare silica; the polymer
+      is trapped quantitatively from dilute toluene solutions (PMMA from about 2.75 to 461
+      kg/mol tested, 200-fold reconcentration) and released only when the eluent is switched to
+      THF. Flow rate and temperature are not stated. The column name is printed as FADs in the
+      experimental text and FAD5 in the table notes.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: nguyen1998reconcentration, locator: "Experimental section (columns FAD2, FAD5, FAD7); Results and Discussion; Table 1 note (column set FAD5/SEC)."}
+
+  - id: int-poly-methyl-methacrylate-059
+    stationary_phase: bare-silica
+    column: {product: 'FAD5 minicolumn, nonporous silica (agglutinated Silpearl)', vendor: null, length_mm: 45, id_mm: 2, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: null
+    regime: not_retained
+    recovery_percent: 100
+    observation: >-
+      THF is the desorbing liquid and SEC eluent for PMMA; the same solutions were calibrated in
+      THF, where the polymer is not held back by the FAD column. The paper states recoveries of
+      100 percent within error for optimised FAD columns (statement is general for the polymers
+      studied). Whether this is exclusion order on the nonporous packing is not stated, hence
+      not_retained.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: nguyen1998reconcentration, locator: "Experimental section; Results and Discussion, p. 5131; Tables 1 and 4."}
+
+  - id: int-poly-methyl-methacrylate-060
+    stationary_phase: bare-silica
+    column: {product: 'FAD2 minicolumn, nonporous silica (agglutinated Silpearl)', vendor: null, length_mm: 30, id_mm: 3.3, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: chloroform, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      Chloroform stabilised with ethanol adsorbs PMMA on bare nonporous silica. In the blend
+      experiment PMMA and PEO from chloroform were trapped together on FAD2 and PMMA was then
+      desorbed by THF. Chloroform was also used as an auxiliary eluent after adsorption from
+      toluene (Table 4). Temperature and flow rate are not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: nguyen1998reconcentration, locator: "Experimental section; Results and Discussion, p. 5131; Table 5 and its footnote."}
+
+  - id: int-poly-methyl-methacrylate-061
+    stationary_phase: bare-silica
+    column: {product: 'f.a.d. 1, SGX-500 (50 nm pores)', vendor: Tessek, length_mm: 30, id_mm: 3, particle_um: 10, pore_A: 500}
+    mobile_phase:
+      basis: null
+      components: [{solvent: toluene, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      PMMA is held back completely by the small porous silica f.a.d. column in toluene
+      (breakthrough tested with repeated 0.005 mg injections of PMMA 461 kg/mol); only PS passes
+      to the SEC column. Temperature is not stated for this paper's experiments.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: janco1995liquidb, locator: "Abstract; Experimental; Results and Discussion, Figs. 2 and 4."}
+
+  - id: int-poly-methyl-methacrylate-062
+    stationary_phase: bare-silica
+    column: {product: 'f.a.d. 1, SGX-500 (50 nm pores)', vendor: Tessek, length_mm: 30, id_mm: 3, particle_um: 10, pore_A: 500}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: null
+    regime: not_retained
+    observation: >-
+      After the eluent is switched from toluene to THF, the adsorbed PMMA is desorbed from the
+      porous f.a.d. 1 column and swept to the SEC column. The desorbed peaks were distorted and
+      the molar mass averages for PMMA were incorrect, probably because desorption from the
+      pores was slow.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: janco1995liquidb, locator: "Abstract; Results and Discussion, Fig. 4 caption and Table 2."}
+
+  - id: int-poly-methyl-methacrylate-063
+    stationary_phase: bare-silica
+    column: {product: 'f.a.d. 2, non-porous spherical silica', vendor: null, length_mm: 30, id_mm: 3, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: toluene, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      PMMA is fully retained by the non-porous silica f.a.d. column in toluene, but its capacity
+      is much smaller than that of the porous packing (breakthrough after 13 injections of 0.005
+      mg against 194). Particle size is given only as a range of 5 to 15 um, so it is left null.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: janco1995liquidb, locator: "Experimental; Results and Discussion, Fig. 2 and Fig. 5."}
+
+  - id: int-poly-methyl-methacrylate-064
+    stationary_phase: bare-silica
+    column: {product: 'f.a.d. 2, non-porous spherical silica', vendor: null, length_mm: 30, id_mm: 3, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: null
+    regime: not_retained
+    observation: >-
+      After switching from toluene to THF the retained PMMA is desorbed from the non-porous
+      f.a.d. 2 column and eluted in the SEC column; results for mixtures agreed well with single
+      polymers measured on the SEC column alone.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: janco1995liquidb, locator: "Abstract; Results and Discussion, Fig. 5 caption and Table 2."}
+
+  - id: int-poly-methyl-methacrylate-065
+    stationary_phase: bare-silica
+    column: {product: Silpearl, vendor: Kavalier, length_mm: 300, id_mm: 7.8, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: toluene, percent: 85}, {solvent: methanol, percent: 15}]
+    temperature_C: 30
+    regime: exclusion
+    molar_mass_range_kg_mol: [103, 110]
+    observation: >-
+      In the separation of Fig. 10, poly(methyl methacrylate) of about 103 and 110 kg/mol (Mw)
+      elutes in the exclusion mode in front of polystyrene held by a methanol-rich barrier. The
+      statement is made for runs with the barrier in place; PMMA was observed to be only partly
+      slowed by a pure methanol barrier in other runs.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquidb, locator: "Summary figure caption; Results and Discussion, Eluent and Barrier, Figs. 9 and 10."}
+
+  - id: int-poly-methyl-methacrylate-066
+    stationary_phase: c18-silica
+    column: {product: Nucleosil, vendor: Chemco, length_mm: 150, id_mm: 4.0, particle_um: 7, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: dichloromethane, percent: 10}, {solvent: acetonitrile, percent: 90}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical composition for PMMA at 30 degrees on the 100 A octadecyl silica column, found by
+      running mixtures of the standards isocratically at several compositions at 30 degrees,
+      with the sample dissolved in pure dichloromethane. This composition was then used as the
+      isocratic eluent of the temperature gradient runs. The basis (v/v) is printed with the
+      first value of each list and taken to apply to the others. The molar mass range is not
+      entered because Table 1 gives no unit.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: matsumoto2006effect, locator: "Section 3 Experimental for the column; Section 4, paragraph on eluents of TGIC analysis, for the compositions."}
+
+  - id: int-poly-methyl-methacrylate-067
+    stationary_phase: c18-silica
+    column: {product: Nucleosil, vendor: Chemco, length_mm: 150, id_mm: 4.0, particle_um: 7, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: dichloromethane, percent: 10}, {solvent: acetonitrile, percent: 90}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical composition for PMMA at 30 degrees on the 300 A octadecyl silica column, found by
+      running mixtures of the standards isocratically at several compositions at 30 degrees,
+      with the sample dissolved in pure dichloromethane. This composition was then used as the
+      isocratic eluent of the temperature gradient runs. The basis (v/v) is printed with the
+      first value of each list and taken to apply to the others. The molar mass range is not
+      entered because Table 1 gives no unit.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: matsumoto2006effect, locator: "Section 3 Experimental for the column; Section 4, paragraph on eluents of TGIC analysis, for the compositions."}
+
+  - id: int-poly-methyl-methacrylate-068
+    stationary_phase: c18-silica
+    column: {product: Nucleosil, vendor: Chemco, length_mm: 150, id_mm: 4.0, particle_um: 7, pore_A: 1000}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: dichloromethane, percent: 8.5}, {solvent: acetonitrile, percent: 91.5}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical composition for PMMA at 30 degrees on the 1000 A octadecyl silica column, found
+      by running mixtures of the standards isocratically at several compositions at 30 degrees,
+      with the sample dissolved in pure dichloromethane. This composition was then used as the
+      isocratic eluent of the temperature gradient runs. The basis (v/v) is printed with the
+      first value of each list and taken to apply to the others. The molar mass range is not
+      entered because Table 1 gives no unit.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: matsumoto2006effect, locator: "Section 3 Experimental for the column; Section 4, paragraph on eluents of TGIC analysis, for the compositions."}
+
+  - id: int-poly-methyl-methacrylate-069
+    stationary_phase: bare-silica
+    column: {product: Silpearl, vendor: Kavalier, length_mm: 250, id_mm: 4, particle_um: null, pore_A: 50}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 50}, {solvent: toluene, percent: 50}]
+    temperature_C: 30
+    regime: exclusion
+    molar_mass_range_kg_mol: [16, 613]
+    observation: >-
+      PMMA of 16 to 613 kg/mol eluted at the exclusion volume of the Silpearl column in
+      THF/toluene 50/50. Repeated injections later showed that part of the PMMA stayed on the
+      silica in this eluent, increasingly with molar mass and concentration, which the author
+      attributes to flower-like adsorption, so sample recovery is not complete on this column.
+      THF pulses released a large part of it as a badly shaped peak.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2008separationb, locator: "Results and Discussion pp. 699-700 and p. 703."}
+
+  - id: int-poly-methyl-methacrylate-070
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: null, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 60}, {solvent: toluene, percent: 40}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      PMMA elutes in the exclusion mode on the Kromasil 60 column in THF/toluene 60/40, and
+      pulses of pure THF afterwards released no retained PMMA, so recovery is better than on
+      Silpearl. The result is stated as not shown. The inner diameter is 7.5 mm in the
+      Experimental Part but 8 mm in one later sentence.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2008separationb, locator: "Experimental Part, Polymers and Eluent, p. 699; Results and Discussion p. 703."}
+
+  - id: int-poly-methyl-methacrylate-071
+    stationary_phase: sec-packing-unspecified
+    column: {product: Proteema, vendor: PSS Polymer Standards Service GmbH, length_mm: null, id_mm: 8, particle_um: 3, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: 35
+    regime: exclusion
+    molar_mass_range_kg_mol: [1.8, 829]
+    observation: >-
+      In isocratic THF on the Proteema column PMMA standards elute by size exclusion and give
+      the reference calibration curve of Fig. 3, against which the retarded elution in the
+      methanol to THF gradient is compared. PMMA 3 elutes at about 6.0 to 6.5 mL together with
+      the two polyacrylates. The column length is printed as 300m, a garbled unit, so it is left
+      empty. The 35 C is the column thermostat setting.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: schollenberger2011size, locator: "Section 2.2; Section 3.1; Fig. 1 and Fig. 3 captions."}
+
+  - id: int-poly-methyl-methacrylate-072
+    stationary_phase: bare-silica
+    column: {product: Kromasil silica, vendor: Sigma-Aldrich, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 60}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: toluene, percent: 40}, {solvent: tetrahydrofuran, percent: 60}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Without barriers PMMA elutes at the column exclusion volume (1.82 min at 1 mL/min), in
+      size exclusion mode. PMMA standards above about 30 kg/mol were excluded from the pores.
+      Barriers made from weaker eluents hold it back, which is the basis of the method, but
+      those are not isocratic behaviour records.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: li2016fundamental, locator: "Section 2.2.1 for column, temperature and eluent; Sections 3.1 and 3.1.2 for the behaviour."}
+
+  - id: int-poly-methyl-methacrylate-073
+    stationary_phase: bare-silica
+    column: {product: Nucleosil, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.0, particle_um: 7, pore_A: 1000}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 37}, {solvent: toluene, percent: 63}]
+      percent_is_approximate: true
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      Critical composition of PMMA standards (1.2 to 700 kg/mol) in toluene/THF on bare silica,
+      given as about 37 % THF and described as experimentally determined; the paper cites
+      earlier work for the same polymer and phase. The model-based estimate for the 38 % THF
+      eluent was close to molar mass independent. Basis of the composition is not stated.
+      Percentages are the THF content with toluene as the balance. The experimental critical
+      runs themselves are not shown here.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bashir2007predicting, locator: "Section 2.2 for the column and conditions, Section 3.1 (p. 90) and Tables 3 and 4 for the critical composition."}
+
+  - id: int-poly-methyl-methacrylate-074
+    stationary_phase: bare-silica
+    column: {product: 'Hypersil bare silica, home-packed', vendor: ThermoQuest, length_mm: 150, id_mm: 1.0, particle_um: 3, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: acetonitrile, percent: 48}, {solvent: dichloromethane, percent: 52}]
+    temperature_C: null
+    regime: adsorption
+    observation: >-
+      With 48 percent acetonitrile in dichloromethane the retention of non-functional and
+      mono-hydroxy PMMA rose slightly with molar mass, which the authors read as the adsorption
+      side of the critical point. Di-hydroxy PMMA showed the opposite weak trend at this
+      composition. Two columns of 150 mm were used in series; column temperature is only given
+      as room temperature. The same adsorption-side behaviour of non-functional PMMA was seen at
+      56 percent acetonitrile.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: jiang2005comprehensive, locator: "Section 3.2 and Fig. 2 caption; Section 2.2 for the columns."}
+
+  - id: int-poly-methyl-methacrylate-075
+    stationary_phase: bare-silica
+    column: {product: 'Hypersil bare silica, home-packed', vendor: ThermoQuest, length_mm: 150, id_mm: 1.0, particle_um: 3, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: acetonitrile, percent: 52}, {solvent: dichloromethane, percent: 48}]
+      percent_is_approximate: true
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical composition for the mono-hydroxy PMMA series, where two samples of different
+      molar mass had the same retention time. The data were not shown. The authors give the
+      critical composition as about 52 percent for mono-functional, slightly below 48 percent
+      for di-functional and above 56 percent for non-functional PMMA, so there is no single
+      critical composition for all end groups. Temperature is given only as room temperature.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: jiang2005comprehensive, locator: "Section 3.2, paragraphs after Fig. 3."}
+
+  - id: int-poly-methyl-methacrylate-076
+    stationary_phase: bare-silica
+    column: {product: 'Hypersil bare silica, home-packed', vendor: ThermoQuest, length_mm: 150, id_mm: 1.0, particle_um: 3, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: acetonitrile, percent: 70}, {solvent: dichloromethane, percent: 30}]
+      percent_is_approximate: true
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      At 70 percent acetonitrile in dichloromethane or more, retention of all PMMA types fell
+      with rising molar mass, which the authors call typical exclusion behaviour. Only the limit
+      of 70 percent is given, not specific runs above it. Temperature is not stated beyond room
+      temperature.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: jiang2005comprehensive, locator: "Section 3.2, paragraph following Fig. 4."}
+
+  - id: int-poly-methyl-methacrylate-077
+    stationary_phase: bare-silica
+    column: {product: 'non-porous silica, FAD column', vendor: null, length_mm: 30, id_mm: 3.3, particle_um: 8, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: dichloroethane, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      Small injected amounts of the polymers (0.015 mg pre-adsorbed in the isotherm runs) were
+      fully retained from the adsorption promoting liquid; the paper says this holds for the
+      polymers under study in general, not for PMMA alone. PMMA is only weakly adsorbed and was
+      desorbed with THF-containing displacers (compositions are in the figures, not in the
+      text). Temperature is not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2000molecular, locator: "Section 3 (p. on the desorption isotherm procedure), Section 2.3, Fig. 3 caption."}
+
+  - id: int-poly-methyl-methacrylate-078
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60A plus Kromasil 300A in tandem, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 41}, {solvent: toluene, percent: 59}]
+      percent_is_approximate: true
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      The figure caption describes this tandem of two bare silica columns (each 300 x 7.5 mm) as
+      nearly critical conditions of adsorption for PMMA, so the composition is entered as
+      approximate. When a non-interactive OligoPore column was placed in front to strip the
+      polymer from its own bulk solvent, retention changed markedly (the "pulling-out" effect).
+      Molar mass range of the PMMA standards is not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2016critical, locator: "Section 3 (columns, eluent, 25 degrees C), Fig. 2B and its caption."}
+
+  - id: int-poly-methyl-methacrylate-079
+    stationary_phase: bare-silica
+    column: {product: Nova-Pak, vendor: Waters, length_mm: 150, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 74.2}, {solvent: n-hexane, percent: 25.8}]
+      percent_is_approximate: true
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Gradient-derived critical composition of a 103 kg/mol PMMA (mostly syndiotactic); the
+      authors note it depends on tacticity.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: brun2010characterization, locator: "Table 1, Section 3.1."}
+
+  - id: int-poly-methyl-methacrylate-080
+    stationary_phase: c18-silica
+    column: {product: Nova-Pak, vendor: Waters, length_mm: 300, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 15.8}, {solvent: acetonitrile, percent: 84.2}]
+      percent_is_approximate: true
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Gradient-derived critical composition of PMMA on C18 silica.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: brun2010characterization, locator: "Table 1."}
+
+  - id: int-poly-methyl-methacrylate-081
+    stationary_phase: bare-silica
+    column: {product: Nucleosil, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: null
+      components: [{solvent: chloroform, percent: 100}]
+    temperature_C: 35
+    regime: adsorption
+    observation: >-
+      PMMA is held strongly on the polar Nucleosil column from pure chloroform, which is the
+      start eluent of the gradient. The paper calls the phase polar and does not name the
+      surface chemistry, so bare silica is assumed from the product name. No molar mass range is
+      given for this statement.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: leinweber2016characterization, locator: "Section 2.3 for the column and temperature, Section 3 (gradient chromatography paragraph) for the behaviour."}
+
+  - id: int-poly-methyl-methacrylate-082
+    stationary_phase: bare-silica
+    column: {product: Nucleosil, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: 35
+    regime: exclusion
+    observation: >-
+      In THF, PMMA elutes before the hold-up volume of the column, so THF is used as the strong
+      eluent that desorbs adsorbed polymer. The statement is made for polystyrene and PMMA
+      together and is not tied to a particular molar mass.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: leinweber2016characterization, locator: "Section 2.3 for the column, Section 3 (gradient chromatography paragraph)."}
+
+  - id: int-poly-methyl-methacrylate-083
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si100, vendor: E.M. Science, length_mm: 250, id_mm: 4.6, particle_um: 10, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: toluene, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      PMMA dissolves in toluene and in the gradient solvents in all proportions, yet pure
+      toluene does not elute it from the silica; the author concludes it is held by adsorption.
+      It elutes only when methanol (with acetic acid) is added in a gradient.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: schunk1994composition, locator: "Results and Discussion, Retention mechanism (p. 221); column in Experimental."}
+
+  - id: int-poly-methyl-methacrylate-084
+    stationary_phase: bare-silica
+    column: {product: 'Hypersil Silica, home-packed', vendor: Shandon, length_mm: 150, id_mm: 4.6, particle_um: 3, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 43}, {solvent: dichloromethane, percent: 57}]
+      percent_is_approximate: true
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [1.68, 28.3]
+    observation: >-
+      Retention of PMMA standards (peak molar mass 1680 to 28 300 g/mol) is nearly constant
+      between about 42 and 55 vol-% acetonitrile in dichloromethane, and the critical
+      composition of non-, mono- and bi-hydroxy PMMA is about 43 percent acetonitrile. The point
+      is not temperature sensitive between 25 and 50 C for the standards, and unchanged for flow
+      rates of 0.1 to 1.0 mL/min. Acetonitrile is the desorbing solvent; dichloromethane the
+      weak one. Below about 40 percent acetonitrile the bi-functional chains are strongly
+      retained and molar mass effects (adsorption) appear. The composition is given as "about",
+      hence approximate.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: jiang2003robust, locator: "Section 3.1, Figs. 1 and 2 (column and temperature in the Fig. 1 caption); Section 2.2 for the column."}
+
+  - id: int-poly-methyl-methacrylate-085
+    stationary_phase: bare-silica
+    column: {product: 'Macherey-Nagel bare silica, four columns with pore-particle 50-5, 100-5, 300-5, 1000-7', vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetone, percent: 62}, {solvent: cyclohexane, percent: 38}]
+    temperature_C: 27
+    regime: critical
+    observation: >-
+      Protonated PMMA samples of different molar mass eluted at the same time at this
+      composition. The recovery was reported as full for the blends in the supplementary data.
+      The molar mass range of the samples used is Mn 2.86 to 82.7 kg/mol, but the paper does not
+      state the range explicitly for this record.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: hehn2015onflow, locator: "Section 2.2 for the columns, Section 3.2 and Fig. 3 for the composition and temperature."}
+
+  - id: int-poly-methyl-methacrylate-086
+    stationary_phase: bare-silica
+    column: {product: 'Macherey-Nagel bare silica, four columns with pore-particle 50-5, 100-5, 300-5, 1000-7', vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetone, percent: 80}, {solvent: cyclohexane, percent: 20}]
+    temperature_C: 27
+    regime: exclusion
+    observation: >-
+      Protonated PMMA samples eluted in size exclusion mode at the more polar composition.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: hehn2015onflow, locator: "Section 3.2, Fig. 3."}
+
+  - id: int-poly-methyl-methacrylate-087
+    stationary_phase: bare-silica
+    column: {product: 'Macherey-Nagel bare silica, four columns with pore-particle 50-5, 100-5, 300-5, 1000-7', vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetone, percent: 60}, {solvent: cyclohexane, percent: 40}]
+    temperature_C: 27
+    regime: adsorption
+    observation: >-
+      Protonated PMMA samples eluted in adsorption (LAC) mode at the less polar composition.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: hehn2015onflow, locator: "Section 3.2, Fig. 3."}
+
+  - id: int-poly-methyl-methacrylate-088
+    stationary_phase: c18-silica
+    column: {product: 'Macherey-Nagel Nucleosil C18, four columns with pore-particle 50-5, 100-5, 300-5, 1000-7', vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 89}, {solvent: dichloromethane, percent: 11}]
+    temperature_C: 31
+    regime: adsorption
+    observation: >-
+      At the critical composition of deuterated PMMA on C18, protonated PMMA elutes in
+      adsorption (LAC) mode.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: hehn2015onflow, locator: "Section 3.3, Fig. 5."}
+
+  - id: int-poly-methyl-methacrylate-089
+    stationary_phase: cyano-silica
+    column: {product: Nucleosil 300 CN and Nucleosil 500 CN, vendor: Knauer, length_mm: 250, id_mm: 4, particle_um: 7, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 63.3}, {solvent: cyclohexane, percent: 36.7}]
+    temperature_C: 40
+    regime: critical
+    observation: >-
+      Critical point of PMMA on cyanopropyl silica: PMMA homopolymer elutes as a separate peak
+      at 4.6 mL regardless of molar mass, while rubber and grafted rubber elute earlier in the
+      size exclusion region. Two Nucleosil CN columns (300 and 500 Å, from the Fig. 5 caption)
+      are listed and the text does not say whether they were run in series or singly. The vendor
+      name Knauer is attached to the 300 column in the text. The mobile phase was premixed by
+      weight.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: graef2003use, locator: "Experimental, LCCC; Results, Critical point analysis; Fig. 5."}
+
+  - id: int-poly-methyl-methacrylate-090
+    stationary_phase: bare-silica
+    column: {product: Kromasil 100 A, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 41}, {solvent: toluene, percent: 59}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical eluent used for the recovery study; log M against retention volume is nearly
+      vertical for molar masses below the exclusion limit of the packing (about 60 kg/mol). The
+      authors place the critical composition "in the area" of 41:59, so it is flagged
+      approximate. Recovery of the injected PMMA was far from complete and fell with rising
+      molar mass: with PMMA of nominal 16 kg/mol peak area was roughly 12 to 22 % of the SEC
+      reference (Table 1), and 31 % against a capillary at 5 mg/mL. Neat THF and 65:35
+      THF/toluene gave non-critical retention; at 37:63 the 65 kg/mol sample was fully retained
+      on this column.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: siskova2013liquid, locator: "Section 2.1 and 2.2 for the column, Section 3 and Fig. 2A for the composition, Table 1 for peak areas."}
+
+  - id: int-poly-methyl-methacrylate-091
+    stationary_phase: bare-silica
+    column: {product: Kromasil 300 A, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 41}, {solvent: toluene, percent: 59}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Same eluent on the wide-pore silica; the exclusion limit is about 300 kg/mol. Recovery was
+      higher than on the 100 A silica (about 54 % of the SEC peak area for PMMA 16 and 294
+      kg/mol at the concentrations in Table 1) but still incomplete. At 37:63 THF/toluene the
+      103 kg/mol sample was still partly eluted. The critical composition is given only as an
+      area around 41:59, hence approximate.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: siskova2013liquid, locator: "Section 3, Fig. 2B and Table 1 (Kromasil 300 A)."}
+
+  - id: int-poly-methyl-methacrylate-092
+    stationary_phase: bare-silica
+    column: {product: Hypersil, vendor: Supelco, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: 120}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 76.5}, {solvent: n-hexane, percent: 23.5}]
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [5.2, 300.3]
+    observation: >-
+      Critical composition for PMMA found as the intersection of retention-time regression lines
+      of three PMMA standards (Mw 5200, 49 600, 300 300) over 20 to 25 % n-hexane in THF.
+      Percent is volume or weight basis unstated. Temperature is printed as 251C, read as 25 C.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: vanhulst2010comprehensive, locator: "Section 3.1, p. 1416; Section 2.2 for the column."}
+
+  - id: int-poly-methyl-methacrylate-093
+    stationary_phase: c18-silica
+    column: {product: null, vendor: Supelco, length_mm: null, id_mm: null, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: acetonitrile, percent: 51.5}, {solvent: tetrahydrofuran, percent: 48.5}]
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      At the PS critical composition on C18, PMMA is excluded; at higher ACN content PMMA is
+      retained by adsorption on this column.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: vanhulst2010comprehensive, locator: "Section 3.1, p. 1417, Fig. 2."}
+
+  - id: int-poly-methyl-methacrylate-094
+    stationary_phase: c18-silica
+    column: {product: Discovery C18, vendor: Supelco, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: 180}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 55}, {solvent: acetonitrile, percent: 45}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical conditions for PMMA on the Discovery C18 column used in the first dimension for
+      PMMA-PBMA copolymers, with PBMA excluded. How the composition was found is not described.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: vanhulst2010comprehensive, locator: "Section 3.1, p. 1417; Section 2.2 for the column."}
+
+  - id: int-poly-methyl-methacrylate-095
+    stationary_phase: c1-silica
+    column: {product: Supelcosil LC-301, vendor: Supelco, length_mm: 250, id_mm: 6.2, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-butanone, percent: 70}, {solvent: cyclohexane, percent: 30}]
+    temperature_C: null
+    regime: exclusion
+    molar_mass_range_kg_mol: [5.5, 90]
+    observation: >-
+      On the trimethylsilyl-covered silica the partition coefficient of six PMMA samples falls
+      as molar mass rises, which the authors call the exclusion mode (Table 1, Fig. 2). The
+      paper gives the temperature of the GPC runs as 25 with the unit lost in the cached text,
+      so it is left null. The composition basis is not stated. The 6.2 mm inner diameter is as
+      printed, with the multiplication sign lost.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: kosmas1998effects, locator: "Experimental, Instrumentation; Table 1; Fig. 2 and Results and discussion."}
+
+  - id: int-poly-methyl-methacrylate-096
+    stationary_phase: bare-silica
+    column: {product: 'MZ Analysentechnik silica gel, laboratory packed', vendor: MZ Analysentechnik, length_mm: 250, id_mm: 4.2, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-butanone, percent: 70}, {solvent: cyclohexane, percent: 30}]
+    temperature_C: null
+    regime: adsorption
+    molar_mass_range_kg_mol: [5.5, 90]
+    observation: >-
+      On the slurry-packed bare silica column the same PMMA samples in the same eluent show a
+      partition coefficient above one that rises with molar mass, described by the authors as
+      the adsorption mode (Table 1, Fig. 2). Temperature is not entered because the unit is
+      missing in the cached text, and the basis of the composition is not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: kosmas1998effects, locator: "Experimental, Instrumentation; Table 1; Fig. 2 and Results and discussion."}
+
+  - id: int-poly-methyl-methacrylate-097
+    stationary_phase: c18-silica
+    column: {product: Nucleosil-C18, vendor: Alltech, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: dichloromethane, percent: 80}, {solvent: acetonitrile, percent: 20}]
+    temperature_C: null
+    regime: exclusion
+    molar_mass_range_kg_mol: [17.9, 2132]
+    observation: >-
+      Poly(methyl methacrylate) standards elute in size exclusion order before the injection
+      solvent peak in the same system, separated from the polyisoprene that is retained by
+      interaction. The body text prints the highest standard as 213,2000 and the caption as
+      2,132,000; the caption value is used. The text names four standards while one earlier
+      passage mentions five.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: lee2000characterization, locator: "SEC-TGIC simultaneous separation section, Fig. 4b."}
+
+  - id: int-poly-methyl-methacrylate-098
+    stationary_phase: cyano-silica
+    column: {product: Nucleosil CN, vendor: Polymer Standards Service, length_mm: 50, id_mm: 8, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: cyclohexane, percent: 100}]
+    temperature_C: 40
+    regime: precipitation
+    observation: >-
+      At the start of the gradient the eluent is pure cyclohexane, a nonsolvent for PMMA and for
+      the graft copolymer. The sample, injected into this nonsolvent, precipitates at the column
+      inlet and redissolves as the chloroform content rises. The authors say this about the PMMA
+      homopolymer and the graft copolymer, not from a separate isocratic run.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: siewing2003two, locator: "Results and Discussion pp. 3145-3147 (gradient HPLC discussion); Experimental, Columns (p. 3144) and Fig. 2 caption."}
+
+  - id: int-poly-methyl-methacrylate-099
+    stationary_phase: cyano-silica
+    column: {product: Nucleosil CN, vendor: Knauer, length_mm: 250, id_mm: 4, particle_um: 7, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 63}, {solvent: cyclohexane, percent: 37}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical point of adsorption of PMMA on a cyano-modified silica column set (the pore sizes
+      of the two columns are garbled in the cached text, so they are not entered, and the column
+      size and particle size are read from the experimental part for the first-dimension column
+      set). At this eluent PMMA homopolymer formed in the grafting reaction elutes as its own
+      peak near 4.6 mL, while the graft copolymer and ungrafted EPDM elute together. The paper
+      does not state the temperature of the LC-CC runs (the 40 C given is for the cartridge of
+      the 2D first-dimension column). Narrow PMMA standards were used to study the
+      chromatographic behaviour.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: siewing2001two, locator: "Experimental Part (Columns, Mobile Phase), Results and Discussion p. 2892, Fig. 2 and Fig. 3."}
+
+  - id: int-poly-methyl-methacrylate-100
+    stationary_phase: bare-silica
+    column: {product: Uptisphere Strategy SI Prep-LC, vendor: Interchim, length_mm: 250, id_mm: 10, particle_um: 10, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 50}, {solvent: toluene, percent: 50}]
+    temperature_C: 40
+    regime: exclusion
+    observation: >-
+      In isocratic THF/toluene 50:50 PMMA standards elute by size exclusion assisted by weak
+      adsorption (SEC-ADA), so they leave the column slightly later than in pure THF. Recorded
+      as exclusion because the order follows size, with the extra retardation noted here. The
+      adsorption threshold of 41 wt % THF is quoted from earlier work and is not an experiment
+      of this paper, so it has no record.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-03', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: rollet2025characterization, locator: "Results and Discussion, LC LCDG, paragraph on calibration curves (Fig. S2, supporting information)."}

@@ -1,0 +1,19 @@
+id: poly-2-ethylhexyl-methacrylate
+name: Poly(2-ethylhexyl methacrylate)
+abbreviations: []
+synonyms: []
+class: acrylic
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*CC(*)(C)C(=O)OCC(CC)CCCC"
+repeat_units: [2-ethylhexyl-methacrylate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Called ethylhexyl methacrylate (PEHMA) in the paper; isomer not specified.
+curation_status: draft

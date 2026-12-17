@@ -1,0 +1,17 @@
+id: macko2003adsorption
+type: journal_article
+title: Adsorption of polyethylene standards from decalin on liquid chromatography column packings
+authors:
+- Macko, T.
+- Pasch, H.
+- Denayer, J. F.
+year: 2003
+container: Journal of Chromatography A
+volume: '1002'
+pages: 55-62
+doi: 10.1016/s0021-9673(03)00654-x
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives int-polyethylene-015, int-polyethylene-016, int-polyethylene-017, int-polyethylene-018, int-polyethylene-019, int-polyethylene-020, int-polyethylene-021, int-polyethylene-022, int-polyethylene-023, int-polyethylene-024, int-polyethylene-025, int-polyethylene-026, int-polyethylene-027, int-polyethylene-028, int-polyethylene-029, int-isotactic-polypropylene-016, int-isotactic-polypropylene-017. Not entered: No methods: the paper is a qualitative retention survey. The 1,3,5-trichlorobenzene remark is a suspicion, not an experiment, and polypropylene on silicalite and on SH-300 in solvents other than decalin is covered only by the blanket statement that PP eluted everywhere."

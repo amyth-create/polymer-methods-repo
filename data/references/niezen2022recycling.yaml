@@ -1,0 +1,22 @@
+id: niezen2022recycling
+type: journal_article
+title: Recycling gradient-elution liquid chromatography for the analysis of chemical-composition distributions
+  of polymers
+authors:
+- Niezen, L. E.
+- Staal, B. B.
+- Lang, C.
+- Philipsen, H. J.
+- Pirok, B. W.
+- Somsen, G. W.
+- Schoenmakers, P. J.
+year: 2022
+container: Journal of Chromatography A
+volume: '1679'
+pages: '463386'
+doi: 10.1016/j.chroma.2022.463386
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0195, MTH-0196, MTH-0197, MTH-0198. Not entered: No behaviour records were staged. The paper gives no single critical composition with a column for a polymer (phi_crit values for PMMA, PBMA and MB5 are used without the column named), and on bare silica it reports only that no critical conditions were observed in THF/ACN gradients, so no regime record was made. The 4000 A C18 and bare-silica PS runs (0-100 percent THF, Fig. 3C) and the first Fig. 2 gradient-deformation tests were not staged as separate methods."

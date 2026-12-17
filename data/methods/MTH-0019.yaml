@@ -1,0 +1,86 @@
+id: MTH-0019
+title: Separation of a poly(alkyl methacrylate) blend by gradient elution, acetonitrile to tetrahydrofuran
+  on C8 silica
+summary: A mixture of five poly(alkyl methacrylate)s of high molar mass is separated by the length of
+  the ester side chain in a linear gradient from acetonitrile to tetrahydrofuran on a reversed-phase C8
+  column. Each polymer elutes close to its own critical point of adsorption, which gives narrow peaks
+  in spite of the polydispersity.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 1.
+- polymer: poly-ethyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 2.
+- polymer: poly-n-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 3.
+- polymer: poly-n-hexyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 4.
+- polymer: poly-lauryl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Peak 5.
+goals:
+- blend_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c8-silica
+    product: SymmetryShield RP8
+    vendor: Waters
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: 5
+    pore_A: 90
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 30
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 35
+  dwell_volume_mL: 0.6
+  notes: Waters Alliance 2690. The dwell volume is the lag volume to the column inlet given in the paper.
+    The pore size is the median pore diameter stated for the column.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: Unstabilised tetrahydrofuran. Concentration 0.2 % (v/v as printed).
+detection:
+- type: elsd
+  settings: Alltech Model 500 with LTA module, drift tube 40 °C, nitrogen 1.75 L/min
+results:
+  elution_order: Methyl, ethyl, n-butyl, n-hexyl, lauryl methacrylate polymer, as the peaks are numbered
+    in Fig. 8.
+  observations: The weight average molar masses of the five polymers are above 200000 g/mol. The order
+    is the reverse of the normal-phase order on silica. Eluent compositions at elution can be read only
+    from the figure.
+pitfalls: null
+references:
+- key: brun2002gradient
+  locator: Section 2 for system, columns, flow, sample and detectors. Fig. 8 and Section 4.1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

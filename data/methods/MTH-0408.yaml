@@ -1,0 +1,77 @@
+id: MTH-0408
+title: Composition gradient of poly(methyl methacrylate-co-n-butyl acrylate) on silica, toluene to methyl
+  ethyl ketone
+summary: Random MMA/n-butyl acrylate copolymers are separated by composition on silica with a gradient
+  starting from 99:1 toluene/MEK to pure MEK. Retention does not depend on molar mass in the tested range.
+  Butyl acrylate copolymers show broader peaks than ethyl acrylate copolymers under similar conditions,
+  which the authors read as a less effective separation.
+analytes:
+- polymer: poly-methyl-methacrylate-co-n-butyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elution in order of increasing MMA content; high-conversion samples broaden strongly. No
+    high molar mass poly(n-butyl acrylate) standards were available for calibration.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: YMC R & D SIL S-5-120
+    vendor: YMC
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 120
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: toluene
+    - label: B
+      solvent: 2-butanone
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 99
+        B: 1
+    - time_min: 3
+      percent:
+        A: 99
+        B: 1
+    - time_min: 33
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Temperature is given as room temperature, so it is null. The 3 min isocratic hold is calculated
+    from the stated 3 mL at 1 mL/min, and the end at 33 min follows from the 30 min gradient.
+sample:
+  solvent: toluene
+  concentration_mg_mL: 4
+  injection_volume_uL: 20
+  dissolution: Dissolved in toluene.
+detection:
+- type: elsd
+  settings: Alltech model 500, gas flow 4 slpm, 25 psi
+results:
+  elution_order: Copolymers elute in order of increasing methyl methacrylate content.
+  observations: Less polar butyl acrylate gives more peak broadening than ethyl acrylate at similar conditions.
+pitfalls: Calibration of the butyl acrylate end of the composition range lacked high molar mass poly(n-butyl
+  acrylate) standards.
+references:
+- key: braun2000phase
+  locator: Experimental, HPLC measurements; Results and discussion p. 1050; Fig. 1b and Fig. 2b.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

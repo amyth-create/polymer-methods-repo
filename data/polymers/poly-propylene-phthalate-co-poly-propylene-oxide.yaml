@@ -1,0 +1,21 @@
+id: poly-propylene-phthalate-co-poly-propylene-oxide
+name: Poly(propylene oxide-co-propylene phthalate) gradient and block copolymers (PPO-co-P(POPA))
+abbreviations: []
+synonyms: []
+class: polyester
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [propylene-phthalate, propylene-oxide]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Three gradient copolymers G1 to G3 of increasing gradient strength and a block copolymer B (triblock
+  with PPO blocks at both ends), all with about 24 to 28 mol % propylene phthalate and comparable molar
+  mass.
+curation_status: draft

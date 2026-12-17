@@ -1,0 +1,76 @@
+id: WO-0006
+type: extract
+title: Extract the screened-in papers that have an open-access full text
+status: blocked
+priority: 1
+targets:
+  references:
+    - kagawa2013characterization
+    - kagawa2010characterization
+    - kawai2003determination
+    - staal1994monitoring
+    - serizawa2024functionality
+    - groeneveld2021fast
+    - ndlovu2024advances
+    - sato1985analysis
+    - dreier2022end
+    - adrian1999analytical
+acceptance: >-
+  Each screened-in paper with a link in the oa_url column of literature/queue.csv is registered
+  under data/references. Its methods and behaviour records are extracted from the full text with
+  locators, with column, eluent composition and basis, temperature, sample preparation and
+  detection filled in or left null where the paper is silent. Papers that turn out not to report
+  conditions are set to exclude in the queue with the reason.
+depends_on: []
+blocked_by: >-
+  Eleven of the nineteen open-access papers could not be read on 2026-11-18. Their publisher or
+  repository sites refuse automated readers (link.springer.com, Wiley Online Library, De Gruyter
+  Brill, the Durham, Radboud and Mainz repositories, HAL). Each row in literature/queue.csv
+  carries the reason. They need the PDF saved by hand into a folder outside the repository, or
+  access through a publisher text-mining interface.
+assigned_to: null
+created_on: "2026-11-18"
+closed_on: null
+outputs:
+  runs: []
+  methods: [MTH-0003, MTH-0004, MTH-0005, MTH-0006, MTH-0007, MTH-0008, MTH-0009, MTH-0010, MTH-0011, MTH-0012]
+  records:
+    - int-poly-styrene-co-methyl-methacrylate-001
+    - int-polystyrene-block-poly-methyl-methacrylate-001
+    - int-poly-vinyl-acetate-001
+    - int-poly-vinyl-acetate-002
+    - int-poly-ethylene-co-vinyl-acetate-001
+    - int-poly-propylene-oxide-001
+    - int-polystyrene-002
+    - int-poly-ethylene-oxide-003
+    - int-bisphenol-a-epoxy-resin-001
+    - int-bisphenol-a-epoxy-resin-002
+  references:
+    - kagawa2013characterization
+    - kagawa2010characterization
+    - kawai2003determination
+    - staal1994monitoring
+    - serizawa2024functionality
+    - groeneveld2021fast
+    - ndlovu2024advances
+    - sato1985analysis
+    - dreier2022end
+    - adrian1999analytical
+notes: >-
+  Update 2026-11-19: ten of nineteen done. The polystyrene end-group paper from Mainz
+  (dreier2022end) was read through the Wiley text-mining interface and gave MTH-0011 from its
+  main text; its Supporting Information is still open. The epoxy resin paper
+  (adrian1999analytical) was read the same way once the machine was on the institute network and
+  gave MTH-0012 and two behaviour records. The Wiley and Elsevier text-mining keys in .env return
+  subscribed full text only from inside the institute network; they are the route to try first
+  for the remaining papers.
+  State on 2026-11-18: eight of nineteen papers done. Six gave methods and behaviour records from
+  the full text, three of them read in Japanese. Two are reviews registered as background only.
+  Still open on the done papers: the supporting information of serizawa2024functionality, and the
+  critical compositions of ethylene-vinyl acetate copolymers in kagawa2010characterization, which
+  the paper shows only as a plot (Fig. 7). Not reached: the polystyrene critical-conditions
+  recovery study (10.1515/epoly.2009.9.1.95), which was meant to give published values for the
+  commissioning runs of WO-0005, the epoxy resin paper, the PMMA end-group paper, three papers
+  and one review from Durham on temperature gradient chromatography, the polystyrene end-group
+  paper from Mainz, two Chromatographia papers, a book chapter and the limiting-conditions paper
+  on HAL.

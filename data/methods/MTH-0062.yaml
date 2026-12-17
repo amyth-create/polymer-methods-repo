@@ -1,0 +1,66 @@
+id: MTH-0062
+title: Semipreparative LCCC of an EO-CL block copolymer at the critical point of caprolactone, THF-water
+  on Spherisorb ODS2
+summary: A semipreparative octadecyl silica column at the critical point of caprolactone (80.48 wt% THF)
+  was used to collect fractions of an EO-CL block copolymer for MALDI-TOF-MS. The block copolymer is clearly
+  separated from the homopolymers.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-caprolactone
+  molar_mass_range_kg_mol: null
+  behaviour: Separated from the homopolymers; the fractions with PCL acid and cyclic PCL were identified
+    by MALDI-TOF-MS.
+goals:
+- block_copolymer_analysis
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Spherisorb ODS2 (semipreparative)
+    vendor: PhaseSep
+    length_mm: null
+    id_mm: null
+    particle_um: 5
+    pore_A: 80
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 80.48
+      B: 19.52
+  flow_mL_min: 2.0
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: The text gives the column size as 25 by 300 mm without saying which is diameter and which length.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 500
+  dissolution: null
+detection:
+- type: density
+  settings: Density detection (DDS 70) is the detector named; no ELSD could be used because fractions
+    had to be collected.
+results:
+  elution_order: null
+  observations: Resolution is lower than on the analytical column, but the block copolymer is clearly
+    separated from the homopolymers.
+pitfalls: null
+references:
+- key: ahmed2009characterization
+  locator: Section 3.4 (preparative chromatography), Section 4, Fig. 15.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

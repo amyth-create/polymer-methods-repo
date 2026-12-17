@@ -1,0 +1,97 @@
+id: MTH-0218
+title: Comprehensive 2D-LC of PS-b-PEO, LCCC of PEO on bare silica by SEC in DMF
+summary: The first dimension is LCCC at the critical point of PEO (THF and DMF 96:4, bare silica). Fractions
+  pass through an eight-port valve to a PSS GRAM SEC column in DMF. All products contained PEO homopolymer
+  eluting at about 120 min in the first dimension.
+analytes:
+- polymer: polystyrene-block-poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Block copolymer and PS homopolymer elute before PEO homopolymer in the first dimension.
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: PEO homopolymer elutes at the critical volume (about 120 min in the figure).
+goals:
+- block_copolymer_analysis
+- blend_separation
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil Si 300
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-n-dimethylformamide
+    elution: isocratic
+    isocratic:
+      A: 96
+      B: 4
+  flow_mL_min: 0.02
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The first-dimension composition is that of the one-dimensional PEO-LCCC runs; the 2D section
+    states only the flow rates.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PSS GRAM
+    vendor: null
+    length_mm: 50
+    id_mm: 20
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: n-n-dimethylformamide
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 2.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: See the other 2D method; the oven temperature of the SEC column is not stated and the vendor
+    is not stated.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 100
+  cycle_time_min: null
+  notes: Eight-port valve with two 100 uL sample loops. Cycle time not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Sample concentrations between 15.0 and 20.0 g/L for the two-dimensional runs.
+detection:
+- type: elsd
+  settings: 'Second dimension: nitrogen 1.5 L/min, evaporator 230 C, nebuliser 130 C'
+results:
+  elution_order: null
+  observations: Fraction eluting before 120 min in the first dimension is a mixture of block copolymer
+    and PS homopolymer.
+pitfalls: Same calibration problem as at the PS critical conditions.
+references:
+- key: malik2012two
+  locator: Section 3.4, Section 4.2, Fig. 13.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.isocratic

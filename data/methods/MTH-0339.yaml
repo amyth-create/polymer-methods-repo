@@ -1,0 +1,102 @@
+id: MTH-0339
+title: Comprehensive 2D-LC of polysorbates, HILIC first dimension and C18 critical conditions second dimension,
+  acetone-water
+summary: Polysorbates and PEG fatty esters are separated by number of terminal hydroxy groups on a HILIC
+  column in the first dimension and by fatty ester content on a C18 column at critical conditions for
+  PEG in the second. The order was found unfavourable for the highly retained higher esters, which wrapped
+  around into the next cycle.
+analytes:
+- polymer: polysorbate
+  molar_mass_range_kg_mol: null
+  behaviour: Tween 40 and 60 and their methanolysed and triester derivatives; higher esters elute so late
+    on the C18 column that they wrap around into later cycles.
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: 'PEG 600 monopalmitate: PEG, mono- and diesters resolved.'
+goals:
+- end_group_functionality
+mode: two_dimensional
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: hilic-silica-unspecified
+    product: Luna HILIC
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 200
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 95
+      B: 5
+  flow_mL_min: 0.1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The paper gives 95% acetone without a basis (the abstract mentions wt% for the 2D mobile phases,
+    the 1D runs on the gradient pump are in volume percent). Temperature not stated.
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Jupiter 3um C18 300A
+    vendor: Phenomenex
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 3
+    pore_A: 300
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 93
+      B: 7
+  flow_mL_min: 2.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Critical conditions for the polyoxyethylene chain. Temperature not stated.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 200
+  cycle_time_min: 2
+  notes: Two 200 uL loops on a 10-port valve. The cycle time of 2 min is quoted for the HILIC second-dimension
+    arrangement in the conclusions.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: ELSD is the detector of the gradient system B; the paper does not name the detector for each
+    2D figure.
+results:
+  elution_order: In the second dimension on C18, PEG and the hydrophilic part elute before mono- and diesters.
+  observations: Clear separation of PEG, mono- and diesters for PEG 600 palmitate and Tween 40; tetraester
+    and triesters wrap around because of the 2 min cycle.
+pitfalls: The strong retention of higher esters on C18 in the second dimension exceeds the cycle time;
+  the authors therefore swapped the dimensions.
+references:
+- key: abrar2010separation
+  locator: Section 2.4 (Setup 1), Section 3, Figs. 3 to 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

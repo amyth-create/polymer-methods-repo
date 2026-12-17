@@ -1,0 +1,87 @@
+id: MTH-0406
+title: Gradient oligomer separation of Synperonic NP8 nonylphenol ethoxylate on amino silica, acetonitrile
+  to water-acetonitrile
+summary: Nonylphenol ethoxylate with an average of 8 EO is run on an amino silica column with a linear
+  gradient from acetonitrile to a water-acetonitrile 20:80 mixture, followed by a short isocratic hold.
+  The gradient is chosen per product; this entry is the programme for NP8.
+analytes:
+- polymer: oligoethylene-glycol-nonylphenyl-ether
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers elute by increasing EO number; peaks identified by retention comparison and FAB-MS
+    of selected products.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: amino-silica
+    product: Spherisorb NH2
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    additives: []
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 97.5
+        B: 2.5
+    - time_min: 30
+      percent:
+        A: 60
+        B: 40
+    - time_min: 35
+      percent:
+        A: 60
+        B: 40
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Table 1 gives the programme in percent of solvent B, where B is water-acetonitrile 20:80 (v/v),
+    so the percentages here are of that mixture and the A and B labels of this record mean pure acetonitrile
+    and that mixture; the water-in-acetonitrile content at the start is therefore 0.5 percent and at 30
+    min 8 percent water overall, which is not entered. The starting value of 2.5 percent B, the end value
+    of 40 percent B at 30 min and the 5 min isocratic continuation are from Table 1. Column temperature
+    is not stated. Other programmes in Table 1 for NP6, NP10, NP12, NP13, NP15, NP30 and NP40 are not
+    staged.
+sample:
+  solvent: acetonitrile
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Samples dissolved in acetonitrile.
+detection:
+- type: uv
+  settings: 276 nm, Waters Model 455
+- type: ms
+  settings: Offline FAB-MS used to characterise oligomers
+results:
+  elution_order: Increasing EO number; first peak is 4-n-nonylphenol (0 EO) or an impurity.
+  observations: Mole fractions were calculated from peak areas assuming equal molar absorption; recovery
+    of NP8 oligomers from emulsions and a textile lubricant was 90 to 107 percent.
+pitfalls: The gradient must be matched to the average EO number. Increasing the column temperature shortened
+  retention but did not improve resolution.
+references:
+- key: sun1996separation
+  locator: Section 3.3, Table 1, Fig. 3A and Section 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.columns.0.particle_um

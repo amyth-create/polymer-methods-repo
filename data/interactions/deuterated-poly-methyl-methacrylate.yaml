@@ -1,0 +1,37 @@
+polymer: deuterated-poly-methyl-methacrylate
+records:
+  - id: int-deuterated-poly-methyl-methacrylate-001
+    stationary_phase: bare-silica
+    column: {product: 'Macherey-Nagel bare silica, four columns with pore-particle 50-5, 100-5, 300-5, 1000-7', vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetone, percent: 62}, {solvent: cyclohexane, percent: 38}]
+    temperature_C: 27
+    regime: adsorption
+    observation: >-
+      At the critical composition of protonated PMMA, deuterated PMMA is retained in adsorption
+      order with rising molar mass. Sample D3, which is less syndiotactic than the others, did
+      not show this adsorption behaviour.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: hehn2015onflow, locator: "Section 3.2, Fig. 3 and supplementary Fig. S4."}
+
+  - id: int-deuterated-poly-methyl-methacrylate-002
+    stationary_phase: c18-silica
+    column: {product: 'Macherey-Nagel Nucleosil C18, four columns with pore-particle 50-5, 100-5, 300-5, 1000-7', vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 89}, {solvent: dichloromethane, percent: 11}]
+    temperature_C: 31
+    regime: critical
+    observation: >-
+      Critical point of adsorption of deuterated PMMA on C18. Increasing dichloromethane gave
+      size exclusion and increasing acetonitrile gave adsorption. Sample D3 behaved differently
+      because of its lower syndiotacticity.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: hehn2015onflow, locator: "Section 2.3 for the columns, Section 3.3 and Fig. 5 for composition and temperature."}

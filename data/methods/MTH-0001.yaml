@@ -1,0 +1,68 @@
+id: MTH-0001
+title: High-temperature gradient HPLC separation of polyethylene and polypropylenes of different tacticity on porous carbon
+summary: >-
+  At 160 C linear polyethylene and syndiotactic and atactic polypropylene are fully adsorbed on a
+  porous carbon-based stationary phase from 1-decanol, while isotactic polypropylene is fully
+  eluted. After the isocratic elution of isotactic polypropylene, the retained polymers are desorbed
+  by a gradient from 1-decanol to 1,2,4-trichlorobenzene. This record holds only what the abstract
+  states. Column, gradient programme, flow, sample preparation and detection are still to be
+  extracted from the full text.
+analytes:
+  - polymer: isotactic-polypropylene
+    behaviour: Fully eluted isocratically in 1-decanol.
+  - polymer: polyethylene
+    behaviour: Linear polyethylene is fully adsorbed from 1-decanol and desorbed in the gradient.
+  - polymer: syndiotactic-polypropylene
+    behaviour: Fully adsorbed from 1-decanol and desorbed in the gradient.
+  - polymer: atactic-polypropylene
+    behaviour: Fully adsorbed from 1-decanol and desorbed in the gradient.
+goals: [blend_separation, tacticity_microstructure]
+mode: gradient_adsorption
+dimensions:
+  - mode: gradient_adsorption
+    columns:
+      - stationary_phase: porous-graphitic-carbon
+        product: null
+        vendor: null
+        length_mm: null
+        id_mm: null
+        particle_um: null
+        pore_A: null
+        count: 1
+    mobile_phase:
+      basis: null
+      components:
+        - {label: A, solvent: 1-decanol}
+        - {label: B, solvent: 1-2-4-trichlorobenzene}
+      elution: solvent_gradient
+    flow_mL_min: null
+    temperature_C: 160
+    dwell_volume_mL: null
+    notes: >-
+      The abstract describes the stationary phase as a porous carbon-based material. Product name,
+      column dimensions and the gradient programme are in the full text.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection: []
+results:
+  elution_order: >-
+    Isotactic polypropylene elutes first, isocratically in 1-decanol. Polyethylene and syndiotactic
+    and atactic polypropylene elute afterwards in the gradient. The abstract does not give their order.
+  observations: >-
+    Nearly baseline-separated peaks are reported for all components, including components that do
+    not differ in molar mass.
+pitfalls: null
+references:
+  - {key: macko2009separation, locator: "Abstract. Full text not yet consulted."}
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: "2026-11-18"
+  extractor: Claude, from the publisher abstract as indexed by OpenAlex
+  reviewed_by: null
+  reviewed_on: null
+  unverified_fields: []

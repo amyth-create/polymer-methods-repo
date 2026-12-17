@@ -1,0 +1,88 @@
+id: MTH-0123
+title: SEC-gradient separation of PMMA and polystyrene, chloroform to THF gradient started before injection,
+  narrow-pore SEC column
+summary: A 5 min gradient from pure chloroform to pure THF is started first, and the sample, dissolved
+  in THF, is injected after the gradient, 6.5 min after its start. PMMA reaches its adsorption threshold
+  inside the column and is retarded, while polystyrene of similar hydrodynamic size elutes at the SEC
+  position, giving two baseline-separated peaks.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Retarded, peak at about 6.8 mL (PMMA Mn 54 kg/mol).
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes first at about 6.2 mL, unaffected by the gradient (PS Mn 60 kg/mol).
+goals:
+- blend_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: Proteema
+    vendor: PSS Polymer Standards Service GmbH
+    length_mm: 300
+    id_mm: 8
+    particle_um: 3
+    pore_A: 100
+    count: 1
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 5
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: null
+  temperature_C: 30
+  dwell_volume_mL: 1.5
+  notes: 'The sample is injected after the gradient: the gradient starts at t = 0 and the sample is injected
+    6.5 min later, which is exactly at the end of the 5 min gradient once the dwell volume of about 1.5
+    mL is taken into account. The HPLC system cannot start a gradient before injection, so the gradient
+    is started by a blank run and the sample injected separately, with the time between them set by the
+    overlap injection cycle option. The same set-up with gradients from chloroform to 70 and 40 percent
+    THF was used for PMMA standards (Fig. 2 and 3). The flow rate is not given in the text, and the composition
+    basis of the percentages is not stated.'
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Samples were dissolved at about 1 to 1.5 g/L in the respective solvent; the PMMA series
+    in THF, the strong eluent. The solvent used for the blend of Fig. 5 is not stated.
+detection:
+- type: elsd
+  settings: ELS 1000, Polymer Laboratories; no settings given
+results:
+  elution_order: Polystyrene at about 6.2 mL, then PMMA at about 6.8 mL.
+  observations: In pure THF both standards elute close together, so SEC fails. In the gradient only PMMA
+    is retarded. For PMMA above 10 kg/mol the retarded elution is nearly independent of molar mass, with
+    a slight rise, while PMMA of 1.8 kg/mol is not excluded enough to reach the adsorption threshold and
+    elutes at about 9.5 mL.
+pitfalls: The samples must be effectively excluded from the pores, so narrow-pore packings and high enough
+  molar mass are needed. The separation volume is limited by the pore volume, so larger columns than usual
+  are needed.
+references:
+- key: schollenberger2011sec
+  locator: Section 2.2, Section 3, Section 4, Figs. 2 to 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - sample.injection_volume_uL

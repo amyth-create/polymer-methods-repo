@@ -1,0 +1,97 @@
+id: MTH-0267
+title: PO isomer separation of C8 alcohol PO-EO diblock surfactants by non-aqueous HILIC gradient, acetonitrile
+  and ammonium acetate in ethanol
+summary: Oligomers of the alcohol-PO-EO surfactants separate mainly by EO number on a core-shell HILIC
+  column with an acetonitrile to ethanol-ammonium acetate gradient. A sample made without isomer selectivity
+  shows two resolved peaks per oligomer with one PO group, which a selectively made sample shows as one.
+analytes:
+- polymer: c8-alcohol-propoxylate-ethoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: Each EO/PO oligomer gives one peak in a selectively synthesised sample (Sample 1) and two
+    peaks in a non-selective sample (Sample 2) for p = 1; p = 2 gives partly resolved groups of doublets.
+    Isomer selectivity rose when water was replaced by ethanol or isopropanol as the strong solvent.
+goals:
+- oligomer_separation
+- branching_topology
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: hilic-core-shell-unspecified
+    product: Poroshell 120 HILIC
+    vendor: Agilent
+    length_mm: 150
+    id_mm: 2.1
+    particle_um: 2.7
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: ethanol
+    additives:
+    - name: ammonium acetate
+      amount: 15 mM
+      in: B
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 99
+        B: 1
+    - time_min: 50
+      percent:
+        A: 75
+        B: 25
+    - time_min: 50.01
+      percent:
+        A: 60
+        B: 40
+    - time_min: 52
+      percent:
+        A: 60
+        B: 40
+    - time_min: 52.01
+      percent:
+        A: 99
+        B: 1
+    - time_min: 57
+      percent:
+        A: 99
+        B: 1
+  flow_mL_min: 0.3
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Conditions of Fig. 2, also used for Figs. 3 (with other polar solvents) and 4. The caption gives
+    the gradient as percent B at 1-25-40-40-1-1 for the times above. Fig. 3 compares 0.1 % formic acid
+    in water, 10 mM ammonium acetate in water, in ethanol and in isopropanol as solvent B, with other
+    conditions as in Fig. 2. Composition basis is not stated.
+sample:
+  solvent: acetonitrile
+  concentration_mg_mL: 0.1
+  injection_volume_uL: 0.5
+  dissolution: null
+detection:
+- type: ms
+  settings: Agilent G6545XT Q-TOF, positive ESI
+results:
+  elution_order: null
+  observations: Sample 2 with p = 1 shows two peaks for each n from 6 to 10; the second aligns with the
+    single peak of Sample 1. No isomer split for p = 0.
+pitfalls: Isopropanol cannot dissolve ammonium acetate readily, and butanol gave poor MS ionisation. Selectivity
+  for isomers is weak with formic acid in water.
+references:
+- key: sontowski2026comprehensive
+  locator: Section 2.3; Fig. 2 caption for the conditions; Section 3.2 and 3.3, Figs. 3 and 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

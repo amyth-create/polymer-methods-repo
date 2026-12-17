@@ -1,0 +1,74 @@
+id: MTH-0395
+title: Composition separation of styrene/2-methoxyethyl methacrylate copolymers by gradient from 2-2-4-trimethylpentane
+  to THF or methanol on a CN column
+summary: Statistical copolymers of styrene and 2-methoxyethyl methacrylate are injected in THF onto a
+  polar column and eluted by a gradient that starts with the nonsolvent 2-2-4-trimethylpentane and increases THF or
+  methanol. Elution order follows MEMA content, molar mass has only a small effect, so SEC fractions can
+  be analysed for chemical composition.
+analytes:
+- polymer: poly-styrene-co-2-methoxyethyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Copolymers elute in order of increasing MEMA content; the eluent THF fraction at the peak
+    rises with MEMA content.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: cyano-silica
+    product: Nucleosil CN
+    vendor: Knauer
+    length_mm: 60
+    id_mm: 4
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    - label: C
+      solvent: methanol
+    elution: solvent_gradient
+  flow_mL_min: 0.5
+  temperature_C: 50
+  dwell_volume_mL: null
+  notes: Table II of the paper lists three gradient programmes (2-2-4-trimethylpentane, THF, methanol, flow), but
+    the cached table text is scrambled and the step times and percentages cannot be assigned safely, so
+    no gradient is entered. The starting eluent is a nonsolvent (2-2-4-trimethylpentane or 2-2-4-trimethylpentane mixtures) and
+    THF or methanol is increased. Gradient lag time 2.3 min. The same programmes were also run on a 60
+    x 4 mm Nucleosil 50 silica column (5 um) with the same flow and temperature; gradient no. 3 on the
+    CN column is the one used for the SEC fractions (Fig. 4).
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Injected as THF solutions, 10 to 100 uL; 10 ug of copolymer per injection in Fig. 1.
+detection:
+- type: dad
+  settings: Built-in diode array detector of the HP 1090; 230 nm and 259 nm (as printed) used in the figures.
+results:
+  elution_order: Increasing MEMA content (13.4 to 87.4 mass %), eluting between about 3 and 9 min.
+  observations: The influence of molar mass on retention is small and independent of composition. A calibration
+    mixture of four copolymers (26, 49, 62, 87 mass % MEMA) was resolved after SEC prefractionation, and
+    average compositions from the cross-fractionation agreed with refractometry within 0.2 to 0.8 %.
+pitfalls: Injection volume large relative to column pore volume can give early elution of low-polarity
+  copolymers; no sign of this was seen on silica or CN columns with injection into 98 to 100 % 2-2-4-trimethylpentane.
+  Detector response falls about 4 % per 10 % increase in MEMA at 230 nm; THF absorbs, so methanol was
+  used to allow short wavelengths.
+references:
+- key: glockner1989separation
+  locator: Experimental, HPLC columns and HPLC conditions, p. 3150; Table II; Figs. 1, 3, 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

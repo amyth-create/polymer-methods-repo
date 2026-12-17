@@ -1,0 +1,76 @@
+id: MTH-0138
+title: Polystyrene standards by TGIC on C18 silica in dichloromethane/acetonitrile 57:43, elution order
+  versus gradient parameter
+summary: Polystyrene standards are injected at adsorbing conditions and eluted by a linear temperature
+  ramp on a short C18 column in dichloromethane/acetonitrile. Depending on the product of heating rate,
+  interstitial volume and the inverse flow, the polymers elute in increasing molar mass order, in a nearly
+  molar mass independent order, or in reversed order.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 15.9
+  - 648
+  behaviour: Elution order changes from increasing to decreasing molar mass as B*ti rises; nearly molar
+    mass independent elution is found for B*ti between 7 and 8. Fig. 5 shows Mp 15.9, 55.2, 113 and 648
+    kg/mol.
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18
+    vendor: null
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: 3
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: temperature_gradient
+    isocratic:
+      A: 57
+      B: 43
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The temperature programme is only given as an initial temperature of 295 K (21.85 C) and a heating
+    rate of 4 K/min (Fig. 5 caption); no end temperature or run time is stated, so no stepwise programme
+    is entered. The flow rate is not given; B*ti was varied, but the flow values are not listed in the
+    text. Particle size is printed as "3-mm" with the micro sign lost. Column and pre-heating tube were
+    thermostated with circulating fluid; the jacket temperature equals the eluent temperature.
+sample:
+  solvent: null
+  concentration_mg_mL: 0.5
+  injection_volume_uL: 20
+  dissolution: Not stated. Narrow polystyrene standards of 16 to 1530 kg/mol, dispersity 1.03 to 1.04.
+detection:
+- type: uv
+  settings: 260 nm, Spectraseries UV100
+results:
+  elution_order: Increasing molar mass at low B*ti, nearly independent of molar mass at B*ti 7 to 8, reversed
+    above 8.
+  observations: Calculated and measured elution temperatures agree, within about 2 C for the highest molar
+    mass.
+pitfalls: null
+references:
+- key: radke2010temperature
+  locator: Section 2 Materials and methods; Section 3.2 and Fig. 5 caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

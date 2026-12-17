@@ -1,0 +1,77 @@
+id: MTH-0196
+title: Recycling gradient LC of polystyrene standards on non-porous 2 um C18 columns, 20-80% THF in acetonitrile
+summary: The same polystyrene standards are run with the recycled 3-min THF/acetonitrile gradient on two
+  non-porous C18 columns at lower flow. The molar mass effect on elution composition fell from 17 percent
+  in the first cycle to below 0.1 percent after 20 cycles.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 4.29
+  - 113
+  behaviour: Difference in elution composition between PS1 and PS6 reduced from 17 percent (first cycle)
+    to less than 0.1 percent (20 cycles).
+goals:
+- molar_mass_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Imtakt Presto FF-C18 (non-porous)
+    vendor: Imtakt
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 2
+    pore_A: null
+    count: 2
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 80
+        B: 20
+    - time_min: 3
+      percent:
+        A: 20
+        B: 80
+  flow_mL_min: 0.4
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Gradient recycled continuously between the two columns. Basis v/v taken from the paper's volume-fraction
+    wording. Particles are non-porous, so no pore size applies. The paper does not say which system produced
+    these chromatograms.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: dad
+  settings: In-line pressure-resistant UV cell (Acquity PDA on system A); wavelength not stated.
+results:
+  elution_order: Nearly co-elution of all six standards after 20 cycles.
+  observations: Fractions of PS1 after 10 cycles analysed by SEC differed only slightly in molar mass;
+    the peak tail is attributed to chromatographic and extra-column dispersion.
+pitfalls: Extra-column band broadening becomes significant because elution retention factors are very
+  small after recycling.
+references:
+- key: niezen2022recycling
+  locator: Section 2.3.1, Section 3.1.3, Fig. 3A, Fig. 4A, Fig. 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.basis

@@ -1,0 +1,105 @@
+id: MTH-0532
+title: Composition-retention correlation of MMA/TBMA and MMA/HEMA random copolymers, water-THF/acetonitrile
+  gradient on C8, LC-ESI-MS
+summary: Methacrylate homopolymers and random copolymers elute from a C8 column in order of rising hydrophobicity,
+  PHEMA before PMMA before PTBMA, with a gradient from aqueous ammonium acetate to THF/acetonitrile. Retention
+  time of singly charged ions in the m/z 1,800-2,000 window varies linearly with the MMA content of the
+  copolymer. This allows composition to be read from retention time once the homopolymer retention times
+  are known.
+analytes:
+- polymer: poly-methyl-methacrylate-co-tert-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Retention time rises as the TBMA share rises, from PMMA at 10.18 min to PTBMA at 13.83 min
+    (m/z 1,800-2,000).
+- polymer: poly-methyl-methacrylate-co-2-hydroxyethyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Retention time rises as the MMA share rises, from PHEMA at 4.48 min to PMMA at 10.18 min
+    (m/z 1,800-2,000).
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolymer reference, detected over about 7 to 12 min in the full chromatogram.
+- polymer: poly-tert-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolymer reference, detected over about 8 to 17 min.
+- polymer: poly-2-hydroxyethyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Least retained homopolymer, detected over about 3 to 6 min.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c8-silica
+    product: Unison UK-C8
+    vendor: Imtakt
+    length_mm: 50
+    id_mm: 2
+    particle_um: 3
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: tetrahydrofuran
+    - label: C
+      solvent: acetonitrile
+    additives:
+    - name: ammonium acetate
+      amount: 10 mM in the aqueous eluent A
+      in: A
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 90
+        B: 5
+        C: 5
+    - time_min: 15
+      percent:
+        A: 5
+        B: 47.5
+        C: 47.5
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Eluent A is 10 mM aqueous ammonium acetate, eluent B is THF/acetonitrile 1:1 (v/v), so the THF
+    and acetonitrile shares of the gradient are half of eluent B each (90/10 to 5/95 A/B). The paper says
+    the gradient ran "in 15-25 min", which may mean a 15 min ramp inside a 25 min run or an unclear range;
+    the end of the ramp is entered as 15 min and is unverified. The column length unit is printed "50x2
+    nm" and is read as mm. Column temperature is not stated.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 0.01
+  injection_volume_uL: 10
+  dissolution: 0.01 mg/mL in THF, or in water-THF 1:1 (v/v) for samples rich in HEMA.
+detection:
+- type: ms
+  settings: ESI positive, Orbitrap Exactive, m/z 200-4,000, ammonium adduct ions; retention times taken
+    from extracted ranges m/z 800-1,000 and 1,800-2,000.
+results:
+  elution_order: PHEMA, P(MMA-HEMA), PMMA, P(MMA-TBMA), PTBMA.
+  observations: Linear fit of retention time against MMA content gave R2 0.984 for P(MMA-HEMA) and 0.928
+    for P(MMA-TBMA) in the m/z 1,800-2,000 window. The window m/z 800-1,000 showed poorer linearity. Retention
+    times for all 26 samples are in Table 1.
+pitfalls: Low-mass ions below m/z 1,000 contain few monomer units and do not reflect the overall composition,
+  so the correlation is taken from the m/z 1,800-2,000 ions. Higher charge states overlap in the 2D maps.
+  Gradient length, temperature and run time are not clearly stated.
+references:
+- key: hisatomi2012correlations
+  locator: LC-ESI-MS and Materials on p. 2, Table 1, Figs. 4 and 5, p. 4 to 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.id_mm
+  - dimensions.0.columns.0.length_mm
+  - dimensions.0.mobile_phase.gradient

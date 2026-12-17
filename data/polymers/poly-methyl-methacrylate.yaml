@@ -1,0 +1,19 @@
+id: poly-methyl-methacrylate
+name: Poly(methyl methacrylate)
+abbreviations: [PMMA]
+synonyms: [poly(methyl 2-methylpropenoate)]
+class: acrylic
+architecture: homopolymer
+cas: 9011-14-7
+repeat_unit_smiles: "*CC(*)(C)C(=O)OC"
+repeat_units: [methyl-methacrylate]
+bigsmiles: "{[$]CC(C)(C(=O)OC)[$]}"
+crystallinity: amorphous
+hansen: null
+detection:
+  uv_chromophore: false
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: null
+curation_status: draft

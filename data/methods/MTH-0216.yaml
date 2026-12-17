@@ -1,0 +1,69 @@
+id: MTH-0216
+title: Separation of PEO homopolymer from PS-b-PEO at the critical point of PEO, THF and DMF on bare silica
+summary: At 96:4 THF to DMF on bare silica PEO chains are invisible, so PS-b-PEO elutes by its PS block
+  in size exclusion order and PEO homopolymer elutes at about 3.7 mL. Almost all samples contained PEO
+  homopolymer, which was quantified by ELSD calibration.
+analytes:
+- polymer: polystyrene-block-poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes earlier than the PEO critical volume, separated by PS block length.
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: PEO homopolymer elutes at about 3.7 mL regardless of molar mass.
+goals:
+- block_copolymer_analysis
+- blend_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil Si 300
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-n-dimethylformamide
+    elution: isocratic
+    isocratic:
+      A: 96
+      B: 4
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The autosampler had a 100 uL sample loop; the injection volume itself is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Sample concentrations between 3.0 and 10.0 g/L.
+detection:
+- type: uv
+  settings: 254 nm, Agilent 1100 variable wavelength
+- type: elsd
+  settings: PL-ELS 1000, nitrogen 1.5 L/min, evaporator 180 C, nebuliser 80 C
+results:
+  elution_order: Block copolymers earlier (by PS block), PEO homopolymer at about 3.7 mL.
+  observations: Fractions of PS-b-PEO
+pitfalls: The PS block molar mass distribution from this system is not reliable, as at the PS critical
+  conditions.
+references:
+- key: malik2012two
+  locator: Sections 3.2 and 4.2, Figs. 10 to 12.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

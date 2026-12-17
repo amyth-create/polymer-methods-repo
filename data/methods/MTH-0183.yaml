@@ -1,0 +1,100 @@
+id: MTH-0183
+title: PMMA and poly(n-butyl acrylate) from poly(tert-butyl acrylate) by SEC-gradient, methanol to THF
+  in 5 min, Proteema SEC column
+summary: The 5 min linear gradient from methanol to THF is started first and the polymer, dissolved in
+  THF, is injected 6.5 min later so that it meets decreasing methanol content inside the column. PMMA
+  and poly(n-butyl acrylate) are retarded by a precipitation threshold and co-elute, while poly(tert-butyl
+  acrylate), which is not precipitated by methanol, elutes earlier and is separated from both. All peaks
+  stay in the SEC elution range before the solvent peak.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 1.8
+  - 829
+  behaviour: Retarded relative to pure THF for molar masses above 10 kg/mol; retention volume rises with
+    molar mass up to about 100 kg/mol and is then nearly constant; the 1.8 kg/mol sample is not retarded.
+    Methanol content at elution was estimated as 23 percent.
+- polymer: poly-n-butyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes at about the same volume as PMMA, estimated methanol content at elution 27 percent
+    (Mn 51.6 kg/mol sample).
+- polymer: poly-tert-butyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes significantly earlier than the other two, estimated methanol content at elution 1
+    percent (Mn 53.0 kg/mol sample).
+goals:
+- blend_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: Proteema
+    vendor: PSS Polymer Standards Service GmbH
+    length_mm: null
+    id_mm: 8
+    particle_um: 3
+    pore_A: null
+    count: 1
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 5
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: The sample is injected 6.5 min after the start of the gradient, which brings it into the end
+    of the gradient once the dwell time is taken into account; the gradient was started by a blank run
+    and the sample injected separately, with the injection time optimised using the overlap injection
+    cycle option. Dwell volume is used in the paper for the estimates but no number is printed. The composition
+    basis of the percentages is not stated. The column length is printed as 300m, a garbled unit, and
+    left empty. The same set-up with a chloroform to THF gradient did not separate the three polymers
+    (all eluted at 6.7 to 7 mL).
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Dissolved in THF at approximately 1 to 1.5 g/L (a range, so no single concentration is
+    entered).
+detection:
+- type: elsd
+  settings: ELS 1000, Polymer Laboratories; gas flow 1.0 L/min, nebulizer 40 C, evaporator 80 C
+results:
+  elution_order: Poly(tert-butyl acrylate) first, then PMMA and poly(n-butyl acrylate) together.
+  observations: PMMA standards elute between 6.7 and 10 mL. Cloud points in THF with added methanol at
+    room temperature were 65 percent methanol for PMMA and 70 to 80 percent for poly(n-butyl acrylate),
+    while poly(tert-butyl acrylate) could not be precipitated. Both PMMA and poly(n-butyl acrylate) eluted
+    earlier than the cloud points predicted, which the authors allow for an additional adsorptive part.
+    Sample recovery was not determined.
+pitfalls: The lowest molar mass PMMA (1.8 kg/mol) is not sufficiently excluded from the pores and does
+  not experience the gradient. Poly(n-butyl acrylate) and PMMA cannot be separated in this gradient. High
+  molar mass chains may degrade on the small particles, although the authors cite evidence for deformation
+  rather than rupture.
+references:
+- key: schollenberger2011size
+  locator: Section 2.2; Section 3.1; Figs. 2 to 4 with captions; Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.length_mm
+  - sample.injection_volume_uL

@@ -1,0 +1,76 @@
+id: MTH-0142
+title: Triblock impurity quantification in PEO-PBO diblock copolymer by isocratic RPLC on large-pore C4,
+  methanol/water 90:10 with ELSD
+summary: The PBO-PEO-PBO triblock impurity is separated from the main diblock product on a HALO 1000 Å
+  C4 column with premixed 90% methanol and 10% water and quantified against a synthesised triblock reference.
+  Three samples contained 12.4, 18.1 and 9.2 wt% impurity.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-butylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Main diblock product; slightly overlaps the impurity peak, so the peak areas were split with
+    a vertical line from the valley.
+- polymer: poly-butylene-oxide-block-poly-ethylene-oxide-block-poly-butylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Triblock impurity, well separated from the main product; calibration by log-log plot of injected
+    mass against peak area of the reference.
+goals:
+- block_copolymer_analysis
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c4-bonded-phase
+    product: HALO 1000 Å C4
+    vendor: MAC-MOD
+    length_mm: 150
+    id_mm: 2.1
+    particle_um: 2.7
+    pore_A: 1000
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 90
+      B: 10
+  flow_mL_min: 0.3
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Mobile phase premixed as 90% methanol and 10% water; the paper does not say whether the percentages
+    are by volume or weight, so the basis is null. The label RPLC and the isocratic mode are the paper's;
+    mode isocratic_adsorption is the closest repository term and may need review.
+sample:
+  solvent: null
+  concentration_mg_mL: 5
+  injection_volume_uL: 5
+  dissolution: Block copolymer samples and triblock standard at 5 mg/mL in a mixture of 90% methanol and
+    10% water; 5 µL of sample, 1 to 10 µL of the reference standard (1, 2, 3, 5 and 10 µL used for the
+    calibration).
+detection:
+- type: elsd
+  settings: Nebulizer 25 °C, evaporator 70 °C, data rate 10 Hz
+results:
+  elution_order: Triblock impurity separated from the diblock main product; order of the two not stated
+    in the text (Fig. 7).
+  observations: Triblock impurity 12.4 plus or minus 0.1, 18.1 plus or minus 0.1 and 9.2 plus or minus
+    0.2 wt% in samples 1, 2 and 3 (triplicate injections).
+pitfalls: Peaks of impurity and main product overlap slightly, so the vertical-line area split introduces
+  a small error.
+references:
+- key: yang2023identification
+  locator: Section 2.1, Section 2.2 (last paragraph), Section 3.3, Fig. 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - mode

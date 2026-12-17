@@ -1,0 +1,17 @@
+id: bhati2016estimation
+type: journal_article
+title: Estimation of critical conditions of polymers based on monitoring the polymer recovery
+authors:
+- Bhati, S.
+- Macko, T.
+- Brüll, R.
+year: 2016
+container: Journal of Chromatography A
+volume: '1451'
+pages: 91-96
+doi: 10.1016/j.chroma.2016.05.019
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives int-isotactic-polypropylene-002, int-syndiotactic-polypropylene-002, int-polyethylene-008, int-isotactic-polypropylene-003, int-syndiotactic-polypropylene-003, int-polyethylene-009. Not entered: No method was entered. The paper describes a procedure for finding a critical point, not a separation: isocratic elution at 1 mL/min and 160 C on the 250 x 4.6 mm column, sample of 2 to 3 mg/mL dissolved for about 2 h at 160 C in the pure adsorption promoting solvent, 50 uL injected, then a purge with pure 1,2-dichlorobenzene or 1,2,4-trichlorobenzene, evaporative light scattering detection, system delay volume 5.1 mL. The step times of the programme are only in Fig. 1. The compositions of the incomplete-recovery runs are only in Figs. 2 to 4, so no adsorption records were made for them. The values in Table 2 from the three older procedures come from two earlier papers and were not entered as separate records."

@@ -1,0 +1,20 @@
+polymer: poly-ethylene-co-vinyl-acetate
+records:
+  - id: int-poly-ethylene-co-vinyl-acetate-001
+    stationary_phase: sec-packing-unspecified
+    column: {product: TSKgel GMHHR-H, vendor: Tosoh, length_mm: 300, id_mm: 7.8, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: chloroform, percent: 100}]
+    temperature_C: 40
+    regime: full_retention
+    observation: >-
+      Copolymer with 80 wt% vinyl acetate (56.7 mol%) and a weight-average molar mass of
+      310 kg/mol. On two size exclusion columns in series at 1.0 mL/min it adsorbs on the packing
+      and does not elute in chloroform. Copolymers with 18 to 50 wt% vinyl acetate elute normally
+      under the same conditions. The paper does not state the chemistry of the packing.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: "2026-11-18", extractor: "Claude, from the full text"}
+    references:
+      - {key: kagawa2010characterization, locator: "Sections 2.3 and 3.2, pp. 794-796, and Table 1. Paper is in Japanese."}

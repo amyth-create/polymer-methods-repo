@@ -1,0 +1,92 @@
+id: MTH-0523
+title: GPEC of styrene-methyl methacrylate random and block copolymers, acetonitrile to THF gradient on
+  TSKgel ODS-100V
+summary: Five random and six block styrene-MMA copolymers, with PMMA and PS as end members, are eluted
+  from a C18 column by a gradient from acetonitrile to THF. PMMA elutes first, then copolymers by rising
+  styrene content, and PS last. Plots of retention volume against styrene content bulge beyond the straight
+  line, more for block than random copolymers.
+analytes:
+- polymer: poly-styrene-co-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 77
+  - 110
+  behaviour: Random copolymers R-1 to R-5 (12 to 91 mol percent styrene) elute by styrene content, with
+    a slight positive deviation from linearity. Range is the Mw in Table 5.
+- polymer: polystyrene-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 79
+  - 86
+  behaviour: Block copolymers B-1 to B-6 (13 to 91 mol percent styrene) elute by styrene content with
+    a larger positive deviation than the random copolymers. Range is the Mw in Table 5.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 330
+  - 330
+  behaviour: Elutes first.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 260
+  - 260
+  behaviour: Elutes last.
+goals:
+- chemical_composition_distribution
+- block_copolymer_analysis
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: TSKgel ODS-100V
+    vendor: Tosoh
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1.0
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Tosoh 8020 series HPLC. Injection volume 10 uL.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: elsd
+  settings: Varian ELSD 380-LC, evaporator 70 C, nebuliser 40 C, gas 1.6 L/min
+results:
+  elution_order: PMMA, then copolymers with rising styrene content, then PS.
+  observations: The THF content at the peak top is read as the critical composition of each copolymer,
+    and it differs between random and block copolymers of the same average composition (Fig. 13, values
+    only in the figure).
+pitfalls: null
+references:
+- key: kagawa2022characterization
+  locator: Section 4.3, Table 2, Table 5, Figs. 10 to 13 (Ref. 19 in the paper).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

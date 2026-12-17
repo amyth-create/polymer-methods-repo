@@ -1,0 +1,85 @@
+id: MTH-0232
+title: Separation of PS and P2VP homopolymers from PS-b-P2VP by LC under limiting conditions with two
+  barriers, bare silica, THF and DMF
+summary: Two large computer-controlled barriers, neat THF and then THF/DMF with 84 vol % THF, are loaded
+  into a bare silica column ahead of the sample. PS passes in size exclusion mode, the block copolymer
+  elutes at the barrier 1/barrier 2 boundary and the P2VP homopolymer is held at the barrier 2/eluent
+  boundary, giving three separate peaks in one run.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes first in size exclusion mode, free of barrier effects; its molar mass distribution
+    can be read from the chromatogram.
+- polymer: polystyrene-block-poly-2-vinylpyridine
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes at the boundary of barriers 1 and 2, about 14 mL in the standard run.
+- polymer: poly-2-vinylpyridine
+  molar_mass_range_kg_mol: null
+  behaviour: Held by barrier 2 and released at the interface of barrier 2 and the eluent as a narrow peak.
+goals:
+- block_copolymer_analysis
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Deltasil Si 100
+    vendor: null
+    length_mm: 300
+    id_mm: 8
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-n-dimethylformamide
+    elution: isocratic
+    isocratic:
+      A: 50
+      B: 50
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Eluent THF/DMF 50/50 (vol./vol.), also used to clean the column before and after each run; 100
+    % THF follows it to wash out DMF. Barriers: barrier 1 is neat THF, applied at least 25 min before
+    the injection; barrier 2 is THF/DMF with 84 vol % THF, started 3 min before and ended 15 min after
+    the injection. The sample is dissolved in barrier 2. The 84 % value was found by raising the THF content
+    stepwise until the block copolymer peak began to tail; three peaks appeared for barrier 2 between
+    60 and 84 vol % THF. Flow is the sum of two pumps, mixed in a dynamic/static mixer. Barriers are made
+    by two Deltachrom pumps controlled with Clarity software.'
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 100
+  dissolution: Sample dissolved in barrier 2 (84 vol % THF in DMF).
+detection:
+- type: elsd
+  settings: Polymer Laboratories PL model 1000
+- type: uv
+  settings: 264 nm, DeltaChrom UVD 200
+results:
+  elution_order: PS in size exclusion mode first, then block copolymer at the barrier 1/2 boundary, then
+    P2VP at the barrier 2/eluent boundary.
+  observations: A PS (Mp 68 kg/mol) and P2VP (Mp 65.7 kg/mol) pair that co-elutes in SEC gives two distant
+    peaks, and no material appears in the block copolymer position. Both samples A and B were fully separated
+    from their parent homopolymers.
+pitfalls: PS elution volume can change on passing the barriers, so its calibration was made separately
+  in neat THF. Barrier 2 content above about 84 % THF makes the block copolymer peak tail. ELSD response
+  varies with solvent composition, so peak areas do not match the sample composition.
+references:
+- key: netopilik2021fast
+  locator: Sections 2.3 to 2.5 for the system and barriers, Figs. 2, 3 and 5 for the separations.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

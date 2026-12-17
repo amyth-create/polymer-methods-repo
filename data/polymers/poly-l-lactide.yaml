@@ -1,0 +1,19 @@
+id: poly-l-lactide
+name: Poly(L-lactide)
+abbreviations: [PLLA, PLA]
+synonyms: ["Poly(L-lactic acid)"]
+class: polyester
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*OC(C)C(=O)*"
+repeat_units: [lactic-acid]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: The repeat unit SMILES does not encode the L configuration. Covers linear and star-shaped samples.
+curation_status: draft

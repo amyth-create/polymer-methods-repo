@@ -1,0 +1,70 @@
+id: MTH-0495
+title: EO oligomer separation of Brij 35 fatty alcohol ethoxylate in HILIC mode, 90/10 acetonitrile/ammonium
+  acetate buffer on a mixed-mode silica column
+summary: Brij 35 is separated into its individual ethylene oxide oligomers in HILIC mode with 90/10 acetonitrile/ammonium
+  acetate buffer on the mixed-mode column, so the degree of ethoxylation can be determined. Detection
+  is by evaporative light scattering.
+analytes:
+- polymer: fatty-alcohol-ethoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: All EO oligomers well separated.
+goals:
+- oligomer_separation
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: mixed-mode-hilic-rp
+    product: Acclaim Mixed-Mode HILIC-1
+    vendor: Dionex
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 125
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    additives:
+    - name: ammonium acetate
+      amount: 0.1 M, pH 5, in the aqueous component
+      in: B
+    elution: isocratic
+    isocratic:
+      A: 90
+      B: 10
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The caption gives 70/30 and 90/10 for the RPLC and HILIC separations, respectively, so 90/10
+    is read for the HILIC trace. No HILIC mode exists in the mode vocabulary, so isocratic_adsorption
+    is used.
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 5
+  dissolution: null
+detection:
+- type: elsd
+  settings: Sedex 85, evaporation temperature 50 °C, gain between 6 and 10 depending on the application
+    (Section 2.3)
+results:
+  elution_order: null
+  observations: All EO oligomers are well separated (lower trace of Fig. 8).
+pitfalls: null
+references:
+- key: liu2008hydrophilic
+  locator: Fig. 8 caption, Section 3.4.2, Section 2.3 for the detector.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-24'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

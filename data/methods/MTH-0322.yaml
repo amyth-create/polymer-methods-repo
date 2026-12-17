@@ -1,0 +1,103 @@
+id: MTH-0322
+title: Gradient chromatography of PMMA-graft-polystyrene, chloroform to THF-in-chloroform on a Nucleosil
+  300 A column
+summary: Graft copolymer samples are injected in chloroform and eluted with a gradient from chloroform
+  to 30 percent THF in chloroform on a polar Nucleosil column. Non-grafted polystyrene and graft copolymers
+  rich in polystyrene elute at or before the hold-up volume, graft copolymers with more PMMA elute during
+  the gradient, and ungrafted PMMA elutes last.
+analytes:
+- polymer: poly-methyl-methacrylate-graft-polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: 'Elution is governed by composition: graft products with about 60 percent polystyrene elute
+    before the hold-up volume, with about 42 percent they elute in the gradient. The PMMA backbone (Mw
+    66 kg/mol) elutes last.'
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Ungrafted polystyrene side chains (3 kg/mol) elute around the hold-up volume.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Parent backbone and ungrafted PMMA elute as the last peak around 8 mL.
+goals:
+- chemical_composition_distribution
+- branching_topology
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 95
+        B: 5
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+    - time_min: 12
+      percent:
+        A: 0
+        B: 100
+    - time_min: 13
+      percent:
+        A: 100
+        B: 0
+    - time_min: 14
+      percent:
+        A: 95
+        B: 5
+  flow_mL_min: 1
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: Eluent A is pure chloroform and eluent B is 30 percent THF in chloroform, so the labelled percentages
+    are shares of eluents A and B, not of the pure solvents; the label B solvent is entered as THF for
+    the vocabulary. Table 1 prints the second row as 10-12 with 0 and 100; it is read here as a hold at
+    100 percent B from 10 to 12 min. Samples were injected every 22 min.
+sample:
+  solvent: chloroform
+  concentration_mg_mL: 1
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: elsd
+  settings: PSS SECcurity 1400, no settings given
+- type: uv
+  settings: 254 nm
+results:
+  elution_order: Non-grafted polystyrene near the hold-up volume, graft copolymers by decreasing polystyrene
+    content, ungrafted PMMA last.
+  observations: Sample 2 shows a split peak near 3 mL (polystyrene and a two-chain graft), and a broad
+    graft peak at 6 to 8 mL before the parent PMMA. Sample 1 shows an intense peak around 2.5 mL (graft
+    with very high polystyrene content) and a narrow peak around 8 mL that matches the parent PMMA. Fractions
+    were re-run by SEC with UV and RI to get their composition.
+pitfalls: A graft copolymer with enough polystyrene elutes at or before the hold-up volume even under
+  the strongly adsorbing starting conditions, so an early peak cannot be assigned to polystyrene alone.
+references:
+- key: leinweber2016characterization
+  locator: Section 2.3, Table 1, Section 3 and Fig. 5; fractions in Table 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.mobile_phase.components

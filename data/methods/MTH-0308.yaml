@@ -1,0 +1,92 @@
+id: MTH-0308
+title: Functionality separation of mono- and bis-maleimide PEG after peptide derivatization, water and
+  acetonitrile with formic acid on C18
+summary: Linear maleimide-PEGs are first reacted with a seven-residue cysteine peptide (five arginines
+  and a dinitrophenyl lysine), which adds six positive charges per maleimide end and a UV chromophore.
+  On a short C18 column the bis species, with twice the charge, elutes before the mono species in a 7
+  min acetonitrile gradient, allowing 0.2 % bis-mal-PEG to be quantified in mono-mal-PEG.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 10
+  - 40
+  behaviour: Maleimide-terminated linear PEG, mono- and bis-functional, derivatized with the peptide.
+    Without derivatization the two coeluted under all conditions tested. Derivatized bis species elutes
+    first. Retention rises and selectivity between bis and mono falls with molar mass; the method was
+    validated on 40 kDa material.
+goals:
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Gemini C18
+    vendor: Phenomenex
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: 3
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: formic acid
+      amount: 0.1 %
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 70
+        B: 30
+    - time_min: 7
+      percent:
+        A: 40
+        B: 60
+  flow_mL_min: 1
+  temperature_C: 45
+  dwell_volume_mL: null
+  notes: This is the final validated method (run time 10 min including re-equilibration). The development
+    runs used 0.05 % TFA, 30 % B for 0 to 2 min and 30 to 70 % B for 2 to 9 min at 45 C. A PLRP-S column
+    (250 x 4.6 mm, 5 um, 300 A) gave similar selectivity but poorer peak shape. Retention of PEG here
+    rises with temperature in acetonitrile and water. The acid modifier was tested at 0.05 to 0.3 % (v/v)
+    with no significant effect on resolution; the composition basis of the gradient is not stated.
+sample:
+  solvent: water
+  concentration_mg_mL: 10
+  injection_volume_uL: 20
+  dissolution: Mono-mal-PEG weighed as a solid and dissolved directly in a 1 mg/mL peptide solution in
+    10 mM phosphate buffer at pH 7.0 (about 0.83 mM peptide), vortexed 10 s; target PEG concentration
+    0.25 mM, which is 10 mg/mL for 40 kDa and 5 mg/mL for 20 kDa. The 10 mg/mL is the 40 kDa case. Pre-dissolving
+    the PEG in water let the maleimide hydrolyse and left underivatized material.
+detection:
+- type: uv
+  settings: 360 nm (dinitrophenyl group of the peptide); 215 nm in development; Agilent 1100 variable
+    wavelength detector for validation
+results:
+  elution_order: Peptide-derivatized bis-mal-PEG (more charged) before mono-mal-PEG; free peptide at the
+    void time.
+  observations: Resolution of mono and bis species was 1.9 for 40 kDa material spiked with 3.0 % bis.
+    Limit of quantitation 0.2 % (w/w), recoveries 95.5 to 102.8 %. TFA gave lower resolution (1.4) than
+    formic acid (2.0) or phosphoric acid (2.1) for 20 kDa.
+pitfalls: Underivatized mal-PEG in aged aqueous solution is non-reactive because the maleimide hydrolyses,
+  so the peptide must be added to the solid PEG. TFA ion-pairs with the peptide charges and reduces the
+  bis/mono selectivity. Selectivity drops as PEG molar mass rises.
+references:
+- key: tang2012separation
+  locator: Section 2.2 to 2.4, Section 3.1.2.2 to 3.1.2.3, Table 2, Fig. 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,57 @@
+polymer: poly-methyl-acrylate
+records:
+  - id: int-poly-methyl-acrylate-001
+    stationary_phase: bare-silica
+    column: {product: 'Nucleosil 100-5 and Nucleosil 300-5, two sets in series', vendor: Macherey & Nagel, length_mm: 250, id_mm: 4, particle_um: 5, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 86}, {solvent: cyclohexane, percent: 14}]
+    temperature_C: 32
+    regime: critical
+    molar_mass_range_kg_mol: [1.9, 48.8]
+    observation: >-
+      Critical point of adsorption for linear polyMA standards of 1.9 to 48.8 kg/mol, which all
+      eluted at about 5.38 mL. The paper calls this the first report of critical conditions for
+      polyMA. The pore sizes are 100 and 300 A, one column set of each. Particle size is printed
+      as 5 mm and read as 5 um.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: gao2006characterization, locator: "Experimental, LCCC for PolyMA, and Results, Establishment of LCCC for PolyMA Homopolymers, Fig. 1B."}
+
+  - id: int-poly-methyl-acrylate-002
+    stationary_phase: bare-silica
+    column: {product: 'Nucleosil 100-5 and Nucleosil 300-5, two sets in series', vendor: Macherey & Nagel, length_mm: 250, id_mm: 4, particle_um: 5, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 90}, {solvent: cyclohexane, percent: 10}]
+    temperature_C: 32
+    regime: exclusion
+    molar_mass_range_kg_mol: [1.9, 48.8]
+    observation: >-
+      With 90 percent MEK the polyMA standards eluted in size exclusion mode. Cyclohexane is
+      taken as the balance of the binary mixture.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: gao2006characterization, locator: "Results, Establishment of LCCC for PolyMA Homopolymers, Fig. 1A."}
+
+  - id: int-poly-methyl-acrylate-003
+    stationary_phase: bare-silica
+    column: {product: 'Nucleosil 100-5 and Nucleosil 300-5, two sets in series', vendor: Macherey & Nagel, length_mm: 250, id_mm: 4, particle_um: 5, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 74}, {solvent: cyclohexane, percent: 26}]
+    temperature_C: 32
+    regime: adsorption
+    molar_mass_range_kg_mol: [1.9, 48.8]
+    observation: >-
+      With 74 percent MEK the polyMA standards eluted in adsorption mode. Cyclohexane is taken
+      as the balance of the binary mixture.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: gao2006characterization, locator: "Results, Establishment of LCCC for PolyMA Homopolymers, Fig. 1A."}

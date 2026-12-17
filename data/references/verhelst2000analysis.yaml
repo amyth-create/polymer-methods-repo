@@ -1,0 +1,17 @@
+id: verhelst2000analysis
+type: journal_article
+title: Analysis of organosilicone copolymers by gradient polymer elution chromatography with evaporative
+  light scattering detection
+authors:
+- Verhelst, V.
+- Vandereecken, P.
+year: 2000
+container: Journal of Chromatography A
+volume: '871'
+pages: 269-277
+doi: 10.1016/s0021-9673(99)01236-4
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives int-polydimethylsiloxane-001, int-poly-ethylene-oxide-035, int-polydimethylsiloxane-graft-poly-ethylene-oxide-001, int-poly-ethylene-oxide-036, int-polydimethylsiloxane-block-poly-ethylene-oxide-001, int-poly-ethylene-oxide-037. Not entered: No method is staged. The gradient profile is given generically (2 min non-solvent, a linear ramp of 5, 10 or 15 min to solvent, 5 min solvent, 2 min back; 1 mL/min, 10 µL injection, 20 x 3.9 mm Nova-Pak guard columns, ELSD) but the ramp length of each figure is not stated, so the gradient steps cannot be entered. Systems: water to isopropanol on CN (Figs. 2 and 3), and trimethylpentane to THF/methanol 80:20 on silica (Figs. 4 to 6), samples 0.5 percent in THF; THF/methanol 80:20 is a ratio without stated basis. Retention times are in Table 3 for graft copolymers. Temperature of the columns is not given."

@@ -1,0 +1,95 @@
+id: MTH-0031
+title: PPGs and PO-EO-PO poloxamers with more than twenty PO units by a gradient between two critical
+  eluents of PEO on octadecyl silica (gradient G-2)
+summary: A second programme between the same two critical eluents of PEO starts at higher strength for
+  PPO and is flatter in its later part. It resolves PPG mixtures up to about thirty repeat units and improves
+  the PO oligomer separation of PO-EO-PO triblocks with 22 and 28 PO units.
+analytes:
+- polymer: poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: A PPG mixture that also contains PPG 2 K is baseline resolved for chains below thirty repeat
+    units.
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: PO11-EO27-PO11 and PO14-EO24-PO14 are separated by number of PO units, considerably better
+    than with gradient G-1.
+goals:
+- oligomer_separation
+- block_copolymer_analysis
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: null
+    vendor: null
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: methanol
+    - label: C
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 11.1
+        B: 60.9
+        C: 28
+    - time_min: 30
+      percent:
+        A: 5.55
+        B: 73.95
+        C: 20.5
+    - time_min: 120
+      percent:
+        A: 0
+        B: 87
+        C: 13
+    - time_min: 150
+      percent:
+        A: 0
+        B: 87
+        C: 13
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Premixed eluents as in gradient G-1: solvent A is acetone and water 37:63, solvent B is methanol
+    and water 87:13. The programme as published is 70 % B at the start, 85 % B at 30 min, 100 % B at 120
+    min, held to 150 min. The three-solvent percentages entered here were calculated from that programme
+    and are not in the paper. The column is not identified. Flow rate and temperature are the general
+    settings of the Experimental part.'
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Sample solvent not stated. Concentrations were in the range 3.0 to 10 mg/mL.
+detection:
+- type: elsd
+  settings: Agilent 1200 series ELSD, nitrogen 50 psi, 40 °C. A PL-ELS 2100 or a SEDEX 45 was used for
+    some experiments.
+results:
+  elution_order: Increasing number of PO units.
+  observations: Short PO blocks need more of the acetone and water eluent at the start, long PO blocks
+    more of the methanol and water eluent. Block order has to be considered when the programme is designed.
+pitfalls: The run takes 150 min. The gradient is close to critical for PEO, not strictly critical.
+references:
+- key: malik2020critical
+  locator: Section 3.2.4 and Fig. 7, Section 2.2 for the system.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

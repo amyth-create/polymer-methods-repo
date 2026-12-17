@@ -1,0 +1,20 @@
+id: poly-trimethylene-carbonate
+name: Poly(trimethylene carbonate)
+abbreviations: []
+synonyms: []
+class: polycarbonate
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*OCCCOC(=O)*"
+repeat_units: [trimethylene-carbonate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Aliphatic polycarbonate made by ring-opening polymerisation of trimethylene carbonate. Abbreviated
+  PTMC in the paper. The homopolymers of the paper were started from diethylene glycol.
+curation_status: draft

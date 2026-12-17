@@ -1,0 +1,200 @@
+polymer: poly-n-butyl-methacrylate
+records:
+  - id: int-poly-n-butyl-methacrylate-001
+    stationary_phase: bare-silica
+    column: {product: Chromolith Si, vendor: Merck, length_mm: 100, id_mm: 4.6, particle_um: null, pore_A: 130}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-butanone, percent: 17.9}, {solvent: cyclohexane, percent: 82.1}]
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      Critical composition by isocratic runs, 17.90 % MEK; the gradient estimate from Mp 240
+      kg/mol was 13.55 %, a 4.35 % difference, the largest in the paper. Cyclohexane is a
+      non-solvent for the poly(methacrylates), so the polymer precipitates at the start of the
+      gradient.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bashir2005fast, locator: "Table 1, Table 2, Section 3."}
+
+  - id: int-poly-n-butyl-methacrylate-002
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 14.3}, {solvent: cyclohexane, percent: 85.7}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical eluent composition of PnBMA listed in Table 1, reached by further lowering the
+      MEK fraction. The text only says that the critical points of PnBMA and PDMA can be
+      approached; the value is from the table. No temperature or flow rate is stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographic, locator: "Results p. 4080, Table 1."}
+
+  - id: int-poly-n-butyl-methacrylate-003
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-butanone, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      PnBMA elutes in size exclusion mode in pure MEK on the silica set, close to PMMA, so the
+      two cannot be told apart in a blend under these conditions.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographic, locator: "Results p. 4080, Fig. 1 and Fig. 3."}
+
+  - id: int-poly-n-butyl-methacrylate-004
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 70}, {solvent: cyclohexane, percent: 30}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      At 70/30 the PnBMA calibration curve is unchanged from pure MEK, and in the blend run of
+      Fig. 3 PnBMA gives a well resolved peak while the PMMA peak partly overlaps a negative
+      solvent peak.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographic, locator: "Results p. 4080 and p. 4081, Fig. 3."}
+
+  - id: int-poly-n-butyl-methacrylate-005
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 68}, {solvent: cyclohexane, percent: 32}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Working composition for PMMA-containing blends, slightly on the adsorption side of the
+      PMMA critical point so that the solvent peak falls between the components. PnBMA elutes by
+      size exclusion here.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographic, locator: "Results p. 4081, Fig. 4a."}
+
+  - id: int-poly-n-butyl-methacrylate-006
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 72}, {solvent: cyclohexane, percent: 28}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      PnBMA elutes at smaller retention volume than PMMA, in size exclusion mode, at the PMMA
+      critical composition. Its points fall on the common universal calibration curve of Fig. 6.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographicb, locator: "Results pp. 2693 and 2698, Fig. 2 and Fig. 6."}
+
+  - id: int-poly-n-butyl-methacrylate-007
+    stationary_phase: c18-silica
+    column: {product: 'Nucleosil 5C18, 300 and 1000 Å (two-column set)', vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 78.5}, {solvent: acetonitrile, percent: 21.5}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      In the technical blends with PMMA at the PDMA critical conditions the PnBMA component
+      elutes by size exclusion together with PMMA, and they are not resolved from each other
+      because their molar masses are similar (Fig. 4).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1998chromatographic, locator: "Section 3, Fig. 4."}
+
+  - id: int-poly-n-butyl-methacrylate-008
+    stationary_phase: c18-silica
+    column: {product: 'Nucleosil 5C18, 300 and 1000 Å (two-column set)', vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 53.1}, {solvent: acetonitrile, percent: 46.9}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical point of PnBMA on C18 silica, given in the Fig. 5 caption for the separation of
+      PnBMA from PtBMA and from PS. The Table 2 layout is lost in the cached text, so the other
+      critical compositions (PtBMA, PS, near 49.4 to 49.6 per cent THF) could not be assigned.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1998chromatographic, locator: "Section 3, Fig. 5 caption and Table 2."}
+
+  - id: int-poly-n-butyl-methacrylate-009
+    stationary_phase: c18-silica
+    column: {product: 'Kromasil 100A, C-18', vendor: Eka Chemicals, length_mm: 300, id_mm: 7.8, particle_um: 10, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 55}, {solvent: tetrahydrofuran, percent: 45}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      The authors state that eluents with less than 57 percent DMF show SEC or
+      enthalpic-partition-assisted SEC retention for this polymer, and Fig. 5 uses 55 percent
+      DMF with the sample dissolved in the eluent (no barrier). The regime is an inference from
+      the two statements together; the paper has no sentence about 55 percent alone.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquid, locator: "p. 2078 (Effect of Eluent Composition, last paragraph) and Fig. 5 caption."}
+
+  - id: int-poly-n-butyl-methacrylate-010
+    stationary_phase: bare-silica
+    column: {product: Nucleosil, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 300}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 75}, {solvent: n-heptane, percent: 25}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical mobile phase for PBMA on the wide-pore silica used for the PMMA-PBMA copolymers.
+      The text of Section 3.3 elsewhere says PBMA is critical in the first (reversed-phase)
+      dimension, which contradicts Section 3.1; the Section 3.1 assignment is used here. How
+      this composition was found is not described.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: vanhulst2010comprehensive, locator: "Section 3.1, p. 1417; Section 2.2 for the column."}
+
+  - id: int-poly-n-butyl-methacrylate-011
+    stationary_phase: c18-silica
+    column: {product: Discovery C18, vendor: Supelco, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: 180}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 55}, {solvent: acetonitrile, percent: 45}]
+    temperature_C: 25
+    regime: exclusion
+    molar_mass_range_kg_mol: [4.0, 14.5]
+    observation: >-
+      PBMA homopolymers (4.0, 8.6, 14.5 kDa in the 2D runs) show exclusion behaviour at the PMMA
+      critical conditions on Discovery C18.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: vanhulst2010comprehensive, locator: "Section 3.1, p. 1417; Fig. 4 caption for the PBMA masses."}

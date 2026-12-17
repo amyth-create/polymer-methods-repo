@@ -1,0 +1,57 @@
+polymer: poly-2-ethyl-2-oxazoline
+records:
+  - id: int-poly-2-ethyl-2-oxazoline-001
+    stationary_phase: cyano-silica
+    column: {product: Discovery Cyano, vendor: Supelco, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 180}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-propanol, percent: 91}, {solvent: water, percent: 9}]
+    temperature_C: 35
+    regime: critical
+    molar_mass_range_kg_mol: [0.5, 8.6]
+    observation: >-
+      Critical point of adsorption of PEtOx with acetate ester end groups (standards P7 to P12,
+      theoretical Mn 500 to 8600 g/mol). All chain lengths eluted together at 3.79 mL. Sample
+      recovery fell slowly as molar mass rose (values in supporting information, not available).
+      The 35 °C is the column oven setting given for the LCCC runs in the experimental section.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baumgaertel2011characterization, locator: "Section 2.4.1 for column, eluent and temperature; Section 3.1 and Fig. 3 for the critical composition."}
+
+  - id: int-poly-2-ethyl-2-oxazoline-002
+    stationary_phase: cyano-silica
+    column: {product: Discovery Cyano, vendor: Supelco, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 180}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-propanol, percent: 85}, {solvent: water, percent: 15}]
+    temperature_C: 35
+    regime: exclusion
+    observation: >-
+      With 85 % 2-propanol the PEtOx acetate ester standards eluted in size exclusion order,
+      higher molar mass first. The composition basis is not stated for this value, and the water
+      share is the complement of 85 % 2-propanol.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baumgaertel2011characterization, locator: "Section 3.1, Fig. 3(A); column in Section 2.4.1."}
+
+  - id: int-poly-2-ethyl-2-oxazoline-003
+    stationary_phase: cyano-silica
+    column: {product: Discovery Cyano, vendor: Supelco, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 180}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-propanol, percent: 95}, {solvent: water, percent: 5}]
+    temperature_C: 35
+    regime: adsorption
+    observation: >-
+      With 95 % 2-propanol the PEtOx acetate ester standards eluted in adsorption order, shorter
+      chains first. The composition basis is not stated for this value, and the water share is
+      the complement of 95 % 2-propanol.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baumgaertel2011characterization, locator: "Section 3.1, Fig. 3(A); column in Section 2.4.1."}

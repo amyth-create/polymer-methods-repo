@@ -1,0 +1,45 @@
+polymer: polystyrene-block-poly-tert-butyl-methacrylate
+records:
+  - id: int-polystyrene-block-poly-tert-butyl-methacrylate-001
+    stationary_phase: bare-silica
+    column: {id_mm: 2, length_mm: 250, particle_um: 5, pore_A: 300, product: SSX silica gel, vendor: Phase Separations}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 9.3, solvent: acetonitrile}, {percent: 90.7, solvent: dichloromethane}]
+    temperature_C: 25
+    regime: exclusion
+    molar_mass_range_kg_mol: [70, 130]
+    observation: >-
+      At the critical conditions of the poly(tert-butyl methacrylate) block the block copolymers
+      elute at the retention times of their polystyrene precursors, that is in size exclusion
+      order of the polystyrene block alone. The methacrylate block does not contribute to
+      retention. Four copolymers of 70 to 130 kg/mol with 2.5 to 50 wt% polystyrene are listed
+      in Table I. The authors suggest the effect needs a visible block above a certain minimum
+      size, and their conclusions limit it to molar masses up to 100 kg/mol. Column length
+      doubtful, 250 mm in the Experimental section and 350 mm in the caption of Fig. 2.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: zimina1992analysis, locator: "Chromatography of block copolymers under critical conditions, pp. 239 to 240, Fig. 8 and Table I."}
+
+  - id: int-polystyrene-block-poly-tert-butyl-methacrylate-002
+    stationary_phase: bare-silica
+    column: {id_mm: 2, length_mm: 250, particle_um: 5, pore_A: 300, product: SSX silica gel, vendor: Phase Separations}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 5.5, solvent: tetrahydrofuran}, {percent: 94.5, solvent: dichloromethane}]
+    temperature_C: 28
+    regime: exclusion
+    molar_mass_range_kg_mol: [70, 130]
+    observation: >-
+      Same finding with tetrahydrofuran as the desorbing component: at the critical conditions
+      of the poly(tert-butyl methacrylate) block the chromatograms of the block copolymers
+      coincide with those of the polystyrene precursors. The critical composition can shift
+      within 5 to 10 % with the water content of the solvent and the state of the silica. Column
+      length doubtful, 250 mm in the Experimental section and 350 mm in the caption of Fig. 2.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: zimina1992analysis, locator: "Chromatography of block copolymers under critical conditions, p. 240, Fig. 9 and Table I."}

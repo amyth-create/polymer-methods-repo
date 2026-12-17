@@ -1,0 +1,19 @@
+id: poly-vinylpyrrolidone
+name: Poly(N-vinylpyrrolidone)
+abbreviations: []
+synonyms: []
+class: vinyl
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*CC(*)N1CCCC1=O"
+repeat_units: [n-vinylpyrrolidone]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: null
+curation_status: draft

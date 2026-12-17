@@ -1,0 +1,101 @@
+id: MTH-0396
+title: Comonomer content separation of polyethylene-octene and ethylene-propylene copolymers by EGMBE
+  to TCB gradient on graphitic carbon at 140 C
+summary: Random ethylene-octene and ethylene-propylene copolymers are dissolved in 1-decanol and eluted
+  from a graphitic carbon column by a gradient from the weak solvent ethylene glycol monobutyl ether to
+  1,2,4-trichlorobenzene. Retention falls with rising comonomer content, so all compositions from homopolymer
+  to 100 mol % comonomer elute with no break-through, unlike on a silica column where precipitation and
+  redissolution gave little resolution.
+analytes:
+- polymer: poly-ethylene-co-1-octene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in order of falling octene content, about 12.5 to 14 min for 14.8 mol % and 11 to
+    12.75 min for 27.7 mol % octene; log-linear calibration of octene content against retention time.
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: Samples of 0 to 18.8 mol % ethylene (as the paper reports it) are resolved, roughly linear
+    retention against ethylene content.
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Most retained polymer of the study.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: ethylene-glycol-monobutyl-ether
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 3
+      percent:
+        A: 100
+        B: 0
+    - time_min: 18
+      percent:
+        A: 0
+        B: 100
+    - time_min: 24
+      percent:
+        A: 0
+        B: 100
+    - time_min: 27
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 1
+  temperature_C: 140
+  dwell_volume_mL: null
+  notes: 'Gradient times are computed from the stated segments: 3 min hold, 15 min linear to 100 % TCB,
+    6 min hold, 3 min return, then re-equilibration; the full cycle is under 30 min. Autosampler and injector
+    at 160 C. A Nucleosil 300 A silica column (4.6 x 250 mm, 5 um, Macherey-Nagel) was run under the same
+    conditions for comparison only.'
+sample:
+  solvent: 1-decanol
+  concentration_mg_mL: 2
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: elsd
+  settings: Polymer Labs ELS 1000; N2 1.4 L/min, nebulizer 200 C, evaporator 250 C (as printed, degree
+    sign lost in the cached text).
+results:
+  elution_order: Higher comonomer content elutes earlier; polyethylene elutes last.
+  observations: Isotactic polypropylene was strongly retained on the carbon column (eluted after about
+    8 min at about 68 % EGMBE) but eluted in SEC mode on silica. Polyoctene was adsorptively retained
+    as one non-Gaussian peak on carbon, whereas on silica part of it eluted at break-through.
+pitfalls: On silica, polymer soluble in the weak solvent elutes unretained and cannot be resolved by composition.
+  The authors note that a different weak solvent and temperature may explain why earlier work saw isotactic
+  polypropylene unretained on graphitic carbon.
+references:
+- key: miller2011separation
+  locator: Experimental, Columns, Instrumentation and Separation conditions (pp. 1240); Figs. 1 to 8.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

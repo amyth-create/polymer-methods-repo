@@ -1,0 +1,73 @@
+id: MTH-0060
+title: Block copolymer of PEG and caprolactone at the critical point of PEG, acetone-water on diol silica
+  with ELSD
+summary: With 77.01 wt% acetone in water on a diol silica column, PEG monomethyl ethers are at their critical
+  point and elute together, while PCL and the block copolymer elute in size exclusion order. The system
+  shows the PCL block length and detects unreacted PEG initiator in the product.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-caprolactone
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in size exclusion order, with the PCL block governing; PEG-MME initiators elute at
+    one position (critical).
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: PEG monomethyl ethers elute at the same position whatever their molar mass.
+- polymer: poly-caprolactone
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in size exclusion mode.
+goals:
+- block_copolymer_analysis
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: diol-silica
+    product: Nucleosil 100-5 OH
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 77.01
+      B: 22.99
+  flow_mL_min: 0.5
+  temperature_C: 25.0
+  dwell_volume_mL: null
+  notes: Density detection (DDS 70) was used along with the ELSD. The paper does not say which detector
+    was used for Figs. 3 and 4; the ELSD is stated as coupled to the density detector in the general section.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: null
+detection:
+- type: elsd
+  settings: SEDEX 45, evaporator 30 C, nitrogen 1.0 bar. A density detector (DDS 70) was also in line.
+results:
+  elution_order: PEG-MME at the critical position; PCL and the block copolymers earlier, in size exclusion
+    order.
+  observations: The system indicates the PCL block length and the presence of residual PEG. Cyclic PCL
+    and PCL acid are not resolved here; they are separated on the poly(divinylbenzene) column instead.
+pitfalls: null
+references:
+- key: ahmed2009characterization
+  locator: Sections 3.4, 4 and 5; Figs. 3 and 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

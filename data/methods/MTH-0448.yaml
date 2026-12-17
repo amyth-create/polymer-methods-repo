@@ -1,0 +1,69 @@
+id: MTH-0448
+title: Poloxamer EO block analysis at the critical point of PO on poly(divinylbenzene), acetone-water,
+  RI detection
+summary: EO-PO-EO triblock copolymers (Pluronic and Synperonic F 108) and PPG are run at the critical
+  adsorption point of PO on a polymer RP column in 91.73 wt-% acetone in water. PO is chromatographically
+  invisible and the EO blocks elute in size exclusion mode, so the peaks reflect EO block length and show
+  whether PPG homopolymer is present.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide-block-poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Poloxamer copolymer peaks are separated by size of the EO blocks; the paper reports no PPG
+    homopolymer in either Pluronic F 108 or Synperonic F 108, and the Synperonic peak is somewhat wider.
+goals:
+- block_copolymer_analysis
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: poly-divinylbenzene
+    product: Jordi Gel DVB 500 RP
+    vendor: Jordi
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 500
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 91.73
+      B: 8.27
+  flow_mL_min: 0.5
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Flow 0.5 mL/min is stated for both instrument systems used in the paper. The temperature is printed
+    as 25.08C and read as 25.0 °C. Mobile phases were mixed by mass and checked by density. Which of the
+    two systems (50 or 20 µL loop) was used for Fig. 4 is not stated, so the injection volume is null.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: ri
+  settings: Fig. 4 caption states RI detection. The system also had a DDS 70 density detector.
+results:
+  elution_order: Not stated beyond the separation of copolymer by EO block length.
+  observations: Used to show that the low molar mass shoulder seen by SEC in poloxamer samples is not
+    PPG homopolymer.
+pitfalls: null
+references:
+- key: trathnigg2006characterization
+  locator: Results and Discussion p. 22, Fig. 3 and Fig. 4; Experimental pp. 20-21.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C

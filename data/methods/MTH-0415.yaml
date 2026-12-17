@@ -1,0 +1,71 @@
+id: MTH-0415
+title: Styrene-MMA copolymer composition by liquid CO2 to THF flow gradient on bare silica
+summary: The same silica column and CO2 flow are used with THF as the desorption promoting solvent at
+  60 °C. Elution is faster and the peaks overlap severely, because THF desorbs the polymer more easily
+  than chloroform with ethanol.
+analytes:
+- polymer: poly-styrene-co-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Same elution order (higher styrene first), with lower selectivity than with chloroform/ethanol.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: SFC pak SIL-5
+    vendor: Jasco
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: carbon-dioxide
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 66.7
+        B: 33.3
+    - time_min: 30
+      percent:
+        A: 16.7
+        B: 83.3
+  flow_mL_min: null
+  temperature_C: 60
+  dwell_volume_mL: null
+  notes: Percentages calculated from the stated flows, as in the chloroform method (CO2 0.5 mL/min, THF
+    0.25 to 2.5 mL/min in 30 min). Outlet pressure 20 MPa.
+sample:
+  solvent: chloroform
+  concentration_mg_mL: 10
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: uv
+  settings: 254 nm
+results:
+  elution_order: Higher styrene content elutes first.
+  observations: Peaks overlap strongly; the curve of eluent content against styrene content has a gentler
+    slope than with chloroform/ethanol.
+pitfalls: null
+references:
+- key: kawai2003chemical
+  locator: Fig. 1a and caption, Section 3.1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient

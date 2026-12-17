@@ -1,0 +1,69 @@
+id: MTH-0245
+title: Purity check of cyclic polystyrene at the critical point of the linear precursor, THF and n-hexane
+  on bare silica at 44 C
+summary: Analytical critical-condition chromatography on bare silica with THF and n-hexane 41/59 at 44.0
+  C, where linear polystyrene elutes independent of molar mass. Cyclic polystyrene elutes later and linear
+  contaminants appear as earlier peaks, so the fractions can be identified by MALDI-TOF.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3.3
+  - 13.4
+  behaviour: Linear precursors elute together, cyclic chains later in interaction mode with elution time
+    rising with molar mass. The range is that of the cyclic samples named by molar mass.
+goals:
+- branching_topology
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 50
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-hexane
+    elution: isocratic
+    isocratic:
+      A: 41
+      B: 59
+  flow_mL_min: 0.5
+  temperature_C: 44.0
+  dwell_volume_mL: null
+  notes: Temperature was tuned to reach the critical point of the linear precursor.
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 100
+  dissolution: null
+detection:
+- type: uv
+  settings: 260 nm, Younglin UV7300
+results:
+  elution_order: Impurities first, then the cyclic polystyrene peak. Linear precursors elute at about
+    6.4 min.
+  observations: Content of cyclic polystyrene before purification was 91.5 to 97.6 percent by peak area
+    (Table 1).
+pitfalls: For cyclic polystyrene below about 10 kg/mol the impurity peaks overlap with the main peak,
+  so this condition resolves poorly.
+references:
+- key: gao2018preparation
+  locator: Section 2.2, Section 3, Fig. 1, Fig. 6a, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,19 @@
+id: poly-ethylene-co-1-octadecene
+name: Poly(ethylene-co-1-octadecene)
+abbreviations: []
+synonyms: []
+class: polyolefin
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [ethylene, 1-octadecene]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Random ethylene/1-octadecene copolymers, 0.7 to 3.3 mol% 1-octadecene (EOD), made with rac-Et(Ind)2ZrCl2/MAO.
+curation_status: draft

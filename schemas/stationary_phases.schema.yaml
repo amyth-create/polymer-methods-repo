@@ -1,0 +1,25 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: Stationary phase table
+description: >-
+  data/stationary_phases.yaml. Generic surface chemistries. The specific commercial column is
+  recorded on each method and interaction record, because critical points and retention shift
+  between brands of nominally the same chemistry.
+type: object
+additionalProperties: false
+required: [stationary_phases]
+properties:
+  stationary_phases:
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [id, name, type]
+      properties:
+        id: {type: string, pattern: "^[a-z0-9]+(-[a-z0-9]+)*$"}
+        name: {type: string}
+        type: {x-vocab: stationary_phase_type}
+        base_material: {type: ["string", "null"]}
+        ligand: {type: ["string", "null"]}
+        max_temperature_C: {type: ["number", "null"]}
+        polymer_lc_use: {type: ["string", "null"], description: "What this phase is typically used for in polymer HPLC."}
+        notes: {type: ["string", "null"]}

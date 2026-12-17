@@ -1,0 +1,101 @@
+id: MTH-0524
+title: GPEC x SEC heart-cut analysis of styrene-MMA copolymers R-1 and B-2, acetonitrile to THF on ODS-100V
+  then SuperAWM-H
+summary: A random (R-1) and a block (B-2) styrene-MMA copolymer with broad peaks in GPEC are analysed
+  by GPEC x SEC on the Tosoh 2D system. The contour plots show a wide styrene content at every molar mass.
+  The average styrene content rises with molar mass in R-1 and falls then levels off in B-2.
+analytes:
+- polymer: poly-styrene-co-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: 'R-1: average styrene content rises with molar mass.'
+- polymer: polystyrene-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: 'B-2: styrene content high at low molar mass, decreasing with molar mass to a constant value.'
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: TSKgel ODS-100V
+    vendor: Tosoh
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1.0
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Injection volume 20 uL.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: TSKgel SuperAWM-H
+    vendor: Tosoh
+    length_mm: 150
+    id_mm: 6.0
+    particle_um: null
+    pore_A: null
+    count: 2
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 0.6
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Refractive index detector (RID).
+modulation:
+  type: heart_cut
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: Multi heart-cutting is stated for the 2D-HPLC work in general. Loop volume and cycle time are
+    not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: null
+detection:
+- type: ri
+  settings: Second dimension, Tosoh 2D-HPLC system
+results:
+  elution_order: null
+  observations: The average styrene content curves agree with earlier SEC-FTIR results cited by the author.
+pitfalls: null
+references:
+- key: kagawa2022characterization
+  locator: Section 4.3, Table 3 (third column), Figs. 14 to 17 (Ref. 19 in the paper).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

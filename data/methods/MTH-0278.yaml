@@ -1,0 +1,85 @@
+id: MTH-0278
+title: Gradient separation of PMMA-PBMA random and block copolymers on C18 silica, THF in acetonitrile
+summary: Random and block methyl methacrylate / butyl methacrylate copolymers are eluted with a THF gradient
+  in acetonitrile on a 180 A pore C18 column. In reversed-phase mode random and block copolymers are clearly
+  separated and retention falls with rising PMMA content.
+analytes:
+- polymer: poly-methyl-methacrylate-co-n-butyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 42.7
+  - 725.9
+  behaviour: Random copolymers elute at lower THF content as PMMA content rises. Range is the SEC Mw in
+    Table 1.
+- polymer: poly-methyl-methacrylate-block-poly-butyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 24.8
+  - 27.2
+  behaviour: Block copolymers elute after random copolymers of similar composition. Range is the SEC Mw
+    in Table 1.
+goals:
+- chemical_composition_distribution
+- block_copolymer_analysis
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Discovery C18
+    vendor: Supelco
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 180
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 3
+        B: 97
+    - time_min: 45
+      percent:
+        A: 70
+        B: 30
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The gradient is 3 to 70 % THF in acetonitrile, run with durations of 20, 45 and 60 min; the 45
+    min gradient is entered, assuming a linear profile. Flow rate and column temperature are not stated.
+    The same gradient was also run on a Novapak C18 (4 um, 60 A, 150 x 3.9 mm), a Chromolith Performance
+    RP-18 monolith (100 x 3.0 mm) and a non-porous Micra C18 column (1.5 um, 33 x 4.6 mm).
+sample:
+  solvent: chloroform
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: dad
+  settings: Waters 996 photodiode-array detector, wavelength not stated.
+- type: elsd
+  settings: PL-ELS 1000, settings not stated.
+results:
+  elution_order: PMMA homopolymers show little retention on C18; block copolymers elute after random copolymers.
+  observations: Reversed-phase separation is largely by chemical composition, but large and small random
+    copolymers still differ even on the non-porous column. The PMMA block of a block copolymer can be
+    made nearly invisible on non-porous C18, where retention follows the PBMA block length.
+pitfalls: On porous C18 columns the invisible PMMA block still affects retention through exclusion effects.
+references:
+- key: vanhulst2006influence
+  locator: Sections 2.2, 2.3 and 3.2, Figs. 4, 5 and 8.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

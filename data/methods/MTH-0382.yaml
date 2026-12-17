@@ -1,0 +1,81 @@
+id: MTH-0382
+title: Combined methanol gradient and temperature programme for Novanik PO-EO-PO surfactant on Zr-carbon
+  C18
+summary: Novanik is separated by propylene oxide unit number on a zirconia carbon C18 column with a 50
+  to 100% methanol/water gradient over 60 min and a 2 degrees C/min temperature ramp from 40 to 80 degrees
+  C. Longer gradient times of 100 min gave only minor improvement.
+analytes:
+- polymer: poly-propylene-oxide-block-poly-ethylene-oxide-block-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: About 20 peaks corresponding to PO unit numbers were resolved; EO selectivity is suppressed.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: zirconia-carbon-c18
+    product: Discovery Zr-carbon C18
+    vendor: Supelco
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 50
+        B: 50
+    - time_min: 60
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.75
+  temperature_C: null
+  temperature_program:
+  - time_min: 0
+    temperature_C: 40
+  - time_min: 20
+    temperature_C: 80
+  dwell_volume_mL: null
+  notes: The 20 min end time of the temperature ramp is calculated from 2 degrees C/min over 40 to 80
+    degrees C. Gradient times of 30 and 100 min were also run (Fig. 8C and 8A) and are not entered separately.
+    Column dimensions come from the table covering all three columns.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: Sedex 75, 70 C.
+results:
+  elution_order: By increasing number of PO units.
+  observations: Raising the gradient time from 30 to 60 min improved resolution clearly; 100 min only
+    slightly more.
+pitfalls: Much stronger retention than on Zr-PS needs a higher methanol range, 50 to 100% against 30 to
+  50%.
+references:
+- key: welerowicz2006solvent
+  locator: Section 3.3, Fig. 8 and its caption, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.length_mm
+  - dimensions.0.columns.0.id_mm
+  - dimensions.0.columns.0.particle_um

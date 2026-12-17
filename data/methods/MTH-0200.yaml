@@ -1,0 +1,87 @@
+id: MTH-0200
+title: Gradient separation of EO-PO-EO block oligomers by EO unit number, amine silica, 2-propanol and
+  n-hexane
+summary: Technical EO-PO block oligomers are separated by the number of oxyethylene units in a 2-propanol
+  gradient in n-hexane on a bonded aminopropyl silica column. For the sample with an inner PO block (Slovanik)
+  the selectivity for PO units is very low, so oligomers with different PO numbers co-elute and groups
+  with equal EO number are resolved.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: The (EO)n-(PO)m-(EO)n sample (Slovanik) gives peaks for 0 to 6 EO units, in order of increasing
+    EO number. The (PO)m-(EO)n-(PO)m sample (Novanik) is also run (6 to 18 EO units and 5 to 10 PO units
+    are listed) but its oligomers co-elute because the selectivity for the end PO blocks is much higher.
+goals:
+- oligomer_separation
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: amino-silica
+    product: Separon SGX NH2
+    vendor: Tessek
+    length_mm: 150
+    id_mm: 3
+    particle_um: 7
+    pore_A: 80
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: n-hexane
+    - label: B
+      solvent: 2-propanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 90
+        B: 10
+    - time_min: 30
+      percent:
+        A: 70
+        B: 30
+  flow_mL_min: 1
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Conflicts inside the paper. The Fig. 12 caption gives 10-30 percent 2-propanol in 30 min at 0.5
+    ml/min on a 150x3.3 mm, 5 um column, which is entered for the gradient. The text for the Slovanik
+    sample says a linear gradient from 10 to 25 percent 2-propanol in 25 min. The experimental section
+    gives 1 ml/min, a 150x3 mm column and 7 um particles, which are entered for flow and column. Composition
+    basis is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: null
+  dissolution: Samples were dissolved in the mobile phase at about 1 mg/mL; 10 or 20 uL were injected
+    in the experiments.
+detection:
+- type: elsd
+  settings: Polymer Labs PL-EMD 950. No settings given.
+- type: ms
+  settings: APCI positive mode, used to assign oligomers in isocratic experiments.
+results:
+  elution_order: Oligomers elute in order of increasing number of EO units.
+  observations: Each Slovanik peak holds species with the same EO number and various PO numbers. Over
+    a wide range of 2-propanol content the PO selectivity stays near zero, so the gradient works close
+    to critical conditions for the PO block.
+pitfalls: Separation by the number of units in the inner block is not feasible by this route; the Novanik
+  oligomers co-elute here. In acetonitrile-water-dichloromethane on the same amine column neither block
+  is under critical conditions and the peaks overlap.
+references:
+- key: jandera2000retention
+  locator: Section 3.1 and 3.3 for column and conditions, Fig. 12 caption for the gradient, Section 4.4
+    for the behaviour.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.flow_mL_min

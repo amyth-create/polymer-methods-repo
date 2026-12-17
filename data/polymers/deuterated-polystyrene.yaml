@@ -1,0 +1,20 @@
+id: deuterated-polystyrene
+name: Deuterated polystyrene (d8, d-PS)
+abbreviations: []
+synonyms: []
+class: styrenic
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*C([2H])([2H])C(*)([2H])c1c([2H])c([2H])c([2H])c([2H])c1[2H]"
+repeat_units: [styrene-d8]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Anionic polystyrene made from styrene-d8; sec-butyl and methoxy end groups, same as the protonated
+  samples.
+curation_status: draft

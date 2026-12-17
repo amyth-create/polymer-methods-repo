@@ -1,0 +1,78 @@
+id: MTH-0366
+title: Functionality separation of hydroxy-functional PMMA at critical conditions, acetonitrile and dichloromethane
+  on bare silica
+summary: Telechelic and mono-hydroxy PMMA prepolymers elute in order of OH functionality (none, one, two)
+  independent of molar mass at about 43 vol-% acetonitrile in dichloromethane on a home-packed bare silica
+  column. The separation is robust against changes in composition (about 40 to 48 percent), flow rate
+  and temperature, and an ELSD calibration allows quantitation of the functionality fractions.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 1.68
+  - 28.3
+  behaviour: Non-functional PMMA of different molar mass co-elutes first, mono-hydroxy PMMA elutes later,
+    and the bi-hydroxy (telechelic) PMMA last, as separate peaks.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Hypersil Silica, home-packed
+    vendor: Shandon
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 3
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: dichloromethane
+    elution: isocratic
+    isocratic:
+      A: 43
+      B: 57
+  flow_mL_min: 0.5
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: 43 percent acetonitrile is the composition of the representative chromatograms (Fig. 3). The
+    quantitative work used 42 percent acetonitrile at 0.5 mL/min and 25 C. Baseline functionality separation
+    holds from about 40 to 48 percent acetonitrile; at 50 percent and above peaks merge. Temperature 25
+    to 50 C and flow 0.1 to 1.0 mL/min did not change the separation.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: 1
+  injection_volume_uL: 10
+  dissolution: Dissolved in DCM, which is used to avoid breakthrough. Injection volume and concentration
+    are those of Fig. 3; other figures used 20 uL and 5 mg/mL.
+detection:
+- type: elsd
+  settings: Sedex 55, temperature 62 C, N2 pressure 2.2 bar
+- type: dad
+  settings: Waters 996 PDA, part of the system; no wavelength given
+results:
+  elution_order: Non-functional PMMA, then mono-hydroxy PMMA, then bi-hydroxy PMMA; PMMA of 3800 and 28
+    300 g/mol co-eluted.
+  observations: Samples with zero, one and two OH groups separated to baseline in about 5 min independent
+    of molar mass. ELSD response depends on the end groups and flow rate and was calibrated with a power
+    law.
+pitfalls: Below about 40 percent acetonitrile the bi-functional chains are strongly retained and molar
+  mass effects appear; above about 50 percent the functionality peaks merge. ELSD response differs with
+  end groups and flow rate, so calibrate under the same conditions.
+references:
+- key: jiang2003robust
+  locator: Sections 2.2, 3.1 and 3.2; Figs. 1 to 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

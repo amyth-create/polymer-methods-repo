@@ -1,0 +1,41 @@
+polymer: poly-ethylene-co-1-octene
+records:
+  - id: int-poly-ethylene-co-1-octene-001
+    stationary_phase: porous-graphitic-carbon
+    column: {id_mm: 4.6, length_mm: 100, particle_um: 5, pore_A: 300, product: Hypercarb, vendor: ThermoFisher Scientific}
+    mobile_phase:
+      basis: null
+      components: [{percent: 100, solvent: 1-2-4-trichlorobenzene}]
+    temperature_C: 160
+    regime: exclusion
+    observation: >-
+      Statistical ethylene/1-octene copolymers with 0 to 13.9 mol % 1-octene and weight average
+      molar mass between 102.9 and 123.4 kg/mol (Table 2) co-elute in pure
+      1,2,4-trichlorobenzene. The authors call this the size exclusion mode and explain the
+      co-elution by the similar molar mass distributions. No separation by octene content is
+      seen in this eluent.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mekap2013liquid, locator: "Section 3.3 and Fig. 10a. Table 2 for the samples. Section 2.2 for the column and temperature."}
+
+  - id: int-poly-ethylene-co-1-octene-002
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb (two columns in series), vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: null, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-2-dichlorobenzene, percent: 100}]
+    temperature_C: 170
+    regime: exclusion
+    observation: >-
+      The HDPE monoblock sample (an ethylene-octene statistical copolymer with about 0.2 mol%
+      octene, Mw 99.2 kg/mol) was run isocratically in pure ODCB without a barrier. It gave a
+      broad peak at the size exclusion position, so ODCB at 170 degrees C acts as a
+      desorption-promoting eluent. The same was found for the OBC sample. Each of two columns is
+      100 mm, used in series. Particle size is not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: chatterjee2016separating, locator: "Section 3.2 for the column and temperature, Section 4.1 and Fig. 2 for the no-barrier run."}

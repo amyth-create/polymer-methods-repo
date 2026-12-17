@@ -1,0 +1,19 @@
+id: poly-methacrylic-acid
+name: Poly(methacrylic acid)
+abbreviations: []
+synonyms: []
+class: acrylic
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*CC(*)(C)C(=O)O"
+repeat_units: [methacrylic-acid]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Water-soluble; sample of average molecular weight about 100 000 (Polysciences).
+curation_status: draft

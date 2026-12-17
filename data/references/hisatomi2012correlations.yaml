@@ -1,0 +1,21 @@
+id: hisatomi2012correlations
+type: journal_article
+title: Correlations between Chemical Compositions and Retention Times of Methacrylate Random Copolymers
+  Using LC-ESI-MS
+authors:
+- Hisatomi, H.
+- Nishimoto, Y.
+- Kawasaki, H.
+- Momose, H.
+- Ute, K.
+- Arakawa, R.
+year: 2012
+container: Mass Spectrometry
+volume: '1'
+pages: A0012-A0012
+doi: 10.5702/massspectrometry.a0012
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0532. Not entered: No behaviour records, because the separation is a gradient. Retention times of the 26 samples (Table 1) are not entered."

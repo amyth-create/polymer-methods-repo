@@ -1,0 +1,19 @@
+id: polybutadiene
+name: Polybutadiene
+abbreviations: []
+synonyms: []
+class: polydiene
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*CC=CC*"
+repeat_units: [butadiene]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Microstructure not stated in this paper.
+curation_status: draft

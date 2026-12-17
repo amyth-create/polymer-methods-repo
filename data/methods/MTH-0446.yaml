@@ -1,0 +1,78 @@
+id: MTH-0446
+title: Composition separation of poly(styrene-co-methyl methacrylate) on styrene gel, dichloromethane/acetonitrile
+  gradient, ELSD
+summary: The same copolymers are separated on a crosslinked styrene-divinylbenzene gel with a gradient
+  from acetonitrile to dichloromethane. This non-polar gel with a polar eluent is the reversed-phase mode,
+  and retention now rises with styrene content.
+analytes:
+- polymer: poly-styrene-co-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Copolymers elute in order of increasing styrene content with good resolution. The molar mass
+    effect is smaller than in the normal-phase mode.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: ps-dvb
+    product: St gel (styrene/divinylbenzene 64/36, exclusion limit 5 x 10^5), prepared in house
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: dichloromethane
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 25
+      percent:
+        A: 40
+        B: 60
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Gradient limits from the Fig. 5b caption, dichloromethane/acetonitrile 0/100 to 60/40, linear
+    over 25 min. The Fig. 1b caption is garbled in the cached text (reads 0/100-50/40 with a lost digit),
+    so the clean Fig. 5b limits are used. Fig. 4b used 20/80 to 80/20 for an alternating copolymer. Room
+    temperature (ca. 25 °C) is not entered as a number.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: 10
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: elsd
+  settings: Applied Chromatography Systems evaporative mass detector Model 750/14, no settings given
+results:
+  elution_order: Copolymers elute from low to high styrene content.
+  observations: With acetonitrile as the poor solvent, dichloromethane content at the peak maximum was
+    a function of styrene content on the styrene gel, taken by the authors as adsorption, and fractional
+    dissolution on the MMA and AN gels. Octadecyl methacrylate gel gave poor separation of the n-butyl
+    methacrylate copolymers, which the authors ascribe to a specific phenyl interaction on the styrene
+    gel.
+pitfalls: Small-pore styrene gel (exclusion limit 3 x 10^3) broadened peaks because of a larger molar
+  mass effect.
+references:
+- key: sato1991separation
+  locator: HPLC section (p. 1075), Fig. 1b, Fig. 4b, Fig. 5b, Table II.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

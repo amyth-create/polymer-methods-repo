@@ -1,0 +1,81 @@
+id: MTH-0104
+title: PMMA on bare silica by LC under limiting conditions of adsorption, THF/toluene 35/65 eluent with
+  sample injected in THF
+summary: PMMA is injected in a zone of THF into a bare silica column flushed with THF/toluene 35/65, which
+  holds the polymer back in the eluent. The polymer moves inside the THF zone in one narrow peak whose
+  retention does not depend on molar mass. The paper shows that a large part of the injected PMMA stays
+  on the column, so recovery is poor.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in the THF zone at a retention volume independent of molar mass; a large part is fully
+    retained on the column (more than about 90 percent on column 1, about 30 percent on column 2).
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Silpearl
+    vendor: Glasswork, Votice
+    length_mm: 300
+    id_mm: 7
+    particle_um: 10
+    pore_A: 60
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: toluene
+    elution: isocratic
+    isocratic:
+      A: 35
+      B: 65
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Column entered is column no. 1 of Table 1 (Silpearl 10 um, 300 x 7 mm, 6 nm pores), used for
+    the recovery tests of Figs. 4 and 5. Column no. 2 is Silpearl 7 um, 250 x 4 mm, 6 nm, and was used
+    for Figs. 2, 3 and 7. Columns 3 to 6 are Biospher Si 100, 300, 600 (10 um, 250 x 4.5 mm; 10, 30, 60
+    nm) and Separon SGX 1000 (100 nm), on which the same eluent gave molar-mass-independent retention
+    (results not shown). Flow rate 1 mL/min and 30 C are given for "most experiments", not for each figure.
+    Oven was an air oven or a water-jacketed oven. The mobile phase composition is in weight percent.
+    The paper states no barrier volume as such; the sample zone of THF is the barrier. A 1.5 mL tandem
+    injection of THF and 2 mL THF displacement pulses were used to test recovery. The injected volume
+    has to exceed about 35 to 40 uL on column 2 (no elution at 20 uL).
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 1
+  injection_volume_uL: 50
+  dissolution: Dissolved and injected in pure THF. Concentration generally 1 mg/mL; injected volumes 20
+    to 2000 uL, standard 50 uL.
+detection:
+- type: elsd
+  settings: Models PL 960 and PL 1000, Polymer Laboratories. Evaluated only semi-quantitatively; the refractive
+    index detector cannot be used because PMMA elutes in the sample solvent zone.
+results:
+  elution_order: null
+  observations: Recovery of PMMA is low. Retained polymer rises with falling pore size, with rising molar
+    mass and with column diameter (about 30 percent on the 250 x 4 mm column, more than 90 percent on
+    the 300 x 7 mm column). Extra THF in a tandem zone raises recovery only partly. Polymer is retained
+    along the entire column and static desorption in THF takes about 20 h.
+pitfalls: 'Reduced sample recovery: LC LCA is only suitable where the adsorbed polymer is discarded and
+  the non-adsorbed minor component is analysed. Columns must be flushed with an efficient desorli regularly.
+  The stated molar mass range of the PMMA in the experimental section (0.67 to 16.0 kg/mol) does not match
+  the 169, 294 and 613 kg/mol samples named in the figure captions.'
+references:
+- key: snauko2005liquid
+  locator: Section 2.1 to 2.3, Section 3, Table 1, Figs. 2 to 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

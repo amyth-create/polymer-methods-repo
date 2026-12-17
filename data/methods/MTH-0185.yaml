@@ -1,0 +1,119 @@
+id: MTH-0185
+title: SEC x RP of PMA and PSSA, size exclusion on diol hybrid then reversed phase gradient on polyester
+  fiber column, water and acetonitrile with TFA
+summary: PMA and PSSA are first separated by size on a diol-bonded SEC column in water and acetonitrile
+  70:30 with 0.1% TFA, and eluate is transferred to a fast acetonitrile gradient on a capillary-channeled
+  polyester fiber column. The paper finds that the second dimension adds little chemical information for
+  this mixture and resolves three species. Gradient time of 30 s was judged best.
+analytes:
+- polymer: poly-methacrylic-acid
+  molar_mass_range_kg_mol: null
+  behaviour: Two size populations in the first dimension; elutes later than PSSA in the polyester fiber
+    dimension.
+- polymer: poly-styrene-sulfonic-acid
+  molar_mass_range_kg_mol: null
+  behaviour: Broad size distribution in the first dimension; one broad band with an interband region following
+    PSSA retention in the second dimension.
+goals:
+- molar_mass_separation
+- blend_separation
+mode: two_dimensional
+dimensions:
+- mode: sec
+  columns:
+  - stationary_phase: diol-hybrid-sec
+    product: X-Bridge BEH SEC Column
+    vendor: Waters
+    length_mm: 300
+    id_mm: 7.8
+    particle_um: 3.5
+    pore_A: 200
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: trifluoroacetic acid
+      amount: 0.1%
+      in: null
+    elution: isocratic
+    isocratic:
+      A: 70
+      B: 30
+  flow_mL_min: 0.1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The paper gives the first dimension as 70:30 DI + 0.1% TFA to ACN + 0.1% TFA at 0.1 mL/min, lowered
+    from 0.5 mL/min used stand-alone for transfer to the second dimension. Temperature is not stated.
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: pet-cp-fiber
+    product: null
+    vendor: null
+    length_mm: 300
+    id_mm: 0.76
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: trifluoroacetic acid
+      amount: 0.1%
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 0.5
+      percent:
+        A: 50
+        B: 50
+  flow_mL_min: 0.6
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Full gradient 0 to 50% B in 30 s, repeated with each transfer, followed by 6 s re-equilibration;
+    the 30 s gradient time was the optimum of 30, 36 and 42 s. Flow was varied from 0.5 to 0.7 mL/min
+    and 0.6 mL/min was held while the gradient time was varied; the paper does not state a single chosen
+    flow for this coupling. The 0.76 mm is the inner diameter of the PEEK tubing the fibers were pulled
+    through, and the fiber count was chosen for an interstitial fraction of about 0.6. Temperature is
+    not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: PMA 1.79 mg/mL and PSSA 0.175 mg/mL for the SEC stand-alone and SEC x RP work, chosen for
+    comparable absorbance; the sample solvent is not stated.
+detection:
+- type: uv
+  settings: 224 nm for the whole study
+- type: mals
+  settings: In-line after the first-dimension column for molar mass only, not in the 2D runs.
+results:
+  elution_order: In the second dimension PMA elutes later than PSSA.
+  observations: Three species are distinguished. The loop fill of 20 to 80% recommended by the manufacturer
+    is exceeded at longer gradient times, with sample loss and band broadening.
+pitfalls: Long separation time of about 80 min and high sample concentrations are needed because of on-column
+  dilution in SEC. Little added information from the second dimension.
+references:
+- key: wysor2023two
+  locator: Sections 2.2 to 2.4.2, Section 3.2.1, Fig. 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

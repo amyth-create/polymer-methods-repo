@@ -1,0 +1,2040 @@
+polymer: poly-ethylene-oxide
+records:
+  - id: int-poly-ethylene-oxide-001
+    stationary_phase: c18-silica
+    column: {product: Zorbax 300 C18, vendor: null, length_mm: 150, id_mm: 4.6, particle_um: 3.5, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: methanol, percent: 85.8}, {solvent: water, percent: 14.2}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical adsorption point of the oxyethylene unit for polyethylene glycols on a wide-pore
+      octadecyl silica in methanol-water. The van't Hoff lines of PEGs of different size are
+      horizontal and practically coincide over 15 to 35 C, so the critical state is almost
+      independent of temperature here; 25 C is the temperature at which the paper reports the
+      thermodynamic parameters. The vendor of the column is not named in the text, and no molar
+      mass range is given for the PEGs (the text speaks of "high molar mass" only). The
+      composition was made up by mass and checked by density measurement.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2005liquid, locator: "Section 3 for the column and mixing by mass, Section 4.3 and Figs. 2 and 4 for the critical behaviour, Section 5."}
+
+  - id: int-poly-ethylene-oxide-002
+    stationary_phase: c18-silica
+    column: {product: Prodigy ODS3, vendor: Phenomenex, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 89.6}, {solvent: water, percent: 10.4}]
+    temperature_C: 11.0
+    regime: critical
+    observation: >-
+      Critical adsorption point of the oxyethylene unit for polyethylene glycols on a
+      narrow-pore octadecyl silica in acetone-water. Here the temperature dependence is
+      pronounced, and the van't Hoff plot gives a critical temperature of 11.0 C (11.1 C from
+      the enthalpy-entropy plot). No molar mass range is given for the PEGs.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2005liquid, locator: "Section 4.3 and Fig. 3 for the critical temperature, Section 4.5, Fig. 13 and Table 1, Section 3 for the column."}
+
+  - id: int-poly-ethylene-oxide-003
+    stationary_phase: c18-polymer
+    column: {product: Asahipak ODP-50, vendor: Shodex, length_mm: null, id_mm: null, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: methanol, percent: 100}]
+      percent_is_approximate: true
+    temperature_C: 45
+    regime: not_retained
+    observation: >-
+      Poly(ethylene oxide) macromonomer with a methacryloyl end group and a polystyrene-equivalent
+      weight-average molar mass of 1.1 kg/mol. It elutes together with the solvent peak at the
+      start of a gradient from methanol to chloroform (MTH-0006), fully separated from
+      polystyrene-graft-poly(ethylene oxide). Observed in a gradient run, not isocratically.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: "2026-11-18", extractor: "Claude, from the full text"}
+    references:
+      - {key: kawai2003determination, locator: "Sections 2.1 and 3.3.1 and Fig. 4. Paper is in Japanese."}
+
+  - id: int-poly-ethylene-oxide-004
+    stationary_phase: c18-silica
+    column: {id_mm: null, length_mm: null, particle_um: null, pore_A: null, product: Spherisorb ODS2, vendor: PhaseSep}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 80, solvent: methanol}, {percent: 20, solvent: water}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical point of adsorption of poly(ethylene glycol) on octadecyl silica. All
+      poly(ethylene glycol)s elute at the same volume, as a narrow peak followed by a vacancy
+      peak from preferentially adsorbed water. The running text gives the composition as 80:20
+      without a basis, the captions of Figs. 2 to 4 give the same eluent as weight by weight.
+      Three ODS2 columns are listed (3 µm 100 x 4.6 mm, 5 µm 250 x 4.6 mm, 5 µm 250 x 10 mm) and
+      the paper does not say on which one the critical point was established. The temperature is
+      not stated. Flow rate 0.5 mL/min in analytical runs. The molar mass range is readable only
+      from Fig. 1, where other methanol and water ratios are also plotted without a stated
+      regime.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg1994characterization, locator: "Section 3 (Experimental) for the columns and flow rates. Section 4 and Fig. 1 for the critical composition. Captions of Figs. 2 to 4 for the composition basis."}
+
+  - id: int-poly-ethylene-oxide-005
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 120, product: Bakerbond C18, vendor: null}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 90, solvent: acetonitrile}, {percent: 9, solvent: tetrahydrofuran}, {percent: 1, solvent: triethylamine}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      At the critical point of PMMA the PEO macroinitiator and the PEO block are excluded, so
+      the block copolymers elute before PMMA in order of PEO block size. On the 120 Å column
+      products from macroinitiators up to 5000 g/mol are resolved and larger ones are not
+      discriminated. The statement is made for the PEO block and macroinitiator, not from a PEO
+      calibration curve.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2020critical, locator: "Section 3.1.1 and Fig. 1A."}
+
+  - id: int-poly-ethylene-oxide-006
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 300, product: Jupiter RP-C18, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 90, solvent: acetonitrile}, {percent: 9, solvent: tetrahydrofuran}, {percent: 1, solvent: triethylamine}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Same eluent on the 300 Å column (Fig. 1B). The excluded PEO block is resolved for
+      macroinitiators between 5000 and 40 000 g/mol, while block copolymers with a short PEO
+      block are barely separated from residual PMMA. Stated for the PEO block and
+      macroinitiator, not from a PEO calibration curve.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2020critical, locator: "Section 3.1.1 and Fig. 1B."}
+
+  - id: int-poly-ethylene-oxide-007
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 300, product: Jupiter RP-C18, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 85, solvent: acetone}, {percent: 14, solvent: water}, {percent: 1, solvent: triethylamine}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      The paper presents Fig. 2A as the exclusion case for the PEO block at the critical point
+      of PMMA in acetone and water. The exclusion of PEO is taken from that classification and
+      from the plotted macroinitiator PEG20K, not from an explicit sentence on PEO homopolymer
+      in this eluent. The block copolymer elutes later than its macroinitiator here,
+      increasingly so with a longer PMMA block.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2020critical, locator: "Section 3.1.2, Fig. 2 caption, and the definition of LCCC-SEC in the Introduction."}
+
+  - id: int-poly-ethylene-oxide-008
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 100, product: Prodigy ODS3, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 33, solvent: acetonitrile}, {percent: 67, solvent: water}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      First (water-rich) of two critical points of PEO in acetonitrile and water on octadecyl
+      silica. Between the two points PEO stays close to critical. The text states the value for
+      octadecyl columns in general and the caption of Fig. 4A ties it to the 100 Å column. The
+      caption of Fig. 3A gives 38:62 for the same kind of experiment, which disagrees with the
+      33 % of the text. Compositions were tuned per column within about 5 %. No PEO molar mass
+      range is given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2020critical, locator: "Sections 3.2.1 and 3.2.2, Fig. 4 caption, Fig. 3 caption for the differing value."}
+
+  - id: int-poly-ethylene-oxide-009
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 100, product: Prodigy ODS3, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 59, solvent: acetonitrile}, {percent: 41, solvent: water}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Second (acetonitrile-rich) critical point of PEO on the same octadecyl column.
+      Compositions between 33 and 59 % acetonitrile keep PEO near critical while the retention
+      of PPO falls as acetonitrile rises. Value tuned per column within about 5 %.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2020critical, locator: "Sections 3.2.1 and 3.2.2, Fig. 4 caption."}
+
+  - id: int-poly-ethylene-oxide-010
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 300, product: Jupiter RP-C18, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 80, solvent: methanol}, {percent: 20, solvent: water}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      First of two critical points of PEO in methanol and water on octadecyl silica, used in
+      Fig. 3B on the 300 Å and the 500 Å columns. The text gives the value for octadecyl columns
+      in general. The product name is assigned from the 300 Å pore size. Value tuned per column
+      within about 5 %.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2020critical, locator: "Sections 3.2.1 and 3.2.2, Fig. 3 caption."}
+
+  - id: int-poly-ethylene-oxide-011
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 300, product: Jupiter RP-C18, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 87, solvent: methanol}, {percent: 13, solvent: water}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Second critical point of PEO in methanol and water, shown in Fig. 3B on the 300 Å column.
+      PPO interacts much less at this composition than at 80 % methanol. Value tuned per column
+      within about 5 %.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2020critical, locator: "Sections 3.2.1 and 3.2.2, Fig. 3 caption."}
+
+  - id: int-poly-ethylene-oxide-012
+    stationary_phase: c18-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: 7, pore_A: 500, product: Nucleosil 500-7 C18, vendor: Macherey-Nagel}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 78, solvent: methanol}, {percent: 22, solvent: water}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Lower critical point of PEO as given in the caption of Fig. 4B for the 500 Å column. The
+      text and the caption of Fig. 3B give 80 % methanol for the lower critical point, so the
+      two values differ. The authors attribute the broad peaks of the poloxamer at 78 % methanol
+      to weak interaction of PEO with the stationary phase, which suggests this composition is
+      on the adsorption side.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2020critical, locator: "Fig. 4 caption and Section 3.2.2."}
+
+  - id: int-poly-ethylene-oxide-013
+    stationary_phase: c18-silica
+    column: {id_mm: 4, length_mm: 250, particle_um: 7, pore_A: 500, product: Nucleosil 500-7 C18, vendor: Macherey-Nagel}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 87, solvent: methanol}, {percent: 13, solvent: water}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Upper critical point of PEO in methanol and water on the 500 Å column. At this composition
+      the PO oligomer separation of the poloxamer EO11-PO16-EO11 collapses into one broad peak
+      on this column.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2020critical, locator: "Fig. 4 caption, Fig. 3 caption and Sections 3.2.1 and 3.2.2."}
+
+  - id: int-poly-ethylene-oxide-014
+    stationary_phase: c18-silica
+    column: {id_mm: null, length_mm: null, particle_um: null, pore_A: null, product: null, vendor: null}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 37, solvent: acetone}, {percent: 63, solvent: water}]
+      percent_is_approximate: true
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical point of PEO in acetone and water, used as the weak eluent of the gradients
+      between two critical compositions. The paper does not say which of its five octadecyl
+      columns was used for this part. The 30 °C is the general oven setting.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2020critical, locator: "Section 3.2.4 and Fig. 6 caption."}
+
+  - id: int-poly-ethylene-oxide-015
+    stationary_phase: bare-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 120, product: PhenoSphere-Next 5u Sil, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 98.7, solvent: tetrahydrofuran}, {percent: 1.3, solvent: n-n-dimethylformamide}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical point of adsorption of poly(ethylene glycol) with two hydroxyl ends. All molar
+      masses elute together at 6.2 mL at 0.5 mL/min, well after the usual void volume, which the
+      authors attribute to adsorption of the hydroxyl end groups on the 120 Å silica. Methoxy
+      poly(ethylene glycol) with one hydroxyl end is also molar mass independent in this eluent
+      but elutes earlier, at 4.5 mL. The paper does not list which molar masses were injected in
+      this figure. The purchased samples span 1000 to 20000 g/mol for the diol and 550 to 5000
+      g/mol for the monomethyl ether. The composition was bracketed in steps of 0.1 to 0.5 % of
+      dimethylformamide.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: abdulkarim2024determination, locator: "Section 2.3.2 for column, temperature and flow. Fig. 2E and 2F and the Results text on the critical point of PEG for the composition and elution volumes."}
+
+  - id: int-poly-ethylene-oxide-016
+    stationary_phase: bare-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 120, product: PhenoSphere-Next 5u Sil, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 98, solvent: tetrahydrofuran}, {percent: 2, solvent: n-n-dimethylformamide}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      With 2 % dimethylformamide the poly(ethylene glycol)s elute in size exclusion order,
+      although at elution volumes above the usual void volume of the column. Dimethylformamide
+      is the desorption-promoting component on this phase and tetrahydrofuran the
+      adsorption-promoting one. The molar masses injected are shown only in the figure.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: abdulkarim2024determination, locator: "Fig. 2A and the Results text on the critical point of PEG. Section 2.3.2 for column and temperature."}
+
+  - id: int-poly-ethylene-oxide-017
+    stationary_phase: bare-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 120, product: PhenoSphere-Next 5u Sil, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 98.5, solvent: tetrahydrofuran}, {percent: 1.5, solvent: n-n-dimethylformamide}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      With 1.5 % dimethylformamide the peaks move to higher elution volume than with 2 %, but
+      the order is still from high to low molar mass. This is the last composition on the
+      exclusion side of the critical point at 1.3 %.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: abdulkarim2024determination, locator: "Fig. 2B and the Results text on the critical point of PEG. Section 2.3.2 for column and temperature."}
+
+  - id: int-poly-ethylene-oxide-018
+    stationary_phase: bare-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 120, product: PhenoSphere-Next 5u Sil, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 99, solvent: tetrahydrofuran}, {percent: 1, solvent: n-n-dimethylformamide}]
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      With 1 % dimethylformamide the elution order is reversed, low molar mass first, and the
+      peaks move to still higher elution volume. The molar masses injected are shown only in the
+      figure.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: abdulkarim2024determination, locator: "Fig. 2C and the Results text on the critical point of PEG. Section 2.3.2 for column and temperature."}
+
+  - id: int-poly-ethylene-oxide-019
+    stationary_phase: bare-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 120, product: PhenoSphere-Next 5u Sil, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 98.8, solvent: tetrahydrofuran}, {percent: 1.2, solvent: n-n-dimethylformamide}]
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      With 1.2 % dimethylformamide, only 0.1 % away from the critical composition, the
+      poly(ethylene glycol)s still elute in adsorption order, at lower elution volume than with
+      1 %. The step shows how narrow the window around the critical point is on this column.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: abdulkarim2024determination, locator: "Fig. 2D and the Results text on the critical point of PEG. Section 2.3.2 for column and temperature."}
+
+  - id: int-poly-ethylene-oxide-020
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 70, product: ZORBAX ODS, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 64, solvent: tetrahydrofuran}, {percent: 35, solvent: water}, {percent: 1, solvent: triethylamine}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      At the critical point of poly(trimethylene carbonate) the poly(ethylene glycol)s elute in
+      size exclusion order, before the carbonate peak at 2.3 mL. The authors use their elution
+      volumes as a calibration for the length of the poly(ethylene oxide) block (Fig. 6B). The
+      amine was added to suppress interaction of poly(ethylene glycol) with residual silanols.
+      It is entered as triethylamine, see the record of the critical point.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: abdulkarim2024determination, locator: "Fig. 5F, Fig. 6 and the Results text on the critical point of PTMC. Section 2.3.2 for column and temperature."}
+
+  - id: int-poly-ethylene-oxide-021
+    stationary_phase: poly-divinylbenzene
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 500, product: Jordi Gel DVB 500 RP, vendor: Jordi}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 92.42, solvent: acetone}, {percent: 7.58, solvent: water}]
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      At the critical composition of the propylene oxide unit on this column all poly(ethylene
+      glycol)s elute in size exclusion mode. The lower ones merge with the solvent peak because
+      of the large pore diameter, so selectivity is poor at low molar mass. The molar masses of
+      the poly(ethylene glycol)s are shown only in Fig. 2.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2005characterization, locator: "Section 4 and Fig. 2. Section 3 for the column and temperature."}
+
+  - id: int-poly-ethylene-oxide-022
+    stationary_phase: peg-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 120, product: Discovery HS-PEG, vendor: Supelco}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 45.58, solvent: acetone}, {percent: 54.42, solvent: water}]
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      At the critical composition of the propylene oxide unit on this column poly(ethylene
+      glycol)s elute in size exclusion mode, with better resolution in the low molar mass range
+      than on the poly(divinylbenzene) column. The composition is that of the chromatograms in
+      Fig. 5. The molar masses of the poly(ethylene glycol)s are shown only in the figure.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2005characterization, locator: "Section 4 and Fig. 5 (caption). Section 3 for the column and temperature."}
+
+  - id: int-poly-ethylene-oxide-023
+    stationary_phase: diol-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 100, product: Nucleosil 100-5 OH, vendor: Macherey-Nagel}
+    mobile_phase:
+      basis: w/w
+      components: [{percent: 78.54, solvent: acetone}, {percent: 21.46, solvent: water}]
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [0.4, 12]
+    observation: >-
+      Critical point of adsorption of the ethylene oxide unit on a diol phase, located at 78.54
+      % (w/w) acetone, with water as the remainder. The peaks of all poly(ethylene glycol)s from
+      400 to 12000 coincide. They elute clearly behind the solvent peak. The abstract prints
+      this composition as acetone water 78:12 (w/w), which does not sum to 100. The body of the
+      paper gives no ratio, only 78.54 wt% acetone and about 80 wt% acetone, so the abstract
+      figure is a misprint for roughly 78:22.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2005characterization, locator: "Section 3 for the column and temperature. Section 4 with Figs. 8 and 9 for the composition and the molar mass range. Abstract for the misprinted ratio."}
+
+  - id: int-poly-ethylene-oxide-024
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: null
+      components: [{solvent: methanol, percent: 83}, {solvent: water, percent: 17}]
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      Critical composition of PEG from the crossing of lines in the plot of elution volume
+      against composition for PEG of 12, 23 and 40 kg/mol. The gradient estimate was 82.6 %
+      methanol. Basis not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bashir2005fast, locator: "Section 3, Figs. 6 to 8, Table 2."}
+
+  - id: int-poly-ethylene-oxide-025
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: null
+      components: [{solvent: methanol, percent: 80}, {solvent: water, percent: 20}]
+    temperature_C: 35
+    regime: adsorption
+    observation: >-
+      80 % methanol is below the critical composition and gave adsorption mode for PEG standards
+      (Fig. 7).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bashir2005fast, locator: "Section 3, Fig. 7."}
+
+  - id: int-poly-ethylene-oxide-026
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: null
+      components: [{solvent: methanol, percent: 90}, {solvent: water, percent: 10}]
+    temperature_C: 35
+    regime: exclusion
+    observation: >-
+      90 % methanol is above the critical composition and gave size exclusion mode for PEG
+      standards (Fig. 7).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bashir2005fast, locator: "Section 3, Fig. 7."}
+
+  - id: int-poly-ethylene-oxide-027
+    stationary_phase: diol-silica
+    column: {product: Nucleosil 100-5 OH, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 77.01}, {solvent: water, percent: 22.99}]
+    temperature_C: 25.0
+    regime: critical
+    observation: >-
+      Poly(ethylene glycol) monomethyl ethers (average molar masses 2000 and 5000 g/mol as
+      initiators, and other PEG-MMEs) elute at one position regardless of their molar mass,
+      which marks the critical point for the oxyethylene unit on this diol phase. The
+      composition is given as wt-% and the mobile phases were mixed by mass. The water content
+      is the remainder. No explicit molar mass range is stated for the critical behaviour.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ahmed2009characterization, locator: "Section 3.4 for column, temperature and mixing by mass; Section 4 and Figs. 3 and 4."}
+
+  - id: int-poly-ethylene-oxide-028
+    stationary_phase: poly-divinylbenzene
+    column: {product: Jordi Gel DVB 500 RP, vendor: Jordi, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 500}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 80.98}, {solvent: water, percent: 19.02}]
+    temperature_C: 25.0
+    regime: exclusion
+    observation: >-
+      At the critical point of the caprolactone unit, PEG monomethyl ethers elute in size
+      exclusion order, with the 5000 g/mol material coming out before the 2000 g/mol material.
+      The PEG and PCL peaks are well separated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ahmed2009characterization, locator: "Section 4 (Fig. 5), Section 5."}
+
+  - id: int-poly-ethylene-oxide-029
+    stationary_phase: c18-silica
+    column: {product: Prodigy ODS3, vendor: Phenomenex, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 27}, {solvent: water, percent: 73}]
+      percent_is_approximate: true
+    temperature_C: null
+    regime: critical
+    observation: >-
+      First of two critical points of acetone-water on this column, quoted as about 27 wt%
+      acetone and taken from earlier work; it was not used in this study. At this composition
+      the retention of long alkyl groups is very high, so fatty alcohol ethoxylates with 12 or
+      more carbons do not elute. The temperature is not stated for this point.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2005liquid, locator: "Section 4.1 (26 to 30 wt% acetone) and Section 4.3 (about 27 wt%)."}
+
+  - id: int-poly-ethylene-oxide-030
+    stationary_phase: c18-silica
+    column: {product: Prodigy ODS 3, vendor: Phenomenex, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 10.04}, {solvent: water, percent: 89.96}]
+    temperature_C: 25
+    regime: adsorption
+    observation: >-
+      PEG 400 oligomers are resolved and retention rises with the number of ethylene oxide
+      units, with a positive interaction parameter (adsorption mode). The same composition was
+      run on eight other alkyl-bonded columns with nearly identical interaction parameters, so
+      this record stands for the group; Prodigy is the column named in the paper for the
+      chromatogram comparison in Fig. 1. The water percent is the complement, the paper states
+      only the acetone content. Mobile phases were mixed by mass and the paper writes wt.%.
+      Oligomers of about 3 to 25 EO units were separated depending on the column.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2007characterization, locator: "Experimental (columns, 25.0 C, mixing by mass); Results and discussion, Fig. 1 to Fig. 4, Table 1."}
+
+  - id: int-poly-ethylene-oxide-031
+    stationary_phase: c18-silica
+    column: {product: Chromolith Performance RP-18e 100-4.6, vendor: Merck, length_mm: 100, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: methanol, percent: 24.61}, {solvent: water, percent: 75.39}]
+    temperature_C: 25
+    regime: adsorption
+    observation: >-
+      PEG 400 and its mono- and dimethyl ethers are separated oligomer by oligomer on the silica
+      monolith with refractive index detection. The methyl ethers are retained much more
+      strongly than PEG with two hydroxyl ends, while the interaction parameter of the EO unit
+      is the same for all three series. Caption writes 24.61% methanol and the Fig. 8 caption
+      writes wt.%. The water percent is the complement.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2007characterization, locator: "Fig. 6 to Fig. 8 and their text, Results and discussion; column in Experimental."}
+
+  - id: int-poly-ethylene-oxide-032
+    stationary_phase: c18-silica
+    column: null
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 65}, {solvent: water, percent: 35}]
+      percent_is_approximate: true
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      On the alkyl-bonded columns, acetone/water of 65 to 70 percent acetone by weight gives
+      ideal size exclusion of PEG, used for inverse SEC of pore volume (Table 1 uses 65 percent)
+      and for the SEC calibration curves in Fig. 5. The value 65 is the lower end of the stated
+      range, so the entry is approximate. No single column is assigned here.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2007characterization, locator: "Results and discussion, Fig. 5 and Table 1 (ISEC with PEG, 65% acetone)."}
+
+  - id: int-poly-ethylene-oxide-033
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 10}, {solvent: toluene, percent: 90}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      PEO elutes in the SEC mode from bare silicas in DMF/toluene 10:90. The text says only
+      "different bare silica gels" (Kromasil 60 and Silpearl are used in the paper), so no
+      single column is entered.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separation, locator: "Section 4.2, p. 3488; basis Section 3.1; temperature Section 3."}
+
+  - id: int-poly-ethylene-oxide-034
+    stationary_phase: bare-silica
+    column: null
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 20}, {solvent: toluene, percent: 80}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      PEO elutes in the SEC mode from bare silicas in DMF/toluene 20:80. Column not singled out
+      in the text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2010separation, locator: "Section 4.2, p. 3488; basis Section 3.1; temperature Section 3."}
+
+  - id: int-poly-ethylene-oxide-035
+    stationary_phase: cyano-silica
+    column: {product: Nova-Pak CN guard column, vendor: Waters, length_mm: 20, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: null
+      components: [{solvent: water, percent: 100}]
+    temperature_C: null
+    regime: not_retained
+    observation: >-
+      Ungrafted polyglycol (short EO chains with an allyl-derived end, from the graft synthesis)
+      is soluble in the starting water of the gradient and appears in the dead volume on the CN
+      guard column. The entry uses the PEO id for the polyglycol; one sample used a mixed EO/PO
+      polyglycol.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: verhelst2000analysis, locator: "Section 3.2, p. 272, Fig. 2 caption; column in Section 2.1."}
+
+  - id: int-poly-ethylene-oxide-036
+    stationary_phase: bare-silica
+    column: {product: Nova-Pak Si guard column, vendor: Waters, length_mm: 20, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-2-4-trimethylpentane, percent: 100}]
+    temperature_C: null
+    regime: precipitation
+    observation: >-
+      With a polar silica guard column the polyglycol homopolymer is precipitated and retained
+      in trimethylpentane, avoiding the breakthrough seen on the CN column; it is then
+      redissolved by a THF/methanol 80:20 gradient. Adsorption on silica contributes to the
+      retention.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: verhelst2000analysis, locator: "Section 3.3, p. 273, Figs. 4 and 5."}
+
+  - id: int-poly-ethylene-oxide-037
+    stationary_phase: cyano-silica
+    column: {product: Nova-Pak CN guard column, vendor: Waters, length_mm: 20, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-2-4-trimethylpentane, percent: 100}]
+    temperature_C: null
+    regime: not_retained
+    observation: >-
+      On the CN guard column with a non-polar alkane start, low molar mass polyglycol does not
+      precipitate (breakthrough) and elutes in the dead volume, which is why a silica guard
+      column was chosen instead.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: verhelst2000analysis, locator: "Section 3.3, p. 273."}
+
+  - id: int-poly-ethylene-oxide-038
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60A, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 30}, {solvent: tetrahydrofuran, percent: 50}, {solvent: toluene, percent: 20}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Sample Mw 50 kg/mol, no barrier, size exclusion mode (Fig. 1C). The sample has a low molar
+      mass tail, which the authors say can broaden the peak. Temperature ambient, 22 to 24
+      degrees C.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2015liquid, locator: "Section 3, Fig. 1C caption."}
+
+  - id: int-poly-ethylene-oxide-039
+    stationary_phase: bare-silica
+    column: {product: null, vendor: null, length_mm: null, id_mm: null, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      In the introductory experiments on bare silica gel the polymer was not eluted from neat
+      tetrahydrofuran. The paper does not name the column of these preliminary runs (the
+      Kromasil column is only described for the main experiments), the temperature, or the molar
+      mass tested.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2015liquid, locator: "Section 3, paragraph on selecting the mobile phase (p. 546)."}
+
+  - id: int-poly-ethylene-oxide-040
+    stationary_phase: c18-silica
+    column: {product: Spherisorb S5X C18, vendor: Phase Separations, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: methanol, percent: 24.61}, {solvent: water, percent: 75.39}]
+    temperature_C: 25
+    regime: adsorption
+    observation: >-
+      PEG 300, an oligomer mixture, is resolved into individual oligomers whose elution volumes
+      rise with the number of ethylene oxide units, the order of liquid adsorption
+      chromatography (Martin plot of ln k against n is linear). The paper does not label the run
+      with a regime name; the adsorption reading rests on its treatment of these runs as LAC
+      with a positive interaction parameter. Water content is the remainder of the stated
+      methanol content. Chromatograms are in Fig. 5 only, no numeric elution volumes in the
+      text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2006rule, locator: "Section 4 for columns and conditions, Section 5 with Figs. 5, 6, 7, 8 and 9."}
+
+  - id: int-poly-ethylene-oxide-041
+    stationary_phase: c18-silica
+    column: {product: Novapak C18, vendor: Waters, length_mm: 300, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: methanol, percent: 24.61}, {solvent: water, percent: 75.39}]
+    temperature_C: 25
+    regime: adsorption
+    observation: >-
+      PEG 300 oligomers are resolved with elution volumes rising with repeat unit number. The
+      chromatograms look very similar to those on the 300 A Spherisorb column and the pore
+      surface found for the two columns is almost the same. The paper does not name the regime;
+      the reading is from its LAC treatment.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2006rule, locator: "Section 4 for columns, Section 5 with Figs. 5 to 10."}
+
+  - id: int-poly-ethylene-oxide-042
+    stationary_phase: c18-silica
+    column: {product: Prodigy ODS3, vendor: Phenomenex, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: methanol, percent: 24.61}, {solvent: water, percent: 75.39}]
+    temperature_C: 25
+    regime: adsorption
+    observation: >-
+      PEG 300 oligomers are resolved best on this column, which has the largest pore surface of
+      the packed columns. The paper does not name the regime; the reading is from its LAC
+      treatment. The pore size is printed as 100s in the Section 4 list and as 100 A in the
+      Section 5 text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2006rule, locator: "Section 4 for columns, Section 5 with Figs. 5 to 10."}
+
+  - id: int-poly-ethylene-oxide-043
+    stationary_phase: c18-silica
+    column: {product: Chromolith Performance RP-18e 100-4.6, vendor: Merck, length_mm: 100, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: methanol, percent: 24.61}, {solvent: water, percent: 75.39}]
+    temperature_C: 25
+    regime: adsorption
+    observation: >-
+      PEG 300 oligomers elute in adsorption order on the silica monolith, with the smallest pore
+      surface of the four columns. The paper does not name the regime; the reading is from its
+      LAC treatment. Pore size and particle size are not given for the monolith.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2006rule, locator: "Section 4 for columns, Section 5 with Figs. 5 to 10."}
+
+  - id: int-poly-ethylene-oxide-044
+    stationary_phase: bare-silica
+    column: {product: 'FAD2 minicolumn, nonporous silica (agglutinated Silpearl)', vendor: null, length_mm: 30, id_mm: 3.3, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: chloroform, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      PEO (45 kg/mol sample) is trapped from dilute chloroform solution on the FAD2 column
+      together with PMMA and stays on the column while THF desorbs PMMA; it is released later by
+      DMF. Temperature and flow rate not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: nguyen1998reconcentration, locator: "Results and Discussion, p. 5131; Table 5 and footnote."}
+
+  - id: int-poly-ethylene-oxide-045
+    stationary_phase: bare-silica
+    column: {product: 'FAD2 minicolumn, nonporous silica (agglutinated Silpearl)', vendor: null, length_mm: 30, id_mm: 3.3, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: n-n-dimethylformamide, percent: 100}]
+    temperature_C: null
+    regime: not_retained
+    recovery_percent: 100
+    observation: >-
+      DMF is the desorbing liquid for PEO on bare nonporous silica; PEO released by DMF was
+      swept to the SEC column and agreed with the SEC values without the FAD step. The 100
+      percent recovery statement is general for the polymers studied.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: nguyen1998reconcentration, locator: "Experimental section; Results and Discussion, p. 5131; Table 5."}
+
+  - id: int-poly-ethylene-oxide-046
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60Å–10μm, vendor: null, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 30}, {solvent: 1-chlorobutane, percent: 70}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Without barriers PEO standards elute in non-ideal SEC that the authors call adsorption
+      assisted SEC (ADA SEC). Low molar mass PEO is slightly adsorbed and elutes after the
+      hold-up volume of about 10 mL, while high molar mass PEO is excluded and elutes early. The
+      regime is entered as exclusion because the paper describes it as an SEC mode; the curator
+      should judge whether not_retained or another label fits better, since retention of the
+      small chains exceeds the hold-up volume.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: rollet2015separation, locator: "Section 3.2 and Fig. 3 for behaviour; Section 2.5 for column and temperature."}
+
+  - id: int-poly-ethylene-oxide-047
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60Å–10μm, vendor: null, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 70}, {solvent: 1-chlorobutane, percent: 30}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      At this eluent the PEO calibration curve (Mp against elution volume, no barrier) lies on
+      top of the PS curve, so the adsorption seen in DMF30/CLB70 has gone. Only the text states
+      this; the calibration plot (Fig. 7) is not readable from the cached text. No barrier able
+      to retain PEO was found in this eluent, so it is unsuitable for the LCD method. The
+      temperature is the general setting of Section 2.5; it is not repeated for Fig. 7.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: rollet2015separation, locator: "Section 3.2.1, Fig. 7 (text above Fig. 8); Section 2.5 for column and temperature."}
+
+  - id: int-poly-ethylene-oxide-048
+    stationary_phase: c8-silica
+    column: {product: LC8, vendor: Supelco, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 18}, {solvent: water, percent: 82}]
+    temperature_C: null
+    regime: adsorption
+    observation: >-
+      Isocratic separation of PEO oligomers in which retention rises regularly with the number
+      of repeat units (log-linear), which the author says continues beyond 60 ethylene oxide
+      units. Column temperature is not stated. The particle size is printed with a damaged micro
+      sign in the cached text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: schunk1993chemical, locator: "Section 6 (Experimental) for the column, Section 7.1 and Fig. 1."}
+
+  - id: int-poly-ethylene-oxide-049
+    stationary_phase: c18-polymer
+    column: {product: Separon 40-S, vendor: Laboratory Instruments Works, length_mm: 250, id_mm: 8, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: methanol, percent: 95}, {solvent: water, percent: 5}]
+    temperature_C: null
+    regime: not_retained
+    molar_mass_range_kg_mol: [0.2, 10.6]
+    observation: >-
+      PEG standards of molar mass 200 to 10 600 elute first, ahead of the surfactant adducts,
+      and their elution time does not depend on molar mass; only the peak widens as molar mass
+      rises. The paper does not call this critical or exclusion behaviour, so the regime is
+      entered as not retained. Particle size is given as 25 to 30 micrometres and the
+      temperature is not stated. The OCR text of the paper is partly garbled.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: coupkova1978determination, locator: "Experimental, Apparatus and Materials; Results and discussion p. 77 and Fig. 3."}
+
+  - id: int-poly-ethylene-oxide-050
+    stationary_phase: c18-silica
+    column: {product: Symmetry 300, vendor: Waters, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 18}, {solvent: n-n-dimethylformamide, percent: 82}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      At the critical composition of PS, PEO standards have no enthalpic interaction with the
+      C18 phase and elute in size exclusion order, ahead of PS. The calibration is not ideal,
+      and PEO above 40 kg/mol is fully excluded.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2012two, locator: "Section 4.1, Fig. 1b and Fig. 2a."}
+
+  - id: int-poly-ethylene-oxide-051
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Si 300, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 96}, {solvent: n-n-dimethylformamide, percent: 4}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      All PEO standards elute at about the same volume with no molar mass dependence at 96:4 THF
+      to DMF; more DMF excludes PEO and higher molar masses come out first. The ELSD calibration
+      for PEO was made at these conditions. A molar mass range of validity is not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2012two, locator: "Section 4.2, Fig. 10a and Fig. 11; column in Section 3.2."}
+
+  - id: int-poly-ethylene-oxide-052
+    stationary_phase: c18-silica
+    column: {product: XB-C18, vendor: Welch Materials, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 40}, {solvent: water, percent: 60}]
+      percent_is_approximate: true
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [2, 6]
+    observation: >-
+      Retention-time curves of PEG 2k, 4k and 6k cross at about 40 % acetonitrile, and the
+      curves of the bismaleimide PEGs of the same masses cross at the same composition.
+      Retention is nearly molar mass independent there, while maleimide end groups retain more
+      strongly (PEG < mono < bi < tri). The composition is hedged ("about"). Temperature is
+      printed as 25C with the degree sign lost, and the particle size as "5 m" with the micro
+      sign lost; both readings are certain but unverified in the cached text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: wei2016separation, locator: "Abstract, Section 3.2 and Fig. 2, Section 3.3 and Fig. 3C, Section 2.5 for the column."}
+
+  - id: int-poly-ethylene-oxide-053
+    stationary_phase: c18-silica
+    column: {product: XB-C18, vendor: Welch Materials, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 37}, {solvent: water, percent: 63}]
+    temperature_C: 25
+    regime: adsorption
+    molar_mass_range_kg_mol: [2, 6]
+    observation: >-
+      At 37 % acetonitrile the PEGs separate mainly by number of maleimide end groups, but molar
+      mass clearly affects retention, higher mass eluting later (PEG 2k before PEG 6k). The
+      authors present it as the representative adsorption mode. Temperature printed as 25C,
+      degree sign lost.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: wei2016separation, locator: "Section 3.3 and Fig. 3A."}
+
+  - id: int-poly-ethylene-oxide-054
+    stationary_phase: c18-silica
+    column: {product: XB-C18, vendor: Welch Materials, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 45}, {solvent: water, percent: 55}]
+    temperature_C: 25
+    regime: exclusion
+    molar_mass_range_kg_mol: [2, 6]
+    observation: >-
+      At 45 % acetonitrile the PEGs elute in size exclusion order, higher molar mass first; the
+      bismaleimide PEG 6k also elutes before the 4k and 2k ones. Temperature printed as 25C,
+      degree sign lost.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: wei2016separation, locator: "Section 3.3 and Fig. 3B."}
+
+  - id: int-poly-ethylene-oxide-055
+    stationary_phase: c18-silica
+    column: {product: Jupitor RP octadecyl, vendor: null, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 85}, {solvent: tetrahydrofuran, percent: 15}]
+      additives: [{name: triethylamine, amount: '1 part in ACN/THF/TEA 85:15:1 v/v'}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      PEG eluted earlier than the critical PCL in size exclusion mode at the critical
+      composition of PCL, and a calibration of PEG molar mass was built from this (in the
+      Supporting Information).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: irfan2018chromatographic, locator: "Results and discussion, p. 3355, Fig. 2D caption and following paragraph."}
+
+  - id: int-poly-ethylene-oxide-056
+    stationary_phase: bare-silica
+    column: {product: PerfectSil 300, vendor: null, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 97.5}, {solvent: n-n-dimethylformamide, percent: 2.5}]
+    temperature_C: 30
+    regime: critical
+    molar_mass_range_kg_mol: [2, 20]
+    observation: >-
+      Critical point of PEG on normal-phase silica found by comparing PEG 2K and 20K at three
+      compositions. The 30 C is taken from the Fig. 5 caption, where block copolymers were run
+      with this eluent; the Fig. 4 caption on the critical-point search gives no temperature.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: irfan2018chromatographic, locator: "Results and discussion, p. 3356; Fig. 4C caption and Fig. 5 caption."}
+
+  - id: int-poly-ethylene-oxide-057
+    stationary_phase: bare-silica
+    column: {product: PerfectSil 300, vendor: null, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 96}, {solvent: n-n-dimethylformamide, percent: 4}]
+    temperature_C: null
+    regime: exclusion
+    molar_mass_range_kg_mol: [2, 20]
+    observation: >-
+      PEG 20K eluted before PEG 2K at 96 percent THF, a size exclusion order.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: irfan2018chromatographic, locator: "Results and discussion, p. 3356, Fig. 4A caption."}
+
+  - id: int-poly-ethylene-oxide-058
+    stationary_phase: bare-silica
+    column: {product: PerfectSil 300, vendor: null, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 98}, {solvent: n-n-dimethylformamide, percent: 2}]
+    temperature_C: null
+    regime: adsorption
+    molar_mass_range_kg_mol: [2, 20]
+    observation: >-
+      At 98 percent THF PEG 2K eluted before PEG 20K, the interaction order.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: irfan2018chromatographic, locator: "Results and discussion, p. 3356, Fig. 4B caption."}
+
+  - id: int-poly-ethylene-oxide-059
+    stationary_phase: c18-silica
+    column: {product: Prodigy ODS(3), vendor: Phenomenex, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 28}, {solvent: water, percent: 72}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      First critical interaction point of PEG standards of different molar mass, found as the
+      intersection of elution volume curves in acetone-water. The paper states the acetone
+      content only; water is the remainder. The text says 28 wt.% and Table 1 also gives 28.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: rappel2003liquid, locator: "Section 3.1 for column and temperature, Section 4.1, Fig. 5 and Table 1 for the critical point. Mobile phases were mixed by mass."}
+
+  - id: int-poly-ethylene-oxide-060
+    stationary_phase: c18-silica
+    column: {product: Prodigy ODS(3), vendor: Phenomenex, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 92}, {solvent: water, percent: 8}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Second critical point of the EO chain at high acetone content, where PEG elutes in
+      adsorption order again. The authors suggest residual silanol groups. The text and Fig. 8
+      give 92 wt.% acetone, Table 1 gives 90 for this column; the 92 used for the chromatogram
+      is entered here.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: rappel2003liquid, locator: "Section 4.1 (Fig. 5), Section 4.2 and Fig. 8 caption; Table 1 lists 90 as the second critical acetone content."}
+
+  - id: int-poly-ethylene-oxide-061
+    stationary_phase: c6-silica
+    column: {product: Spherisorb S5X C6, vendor: Phase Separations, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 30}, {solvent: water, percent: 70}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      First critical point of PEG on this hexyl phase, from Table 1 only. The table is the sole
+      source for this column; no figure is described for it.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: rappel2003liquid, locator: "Table 1 for the composition; Section 3.1 for the column and temperature."}
+
+  - id: int-poly-ethylene-oxide-062
+    stationary_phase: c6-silica
+    column: {product: Spherisorb S5X C6, vendor: Phase Separations, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 85}, {solvent: water, percent: 15}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Second critical point of PEG on this hexyl phase, from Table 1 only. The paper notes that
+      in places the curves cross within a small range rather than at a sharp point.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: rappel2003liquid, locator: "Table 1 for the composition; Section 4.1 for the general description of the second critical region."}
+
+  - id: int-poly-ethylene-oxide-063
+    stationary_phase: c6-silica
+    column: {product: Sphereclone C6, vendor: Phenomenex, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 80}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 28.5}, {solvent: water, percent: 71.5}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      First critical point of PEG on this hexyl phase (Fig. 6, Table 1).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: rappel2003liquid, locator: "Section 4.1, Fig. 6 and Table 1; column in Section 3.1."}
+
+  - id: int-poly-ethylene-oxide-064
+    stationary_phase: c6-silica
+    column: {product: Sphereclone C6, vendor: Phenomenex, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 80}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 86}, {solvent: water, percent: 14}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Second critical point of PEG on this hexyl phase (Table 1). The PEG elution volume at the
+      second point is larger than at the first, which the authors attribute to the hydroxyl end
+      groups acting as adsorbing ends.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: rappel2003liquid, locator: "Section 4.1, Fig. 6 and Table 1."}
+
+  - id: int-poly-ethylene-oxide-065
+    stationary_phase: c18-silica
+    column: {product: Novapak C18, vendor: Waters, length_mm: 300, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 28.5}, {solvent: water, percent: 71.5}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      First critical point of PEG on this C18 column, from Table 1 only.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: rappel2003liquid, locator: "Table 1; column in Section 3.1."}
+
+  - id: int-poly-ethylene-oxide-066
+    stationary_phase: c18-silica
+    column: {product: Novapak C18, vendor: Waters, length_mm: 300, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 90}, {solvent: water, percent: 10}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Second critical point of PEG on this C18 column, from Table 1 only.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: rappel2003liquid, locator: "Table 1; column in Section 3.1."}
+
+  - id: int-poly-ethylene-oxide-067
+    stationary_phase: amino-silica
+    column: {product: Nucleosil (column 4), vendor: null, length_mm: 125, id_mm: 4, particle_um: 7, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: water, percent: 14.0}, {solvent: methanol, percent: 86.0}]
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [0.52, 17.5]
+    observation: >-
+      Critical composition of PEO in water and methanol on amino-silica. The paper says
+      MeOH-water eluents do not separate the functional PEOs on any adsorbent. The molar mass
+      range is the range of the PEO standards in the experimental section.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 3 and Section 3.3; Table 1 column 4."}
+
+  - id: int-poly-ethylene-oxide-068
+    stationary_phase: amino-silica
+    column: {product: Nucleosil (column 4), vendor: null, length_mm: 125, id_mm: 4, particle_um: 7, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetonitrile, percent: 31.8}, {solvent: water, percent: 68.2}]
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [0.52, 17.5]
+    observation: >-
+      Critical composition of PEO in acetonitrile and water on amino-silica.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 3 and Section 3.3."}
+
+  - id: int-poly-ethylene-oxide-069
+    stationary_phase: amino-silica
+    column: {product: Nucleosil (column 4), vendor: null, length_mm: 125, id_mm: 4, particle_um: 7, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: 1-2-dimethoxyethane, percent: 18.5}, {solvent: water, percent: 81.5}]
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [0.52, 17.5]
+    observation: >-
+      Critical composition of PEO in dimethoxyethane and water on amino-silica.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 3 and Section 3.3."}
+
+  - id: int-poly-ethylene-oxide-070
+    stationary_phase: cyano-silica
+    column: {product: Nucleosil (column 5), vendor: null, length_mm: 125, id_mm: 4, particle_um: 7, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: water, percent: 15.0}, {solvent: methanol, percent: 85.0}]
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [0.52, 17.5]
+    observation: >-
+      Critical composition of PEO in water and methanol on cyano-silica; this eluent does not
+      separate functional PEOs.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 3 and Section 3.3."}
+
+  - id: int-poly-ethylene-oxide-071
+    stationary_phase: cyano-silica
+    column: {product: Nucleosil (column 5), vendor: null, length_mm: 125, id_mm: 4, particle_um: 7, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetonitrile, percent: 28.1}, {solvent: water, percent: 71.9}]
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [0.52, 17.5]
+    observation: >-
+      Critical composition of PEO in acetonitrile and water on cyano-silica.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 3 and Section 3.3."}
+
+  - id: int-poly-ethylene-oxide-072
+    stationary_phase: cyano-silica
+    column: {product: Nucleosil (column 5), vendor: null, length_mm: 125, id_mm: 4, particle_um: 7, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: 1-2-dimethoxyethane, percent: 21.5}, {solvent: water, percent: 78.5}]
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [0.52, 17.5]
+    observation: >-
+      Critical composition of PEO in dimethoxyethane and water on cyano-silica, one of the two
+      systems the authors found best for separating hydroxyl-terminated PEO from
+      hydroxyl/diphenyl PEO.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 3, Section 3.3, Fig. 7a."}
+
+  - id: int-poly-ethylene-oxide-073
+    stationary_phase: c18-silica
+    column: {product: Nucleosil (column 8), vendor: null, length_mm: 125, id_mm: 4, particle_um: 7, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: methanol, percent: 85.0}, {solvent: water, percent: 15.0}]
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [0.52, 17.5]
+    observation: >-
+      Critical composition of PEO in methanol and water on octadecyl-silica. The column number
+      for the Table 3 octadecyl row is taken as column 8, the one named in the text and in Fig.
+      7b.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 3, Section 3.3."}
+
+  - id: int-poly-ethylene-oxide-074
+    stationary_phase: c18-silica
+    column: {product: Nucleosil (column 8), vendor: null, length_mm: 125, id_mm: 4, particle_um: 7, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetonitrile, percent: 36.7}, {solvent: water, percent: 63.3}]
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [0.52, 17.5]
+    observation: >-
+      Critical composition of PEO in acetonitrile and water on octadecyl-silica. Two
+      alpha,omega-hydroxyl PEOs of 50 and 95 kg/mol eluted together at 4 min, showing the mass
+      independence.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: baran2001fractionation, locator: "Table 3, Section 3.3, Fig. 7b."}
+
+  - id: int-poly-ethylene-oxide-075
+    stationary_phase: c18-silica
+    column: {product: Spherisorb S5 ODS2, vendor: Phase Separations, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 80}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: methanol, percent: 50}, {solvent: water, percent: 50}]
+    temperature_C: 25
+    regime: adsorption
+    observation: >-
+      Oligomers of PEG are resolved and their distribution coefficient rises with the number of
+      ethylene oxide units (adsorption order). The authors state this adsorption mode for the
+      whole methanol range studied (30 to 55 % methanol, by mass); the 50 % point is the one
+      with an explicit figure caption. Extrapolating the fitted interaction parameter gives
+      about 76 % methanol as the critical composition, but that is a theoretical estimate and
+      was not measured, so no critical record is made.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: gorbunov1998reversed, locator: "Section 2 for column and temperature, Section 4 and Fig. 5 caption for 50 % methanol."}
+
+  - id: int-poly-ethylene-oxide-076
+    stationary_phase: c18-silica
+    column: {product: 'Aquasil C18, 100 Å', vendor: Thermo Hypersil-Keystone, length_mm: null, id_mm: null, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 70}, {solvent: n-n-dimethylformamide, percent: 30}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      As for the poly(2-vinylpyridine) probes, 30 % DMF in THF gave practically regular size
+      exclusion elution of PEO on the Aquasil C18 column; 15 % DMF left a slight back-turn at
+      high molar mass. Composition basis is not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2002evaluation, locator: "Section 4, p. 36 and Fig. 7."}
+
+  - id: int-poly-ethylene-oxide-077
+    stationary_phase: c18-silica
+    column: {product: 'Kromasil C18, 100 Å', vendor: AKZO Nobel, length_mm: null, id_mm: null, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      In pure THF, low molar mass PEO shows exclusion behaviour, but above a limiting
+      hydrodynamic size the retention volume rises sharply with molar mass (back-turn,
+      interpreted as U-turn adsorption on residual silanols); recovery fell for the highest
+      molar masses. This record covers the high molar mass part; the limiting molar mass is not
+      given as a number. More than 30 % DMF would be needed to restore regular SEC on this
+      column.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2002evaluation, locator: "Section 4, p. 36 and Figs. 3, 10."}
+
+  - id: int-poly-ethylene-oxide-078
+    stationary_phase: diol-silica
+    column: {product: Nucleosil 100-5 OH, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 75.7}, {solvent: water, percent: 24.3}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical adsorption point of PEO on the diol phase, used as second dimension so that
+      hydrophobic copolymers and homopolymers elute in SEC mode and residual MeO-PEO initiator
+      would come out at the void volume. Water is the complement of the stated acetone content.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2010characterization, locator: "Section 2 (analytical LCCC, temperature), Section 3.5, Fig. 8."}
+
+  - id: int-poly-ethylene-oxide-079
+    stationary_phase: ps-dvb
+    column: {product: PL Gel Mixed A, vendor: Polymer Laboratories, length_mm: 300, id_mm: 7.5, particle_um: 20, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 71.5}, {solvent: n-hexane, percent: 28.5}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical conditions for PEO, calibrated with PEO standards of 2 and 10 kg/mol (Fig. 4),
+      and used to run the PS-b-PEO copolymer; the composition is said to be close to a
+      literature value for a PS-DVB column.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: beaudoin2006polystyrene, locator: "Section 2.4, Section 3.2, Fig. 4."}
+
+  - id: int-poly-ethylene-oxide-080
+    stationary_phase: phenyl-silica
+    column: {product: XB-Phenyl, vendor: Welch Materials, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 45}, {solvent: water, percent: 55}]
+    temperature_C: 30
+    regime: critical
+    molar_mass_range_kg_mol: [1.9, 7.0]
+    observation: >-
+      The critical composition of PEG was found from retention times of PEG 2k and 6k against
+      acetonitrile content (Fig. 2); at 45 percent they eluted at nearly the same time. Whether
+      the Fig. 2 runs contained ammonium acetate is not stated; the later separations at this
+      composition used 2 mmol/L CH3COONH4. The range given is the nominal span of the PEG
+      samples in Table 1 (2k to 6k).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: wei2016separationb, locator: "Section 3.1 and Fig. 2; column in Section 2.2; samples in Table 1."}
+
+  - id: int-poly-ethylene-oxide-081
+    stationary_phase: c18-silica
+    column: {product: Shodex-C18, vendor: Showa Denko, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 40}, {solvent: water, percent: 60}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical conditions for the PEG backbone on a C18 silica column were obtained at 40
+      percent acetonitrile; the text gives no figure of retention against composition for this
+      column. Amino-terminated PEGs were then separated by end group with 2 mmol/L ammonium
+      acetate added.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: wei2016separationb, locator: "Section 3.1, last sentence; Section 3.3 and Fig. 5 and Fig. 10."}
+
+  - id: int-poly-ethylene-oxide-082
+    stationary_phase: phenyl-silica
+    column: {product: XB-Phenyl, vendor: Welch Materials, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 42}, {solvent: water, percent: 58}]
+      additives: [{name: ammonium acetate, amount: 2 mmol/L}]
+    temperature_C: 30
+    regime: adsorption
+    molar_mass_range_kg_mol: [1.9, 7.0]
+    observation: >-
+      At 42 percent acetonitrile the PEG backbone shows a molar mass effect in the retention
+      time (PEG 2k elutes before PEG 6k), described as the adsorption mode, while end-group
+      separation by amino count is also seen.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: wei2016separationb, locator: "Section 3.5, Fig. 8 and its caption."}
+
+  - id: int-poly-ethylene-oxide-083
+    stationary_phase: c18-silica
+    column: {product: Nucleodur C18 Pyramid, vendor: Macherey & Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 110}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 71.8}, {solvent: water, percent: 28.2}]
+    temperature_C: 35
+    regime: exclusion
+    observation: >-
+      At the PVAc critical point the more polar PEG elutes in size exclusion mode. Non-grafted
+      PEG therefore co-elutes with the graft copolymer in the one-dimensional run.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: knecht2006multidimensional, locator: "Section 3.1."}
+
+  - id: int-poly-ethylene-oxide-084
+    stationary_phase: c18-silica
+    column: {product: Nucleodur C18 Pyramid, vendor: Macherey & Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 110}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 70}, {solvent: water, percent: 30}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      PEG elutes in size exclusion mode in THF/water 70:30 while PVAc is adsorbed. Temperature
+      is not stated for this experiment.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: knecht2006multidimensional, locator: "Section 3.1."}
+
+  - id: int-poly-ethylene-oxide-085
+    stationary_phase: c18-silica
+    column: {product: Nucleodur C18 Pyramid, vendor: Macherey & Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 110}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      In neat THF on the C18 column PEG elutes in size exclusion mode. Temperature is not stated
+      for this experiment.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: knecht2006multidimensional, locator: "Section 3.1."}
+
+  - id: int-poly-ethylene-oxide-086
+    stationary_phase: c18-silica
+    column: {product: Kromasil 100 C18, vendor: Eka Chemicals AB, length_mm: 250, id_mm: 2, particle_um: 5, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: methanol, percent: 86.5}, {solvent: water, percent: 13.5}]
+      percent_is_approximate: true
+    temperature_C: null
+    regime: critical
+    observation: >-
+      The composition at elution of PEG 40000 in methanol/water gradients of increasing slope
+      approaches the critical composition, which the authors read roughly from that plot as
+      86.5% methanol and report as 86.5:13.5 in the conclusions; it agrees with an earlier
+      published value. Isocratic runs of PEG 12000, 20000 and 40000 at 86.5% methanol are shown
+      but the text does not describe their elution order, so it is not stated here.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: kuligowski2008determination, locator: "Section 3.4 and Fig. 6 for the estimate; Section 3.5 and Fig. 7; Conclusions; column in Section 2.1."}
+
+  - id: int-poly-ethylene-oxide-087
+    stationary_phase: c18-silica
+    column: {product: Equisil, vendor: C.I.L. Cluzeau, length_mm: 150, id_mm: 4, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: methanol, percent: 88.8}, {solvent: water, percent: 11.2}]
+      additives: [{name: LiCl, amount: 1 mM}]
+    temperature_C: 25
+    regime: critical
+    molar_mass_range_kg_mol: [0.2, 4]
+    observation: >-
+      Hydroxyl-terminated PEG standards of 200 to 2000 g/mol all eluted at the same volume (2.33
+      mL), so this composition is the critical point on the octadecyl column with LiCl in the
+      eluent. The authors say the point could be extended to PEG-4000, because its elution
+      volume did not differ significantly. Particle size is printed as "5 mm" in the cached
+      text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: girod2008line, locator: "Results, Determination of PEG critical conditions, p. 3769, Fig. 1 and Fig. 2; column in Experimental, LCCC."}
+
+  - id: int-poly-ethylene-oxide-088
+    stationary_phase: c18-silica
+    column: {product: Equisil, vendor: C.I.L. Cluzeau, length_mm: 150, id_mm: 4, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: methanol, percent: 97}, {solvent: water, percent: 3}]
+      additives: [{name: LiCl, amount: 1 mM}]
+    temperature_C: 25
+    regime: exclusion
+    molar_mass_range_kg_mol: [0.2, 2]
+    observation: >-
+      With 97 % methanol the PEG standards (200 to 2000 g/mol) eluted in exclusion order, with
+      elution volume falling as chain length rose.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: girod2008line, locator: "Results, p. 3769, Fig. 1."}
+
+  - id: int-poly-ethylene-oxide-089
+    stationary_phase: c18-silica
+    column: {product: Luna C18, vendor: Phenomenex, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 45}, {solvent: water, percent: 55}]
+    temperature_C: 34
+    regime: critical
+    molar_mass_range_kg_mol: [21, 85]
+    observation: >-
+      At 34 C the three PEO samples (Mw 21, 45 and 85 kg/mol) elute at the same retention time,
+      so retention is independent of molar mass; the elution order reverses above and below this
+      temperature. The authors call it an enthalpy-entropy compensation point and stress that
+      here, unlike for most polymers, the point lies far from the column void volume, so the
+      nature of the compensation differs. It is a temperature-defined point at a fixed
+      acetonitrile/water composition.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: cho2003retention, locator: "Section 3.1 and Fig. 4 caption."}
+
+  - id: int-poly-ethylene-oxide-090
+    stationary_phase: c18-silica
+    column: {product: Spherisorb ODS (prep), vendor: PhaseSep, length_mm: null, id_mm: null, particle_um: 5, pore_A: 80}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetonitrile, percent: 69.12}, {solvent: water, percent: 30.88}]
+      percent_is_approximate: true
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      PEG and PEG monomethyl ethers (average 350 to 1100 g/mol) elute close to the critical
+      point of adsorption of ethylene oxide in about 69 wt-% acetonitrile in water on the
+      preparative ODS column. The authors say PEG is "sufficiently close" rather than exactly
+      critical, and that PEG-MME elutes slightly on the adsorption side. Fig. 1 states 69.12
+      wt-%, while the block copolymer fractionation in Fig. 3 used 69.06 wt-%. Column dimensions
+      are garbled in the cached text (25 x 300 mm in Section 4.3, 250 x 10 mm in the Fig. 2
+      caption), so they are left null. The temperature is garbled to 258C in the text; read as
+      25 C, the thermostat setting of 25.0 C.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ahmed2009characterizationb, locator: "Section 5, Fig. 1; Section 4.3 for the column and temperature."}
+
+  - id: int-poly-ethylene-oxide-091
+    stationary_phase: c12-silica
+    column: {product: Synergi 4μ MAX-RP 80A, vendor: Phenomenex, length_mm: 250, id_mm: 4.6, particle_um: 4, pore_A: 80}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 10.04}, {solvent: water, percent: 89.96}]
+    temperature_C: 25
+    regime: adsorption
+    observation: >-
+      PEG 300 and PEG 400 oligomers were resolved isocratically in liquid adsorption
+      chromatography and the interaction parameter of the EO unit was obtained from the elution
+      volumes (Figs. 9 and 10). The paper does not describe the elution order in words, only
+      that this is LAC with a positive interaction parameter. The water share is the remainder
+      to 100.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2007data, locator: "Section 2 for the column and temperature, Section 3 and Fig. 9 for the run."}
+
+  - id: int-poly-ethylene-oxide-092
+    stationary_phase: c18-silica
+    column: {product: X-Terra RP-18, vendor: Waters, length_mm: 30, id_mm: 4.6, particle_um: null, pore_A: 127}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: methanol, percent: 80}, {solvent: water, percent: 20}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical composition for polyethylene glycol on the C18 column, determined by the authors
+      for this system. PEG present in the technical ethoxylates eluted without interaction near
+      the column dead volume while the end-functionalised species were retained. The column
+      temperature is printed garbled in the cached text and is left empty; the particle size
+      lost its unit.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: raust2010two, locator: "Section 2.2 for the column, Section 3.1 for the critical conditions and PEG behaviour."}
+
+  - id: int-poly-ethylene-oxide-093
+    stationary_phase: c18-silica
+    column: {product: Nucleosil RP18-100, vendor: Knauer, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: methanol, percent: 81}, {solvent: water, percent: 19}]
+    temperature_C: null
+    regime: critical
+    molar_mass_range_kg_mol: [0.4, 35]
+    observation: >-
+      PEGs from 400 to 35 000 g/mol elute at the same volume in methanol/water 81:19 by weight,
+      so the end groups are separated irrespective of chain length. The temperature is not
+      stated. The 250 x 4.6 mm size comes from the experimental section, which does not name the
+      particle size.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: adler2005multidimensional, locator: "Results and Discussion p. 2272, Fig. 1A; Columns p. 2271."}
+
+  - id: int-poly-ethylene-oxide-094
+    stationary_phase: c18-silica
+    column: {product: RP-18, vendor: Chrompak, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 42}, {solvent: water, percent: 58}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      At this composition the retention volume of PEO no longer depends on molar mass, up to a
+      molecular weight of 20 000 (Fig. 2, composition series of acetonitrile content). The paper
+      does not state a lower bound. The basis v/v is from the Fig. 3 caption, which lists the
+      eluent as water-acetonitrile 58:42. The temperature is the 298 K given for the apparatus.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: gorshkov1990chromatographic, locator: "Experimental, Apparatus, for the column and 298 K. Results and Discussion, Fig. 2 and Fig. 3 caption."}
+
+  - id: int-poly-ethylene-oxide-095
+    stationary_phase: poly-divinylbenzene
+    column: {product: Jordi Gel DVB 500 RP, vendor: Jordi, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 500}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 91.73}, {solvent: water, percent: 8.27}]
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      At the critical composition for PO the PEG block elutes in size exclusion mode on the
+      polymer column (Fig. 3 shows PEG and PPG elution volumes against acetone content). The
+      paper states this in words and with the Fig. 4 eluent of 91.73 wt-% acetone; the PEG
+      exclusion itself is not shown for a single named composition.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2006characterization, locator: "p. 22 (paragraph on polymer-based RP columns), Fig. 3, Fig. 4 caption."}
+
+  - id: int-poly-ethylene-oxide-096
+    stationary_phase: poly-divinylbenzene
+    column: {product: Jordi Gel DVB 500 RP, vendor: Jordi, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 500}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 30}, {solvent: water, percent: 70}]
+      percent_is_approximate: true
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      First critical point for EO in acetone-water, given as about 30 wt-% acetone. Under it the
+      PO block adsorbs (LAC mode), so diblock and triblock oligomers with the same number of PO
+      units elute at the same position. Retention is high, so only the lowest PO oligomers elute
+      in reasonable time. The cached text gives no separate statement that 30 % is the critical
+      composition on this particular column beyond the Fig. 6 eluent.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2006characterization, locator: "p. 24 text on the first critical point, Fig. 6 caption, p. 25."}
+
+  - id: int-poly-ethylene-oxide-097
+    stationary_phase: diol-silica
+    column: {product: Nucleosil 100-5 OH, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 78.54}, {solvent: water, percent: 21.46}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical adsorption point for EO on the normal-phase diol column, where the PO block
+      elutes in size exclusion mode (situation 3 of the paper's Table 1). The text says about 80
+      wt-% acetone; the Fig. 5 chromatograms of poloxamers and PEGs use 78.54 wt-%. PEG was seen
+      as a component in the poloxamer samples and the copolymer as a shoulder.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2006characterization, locator: "p. 23 text, Fig. 5 caption (p. 24)."}
+
+  - id: int-poly-ethylene-oxide-098
+    stationary_phase: c18-silica
+    column: {product: Novapak C18, vendor: Waters, length_mm: 300, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: methanol, percent: 80}, {solvent: water, percent: 20}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical adsorption point for EO in methanol-water on the C18 column (Fig. 7, PEG elution
+      volumes against methanol content), where PPG up to about 1000 g/mol average molar mass is
+      separated into oligomers by adsorption. The Fig. 8 caption names 80 wt-% acetone for the
+      same column and the text above it names 80 wt-% methanol; the text and Fig. 7 are followed
+      here, and the Fig. 8 caption may be a typing error.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2006characterization, locator: "p. 25 text, Fig. 7 caption, Fig. 8 caption."}
+
+  - id: int-poly-ethylene-oxide-099
+    stationary_phase: c18-silica
+    column: {product: Symmetry C18, vendor: Waters, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 88.5}, {solvent: water, percent: 11.5}]
+    temperature_C: 30
+    regime: exclusion
+    molar_mass_range_kg_mol: [0.44, 23.6]
+    observation: >-
+      At the critical composition of polystyrene, PEO standards (Mp 440 to 23600 g/mol) elute in
+      size exclusion order without enthalpic interaction. PEO above about 24000 g/mol did not
+      dissolve in this eluent.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012characterization, locator: "Results and Discussion, p. 164 and Fig. 2 caption."}
+
+  - id: int-poly-ethylene-oxide-100
+    stationary_phase: c18-silica
+    column: {product: Hypersil ODS, vendor: Hypersil, length_mm: 300, id_mm: 0.32, particle_um: 3, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 30}, {solvent: water, percent: 70}]
+    temperature_C: 80
+    regime: adsorption
+    observation: >-
+      Isothermal separation of PEG 1000 at 80 C resolved at least 22 oligomer peaks, with
+      retention rising exponentially with oligomer size. The latest peaks were broad and not all
+      oligomers eluted within more than 80 min. Retention of the oligomers about doubled for
+      each 25 C rise between 30 and 80 C, the reverse of usual reversed-phase behaviour.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: andersen2001separation, locator: "Section 3, Fig. 1C and caption of Fig. 1, Section 2.1 and 2.2 for materials and column."}
+
+  - id: int-poly-ethylene-oxide-101
+    stationary_phase: c18-silica
+    column: {product: Hypersil ODS, vendor: Hypersil, length_mm: 300, id_mm: 0.32, particle_um: 3, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 30}, {solvent: water, percent: 70}]
+    temperature_C: 30
+    regime: not_retained
+    observation: >-
+      At 30 C all PEG 1000 oligomers eluted together in under 15 min, almost unretained and
+      unresolved. The paper does not say whether the order was exclusion or critical, so the
+      regime is not_retained.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: andersen2001separation, locator: "Abstract and Section 3, Fig. 1A."}
+
+  - id: int-poly-ethylene-oxide-102
+    stationary_phase: c18-silica
+    column: {product: Phenomenex Luna RP-18, vendor: Phenomenex, length_mm: 30, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: methanol, percent: 79}, {solvent: water, percent: 21}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Functionality type separation of technical PEOs (PEG, octylphenoxy-PEO, C13/C15-PEO and a
+      mixture of seven end-group types) at the critical composition, where retention depends on
+      the end group and not on chain length. Particle size is printed as 3 mm (read as 3 µm).
+      The paper gives no temperature, and the flow rate of 3 mL/min is stated only for the
+      column in general. The critical point itself is attributed to earlier work.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch2003fast, locator: "Experimental Part (Columns, Mobile Phase, p. 105); Methods for High-Throughput HPLC pp. 106-107; Fig. 2 caption."}
+
+  - id: int-poly-ethylene-oxide-103
+    stationary_phase: c18-silica
+    column: {product: Onyx C18 (silica-based monolith), vendor: Phenomenex, length_mm: 100, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: acetone, percent: 90}, {solvent: water, percent: 10}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      The authors state that 90 % acetone in water is the critical adsorption point of PEG on
+      the C18 monolith, used for the LCCC separation of PEG 600 and lauric acid ethoxylates at 2
+      mL/min. The water share is the complement of the stated 90 % acetone, and the percentage
+      basis is not stated. Column temperature is not given. The column internal diameter is read
+      from a text where the multiplication sign was lost.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-03', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: trathnigg2010characterization, locator: "Section 2 for the column, Section 3 and Fig. 3 for the critical composition."}
+
+  - id: int-poly-ethylene-oxide-104
+    stationary_phase: c18-silica
+    column: {product: Chromolith HighResolution RP-18 endcapped, vendor: Merck, length_mm: 100, id_mm: 4.6, particle_um: null, pore_A: 150}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 50}, {solvent: water, percent: 50}]
+    temperature_C: null
+    regime: exclusion
+    molar_mass_range_kg_mol: [1.5, 50]
+    observation: >-
+      At 50/50 acetonitrile/water both mPEG and PEGdiol elute in size exclusion order on the
+      monolith, largest chains first. Column temperature is not stated in the main text
+      (Supporting Information only). Mn range 1.5 to 50 kg/mol is the span of the elution study
+      in Fig. 2. The mesopore size is 15 nm (150 A).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-03', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: brunzel2018fast, locator: "Section 3, first paragraph, and Fig. 2 (squares); Section 2 for the column."}
+
+  - id: int-poly-ethylene-oxide-105
+    stationary_phase: c18-silica
+    column: {product: Chromolith HighResolution RP-18 endcapped, vendor: Merck, length_mm: 100, id_mm: 4.6, particle_um: null, pore_A: 150}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 41}, {solvent: water, percent: 59}]
+    temperature_C: null
+    regime: adsorption
+    molar_mass_range_kg_mol: [10, 50]
+    observation: >-
+      At 41/59 acetonitrile/water larger PEGs elute clearly later than smaller ones, entering
+      the partition/adsorption regime above about 10 kg/mol. Below 10 kg/mol the paper describes
+      a transition region with little molar mass dependence; that part is not covered by the
+      range. Temperature not stated in the main text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-03', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: brunzel2018fast, locator: "Section 3, first paragraph, and Fig. 2 (diamonds)."}
+
+  - id: int-poly-ethylene-oxide-106
+    stationary_phase: c18-silica
+    column: {product: Chromolith HighResolution RP-18 endcapped, vendor: Merck, length_mm: 100, id_mm: 4.6, particle_um: null, pore_A: 150}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 40}, {solvent: water, percent: 60}]
+    temperature_C: null
+    regime: adsorption
+    molar_mass_range_kg_mol: [10, 50]
+    observation: >-
+      At 40/60 acetonitrile/water PEG elution above 10 kg/mol is determined by
+      molar-mass-dependent partition/adsorption of the backbone. Between about 1 and 10 kg/mol
+      mPEG elutes later than PEGdiol of similar molar mass, which is the basis of the diol
+      screening method. Flow 1 mL/min. Temperature not stated in the main text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-03', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: brunzel2018fast, locator: "Section 3, paragraphs 1 to 3; Fig. 2 (pentagons) and Fig. 3 caption."}

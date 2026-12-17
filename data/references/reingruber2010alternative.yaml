@@ -1,0 +1,19 @@
+id: reingruber2010alternative
+type: journal_article
+title: Alternative sample-introduction technique to avoid breakthrough in gradient-elution liquid chromatography
+  of polymers
+authors:
+- Reingruber, E.
+- Bedani, F.
+- Buchberger, W.
+- Schoenmakers, P.
+year: 2010
+container: Journal of Chromatography A
+volume: '1217'
+pages: 6595-6598
+doi: 10.1016/j.chroma.2010.07.073
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0451. Not entered: No behaviour records: the isocratic regime of PMMA on glass beads is not stated; the paper says only that retention results from precipitation and redissolution. Supporting information (Figure Sup-1, system scheme) is not available. The stationary phase type for glass beads is a placeholder."

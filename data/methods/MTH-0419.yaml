@@ -1,0 +1,123 @@
+id: MTH-0419
+title: Off-line 2D TGIC-SEC of linear and star polystyrenes, acetonitrile/THF on C18 silica then THF SEC
+summary: Mixtures of linear polystyrene standards and star polystyrenes (arm molar mass 10.5 to 42 kg/mol
+  at peak) are fractionated by temperature gradient interaction chromatography on a C18 silica column
+  in acetonitrile/THF. The collected fractions are re-injected on a high-resolution SEC column set in
+  THF. At equal TGIC elution volume linear and star chains have similar molar mass but different size,
+  so SEC splits them and the star fraction can be quantified.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Linear polystyrene standards and star-shaped polystyrene made by crosslinking living polystyrene
+    anions with divinylbenzene (arm molar mass at peak 4.8, 10.5, 22.5, 34 and 42 kg/mol, stars with Mn
+    79 to 680 kg/mol). TGIC retention follows total molar mass, not topology. The star elutes at larger
+    SEC elution volume than the linear chain of the same TGIC fraction. No molar mass range is given for
+    the method as a whole.
+goals:
+- branching_topology
+mode: two_dimensional
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: temperature_gradient
+    isocratic:
+      A: 48
+      B: 52
+  flow_mL_min: 0.2
+  temperature_C: null
+  temperature_program:
+  - time_min: 0
+    temperature_C: 20
+  - time_min: 10.5
+    temperature_C: 20
+  - time_min: 120.5
+    temperature_C: 32
+  - time_min: 130.5
+    temperature_C: 32
+  - time_min: 140.5
+    temperature_C: 57.5
+  dwell_volume_mL: null
+  notes: 'Programme as stated: 10.5 min isothermal at 20 C, linear rise over 110 min to 32 C, hold 10
+    min, then linear rise to 57.5 C within 10 min to elute everything. The cumulative times in the programme
+    are calculated from these durations. Fractions of 220 uL were collected (the results section says
+    250 uL). The earlier Fig. 3 caption (previous work, ref. 23) gives THF/AN 50/50 wt/wt at 0.1 mL/min,
+    which differs from the experimental section; the experimental values are entered.'
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PL-Gel mixed B, mixed C, mixed D
+    vendor: null
+    length_mm: 300
+    id_mm: 8
+    particle_um: null
+    pore_A: null
+    count: 3
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Fractions from the first dimension are evaporated, redissolved in THF and injected off-line.
+    Toluene was an internal flow marker. A column oven is listed but its temperature is not stated.
+modulation:
+  type: offline
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: Fraction collector, fractions of 220 uL, solvent evaporated, redissolved in THF in proportion
+    to fraction size.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: uv
+  settings: 'First dimension: filter photometer, wavelength not stated. SEC: Waters 486 at 254 nm.'
+- type: elsd
+  settings: Alltech 500, first dimension. Replaced by the fraction collector for fractionation.
+- type: ri
+  settings: Waters 410, SEC dimension, used for quantifying the star fraction.
+results:
+  elution_order: In each SEC chromatogram of a TGIC fraction the star elutes at higher elution volume
+    than the linear polystyrene.
+  observations: Separation of linear and star chains worked for arm molar masses up to 42 kg/mol. The
+    separation of the two SEC peaks grows with TGIC retention (rising molar mass and arm number). Star
+    fractions were estimated from relative peak volumes (RI), Table 3, within a few percent of the known
+    fractions.
+pitfalls: Small SEC elution-volume differences between branched and linear chains need a high-resolution
+  SEC set, so on-line coupling with a single column failed earlier for longer arms. UV overestimates the
+  star because of unreacted DVB double bonds, so RI was used for quantification.
+references:
+- key: gerber2005topological
+  locator: Section 2.2 for both dimensions and the temperature programme, Section 3 and Figs. 4 to 6 for
+    the results, Table 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

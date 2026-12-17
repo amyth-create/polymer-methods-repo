@@ -1,0 +1,80 @@
+id: MTH-0107
+title: Rapid molar mass separation of polystyrene standards by temperature gradient on a short C18 silica
+  column, CH2Cl2/CH3CN 57/43, 8 C/min
+summary: Seven polystyrene standards are separated within 4 minutes by raising the temperature of a 50
+  mm C18 silica column at 8 C per minute at constant dichloromethane/acetonitrile 57/43. The eluent is
+  preheated in a coil so that it follows the bath temperature. A slower rate of 2 C per minute gives better
+  resolution of high molar mass standards.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 5.1
+  - 632
+  behaviour: Elute in order of increasing molar mass as temperature rises, all within 4 min at 8 C/min;
+    the eight standards of Table 1 span 5.1 to 1800 kg/mol.
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18
+    vendor: null
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: 3
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: temperature_gradient
+    isocratic:
+      A: 57
+      B: 43
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'The paper gives the heating rate (8 C/min, and 2 C/min for the slower run) but the start and
+    end temperatures of the chromatograms are only in the figures. The 5 to 45 C range is the range over
+    which the eluent temperature was monitored in Fig. 1; the program here assumes the Fig. 2 run covers
+    that range and the time of 5 min is calculated by the extractor from 40 C divided by 8 C/min. This
+    needs a check against Fig. 2. The temperatures are those of the circulating bath fluid in the jackets.
+    The eluent passes a 440 cm preheating tube (about 2 mL) before the injector. A non-linear program
+    (Fig. 4) resolves the 1800 kg/mol standard in 6 min; it is shown only in the plot. The 50 mm column
+    was found best for speed and resolution; columns of 30, 100 and 250 mm were also tested (Table 2).
+    Flow rates 0.5 to 3 mL/min were tested (Figs. 6, 7). The temperature programme is not entered: the
+    text gives the heating rate of 8 C/min, and the start and end temperatures of the run are shown only
+    in the figures.'
+sample:
+  solvent: null
+  concentration_mg_mL: 0.3
+  injection_volume_uL: 5
+  dissolution: null
+detection:
+- type: uv
+  settings: 260 nm
+results:
+  elution_order: Increasing molar mass; all standards from 5.1 to 632 kg/mol elute within 4 min at 8 C/min.
+  observations: Resolution at 8 C/min is worse than at 2 C/min, mainly for high molar mass. Without eluent
+    preheating retention times are shorter, especially for high molar mass. The critical temperature of
+    PS in this system is 30.3 C.
+pitfalls: Faster heating lowers resolution of high molar mass standards. The eluent should be preheated
+  to be in thermal equilibrium with the column.
+references:
+- key: ryu2005rapid
+  locator: Abstract; Section 2; Section 3 and Figs. 1 to 3, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

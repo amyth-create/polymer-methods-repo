@@ -1,0 +1,91 @@
+id: MTH-0249
+title: HT-TGIC of polyethylene and ethylene/1-octene copolymers on porous graphitic carbon in 1,2,4-trichlorobenzene
+summary: Samples are adsorbed on a Hypercarb column during a slow cooling cycle from 160 to 35 degC and
+  desorbed during a heating cycle at 3 degC/min in pure 1,2,4-trichlorobenzene. Elution temperature falls
+  with rising 1-octene fraction and, below a critical chain length, with falling chain length. Binary
+  blends were also run under the same programme.
+analytes:
+- polymer: polyethylene
+  molar_mass_range_kg_mol:
+  - 0.97
+  - 97
+  behaviour: Homopolymers elute at the highest temperatures. Peak temperature does not depend significantly
+    on chain size above Mn of about 24 kg/mol and drops exponentially below a critical chain length. The
+    range is the Mn by high-temperature GPC (Table 1).
+- polymer: poly-ethylene-co-1-octene
+  molar_mass_range_kg_mol: null
+  behaviour: Five series with about 1.0, 2.6, 3.7 and higher mol% 1-octene (up to 13 mol%) elute at lower
+    temperatures and with broader profiles as 1-octene rises; within a series the same chain length effect
+    as for the homopolymer is seen. The Mn range is not entered because the cached text lost the tables
+    for the higher-octene series.
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: null
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-4-trichlorobenzene
+    elution: temperature_gradient
+    isocratic:
+      A: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  temperature_program:
+  - time_min: 0
+    temperature_C: 160
+  - time_min: 25
+    temperature_C: 35
+  - time_min: 33
+    temperature_C: 35
+  - time_min: 74.7
+    temperature_C: 160
+  dwell_volume_mL: null
+  notes: 'Times are calculated from the stated rates: cooling 160 to 35 degC at 5 degC/min is 25 min,
+    then 3 min stabilisation and 5 min at 0.5 mL/min (assumed held at 35 degC), then heating 35 to 160
+    degC at 3 degC/min is about 41.7 min. The injected sample first sat 10 min on the column for thermal
+    stabilisation. Flow was 0.02 mL/min during cooling, 0.5 mL/min during the 5 min wash and the heating
+    cycle (the 0.5 mL/min entered above), and 1 mL/min for the final purge. The column was installed in
+    a Polymer Char CEF unit.'
+sample:
+  solvent: 1-2-4-trichlorobenzene
+  concentration_mg_mL: 1
+  injection_volume_uL: 100
+  dissolution: Dissolved in 8 mL of the solvent at 160 degC for 60 min under shaking in the autosampler
+    before transfer to the loop.
+detection:
+- type: ir
+  settings: The paper calls it an on-line mass detector and names no type for the HT-TGIC runs. Infrared
+    is entered because the GPC section of the same unit uses an infrared detector.
+results:
+  elution_order: Longer ethylene sequences (lower 1-octene, longer chains) desorb at higher temperature.
+  observations: Peak temperature, mean temperature and standard deviation were tabulated per sample. The
+    authors attribute profile broadening below the critical chain length to axial dispersion and mention
+    a moderate size exclusion effect of the graphite support.
+pitfalls: Blends of components with similar 1-octene content but different chain length show co-adsorption
+  and co-desorption effects.
+references:
+- key: alkhazaal2016joint
+  locator: Section 2 (HT-TGIC procedure, Fig. 3), Tables 1 to 12 and Section 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - detection.0.type

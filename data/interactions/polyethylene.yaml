@@ -1,0 +1,627 @@
+polymer: polyethylene
+records:
+  - id: int-polyethylene-001
+    stationary_phase: porous-graphitic-carbon
+    column: null
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: full_retention
+    observation: >-
+      Linear polyethylene is fully adsorbed on the porous carbon-based stationary phase from 1-decanol at 160 C.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: "2026-11-18", extractor: "Claude, from the publisher abstract"}
+    references:
+      - {key: macko2009separation, locator: "Abstract. Full text not yet consulted."}
+
+  - id: int-polyethylene-002
+    stationary_phase: porous-graphitic-carbon
+    column: {id_mm: 4.6, length_mm: 100, particle_um: 5, pore_A: 300, product: Hypercarb, vendor: ThermoFisher Scientific}
+    mobile_phase:
+      basis: null
+      components: [{percent: 100, solvent: 1-2-4-trichlorobenzene}]
+    temperature_C: 160
+    regime: exclusion
+    molar_mass_range_kg_mol: [1.18, 145.5]
+    observation: >-
+      Six linear polyethylene standards elute in size exclusion order within a narrow band of
+      retention volume. The range entered is the peak molar mass of the lowest and highest
+      standard in Table 1. The running text describes the same series as 1 to 145.5 kg/mol
+      weight average. The authors call the size exclusion calibration poor and put it down to
+      the small dead volume of the column, which they give as 1.0 mL.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mekap2013liquid, locator: "Section 2.2 for the column and temperature. Section 3.1 and Fig. 1a for the regime. Table 1 for the standards."}
+
+  - id: int-polyethylene-003
+    stationary_phase: porous-graphitic-carbon
+    column: {id_mm: 4.6, length_mm: 100, particle_um: 5, pore_A: 300, product: Hypercarb, vendor: ThermoFisher Scientific}
+    mobile_phase:
+      basis: null
+      components: [{percent: 100, solvent: 1-2-dichlorobenzene}]
+    temperature_C: 160
+    regime: exclusion
+    molar_mass_range_kg_mol: [1.18, 145.5]
+    observation: >-
+      The polyethylene standards elute in size exclusion order, but at higher elution volume
+      than in 1,2,4-trichlorobenzene and with tailing peaks. The authors read both as a sign
+      that some adsorption on the graphite remains in this solvent. The range entered is the
+      peak molar mass of the lowest and highest standard in Table 1.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mekap2013liquid, locator: "Section 2.2 for the column and temperature. Section 3.1 and Fig. 1b for the regime. Table 1 for the standards."}
+
+  - id: int-polyethylene-004
+    stationary_phase: porous-graphitic-carbon
+    column: {id_mm: 4.6, length_mm: 100, particle_um: 5, pore_A: 300, product: Hypercarb, vendor: ThermoFisher Scientific}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 48.5, solvent: 1-2-4-trichlorobenzene}, {percent: 51.5, solvent: n-decane}]
+    temperature_C: 160
+    regime: critical
+    molar_mass_range_kg_mol: [1.18, 145.5]
+    observation: >-
+      Critical point of linear polyethylene from isocratic runs of the standards at stepwise
+      changed composition (plot of peak molar mass against elution volume). The authors state
+      that the true point lies between 48/52 and 48.5/51.5 and that the transition is too sharp
+      to narrow it further. They chose 48.5/51.5. Two check methods gave 49.2/50.8 (elution
+      composition of the 145.5 kg/mol standard in a 10 min gradient from n-decane, corrected for
+      delay and dead volume) and 48/52 (crossing point of retention against composition). The
+      running text prints the gradient result as 49.2/50.2, which does not sum to 100. Table 3
+      has 49.2/50.8. No loss of sample on the column was noticed, but no recovery figure is
+      given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mekap2013liquid, locator: "Section 2.2 for the column and temperature. Section 3.1, Fig. 3a and Fig. 6 for the critical composition. Section 3.2 and Table 3 for the check methods."}
+
+  - id: int-polyethylene-005
+    stationary_phase: porous-graphitic-carbon
+    column: {id_mm: 4.6, length_mm: 100, particle_um: 5, pore_A: 300, product: Hypercarb, vendor: ThermoFisher Scientific}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 90, solvent: 1-2-dichlorobenzene}, {percent: 10, solvent: 1-decanol}]
+    temperature_C: 160
+    regime: critical
+    molar_mass_range_kg_mol: [1.18, 145.5]
+    observation: >-
+      Critical point of linear polyethylene from isocratic runs of the standards at stepwise
+      changed composition. All standards elute at the same volume at this composition. The two
+      check methods gave 87/13 (gradient elution of the 145.5 kg/mol standard) and 88/12
+      (crossing point of retention against composition). No loss of sample on the column was
+      noticed, but no recovery figure is given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mekap2013liquid, locator: "Section 2.2 for the column and temperature. Section 3.1, Fig. 3b and Fig. 5 for the critical composition. Table 3 for the check methods."}
+
+  - id: int-polyethylene-006
+    stationary_phase: porous-graphitic-carbon
+    column: {id_mm: 4.6, length_mm: 100, particle_um: 5, pore_A: 300, product: Hypercarb, vendor: ThermoFisher Scientific}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 53, solvent: 1-2-4-trichlorobenzene}, {percent: 47, solvent: 1-decanol}]
+    temperature_C: 160
+    regime: critical
+    molar_mass_range_kg_mol: [1.18, 145.5]
+    observation: >-
+      Critical point of linear polyethylene from isocratic runs of the standards at stepwise
+      changed composition. The paper shows no chromatograms for this pair, only the plot of peak
+      molar mass against elution volume (Fig. 4) and the value in Table 3 and in the conclusion.
+      The two check methods gave 54.3/45.7 (gradient elution of the 145.5 kg/mol standard) and
+      53.5/46.5 (crossing point of retention against composition).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mekap2013liquid, locator: "Section 2.2 for the column and temperature. Fig. 4, Table 3 and Section 4 for the critical composition."}
+
+  - id: int-polyethylene-007
+    stationary_phase: porous-graphitic-carbon
+    column: {id_mm: 4.6, length_mm: 100, particle_um: 5, pore_A: 300, product: Hypercarb, vendor: ThermoFisher Scientific}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 80, solvent: 1-2-dichlorobenzene}, {percent: 20, solvent: n-decane}]
+      percent_is_approximate: true
+    temperature_C: 160
+    regime: critical
+    molar_mass_range_kg_mol: [1.18, 145.5]
+    observation: >-
+      Critical point of linear polyethylene from isocratic runs of the standards at stepwise
+      changed composition. The paper contradicts itself on this pair. Table 3 gives 80/20, and
+      the two check methods in the same table gave 81.7/18.3 and 79.5/20.5. The conclusion gives
+      75/25. The value entered is the one from Table 3, because it agrees with the check
+      methods. No chromatograms are shown for this pair, only the plot of peak molar mass
+      against elution volume (Fig. 7).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mekap2013liquid, locator: "Section 2.2 for the column and temperature. Fig. 7 and Table 3 for the critical composition. Section 4 for the conflicting value."}
+
+  - id: int-polyethylene-008
+    stationary_phase: porous-graphitic-carbon
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 250, product: Hypercarb, vendor: ThermoFisher Scientific}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 20.5, solvent: 2-octanol}, {percent: 79.5, solvent: 1-2-dichlorobenzene}]
+    temperature_C: 160
+    regime: critical
+    observation: >-
+      Critical composition found by the recovery procedure with one linear polyethylene standard
+      of 181 kg/mol weight average and dispersity 1.59. It is the composition at which the
+      sample elutes as one peak and nothing follows in the purge with pure 1,2-dichlorobenzene.
+      Table 2 lists 21/79 and 21.5/78.5 from two older procedures for the same pair. No recovery
+      figure is given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhati2016estimation, locator: "Section 2.2 for the column, Section 3.3 with Fig. 4d and Table 2 for the composition and temperature."}
+
+  - id: int-polyethylene-009
+    stationary_phase: porous-graphitic-carbon
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 250, product: Hypercarb, vendor: ThermoFisher Scientific}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 52, solvent: n-decane}, {percent: 48, solvent: 1-2-4-trichlorobenzene}]
+    temperature_C: 160
+    regime: critical
+    observation: >-
+      Critical composition by the recovery procedure, given only as a value in Table 2. No
+      chromatograms are shown for this pair. Table 2 lists 51.5/48.5, 50.8/49.2 and 52/48 from
+      three older procedures, which are the values of the earlier polyethylene paper of the same
+      group. The table names only the column brand. The column dimensions entered are those of
+      the one column described in the experimental part, on the assumption that the new value
+      was measured on it.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhati2016estimation, locator: "Table 2 for the composition, column brand and temperature. Section 2.2 for the column dimensions."}
+
+  - id: int-polyethylene-010
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: full_retention
+    observation: >-
+      A polyethylene of 260 kg/mol is strongly adsorbed from 1-decanol on Hypercarb and is
+      eluted only later in the 1-decanol to TCB gradient, with an average retention volume of
+      5.80 mL. No run in pure 1-decanol alone is shown, so full retention is read from the
+      elution inside the gradient. The paper reports the 160 C oven temperature for the HPLC
+      system, taken here as the column temperature.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: liu2017chemical, locator: "Section 2.3 for column and temperature, Section 3 (discussion of Fig. 5), p. 3 of the cached text."}
+
+  - id: int-polyethylene-011
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: full_retention
+    observation: >-
+      Linear polyethylene (and ethylene-rich copolymer) is retained by selective adsorption on
+      the carbon column and is desorbed only when TCB enters through the gradient. The statement
+      concerns the 1-decanol part of the gradient system, not a separate isocratic run, so a
+      stronger eluent (TCB) was needed to recover it.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: cheruthazhekatt2013comprehensive, locator: "Section 3, discussion of the 90 C TREF fraction (Fig. 3g); column in Section 2.5.1."}
+
+  - id: int-polyethylene-012
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: full_retention
+    observation: >-
+      Linear polyethylene is held on the graphite column in pure 1-decanol and leaves only when
+      the gradient to trichlorobenzene is applied. The paper also says that PE below about 14
+      kg/mol shows a retention that depends on molar mass in the gradient. The temperature is
+      the one given for the whole 2D system.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ginzburg2011characterization, locator: "Section 2.1.1 for the column and temperature, Section 3 and Fig. 2 for the retention."}
+
+  - id: int-polyethylene-013
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo, length_mm: 100, id_mm: 2.1, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-2-4-trichlorobenzene, percent: 100}]
+    temperature_C: 140
+    regime: not_retained
+    observation: >-
+      A polyethylene standard (Mw 104 kg/mol) eluted isocratically in trichlorobenzene at the
+      void volume of the first-dimension column, 0.6 mL. The result is marked not shown. The 140
+      C is the temperature stated for all columns.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: lee2011development, locator: "Section 3.3.1 and Section 2.5."}
+
+  - id: int-polyethylene-014
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: full_retention
+    molar_mass_range_kg_mol: [2, 260]
+    observation: >-
+      Linear PE standards are fully retained from 1-decanol and desorb only in the gradient. In
+      the gradient the 2 kg/mol PE elutes before the 22 kg/mol and 260 kg/mol samples.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2009separationb, locator: "Section 3 and Fig. 1; Table 1; Section 2.3 for the standards."}
+
+  - id: int-polyethylene-015
+    stationary_phase: zeolite-sh-300
+    column: {product: Zeolite SH-300, vendor: Alsi-Penta, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: decalin, percent: 100}]
+    temperature_C: 140
+    regime: full_retention
+    molar_mass_range_kg_mol: [1.08, 500]
+    observation: >-
+      Linear polyethylene standards were fully retained on the zeolite SH-300 column from
+      decalin, so no PE peak appeared in the chromatograms while polypropylene eluted. A 500
+      kg/mol sample was also fully retained. The adsorbed PE was not removed by flushing with
+      cyclohexanone at 140 C. The range covers the standards (1.08 to 145 kg/mol) and the 500
+      kg/mol sample.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2003adsorption, locator: "Section 3, Fig. 1 and Table 1."}
+
+  - id: int-polyethylene-016
+    stationary_phase: zeolite-sh-300
+    column: {product: Zeolite SH-300, vendor: Alsi-Penta, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetralin, percent: 100}]
+    temperature_C: 140
+    regime: adsorption
+    observation: >-
+      Polyethylene was partially adsorbed on the SH-300 zeolite from tetralin (Fig. 3, Table 1),
+      less than from decalin. Elution order against molar mass is not described; the regime is
+      partial retention.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2003adsorption, locator: "Section 3, Fig. 3, Table 1."}
+
+  - id: int-polyethylene-017
+    stationary_phase: zeolite-sh-300
+    column: {product: Zeolite SH-300, vendor: Alsi-Penta, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-2-4-trichlorobenzene, percent: 100}]
+    temperature_C: 140
+    regime: adsorption
+    observation: >-
+      Partial adsorption of polyethylene on the SH-300 zeolite from 1,2,4-trichlorobenzene,
+      according to Table 1.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2003adsorption, locator: "Section 3 and Table 1."}
+
+  - id: int-polyethylene-018
+    stationary_phase: zeolite-sh-300
+    column: {product: Zeolite SH-300, vendor: Alsi-Penta, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: cyclohexanone, percent: 100}]
+    temperature_C: 140
+    regime: not_retained
+    observation: >-
+      Polyethylene eluted from every column with cyclohexanone; on SH-300 it came at constant
+      elution volume. The paper does not say whether the order is exclusion or critical.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2003adsorption, locator: "Section 3 and Table 1."}
+
+  - id: int-polyethylene-019
+    stationary_phase: zeolite-sh-300
+    column: {product: Zeolite SH-300, vendor: Alsi-Penta, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-ethyl-1-hexanol, percent: 100}]
+    temperature_C: 140
+    regime: not_retained
+    observation: >-
+      Polyethylene eluted from SH-300 with 2-ethyl-1-hexanol. Because of its poor solubility the
+      sample was injected in cyclohexanone, not in the eluent (Table 1 asterisk).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2003adsorption, locator: "Section 2.2, Section 3 and Table 1."}
+
+  - id: int-polyethylene-020
+    stationary_phase: silicalite
+    column: {product: Silicalite, vendor: Alsi-Penta Zeolithe GmbH, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: decalin, percent: 100}]
+    temperature_C: 140
+    regime: adsorption
+    observation: >-
+      Polyethylene was partially adsorbed on silicalite from decalin: peak heights rose with
+      molar mass, and injections made without a column gave nearly equal peak heights, so the
+      lower height with the column is adsorption. Less pronounced than on SH-300.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2003adsorption, locator: "Section 3, Fig. 2, Table 1."}
+
+  - id: int-polyethylene-021
+    stationary_phase: silicalite
+    column: {product: Silicalite, vendor: Alsi-Penta Zeolithe GmbH, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetralin, percent: 100}]
+    temperature_C: 140
+    regime: not_retained
+    observation: >-
+      Table 1 lists polyethylene as eluted on silicalite with this eluent. The paper does not
+      say whether the order is exclusion or critical.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2003adsorption, locator: "Table 1."}
+
+  - id: int-polyethylene-022
+    stationary_phase: silicalite
+    column: {product: Silicalite, vendor: Alsi-Penta Zeolithe GmbH, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-2-4-trichlorobenzene, percent: 100}]
+    temperature_C: 140
+    regime: not_retained
+    observation: >-
+      Table 1 lists polyethylene as eluted on silicalite with this eluent. The paper does not
+      say whether the order is exclusion or critical.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2003adsorption, locator: "Table 1."}
+
+  - id: int-polyethylene-023
+    stationary_phase: silicalite
+    column: {product: Silicalite, vendor: Alsi-Penta Zeolithe GmbH, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: cyclohexanone, percent: 100}]
+    temperature_C: 140
+    regime: not_retained
+    observation: >-
+      Polyethylene eluted from silicalite with cyclohexanone at constant elution volume.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2003adsorption, locator: "Section 3 and Table 1."}
+
+  - id: int-polyethylene-024
+    stationary_phase: silicalite
+    column: {product: Silicalite, vendor: Alsi-Penta Zeolithe GmbH, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-ethyl-1-hexanol, percent: 100}]
+    temperature_C: 140
+    regime: not_retained
+    observation: >-
+      Polyethylene eluted from silicalite with 2-ethyl-1-hexanol; the sample was injected in
+      cyclohexanone.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2003adsorption, locator: "Section 2.2, Section 3 and Table 1."}
+
+  - id: int-polyethylene-025
+    stationary_phase: zeolite-cbv-780
+    column: {product: USY CBV-780, vendor: Zeolyst Int., length_mm: 50, id_mm: 4.6, particle_um: 0.5, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: decalin, percent: 100}]
+    temperature_C: 140
+    regime: adsorption
+    observation: >-
+      On the mesoporous CBV-780 zeolite polyethylene came out as in size exclusion mode, but
+      peak heights rose with molar mass, which the authors read as a small extent of adsorptive
+      retention in decalin.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2003adsorption, locator: "Section 3, Fig. 4, Table 1."}
+
+  - id: int-polyethylene-026
+    stationary_phase: zeolite-cbv-780
+    column: {product: USY CBV-780, vendor: Zeolyst Int., length_mm: 50, id_mm: 4.6, particle_um: 0.5, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetralin, percent: 100}]
+    temperature_C: 140
+    regime: not_retained
+    observation: >-
+      Table 1 lists polyethylene as eluted from the CBV-780 column with this eluent; elution
+      volumes fell gradually with molar mass in the cases where PE eluted from this column, but
+      the paper does not label the mode for this eluent.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2003adsorption, locator: "Section 3 and Table 1."}
+
+  - id: int-polyethylene-027
+    stationary_phase: zeolite-cbv-780
+    column: {product: USY CBV-780, vendor: Zeolyst Int., length_mm: 50, id_mm: 4.6, particle_um: 0.5, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-2-4-trichlorobenzene, percent: 100}]
+    temperature_C: 140
+    regime: not_retained
+    observation: >-
+      Table 1 lists polyethylene as eluted from the CBV-780 column with this eluent; elution
+      volumes fell gradually with molar mass in the cases where PE eluted from this column, but
+      the paper does not label the mode for this eluent.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2003adsorption, locator: "Section 3 and Table 1."}
+
+  - id: int-polyethylene-028
+    stationary_phase: zeolite-cbv-780
+    column: {product: USY CBV-780, vendor: Zeolyst Int., length_mm: 50, id_mm: 4.6, particle_um: 0.5, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: cyclohexanone, percent: 100}]
+    temperature_C: 140
+    regime: not_retained
+    observation: >-
+      Table 1 lists polyethylene as eluted from the CBV-780 column with this eluent; elution
+      volumes fell gradually with molar mass in the cases where PE eluted from this column, but
+      the paper does not label the mode for this eluent.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2003adsorption, locator: "Section 3 and Table 1."}
+
+  - id: int-polyethylene-029
+    stationary_phase: zeolite-cbv-780
+    column: {product: USY CBV-780, vendor: Zeolyst Int., length_mm: 50, id_mm: 4.6, particle_um: 0.5, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-ethyl-1-hexanol, percent: 100}]
+    temperature_C: 140
+    regime: not_retained
+    observation: >-
+      Table 1 lists polyethylene as eluted from the CBV-780 column with this eluent; elution
+      volumes fell gradually with molar mass in the cases where PE eluted from this column, but
+      the paper does not label the mode for this eluent. The sample was injected in
+      cyclohexanone.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2003adsorption, locator: "Section 3 and Table 1."}
+
+  - id: int-polyethylene-030
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 500, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: ethylene-glycol-monobutyl-ether, percent: 100}]
+    temperature_C: 140
+    regime: precipitation
+    observation: >-
+      With n-decanol as sample solvent, PE is precipitated on the column in the starting eluent
+      and is released only by the TCB gradient (precipitation-redissolution), with no
+      breakthrough peak. The authors state complete retention above roughly 40 to 50 kg/mol for
+      narrow standards (33.5 kg/mol was partly eluted early, 77 kg/mol retained).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: heinz2005high, locator: "Section 3.1 (Fig. 2B) and Section 3.3 (Fig. 5)."}
+
+  - id: int-polyethylene-031
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 500, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: ethylene-glycol-monobutyl-ether, percent: 100}]
+    temperature_C: 140
+    regime: exclusion
+    molar_mass_range_kg_mol: [1.1, 1.1]
+    observation: >-
+      A PE standard of Mp 1.1 kg/mol is soluble in the ethylene glycol monobutyl ether eluent
+      and elutes at 2.2 mL in size exclusion mode, so no precipitation-redissolution occurs for
+      it.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: heinz2005high, locator: "Section 3.3 and Fig. 5A."}
+
+  - id: int-polyethylene-032
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Fisher Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 200}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: full_retention
+    molar_mass_range_kg_mol: [1, 100]
+    observation: >-
+      Linear polyethylene standards of 1 to 100 kg/mol are fully adsorbed on the carbon column
+      from 1-decanol, with no peak until the gradient to trichlorobenzene is applied. The sample
+      was dissolved in 1-decanol and injected at the same temperature. The cached text prints
+      the temperature as 160C without the degree sign.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2011characterization, locator: "Experimental; Interactive liquid chromatography of PE and iPP; Fig. 1b; Conclusions."}
+
+  - id: int-polyethylene-033
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Fisher Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 200}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-ethyl-1-hexanol, percent: 100}]
+    temperature_C: 160
+    regime: full_retention
+    molar_mass_range_kg_mol: [1, 100]
+    observation: >-
+      The conclusions state that linear polyethylene of 1 to 100 kg/mol is fully retained on the
+      column when flushed with 1-decanol or 2-ethyl-1-hexanol at 160 degrees, and elutes only
+      with the gradient to trichlorobenzene. No separate polyethylene chromatogram in
+      2-ethyl-1-hexanol is described apart from this statement.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2011characterization, locator: "Conclusions; Fig. 5 for the copolymers in this eluent."}

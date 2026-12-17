@@ -1,0 +1,81 @@
+id: MTH-0203
+title: HT-SGIC of heterophasic ethylene-propylene copolymers, 1-decanol to TCB gradient on porous graphitic
+  carbon
+summary: Isotactic PP and ethylene-propylene copolymer chains of heterophasic copolymers are separated
+  on a Hypercarb column with a short linear gradient from 1-decanol to 1,2,4-trichlorobenzene. PP elutes
+  mostly unretained while copolymer chains are retained by the length of their ethylene sequences. The
+  same system was used for bulk samples and for preparative molar mass fractions.
+analytes:
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Mostly unretained, eluting in SEC mode; a smaller part is weakly retained just after the
+    gradient starts.
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: Retained, later elution with longer ethylene sequences (higher ethylene content).
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Gradient of 10 min is the 1D mode used for the bulk samples and fractions. The column temperature
+    is not stated; the text only mentions two ovens. The 2D mode (HT-2D-LC) used a 100 min gradient at
+    0.05 mL/min coupled to an online HT-SEC dimension whose column is not described in the text.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: Concentration 1.0 to 1.2 mg/mL in 1D analyses; the dissolution procedure for SGIC is not
+    stated.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, gas flow 1.5 L/min, nebulizer 160 °C, evaporator 270 °C
+results:
+  elution_order: iPP unretained (1.0 to 1.6 mL) and weakly retained iPP (about 3.0 mL), then ethylene-propylene
+    copolymers from about 3.2 mL, ethylene-rich chains latest.
+  observations: Visbreaking reduced the retained iPP peak and changed the copolymer peaks; ELSD response
+    differs between PP and EP copolymers.
+pitfalls: Longer gradients spread small components over a large elution volume and make them hard to detect,
+  according to the authors.
+references:
+- key: magagula2020heterophasic
+  locator: Section 2.5; Section 3.1, Fig. 3; Section 3.2, Fig. 9.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

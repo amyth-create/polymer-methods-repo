@@ -1,0 +1,136 @@
+polymer: poly-caprolactone
+records:
+  - id: int-poly-caprolactone-001
+    stationary_phase: diol-silica
+    column: {product: Nucleosil 100-5 OH, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: acetone, percent: 77.01}, {solvent: water, percent: 22.99}]
+    temperature_C: 25.0
+    regime: exclusion
+    observation: >-
+      At the critical composition of the PEG block, poly(caprolactone) elutes in size exclusion
+      mode on the diol silica column. This lets the length of the caprolactone block of the
+      copolymer be read and unreacted PEG be identified. The paper gives no molar mass range for
+      this statement.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ahmed2009characterization, locator: "Section 4 (Fig. 3), Section 5."}
+
+  - id: int-poly-caprolactone-002
+    stationary_phase: poly-divinylbenzene
+    column: {product: Jordi Gel DVB 500 RP, vendor: Jordi, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 500}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 80.98}, {solvent: water, percent: 19.02}]
+    temperature_C: 25.0
+    regime: critical
+    observation: >-
+      Caprolactone methyl ester homopolymers of different degrees of polymerization elute
+      together at 2.8 mL, after the solvent peak at 2.3 mL, which marks the critical point for
+      the caprolactone unit on this poly(divinylbenzene) column. The caption wording gives 80.98
+      percent THF; the water content is the remainder. Molar masses are not stated in the text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ahmed2009characterization, locator: "Section 4, Fig. 5 and Fig. 6; Section 3.4 for the column."}
+
+  - id: int-poly-caprolactone-003
+    stationary_phase: c18-silica
+    column: {product: Spherisorb ODS2 (semipreparative), vendor: PhaseSep, length_mm: null, id_mm: null, particle_um: 5, pore_A: 80}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 80.48}, {solvent: water, percent: 19.52}]
+    temperature_C: 25
+    regime: critical
+    observation: >-
+      Critical point of the caprolactone unit on a semipreparative octadecyl silica column, used
+      to fractionate an EO-CL block copolymer before MALDI-TOF-MS. The column size is given as
+      25 by 300 mm in an order the text does not label, so length and diameter are left empty.
+      Resolution is poorer than on the analytical column.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ahmed2009characterization, locator: "Section 3.4 (preparative chromatography), Section 4, Fig. 15."}
+
+  - id: int-poly-caprolactone-004
+    stationary_phase: diol-silica
+    column: {product: LiChrosorb DIOL, vendor: null, length_mm: 250, id_mm: null, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 80}, {solvent: diethyl-ether, percent: 20}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Conditions under which commercial oligo(caprolactone) diols and triols were separated by
+      functionality (non-functional, cyclic, monol, diol, triol species) in the critical mode.
+      The abstract gives no molar masses, flow rate or chromatogram details for this separation,
+      and the solvent order in the ratio is as printed (THF first).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: vandamme1995microcolumn, locator: "Page 274, section Conventional LC."}
+
+  - id: int-poly-caprolactone-005
+    stationary_phase: c18-silica
+    column: {product: Jupitor RP octadecyl, vendor: null, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 85}, {solvent: tetrahydrofuran, percent: 15}]
+      additives: [{name: triethylamine, amount: '1 part in ACN/THF/TEA 85:15:1 v/v, stated as 1.0 %'}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      New critical point of PCL in an organic eluent, found between an exclusion composition and
+      an interaction composition using PCL 2K and 10K. Triethylamine is added to suppress
+      ether-silanol interaction. PEG elutes earlier in exclusion mode at this composition.
+      Column temperature and flow rate are not given in the main text; the details are in the
+      Supporting Information.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: irfan2018chromatographic, locator: "Results and discussion, p. 3355, Fig. 2C caption."}
+
+  - id: int-poly-caprolactone-006
+    stationary_phase: c18-silica
+    column: {product: Jupitor RP octadecyl, vendor: null, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 80}, {solvent: tetrahydrofuran, percent: 20}]
+      additives: [{name: triethylamine, amount: '1 part in ACN/THF/TEA 80:20:1 v/v'}]
+    temperature_C: null
+    regime: exclusion
+    molar_mass_range_kg_mol: [2, 10]
+    observation: >-
+      PCL of 10K eluted before PCL of 2K in this eluent, a size exclusion order. Only the two
+      molar masses are given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: irfan2018chromatographic, locator: "Results and discussion, p. 3355, Fig. 2A caption."}
+
+  - id: int-poly-caprolactone-007
+    stationary_phase: c18-silica
+    column: {product: Jupitor RP octadecyl, vendor: null, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 90}, {solvent: tetrahydrofuran, percent: 10}]
+      additives: [{name: triethylamine, amount: '1 part in ACN/THF/TEA 90:10:1 v/v'}]
+    temperature_C: null
+    regime: adsorption
+    molar_mass_range_kg_mol: [2, 10]
+    observation: >-
+      With 10 percent more acetonitrile PCL of 10K eluted after PCL of 2K, the interaction
+      order.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: irfan2018chromatographic, locator: "Results and discussion, p. 3355, Fig. 2B caption."}

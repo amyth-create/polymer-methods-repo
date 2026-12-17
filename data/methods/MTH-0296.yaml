@@ -1,0 +1,84 @@
+id: MTH-0296
+title: Gradient elution of PS, PMMA and styrene-MMA copolymers at critical adsorption, acetonitrile to
+  THF on C18 silica
+summary: Same sample set on a C18 column with a 10 min acetonitrile to THF gradient. PS blocks are the
+  stronger retained part here, so retention of block copolymers rises with PS block length.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes at its critical composition.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes at its critical composition.
+- polymer: poly-styrene-co-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes at an intermediate critical composition, before the block copolymers.
+- polymer: polystyrene-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 124
+  - 407
+  behaviour: No critical point; elutes between homopolymer points, closer to PS for the higher molar mass.
+goals:
+- chemical_composition_distribution
+- block_copolymer_analysis
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Nova-Pak
+    vendor: Waters
+    length_mm: 300
+    id_mm: 3.9
+    particle_um: 4
+    pore_A: 60
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: 0.6
+  notes: Ten minutes of conditioning in 100% acetonitrile preceded the gradient. Temperature, particle
+    size and injection volume have garbled units in the cached text.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 1
+  injection_volume_uL: 10
+  dissolution: Non-stabilised THF.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebulizer 50 C, evaporator 84 C, nitrogen 1.25 L/min
+results:
+  elution_order: Statistical copolymer before block copolymers.
+  observations: Fig. 5 chromatograms.
+pitfalls: null
+references:
+- key: brun2010characterization
+  locator: Section 2.2, Fig. 2, Fig. 5, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

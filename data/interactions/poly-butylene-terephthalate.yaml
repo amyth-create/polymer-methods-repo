@@ -1,0 +1,19 @@
+polymer: poly-butylene-terephthalate
+records:
+  - id: int-poly-butylene-terephthalate-001
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: hexafluoroisopropanol, percent: 2}, {solvent: chloroform, percent: 96}, {solvent: n-n-dimethylformamide, percent: 2}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Without a barrier PBT elutes in the exclusion mode from bare silica in the three-component
+      eluent. PBT precipitates slowly when DMF exceeds 1.25 wt%, so runs with 2 wt% DMF used
+      freshly dissolved samples and stayed under about 60 min. Same composition note as for PET.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: siskova2012liquid, locator: "Section 3.1 and Fig. 1 caption; Section 2.3 for the precipitation statement."}

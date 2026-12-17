@@ -1,0 +1,90 @@
+id: MTH-0277
+title: Gradient separation of PMMA-PBMA random and block copolymers on silica, THF in n-heptane
+summary: Random and block methyl methacrylate / butyl methacrylate copolymers are eluted with a linear
+  THF gradient in n-heptane on a 50 A pore silica column, and the elution composition is compared with
+  homopolymer standards. In normal-phase mode retention rises with PMMA content and random and block copolymers
+  elute in the same region.
+analytes:
+- polymer: poly-methyl-methacrylate-co-n-butyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 42.7
+  - 725.9
+  behaviour: Random copolymers (15 to 97 mol% PMMA) elute at higher THF content as PMMA content rises.
+    Range is the SEC Mw of the copolymers in Table 1.
+- polymer: poly-methyl-methacrylate-block-poly-butyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 24.8
+  - 27.2
+  behaviour: Block copolymers (66 to 79 % PMMA) elute before random copolymers of similar composition.
+    Range is the SEC Mw in Table 1.
+goals:
+- chemical_composition_distribution
+- block_copolymer_analysis
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil-Silica, 50 A
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 7
+    pore_A: 50
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-heptane
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 5
+        B: 95
+    - time_min: 45
+      percent:
+        A: 95
+        B: 5
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The gradient is 5 to 95 % THF in n-heptane, run with durations of 20, 45 and 60 min; the 45 min
+    gradient is the one used in the summary figure and is entered here, assuming a linear profile (the
+    paper says only "different slopes"). Flow rate and column temperature are not stated. Experimental
+    part gives 250 x 4.6 mm for the Nucleosil columns, but the Fig. 3 caption says 150 mm x 4.6 mm; the
+    experimental value is entered. The same gradient was also run on 300 A Nucleosil, 60 A LiChrospher
+    (5 um, 150 x 3.2 mm) and a non-porous Micra silica column (1.5 um, 33 x 4.6 mm).
+sample:
+  solvent: chloroform
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: dad
+  settings: Waters 996 photodiode-array detector, wavelength not stated.
+- type: elsd
+  settings: PL-ELS 1000, settings not stated.
+results:
+  elution_order: In NP mode random and block copolymers elute in the same region; elution composition
+    rises with PMMA content.
+  observations: Pore size has little effect on elution composition of copolymers on the 300 and 50 A columns;
+    columns from different suppliers differ more. The non-porous silica column shows almost no selectivity
+    with composition.
+pitfalls: Exclusion effects appear when pores are smaller than the polymer, and on a non-porous column
+  large injection volumes broaden the peaks of high molar mass samples.
+references:
+- key: vanhulst2006influence
+  locator: Sections 2.2, 2.3 and 3.2, Figs. 3 and 5, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

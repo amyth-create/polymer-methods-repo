@@ -1,0 +1,17 @@
+id: ryu2005rapid
+type: journal_article
+title: Rapid molecular weight analysis of polymers by temperature gradient interaction chromatography
+authors:
+- Ryu, J.
+- Park, S.
+- Chang, T.
+year: 2005
+container: Journal of Chromatography A
+volume: '1075'
+pages: 145-150
+doi: 10.1016/j.chroma.2005.04.012
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0107, int-polystyrene-047. Not entered: Retention times for four column lengths are in Table 2 but are not entered as separate methods; the non-linear temperature program of Fig. 4 and the temperature programs of Figs. 5 and 6 are shown only in plots. The abstract gives the PS range as 5 to 648 kg/mol while the text says 5.1 to 632 kg/mol."

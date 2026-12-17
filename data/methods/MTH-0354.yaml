@@ -1,0 +1,75 @@
+id: MTH-0354
+title: LCCC of PEO-b-PS co-oligomers at the PEO critical point, methanol/water with LiCl on octadecyl-silica,
+  ESI-MS/MS
+summary: A PEO-b-PS block copolymer is run at the critical point of its PEO block on octadecyl-silica,
+  so that co-oligomers separate by the number of styrene units. The eluent carries LiCl for lithium cationisation,
+  and the effluent is split to the electrospray mass spectrometer for MS and MS/MS.
+analytes:
+- polymer: polystyrene-block-poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Co-oligomers elute by PS block size, later with more styrene units, regardless of PEO length.
+goals:
+- block_copolymer_analysis
+- oligomer_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Equisil
+    vendor: C.I.L. Cluzeau
+    length_mm: 150
+    id_mm: 4
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    additives:
+    - name: LiCl
+      amount: 1 mM
+    elution: isocratic
+    isocratic:
+      A: 88.8
+      B: 11.2
+  flow_mL_min: 1
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Effluent split to 50 uL/min (printed as "mL") before the ESI source with a zero-dead-volume tee.
+    Critical composition was set with hydroxyl-terminated PEG standards.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: PEG standards were dissolved in methanol and diluted with the mobile phase; the preparation
+    of the copolymer sample is not stated.
+detection:
+- type: ms
+  settings: QStar Elite Q-TOF, ESI positive, capillary 5500 V, cone 80 V; MS/MS by CID with 20 eV collision
+    energy for PEO11-b-PS4
+results:
+  elution_order: Residual PEO-acrylate first, then co-oligomers with 1 to 7 styrene units in rising order.
+  observations: Seven peaks were seen. Mass spectra of each peak show a single PEO-like distribution of
+    doubly lithiated ions. The PS block size follows from retention and from styrene losses in MS/MS.
+pitfalls: PEGs above 4 kg/mol drift into adsorption, so the point holds only for short PEO blocks. Salt
+  in the eluent may shift the critical point. Copolymers with eight styrene units were not detected.
+references:
+- key: girod2008line
+  locator: Experimental, Liquid chromatography at critical conditions; Results pp. 3769-3772, Figs. 1-3,
+    Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

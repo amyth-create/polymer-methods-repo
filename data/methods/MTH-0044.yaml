@@ -1,0 +1,77 @@
+id: MTH-0044
+title: Estimating the critical composition of PMMA by linear toluene to THF gradient, then isocratic check,
+  on bare silica
+summary: A high molar mass PMMA standard is run in linear gradients from toluene to THF on Nucleosil bare
+  silica and its composition at elution is calculated from the elution volume. This composition is close
+  to, and slightly below, the critical one, and is then verified by isocratic runs at that and slightly
+  stronger composition.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 1.21
+  - 700
+  behaviour: Above about 200 kg/mol the PMMA elutes at nearly the same composition, about 37 % THF, irrespective
+    of molar mass.
+goals:
+- molar_mass_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil bare silica
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.0
+    particle_um: 7
+    pore_A: 1000
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: toluene
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 20
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: The 20 min gradient is that of Fig. 1; Table 1 lists 10, 20 and 40 min gradients. The dwell volume
+    was measured but its value is not given.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: Concentrations 1 to 2 g/l; solvent not stated.
+detection:
+- type: elsd
+  settings: Polymer Laboratories ELS 1000
+results:
+  elution_order: Higher molar mass PMMA elutes later; above about 200 kg/mol retention is nearly independent
+    of molar mass.
+  observations: Gradient estimate 37.00 % THF against 37.20 % found isocratically. Steeper gradients raise
+    the composition at elution for low molar mass standards.
+pitfalls: The composition at elution is a lower bound of the critical composition. PMMA of 700 kg/mol
+  does not elute isocratically at 36 % THF.
+references:
+- key: bashir2005fast
+  locator: Sections 2.2, 2.3 and 3, Fig. 1, Fig. 2, Fig. 3, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

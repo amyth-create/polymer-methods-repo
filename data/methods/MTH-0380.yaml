@@ -1,0 +1,76 @@
+id: MTH-0380
+title: Isocratic RPLC of fatty alcohol ethoxylate Brij 30 on C18, acetonitrile/water 70:30, temperature
+  series
+summary: Brij 30 is run isocratically on a C18 column in acetonitrile/water 70:30 at several column temperatures.
+  The three alkyl homologues (C10, C12, C14) separate as peak envelopes, each containing the ethoxymers,
+  and within an alkyl length the species with more ethylene oxide units elute first. Peaks were assigned
+  by MALDI-TOF mass spectrometry.
+analytes:
+- polymer: fatty-alcohol-ethoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: Alkyl homologues elute C10, C12, C14; within each, longer ethylene oxide blocks elute earlier
+    (inverted order). Retention of long-EO species rises with temperature while that of short-EO species
+    falls.
+goals:
+- oligomer_separation
+- end_group_functionality
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Luna
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 70
+      B: 30
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Column temperature was varied with a circulating bath. The text names 15 and 40 degrees C for
+    chromatograms in Fig. 1 and 25 degrees C for Fig. 5; the full set of temperatures is not listed in
+    the text, so no single value is entered.
+sample:
+  solvent: null
+  concentration_mg_mL: 10.0
+  injection_volume_uL: 100
+  dissolution: Dissolved in the mobile phase.
+detection:
+- type: ri
+  settings: Shodex RI-71
+- type: ms
+  settings: Offline MALDI-TOF (Bruker REFLEX III), silica gel matrix, for peak assignment.
+results:
+  elution_order: Alkyl chain C10 first, then C12, then C14; within each alkyl length, high ethylene oxide
+    number first.
+  observations: Resolution by ethoxy number is better at low temperature, but the peak spacing then makes
+    the alkyl envelopes overlap. At higher temperature the ethoxy resolution drops and the alkyl resolution
+    improves. The fatty alcohols without EO units show linear van't Hoff plots, while the ethoxylates
+    give curved ones.
+pitfalls: The elution order within an alkyl homologue is inverted relative to the usual reversed-phase
+  expectation, and the retention of individual peaks does not change monotonically with temperature.
+references:
+- key: cho2003retentionb
+  locator: Section 2 for the column and conditions, Section 3 and Fig. 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

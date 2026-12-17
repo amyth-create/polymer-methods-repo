@@ -1,0 +1,72 @@
+id: MTH-0324
+title: Blends of protonated and deuterated polystyrene at critical conditions of h-PS, THF/acetonitrile
+  49.5:50.5 on C18
+summary: The critical composition of protonated polystyrene on a Nucleosil C18 column is used so that
+  h-PS elutes independent of molar mass while d-PS elutes in size exclusion order, earlier. Separation
+  improves with molar mass; the higher molar mass blends are nearly baseline separated.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 10.21
+  - 38.64
+  behaviour: Elutes last, at critical conditions.
+- polymer: deuterated-polystyrene
+  molar_mass_range_kg_mol:
+  - 15.9
+  - 49
+  behaviour: Elutes first in SEC mode; shoulder only for the low molar mass blends.
+goals:
+- blend_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18 300Å
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: isocratic
+    isocratic:
+      A: 49.5
+      B: 50.5
+  flow_mL_min: 0.5
+  temperature_C: 31.5
+  dwell_volume_mL: null
+  notes: Instrument 1 (Waters Alliance 2690). The mobile phase was pre-mixed by volume.
+sample:
+  solvent: null
+  concentration_mg_mL: 2
+  injection_volume_uL: 50
+  dissolution: Each component 2 mg/mL, dissolved in the mobile phase composition.
+detection:
+- type: elsd
+  settings: Polymer Laboratories ELS 1000; nebulisation 40 C, evaporation 90 C, nitrogen 1.0 SLM
+results:
+  elution_order: d-PS first (SEC mode), h-PS last (critical).
+  observations: Blends 1 and 2 (low molar mass) show only a shoulder; blends 3 and 4 are very good to
+    nearly baseline separated.
+pitfalls: Isotope-based separation at the critical point of h-PS is poor when both components have low
+  molar mass.
+references:
+- key: sinha2012comprehensive
+  locator: Sections 2.3 and 3.2, Table 1, Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

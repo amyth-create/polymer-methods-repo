@@ -1,0 +1,91 @@
+id: MTH-0147
+title: Poly(vinyl acetate) molar mass separation by precipitation/redissolution, THF in hexane gradient
+  on a monolithic PS-DVB column
+summary: Broad secondary poly(vinyl acetate) standards are eluted by molar mass with a 5 min four-step
+  gradient of THF in n-hexane. Methanol dissolves PVAc and cannot serve as precipitant, so THF/water and
+  dichloromethane/n-hexane were also found to work.
+analytes:
+- polymer: poly-vinyl-acetate
+  molar_mass_range_kg_mol:
+  - 12.8
+  - 500
+  behaviour: Broad secondary standards injected individually; molar mass dependent elution, more sensitive
+    to molar mass than SEC.
+goals:
+- molar_mass_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: ps-dvb
+    product: Macroporous poly(styrene-co-divinylbenzene) monolith
+    vendor: null
+    length_mm: 50
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-hexane
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 0
+        B: 100
+    - time_min: 1
+      percent:
+        A: 46
+        B: 54
+    - time_min: 2.2
+      percent:
+        A: 60
+        B: 40
+    - time_min: 4
+      percent:
+        A: 67
+        B: 33
+    - time_min: 5
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Gradient steps 0 to 46 percent THF in 1 min, 46 to 60 in 1.2, 60 to 67 in 1.8 and 67 to 100 in
+    1 min (5 min); cumulative times computed from the durations. Basis and temperature not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: 5
+  injection_volume_uL: 10
+  dissolution: 5 mg/mL; the sample solvent is not stated for this figure. The volume is printed as 10
+    mL with the micro sign lost; entered as 10 µL.
+detection:
+- type: elsd
+  settings: Polymer Laboratories 950 EMD
+results:
+  elution_order: Increasing molar mass.
+  observations: The caption lists molar masses 12,800, 83,000, 12,900 and 500,000 for peaks 1 to 4; the
+    third value looks like a misprint and is not used for the range beyond its being inside 12.8 to 500
+    kg/mol.
+pitfalls: Unlike polystyrene and PMMA, the PVAc separation cannot be accelerated by raising the flow rate
+  or steepening the gradient without quickly losing selectivity.
+references:
+- key: jano2000rapid
+  locator: Results and Discussion, Poly(vinyl acetate); Fig. 10.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.injection_volume_uL
+  - analytes.0.molar_mass_range_kg_mol

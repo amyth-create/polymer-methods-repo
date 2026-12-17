@@ -1,0 +1,16 @@
+id: chiantore1999precipitation
+type: journal_article
+title: Precipitation‐redissolution liquid chromatography of styrene‐ethyl acrylate copolymers
+authors:
+- Chiantore, O.
+- Simonelli, A.
+year: 1999
+container: Polymer Engineering &amp; Science
+volume: '39'
+pages: 1383-1388
+doi: 10.1002/pen.11527
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0078, MTH-0079, MTH-0080, MTH-0081, MTH-0082. Not entered: No behaviour records: the paper gives elution thresholds in a gradient (30 percent THF to elute polystyrene and 59 percent for poly(ethyl acrylate) on silica) but no isocratic regime for a fixed eluent. Flow rate, temperature and sample concentration are not readable or not stated. Retention times are only in figures."

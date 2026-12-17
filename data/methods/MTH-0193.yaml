@@ -1,0 +1,82 @@
+id: MTH-0193
+title: Gradient RPLC of nonylphenoxy-terminated polyglycidol oligomers on C8 silica, acetonitrile-water
+summary: Nonylphenoxy-terminated polyglycidol oligomers are separated by a 5 to 100 percent acetonitrile
+  gradient on an RP8 silica column. Retention is governed by the non-polar end group, and chains lacking
+  it elute early; UV and ELS detection in series show this difference.
+analytes:
+- polymer: poly-glycidol
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers carrying the nonylphenoxy end group are retained by that group and retention falls
+    with chain length in this gradient; non-nonylphenoxy chains elute early (about 9 min).
+goals:
+- end_group_functionality
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c8-silica
+    product: Brownlee RP8
+    vendor: Brownlee
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 10
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 5
+        B: 95
+    - time_min: 30
+      percent:
+        A: 100
+        B: 0
+    - time_min: 40
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 1.0
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The 40 min point is calculated from the 10-min hold at 100 percent acetonitrile after the 30-min
+    ramp. Column temperature not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: 50
+  injection_volume_uL: 20
+  dissolution: Dissolved in acetonitrile-water 5:95 (v/v). Samples from Olin Corp.
+detection:
+- type: uv
+  settings: 230 nm, Kratos Model 757
+- type: elsd
+  settings: in series after UV; temperature =100 and pressure = 35 p.s.i.g. filtered nitrogen (temperature
+    printed without unit)
+results:
+  elution_order: Chains without the nonylphenoxy end group elute early; nonylphenoxy-terminated oligomers
+    follow.
+  observations: Resolution within the nonylphenoxy envelope increases with retention. RPLC-MS under the
+    same conditions (0.01 M ammonium acetate added) was used for identification.
+pitfalls: null
+references:
+- key: schunk1993chemical
+  locator: Section 6 (Experimental), Section 7.3, Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

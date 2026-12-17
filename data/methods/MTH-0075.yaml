@@ -1,0 +1,75 @@
+id: MTH-0075
+title: Poly(n-butyl methacrylate) from P2VP and PVAC by limiting conditions of enthalpic unpartition,
+  DMF barrier on Kromasil C-18 with 55 percent DMF eluent
+summary: Poly(n-butyl methacrylate) partitions into the C-18 phase and is slowed by a narrow DMF zone
+  injected ahead of the sample, while poly(2-vinyl pyridine) and poly(vinyl acetate) pass in size exclusion
+  mode. The eluent is DMF/THF with 55 percent DMF by weight, which alone gives SEC-like elution.
+analytes:
+- polymer: poly-n-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Decelerated by the DMF barrier; peak is split in Fig. 11.
+- polymer: poly-2-vinylpyridine
+  molar_mass_range_kg_mol: null
+  behaviour: Not held back, size exclusion mode.
+- polymer: poly-vinyl-acetate
+  molar_mass_range_kg_mol: null
+  behaviour: Not held back, size exclusion mode.
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: c18-silica
+    product: Kromasil 100A, C-18
+    vendor: Eka Chemicals
+    length_mm: 300
+    id_mm: 7.8
+    particle_um: 10
+    pore_A: 100
+    count: 1
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: n-n-dimethylformamide
+    - label: B
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 55
+      B: 45
+  flow_mL_min: null
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Flow rate not stated. A 100 uL barrier of neat DMF is injected immediately before the 50 uL sample,
+    through two valves in tandem. Each binary mixture (PnBMA with P2VP, PnBMA with PVAC) was run separately.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: Dissolved in the eluent. Concentration not given for Fig. 11.
+detection:
+- type: ri
+  settings: Refractometer or ELSD, the paper does not say which one for Fig. 11.
+- type: elsd
+  settings: DDL-21 (Eurosep), see the note on the refractometer.
+results:
+  elution_order: P2VP and PVAC elute by exclusion first; PnBMA is slowed by the barrier and elutes later.
+  observations: Caption gives Mw 110 kg/mol for PnBMA, but the Materials section gives 110 kg/mol for
+    the broad PMMA; a conflict inside the paper.
+pitfalls: Broad, skewed and split PnBMA peaks; the authors suspect slow partition equilibrium and narrow
+  pores.
+references:
+- key: berek2006liquid
+  locator: Fig. 11 caption and text p. 2082 to 2083.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

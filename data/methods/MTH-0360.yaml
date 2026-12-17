@@ -1,0 +1,96 @@
+id: MTH-0360
+title: HT-2D-LC of bimodal HDPE, SGIC on Hypercarb x SEC on PL Rapide H, 1-dodecanol to TCB then ODCB
+summary: A very slow 1-dodecanol to trichlorobenzene gradient on graphite in the first dimension is coupled
+  to a fast ODCB SEC dimension at 160 C. The graphite dimension resolves the components poorly, but the
+  SEC dimension shows that bHDPE 1 has a larger copolymer component than bHDPE 2 and 3.
+analytes:
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Low molar mass PE fronts at high SEC volume; copolymer component is larger in bHDPE 1.
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 300
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-dodecanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 300
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.05
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Linear gradient from 100 % 1-dodecanol to 100 % TCB within 15.0 mL, which is 300 min at 0.05
+    mL/min. The figure caption in Fig. 5 names a 30 min gradient for the 1D separation; Fig. 7 caption
+    writes "300min". Injection loop 200 uL, two 100 uL sample loops on the eight-port valve.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PL Rapide H
+    vendor: Agilent Technologies
+    length_mm: 100
+    id_mm: 10
+    particle_um: 6
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-dichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 2.75
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: Solvent peak of the high boiling first-dimension eluent appears after 4.5 mL in the SEC dimension
+    and was cut from the plots.
+sample:
+  solvent: null
+  concentration_mg_mL: 1.2
+  injection_volume_uL: 200
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 1000; gas flow 1.5 L/min, nebulizer 160 C, evaporator 230 C
+results:
+  elution_order: null
+  observations: Components are poorly resolved in the graphite dimension because of strong adsorption,
+    but the SEC dimension separates them by molar mass.
+pitfalls: Strong adsorption on graphite blurs the first dimension. The high boiling first-dimension solvent
+  produces a solvent peak in the SEC dimension.
+references:
+- key: ndiripo2022reverse
+  locator: Section 2 (Fig. 7) and Section 4, High-Temperature 2D Liquid Chromatography.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient

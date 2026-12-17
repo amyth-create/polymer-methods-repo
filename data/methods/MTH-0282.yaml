@@ -1,0 +1,87 @@
+id: MTH-0282
+title: Online LAC x SEC of poly-1-octene, THF to TCB gradient on porous graphite then THF SEC
+summary: The two poly-1-octene samples are also run by on-line two-dimensional LC with LAC on Hypercarb
+  in the first dimension and SEC in THF in the second, with an eight-port switching valve. The contour
+  plots show a single spot with no separation by tacticity because molar mass dominates LAC retention
+  for these low molar mass samples.
+analytes:
+- polymer: poly-1-octene
+  molar_mass_range_kg_mol: null
+  behaviour: Single spot regime in both samples, no distinct peaks that would indicate tacticity fractions.
+goals:
+- molar_mass_separation
+- tacticity_microstructure
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+  flow_mL_min: 0.2
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: The gradient is not given in the text. The 35 C is the column temperature stated for the LAC
+    system; sample volume, loop volume and cycle time for the on-line run are not stated.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PL Rapid
+    vendor: Polymer Laboratories
+    length_mm: 150
+    id_mm: 7.5
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 2.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Second-dimension temperature not stated.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL ELS detector, evaporation 260 C, nebulizer 160 C
+results:
+  elution_order: null
+  observations: Contour plots of samples B and D showed one spot with a monotonous decrease of signal
+    around the centre.
+pitfalls: Molar mass dominates LAC retention below about 15 kg/mol, hiding tacticity in the on-line 2D
+  separation.
+references:
+- key: rode2019studying
+  locator: Section 2.4, Section 3.1, Fig. 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.temperature_C

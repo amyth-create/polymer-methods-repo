@@ -1,0 +1,89 @@
+id: MTH-0118
+title: Gradient HPLC of polypropylene stereoisomers on porous graphitic carbon, decane to 1,2,4-trichlorobenzene,
+  120 to 160 C
+summary: The three polypropylene stereoisomers are injected in decane and eluted by a 10 min linear gradient
+  to TCB on Hypercarb at fixed column temperatures from 120 to 160 C. All three are adsorbed and elute
+  at distinct volumes, with sPP later than iPP and aPP.
+analytes:
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: null
+- polymer: syndiotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: null
+- polymer: atactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: null
+goals:
+- tacticity_microstructure
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+    count: 1
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: n-decane
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+    - time_min: 35
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'The column temperature was varied in steps and is not a single value: 120 to 160 C (Fig. 11,
+    Table 6). A 15 to 20 C margin to the boiling point of the adsorption promoting solvent was kept. The
+    gradient runs from 100 percent decane to 100 percent TCB in 10 min (5 mL) after injection, is held
+    for 25 min, then the start conditions are restored; the hold time of 25 min gives the third step.
+    The text calls the volume fraction of TCB, so the basis is read as v/v. The flow rate of 0.5 mL/min
+    is stated for all experiments. Sample dissolution conditions and solvent are not given for the HPLC
+    runs (molar masses were measured from TCB solution at 150 C by SEC). Triplicate runs, error of elution
+    volume 0.01 mL.'
+sample:
+  solvent: null
+  concentration_mg_mL: 1.2
+  injection_volume_uL: 50
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 1000, gas flow 1.5 L/min, nebuliser 160 C, evaporator 270 C
+results:
+  elution_order: 'aPP and iPP elute close together, sPP later (Table 6: sPP 3.73 to 3.82 mL, iPP 3.32
+    to 3.52 mL, aPP 3.38 to 3.57 mL).'
+  observations: aPP and iPP elute too close to each other to be separated, while sPP is separated from
+    both.
+pitfalls: null
+references:
+- key: ndiripo2020retention
+  locator: Section 2.2, Section 3.3, Fig. 11, Table 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

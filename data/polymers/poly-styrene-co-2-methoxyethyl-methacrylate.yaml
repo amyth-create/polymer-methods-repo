@@ -1,0 +1,19 @@
+id: poly-styrene-co-2-methoxyethyl-methacrylate
+name: Poly(styrene-stat-2-methoxyethyl methacrylate)
+abbreviations: []
+synonyms: []
+class: acrylic
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [styrene, 2-methoxyethyl-methacrylate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: 13 to 87 mass % MEMA
+curation_status: draft

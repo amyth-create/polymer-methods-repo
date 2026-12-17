@@ -1,0 +1,187 @@
+polymer: poly-vinyl-acetate
+records:
+  - id: int-poly-vinyl-acetate-001
+    stationary_phase: c18-silica
+    column: {product: TSKgel ODS-80Ts, vendor: Tosoh, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 100}]
+      percent_is_approximate: true
+    temperature_C: 40
+    regime: exclusion
+    molar_mass_range_kg_mol: [20, 940]
+    observation: >-
+      Observed at the start of a linear gradient from acetonitrile to chloroform in 10 min at
+      0.8 mL/min (MTH-0005), not in an isocratic run, so the eluent already contained some
+      chloroform at elution. Six samples eluted before all ethylene-vinyl acetate copolymers,
+      with lower molar mass eluting later. The authors conclude that acetonitrile is not a poor
+      solvent for poly(vinyl acetate) and that size exclusion prevails. No critical adsorption
+      point could be found for poly(vinyl acetate) in chloroform-acetonitrile.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: "2026-11-18", extractor: "Claude, from the full text"}
+    references:
+      - {key: kagawa2010characterization, locator: "Section 3.2, p. 797, and Fig. 5. Paper is in Japanese."}
+
+  - id: int-poly-vinyl-acetate-002
+    stationary_phase: sec-packing-unspecified
+    column: {product: TSKgel GMHHR-H, vendor: Tosoh, length_mm: 300, id_mm: 7.8, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: chloroform, percent: 100}]
+    temperature_C: 40
+    regime: full_retention
+    observation: >-
+      On two size exclusion columns in series at 1.0 mL/min the polymer adsorbs on the packing and
+      does not elute in chloroform. The authors therefore measured its molar mass in
+      tetrahydrofuran. The paper does not state the chemistry of the packing.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: "2026-11-18", extractor: "Claude, from the full text"}
+    references:
+      - {key: kagawa2010characterization, locator: "Sections 2.3 and 3.2, pp. 794-795. Paper is in Japanese."}
+
+  - id: int-poly-vinyl-acetate-003
+    stationary_phase: c18-silica
+    column: {product: 'Kromasil 100A, C-18', vendor: Eka Chemicals, length_mm: 300, id_mm: 7.8, particle_um: 10, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 55}, {solvent: tetrahydrofuran, percent: 45}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Same experiment as for poly(2-vinyl pyridine), Fig. 11, with a 100 uL DMF barrier. The
+      Materials section gives Mw 90 kg/mol; the Fig. 12 caption gives 561 kg/mol for poly(vinyl
+      acetate), a conflict inside the paper.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquid, locator: "Abstract, Fig. 11 caption; Materials for the molar mass."}
+
+  - id: int-poly-vinyl-acetate-004
+    stationary_phase: c18-silica
+    column: {product: 'Kromasil 100, C-18', vendor: Eka Chemicals, length_mm: 300, id_mm: 7.8, particle_um: 10, pore_A: 100}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: n-n-dimethylformamide, percent: 95}, {solvent: tetrahydrofuran, percent: 5}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      As for PMMA and P2VP in Fig. 12: 1 percent poly(vinyl acetate) in a polystyrene matrix,
+      size exclusion mode. Molar mass conflict inside the paper (90 kg/mol in Materials, 561
+      kg/mol in the caption).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2006liquid, locator: "Fig. 12 caption, p. 2081."}
+
+  - id: int-poly-vinyl-acetate-005
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 70}, {solvent: toluene, percent: 30}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Broad PVAC (275 kg/mol shown in Fig. 2) eluted without a barrier in THF/toluene 70/30 is
+      pore excluded, giving a broad peak because the column was overloaded. Behind a toluene
+      barrier the same polymer is held back. The 30 C is the general oven setting of the paper.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2009separation, locator: "Fig. 2 caption and p. 1802 text on Fig. 2 (Section 4.1); Section 3.3."}
+
+  - id: int-poly-vinyl-acetate-006
+    stationary_phase: bare-silica
+    column: {product: Kromasil 60, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: 60}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 30}, {solvent: toluene, percent: 70}]
+    temperature_C: 30
+    regime: full_retention
+    observation: >-
+      PVAC, like PMMA, is not eluted from bare silica by THF/toluene 30/70, so the sample has to
+      be injected in neat THF for LC LCA. The paper words it as "non-eluted when injected in the
+      latter mobile phase", which is read here as full retention in that eluent. Temperature is
+      the general oven setting; composition in weight parts.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2009separation, locator: "Section 3.3, paragraph on the LC LCA eluent; Section 3.4."}
+
+  - id: int-poly-vinyl-acetate-007
+    stationary_phase: bare-silica
+    column: {product: Chromolith SI, vendor: Merck, length_mm: null, id_mm: null, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: toluene, percent: 50}, {solvent: methanol, percent: 50}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      Broad poly(vinyl acetate) (Mw 260, Mn 95 kg/mol) dissolves in this eluent, because
+      methanol dissolves it, and elutes in exclusion mode ahead of polystyrene, which is held
+      back. The PVAC peak is split, for a reason the author does not know.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2007liquid, locator: "Section on LC LCS, Fig. 13 and its caption; Materials for the PVAC sample."}
+
+  - id: int-poly-vinyl-acetate-008
+    stationary_phase: c18-silica
+    column: {product: Nucleodur C18 Pyramid, vendor: Macherey & Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 110}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 71.8}, {solvent: water, percent: 28.2}]
+    temperature_C: 35
+    regime: critical
+    molar_mass_range_kg_mol: [12, 164]
+    observation: >-
+      PVAc standards of different molar mass eluted at one volume, together with the initial
+      solvent peak. The range is the peak molar mass of the PVAc standards used to find the
+      point (Mp 12000 to 164000 g/mol). Non-grafted PVAc in the graft copolymer samples elutes
+      here at about 3 mL.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: knecht2006multidimensional, locator: "Section 3.1 for the composition and temperature; Section 2.2 and 2.3 for standards and column."}
+
+  - id: int-poly-vinyl-acetate-009
+    stationary_phase: c18-silica
+    column: {product: Nucleodur C18 Pyramid, vendor: Macherey & Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 110}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 70}, {solvent: water, percent: 30}]
+    temperature_C: null
+    regime: adsorption
+    observation: >-
+      Slightly more water than at the critical point; PVAc is retained in adsorption mode.
+      Temperature is not stated for this experiment.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: knecht2006multidimensional, locator: "Section 3.1."}
+
+  - id: int-poly-vinyl-acetate-010
+    stationary_phase: c18-silica
+    column: {product: Nucleodur C18 Pyramid, vendor: Macherey & Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 110}
+    mobile_phase:
+      basis: null
+      components: [{solvent: tetrahydrofuran, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      In neat THF on the C18 column PVAc elutes in size exclusion mode. Temperature is not
+      stated for this experiment.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: knecht2006multidimensional, locator: "Section 3.1."}

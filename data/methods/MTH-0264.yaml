@@ -1,0 +1,68 @@
+id: MTH-0264
+title: End group and homopolymer analysis of poly(2-ethyl-2-oxazoline) at critical conditions, 2-propanol
+  and water on a cyano column
+summary: Poly(2-ethyl-2-oxazoline) is chromatographed at its critical point of adsorption on a cyano column
+  with 2-propanol and water 91/9 v/v. Retention is then set by the end group and not by chain length,
+  as shown with a series of ester end-capped PEtOx.
+analytes:
+- polymer: poly-2-ethyl-2-oxazoline
+  molar_mass_range_kg_mol:
+  - 0.5
+  - 8.6
+  behaviour: Chains of different length with the same end group co-elute near 3.79 mL; a heptadecyl ester
+    end group elutes earlier (3.64 mL) than a methyl ester (3.79 mL).
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: cyano-silica
+    product: Discovery Cyano
+    vendor: Supelco
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 180
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-propanol
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 91
+      B: 9
+  flow_mL_min: 1
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: Agilent 1200 with binary pump and autosampler. Column oven 35 °C.
+sample:
+  solvent: null
+  concentration_mg_mL: 2
+  injection_volume_uL: 50
+  dissolution: Dissolved in the same 2-propanol and water mixture as the mobile phase.
+detection:
+- type: elsd
+  settings: Softa Corporation Model 400, evaporator temperature 70 °C
+results:
+  elution_order: Longer alkyl ester end groups elute slightly earlier; the methyl ester elutes last at
+    3.79 mL.
+  observations: Three heptadecyl-ended PEtOx of different molar mass eluted at the same volume.
+pitfalls: Hydroxy-terminated PEtOx gives two peaks because of two end group types. Sample recovery falls
+  as molar mass rises, and the hydrophobic PoDFOx block homopolymer does not dissolve in this eluent.
+references:
+- key: baumgaertel2011characterization
+  locator: Section 2.4.1, Section 3.1, Section 3.2, Figs. 3 and 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,72 @@
+id: MTH-0056
+title: Critical conditions of statistical EP copolymers on porous graphitic carbon, trichlorobenzene and
+  trimethylbenzene at 70 C with ELSD
+summary: Statistical ethylene-propylene copolymers are brought to the critical point of adsorption on
+  a Hypercarb column by mixing the strong eluent 1,2,4-trichlorobenzene with the weak eluent 1,3,5-trimethylbenzene
+  at 70 C. For ethylene/propylene 1.1 the critical mixture is 26.5/73.5 vol%, and the composition rises
+  with ethylene content (Fig. 3).
+analytes:
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol:
+  - 230
+  - 730
+  behaviour: Elute in size exclusion order in pure TCB, with molar mass dependence in a 90/10 mix, and
+    independently of molar mass at the critical composition. More TMB moves them into adsorption mode.
+goals:
+- chemical_composition_distribution
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: ThermoFisher Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-3-5-trimethylbenzene
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 73.5
+      B: 26.5
+  flow_mL_min: 0.8
+  temperature_C: 70
+  dwell_volume_mL: null
+  notes: The composition is that for ethylene/propylene 1.1; other E/P ratios need other compositions
+    (calibration in Fig. 3, not readable as numbers). Samples were injected at room temperature into the
+    heated column. 1,2,4-TCB was distilled before use.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebulizer 160 C, evaporation 260 C, nitrogen 1.5 L/min
+results:
+  elution_order: null
+  observations: The critical diagram of elution volume against molar mass for different compositions locates
+    the critical mixture between 26/74 and 26.5/73.5 vol% TCB/TMB. Standard deviation of the composition
+    was 0.47 vol% TCB, equal to 0.66 mol% ethylene.
+pitfalls: Retention is very sensitive to solvent composition, moisture and batch impurities, and preferential
+  sorption of one solvent may depend on molar mass.
+references:
+- key: deshmukh2023critical
+  locator: Sections 2.4, 3.1; Figs. 1 to 3; Tables 1 and 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

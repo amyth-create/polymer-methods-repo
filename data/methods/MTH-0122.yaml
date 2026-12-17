@@ -1,0 +1,94 @@
+id: MTH-0122
+title: LC LCD x SEC/MALS of PMMA, limiting conditions of desorption on bare silica followed by an on-line
+  SEC column in THF
+summary: PMMA eluting behind the toluene barrier from the LC LCD column is passed on-line to an SEC column
+  flushed with pure THF, which removes the mixed eluent and the barrier so that RI and MALS detection
+  give absolute molar mass.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Eluted in the LC LCD mode, then sized in THF; PMMA 294 kg/mol is shown in Fig. 8, and a sample
+    of nominally 65 kg/mol is compared in Table 2.
+goals:
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: 'Silpearl (column #1)'
+    vendor: Glasswork
+    length_mm: 250
+    id_mm: 4
+    particle_um: 7
+    pore_A: 60
+    count: 1
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: toluene
+    elution: isocratic
+    isocratic:
+      A: 50
+      B: 50
+  flow_mL_min: null
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Toluene adsorli barrier by tandem injection as in the one-dimensional method. Flow rate and barrier
+    volume for the coupled runs are not stated.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: Linear AM gel
+    vendor: American Polymer Standards Corporation
+    length_mm: 305
+    id_mm: 7.8
+    particle_um: null
+    pore_A: null
+    count: 1
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The SEC column flushed with pure THF is connected on-line to the outlet of the LC LCD column
+    (Fig. 1, with a resistor capillary of similar pressure drop).
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 50
+  dissolution: null
+detection:
+- type: mals
+  settings: DAWN DSP (Wyatt), dn/dc 0.084 mL/g for PMMA in THF
+- type: ri
+  settings: Waters Model 410
+results:
+  elution_order: null
+  observations: Molar mass averages of a PMMA sample from the combined run agree well with SEC/MALS alone
+    (Table 2); the positions of chromatograms were corrected for the volume of the LC LCD column.
+pitfalls: null
+references:
+- key: snauko2005liquidc
+  locator: Section 2.2, Fig. 1, Section 3 with Fig. 8 and Table 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.concentration_mg_mL
+  - dimensions.0.columns

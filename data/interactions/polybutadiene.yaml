@@ -1,0 +1,101 @@
+polymer: polybutadiene
+records:
+  - id: int-polybutadiene-001
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 300-7 and Nucleosil 1000-7 (two columns), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 7, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 52.4}, {solvent: n-hexane, percent: 47.6}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      At the critical composition of polystyrene, high-cis polybutadiene (DOW BR1202D, Mn 84
+      kg/mol, PDI 2.93) and low-cis polybutadiene (BASF CB529T, Mn 184 kg/mol, PDI 2.21) elute
+      in size exclusion mode as a broad peak between 3.50 and 5.90 mL, well before polystyrene
+      and the stabiliser peak at 6.60 mL (UV 254 nm). The 3.50 to 5.90 mL window is from the
+      Fig. 3 caption.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: galindo2009polybutadiene, locator: "Section 3.2, Fig. 3 caption."}
+
+  - id: int-polybutadiene-002
+    stationary_phase: bare-silica
+    column: {product: Si-300 + Si-1000 (two-column set), vendor: Knauer, length_mm: 250, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 15.5}, {solvent: cyclohexane, percent: 84.5}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      At the PBA critical composition polybutadiene standards elute in size exclusion mode. This
+      is why butadiene-rich fractions of the block copolymer elute earlier than styrene-rich
+      ones.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: adrian2000two, locator: "Section 3, Fig. 1."}
+
+  - id: int-polybutadiene-003
+    stationary_phase: c18-silica
+    column: {product: Kromasil C18, vendor: Eka Chemicals, length_mm: 300, id_mm: 7.5, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 60}, {solvent: n-hexane, percent: 40}]
+    temperature_C: 25
+    regime: exclusion
+    observation: >-
+      Polybutadiene homopolymer (Mw 9 kg/mol, dispersity 2.4, supplier values) eluted in size
+      exclusion mode in the barrier-free introductory test. No retention volume is given for
+      that run.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: berek2017separation, locator: "Section 2.2, Section 2.3, Section 3 (p. 3, introductory chromatographic tests)."}
+
+  - id: int-polybutadiene-004
+    stationary_phase: diol-silica
+    column: {product: Nucleosil, vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-2-4-trimethylpentane, percent: 96}, {solvent: tetrahydrofuran, percent: 4}]
+    temperature_C: 50
+    regime: exclusion
+    molar_mass_range_kg_mol: [29.4, 158.7]
+    observation: >-
+      Non-functionalised polybutadienes up to about 160 kg/mol elute just before the solvent
+      peak in size exclusion order, close to but not exactly at critical conditions. The 200
+      kg/mol sample elutes just after the solvent peak. The range is the Mw of the PBd30 and
+      PBd160 samples in Table 1. The 50 degree value is the isothermal temperature of Figs. 8
+      and 9.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: hutchings2015normal, locator: "Section 3.2, Table 1, Figs. 8 and 9."}
+
+  - id: int-polybutadiene-005
+    stationary_phase: diol-silica
+    column: {product: Nucleosil, vendor: null, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 100}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-2-4-trimethylpentane, percent: 96}, {solvent: tetrahydrofuran, percent: 4}]
+    temperature_C: 50
+    regime: adsorption
+    molar_mass_range_kg_mol: [29.7, 203.1]
+    observation: >-
+      Polybutadiene chains carrying one primary alcohol end group elute after the solvent peak
+      (interaction mode) at 50 degrees, well separated from the non-functionalised chains of the
+      same sample. Among the functionalised chains the order looks like size exclusion order
+      (higher molar mass first), which the authors attribute to end-group adsorption being
+      outweighed by backbone solvation. Range is Mw of PBd30-OH and PBd200-OH from Table 1 (flow
+      0.5 mL/min for PBd160 and PBd200, 1 mL/min for the others). The functionalised chains are
+      retained on the column at 38 degrees (supporting figure, not entered).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: hutchings2015normal, locator: "Section 3.2, Figs. 8 and 9, Table 1."}

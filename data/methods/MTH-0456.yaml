@@ -1,0 +1,99 @@
+id: MTH-0456
+title: Chemical composition distribution of styrene-butadiene copolymers by GPEC, THF-acetonitrile gradient
+  on C18
+summary: Styrene-butadiene copolymers of high molar mass (above 100 kDa) are separated by chemical composition
+  in a precipitation-redissolution gradient from mostly acetonitrile to more tetrahydrofuran on a C18
+  column. Retention time is calibrated against styrene content with copolymer standards, and the ELSD
+  signal gives the composition distribution. Molar mass dependence of retention is reported as negligible
+  above 100 kDa in this solvent pair.
+analytes:
+- polymer: poly-styrene-co-butadiene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in order of composition, with the calibration (styrene mole fraction against percent
+    THF at elution) valid only up to styrene fraction 0.50. The emulsion sample (about 300 kg/mol by SEC,
+    33 mol% styrene) also contained polystyrene homopolymer.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 0.5
+  - 2700
+  behaviour: Standards run for comparison. Molar mass dependence of elution is negligible above 100 kg/mol.
+- polymer: polybutadiene
+  molar_mass_range_kg_mol:
+  - 0.9
+  - 950
+  behaviour: Standards run for comparison. Elutes at higher THF content than polystyrene of similar molar
+    mass; molar mass dependence is negligible above 100 kg/mol.
+goals:
+- chemical_composition_distribution
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: NovaPak C18
+    vendor: null
+    length_mm: 75
+    id_mm: null
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 35
+        B: 65
+    - time_min: 35
+      percent:
+        A: 70
+        B: 30
+  flow_mL_min: 1.0
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The text calls the gradient linear, 35 to 70 percent THF in 35 min. The basis (volume percent)
+    is stated for the cloud-point work and the gradient is given as percent THF. The column is written
+    "7.5 cm NovaPak C18 (35)" in the cached text; the bracketed number is garbled and is not entered as
+    particle size. Column diameter and vendor are not stated. The paper says the temperature is kept constant
+    but gives no value.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 1
+  injection_volume_uL: 25
+  dissolution: Homopolymer standards were dissolved in THF at 1 mg/mL. The concentration of the copolymer
+    sample is not stated.
+detection:
+- type: uv
+  settings: 260 nm, Waters 484
+- type: elsd
+  settings: ACS Model 750/14, used for the composition distribution. No further settings given.
+results:
+  elution_order: Copolymers redissolve at a THF content that falls as the styrene fraction rises, following
+    the linear calibration; polybutadiene needs more THF to redissolve than polystyrene. Below about 100
+    kg/mol molar mass also shifts the elution composition.
+  observations: A linear calibration of styrene mole fraction against percent THF at elution was found
+    for the standards (styrene fractions 0.05, 0.23, 0.45 and the homopolymers). The cloud-point difference
+    between PS and PB of 100 kg/mol is about 30 percent THF.
+pitfalls: The calibration is only valid up to a styrene fraction of 0.50 because no standards of higher
+  styrene content were available. The ELSD response is assumed independent of composition, which may bias
+  the distribution. A new solvent and non-solvent pair has to be found for each copolymer type.
+references:
+- key: cools1996determination
+  locator: Section 2.1 and 2.2 for the apparatus and gradient, Section 3 and Figs. 1, 5, 6 for the results.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.length_mm
+  - sample.injection_volume_uL

@@ -1,0 +1,18 @@
+id: cho2003retentionb
+type: journal_article
+title: Retention mechanism of fatty alcohol ethoxylates in reversed-phase liquid chromatography
+authors:
+- Cho, D.
+- Hong, J.
+- Park, S.
+- Chang, T.
+year: 2003
+container: Journal of Chromatography A
+volume: '986'
+pages: 199-206
+doi: 10.1016/s0021-9673(02)01956-8
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0380. Not entered: No behaviour records, because the paper describes retention order and thermodynamics rather than a stated exclusion, critical or adsorption regime."

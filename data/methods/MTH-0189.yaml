@@ -1,0 +1,91 @@
+id: MTH-0189
+title: Analytical SGIC of ethylene/1-octene copolymers, 1-decanol to 1,2,4-trichlorobenzene gradient on
+  Hypercarb at 160 °C with ELSD
+summary: Ethylene/1-octene copolymers of 2.3 to 12.2 mol% octene are separated by composition on porous
+  graphitic carbon with a solvent gradient from the adsorption-promoting 1-decanol to the desorption-promoting
+  trichlorobenzene. Retention falls with rising octene content. The elution volume was calibrated against
+  octene content by fractionation and 1H NMR of fractions, giving a quadratic relation.
+analytes:
+- polymer: poly-ethylene-co-1-octene
+  molar_mass_range_kg_mol: null
+  behaviour: Elution volume decreases with increasing 1-octene content; peaks tail and some samples show
+    a shoulder or two maxima. A polyethylene standard (Mw 84.5 kg/mol) eluted at 18.5 mL.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Fisher Scientific
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 3
+      percent:
+        A: 100
+        B: 0
+    - time_min: 23
+      percent:
+        A: 0
+        B: 100
+    - time_min: 27
+      percent:
+        A: 0
+        B: 100
+    - time_min: 30
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 1
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: The column was then flushed with 1-decanol for 25 min to restore the adsorption conditions. The
+    paper gives the gradient as percent TCB and does not state a composition basis. Eluent was mixed at
+    room temperature and heated to 160 °C in a transfer capillary before the injector. Particle size and
+    pore size of this column are not stated; the column length is given as 250 × 4.6 (L x I.D.), taken
+    as millimetres.
+sample:
+  solvent: 1-decanol
+  concentration_mg_mL: 2
+  injection_volume_uL: 100
+  dissolution: Heated to 160 °C in an external heater for about four hours, and again to 160 °C for at
+    least one hour in the robotic sample handler before injection.
+detection:
+- type: elsd
+  settings: PL-ELS 1000; nebulizer 160 °C, evaporation 260 °C, nitrogen 1.5 L/min
+results:
+  elution_order: Higher 1-octene content elutes earlier; the correlation of elution volume with average
+    1-octene content is quadratic.
+  observations: Fractions of EO1, EO4 and EO8 analysed by 1H NMR gave a calibration. Tailing may point
+    to a secondary retention factor such as microstructure; the molar mass effect is judged unlikely.
+pitfalls: Calibration differs between instruments, flow rates and gradient slopes, so it cannot be transferred
+  to the 2D-LC set-up. Possible column overload and secondary retention effects are discussed by the authors.
+references:
+- key: arndt2020depth
+  locator: Section 2.5 for the conditions, Section 3.1, Figs. 4 to 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

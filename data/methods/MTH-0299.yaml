@@ -1,0 +1,100 @@
+id: MTH-0299
+title: High-temperature gradient HPLC of ethylene-propylene rubber on Hypercarb, 1-decanol to trichlorobenzene
+summary: Ethylene-propylene rubbers and their TREF fractions are separated on a porous graphitic carbon
+  column at 160 C with a linear gradient from 1-decanol to 1,2,4-trichlorobenzene. Retention rises with
+  ethylene content, so isotactic polypropylene elutes at or just after the start of the gradient, random
+  copolymers in between, and polyethylene last. The eluate was also deposited for FT-IR analysis.
+analytes:
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes after the start of the gradient, with later elution for higher ethylene content. Segmented
+    fractions give multimodal profiles.
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Low molar mass material elutes in 100 % 1-decanol before the gradient, high molar mass material
+    right after the start of the gradient.
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Latest eluting component, at about 5.8 mL in the TREF fraction chromatograms.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+    - time_min: 35
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.5
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: The experimental section says the TCB fraction rises to 100 % within 10 min after injection and
+    is held for 25 min, so the steps above are 0, 10 and 35 min. The results section says a short isocratic
+    period in 1-decanol precedes the gradient and that the gradient starts at 2.7 mL (about 5.4 min at
+    0.5 mL/min). The two statements do not agree and the start time of the ramp is uncertain. The paper
+    adds that the starting conditions were then re-established with 100 % 1-decanol. The degree sign is
+    missing in the cached text (160 C), the reading is taken from the context of high-temperature HPLC.
+sample:
+  solvent: 1-decanol
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Dissolved at 160 C in 1-decanol. Concentration 1 to 1.2 mg/mL. For fraction collection
+    with the LC-Transform interface 110 uL was injected instead of 20 uL.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, gas flow 1.5 L/min, nebuliser 160 C, evaporator 270 C
+- type: ir
+  settings: Offline FT-IR of fractions deposited on a germanium disc with an LC-Transform interface (transfer
+    line and disc stage at 160 C), 8 cm-1 resolution, 16 scans
+results:
+  elution_order: Low molar mass iPP in 1-decanol, then high molar mass iPP, then EP copolymers by rising
+    ethylene content, then polyethylene.
+  observations: Bulk EPR samples show no material in 100 % 1-decanol. EPR-1 and EPR-2 elute mainly between
+    3 and 4 mL, EPR-4 and EPR-5 between 4 and 7 mL. The 130 C TREF fractions separate iPP from PE to baseline.
+    FT-IR confirms rising ethylene content with elution volume.
+pitfalls: ELSD response depends on composition, so the chromatograms are qualitative. The paper does not
+  state the gradient delay volume.
+references:
+- key: phiri2015molecular
+  locator: Experimental, High Temperature HPLC and Collection of HPLC Fractions (p. 865). Figs. 3, 8,
+    9, 10 for the results.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

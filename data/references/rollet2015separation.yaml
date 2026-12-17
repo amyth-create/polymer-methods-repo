@@ -1,0 +1,23 @@
+id: rollet2015separation
+type: journal_article
+title: Separation of parent homopolymers from poly(ethylene oxide) and polystyrene-based block copolymers
+  by liquid chromatography under limiting conditions of desorption – 1. Determination of the suitable
+  molar mass range and optimization of chromatographic conditions
+authors:
+- Rollet, M.
+- Pelletier, B.
+- Altounian, A.
+- Berek, D.
+- Maria, S.
+- Phan, T. N.
+- Gigmes, D.
+year: 2015
+container: Journal of Chromatography A
+volume: '1392'
+pages: 37-47
+doi: 10.1016/j.chroma.2015.03.010
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0139, MTH-0140, int-polystyrene-062, int-poly-ethylene-oxide-046, int-poly-ethylene-oxide-047. Not entered: Fig. 5 conditions with B2 DMF24/CLB76 for PS2.3K-b-PEO3.1K (too efficient, bimodal peak), the DMF50/CLB50 eluent (no barrier found) and per-standard barrier retention figures are described only in prose and figures. Triblock separation with eluent DMF40/CLB60, B2 DMF23/CLB77 is mentioned in the Conclusion with delays 0–3–5, which conflicts with the abstract delays 0–2–3′10; not staged as its own method. Supporting Information chromatograms are not available."

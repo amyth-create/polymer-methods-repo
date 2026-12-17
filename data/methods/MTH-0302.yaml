@@ -1,0 +1,82 @@
+id: MTH-0302
+title: HT gradient HPLC of EP and EPDM on Hypercarb, 1-decanol to trichlorobenzene gradient
+summary: EP copolymers and EPDM elute in order of ethylene content on porous graphitic carbon with a 10
+  min gradient from 1-decanol to TCB at 160 C. ENB content also raises retention. Molar mass (180 to 2300
+  kg/mol) and long chain branching do not.
+analytes:
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol:
+  - 180
+  - 2300
+  behaviour: Elution volume rises linearly with ethylene content, 16 vol% TCB at 18.6 wt% E to 41 vol%
+    at 73.7 wt% E.
+- polymer: poly-ethylene-co-propylene-co-enb
+  molar_mass_range_kg_mol: null
+  behaviour: Higher ENB content gives higher elution volume at equal ethylene.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 3
+      percent:
+        A: 100
+        B: 0
+    - time_min: 13
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: The gradient reached the detector with a delay of 3.7 min. Times calculated as 3 min isocratic
+    plus 10 min ramp. Degree sign missing in cached text.
+sample:
+  solvent: 1-decanol
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: Dissolved 2 h at 160 C in 1-decanol, 1-3 mg/mL.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, gas 1.5 L/min, nebuliser 160 C, evaporator 260 C
+results:
+  elution_order: By rising ethylene content, and rising ENB content.
+  observations: Peak width about 0.5 mL, about 11 wt% ethylene.
+pitfalls: ELSD response may depend on composition.
+references:
+- key: chitta2011separation
+  locator: Experimental, Hypercarb/1-Decanol/TCB System, Figs. 1-4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

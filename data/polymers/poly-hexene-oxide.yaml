@@ -1,0 +1,19 @@
+id: poly-hexene-oxide
+name: Poly(hexene oxide)
+abbreviations: []
+synonyms: []
+class: polyether
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*CC(CCCC)O*"
+repeat_units: [hexene-oxide]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: PHO in the paper; formed as a homopolymer side product.
+curation_status: draft

@@ -1,0 +1,16 @@
+id: pomeranz2011separation
+type: journal_article
+title: Separation of poly-3-hydroxyvalerate-co-3-hydroxybutyrate through gradient polymer elution chromatography
+authors:
+- Pomeranz, C. N.
+- Olesik, S. V.
+year: 2011
+container: Journal of Chromatography A
+volume: '1218'
+pages: 7943-7947
+doi: 10.1016/j.chroma.2011.08.065
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0071. Not entered: The fractionation step gradients of Fig. 2 are in the figures only. No behaviour records were made because the paper does not state a regime for the polymer in a named eluent (precipitation is the authors' conclusion about the mechanism, not a stated observation at a given composition)."

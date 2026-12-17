@@ -1,0 +1,121 @@
+id: MTH-0520
+title: GPEC x SEC heart-cut two-dimensional analysis of the acrylic polymer blend, acetonitrile to THF
+  on ODS-100V then SuperAWM-H
+summary: Seven of the eight blend components (PEMA left out) are separated by GPEC in the first dimension,
+  the peaks are transferred by multi heart-cutting to two SEC columns with THF, and the molar mass of
+  each polymer is obtained from the RI signal. The Mw values agree with separate SEC runs within about
+  15 percent.
+analytes:
+- polymer: poly-methyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Eluted from high to low molar mass in the first dimension, so it behaves in SEC mode there.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Separated by composition only.
+- polymer: poly-ethyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Separated by composition only.
+- polymer: poly-n-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Separated by composition only.
+- polymer: poly-cyclohexyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Separated by composition only.
+- polymer: poly-2-ethylhexyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Separated by composition only.
+- polymer: poly-lauryl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Separated by composition only.
+goals:
+- blend_separation
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: TSKgel ODS-100V
+    vendor: Tosoh
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 20
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1.0
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Injection volume 20 uL. Tosoh 8020 series 2D-HPLC system.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: TSKgel SuperAWM-H
+    vendor: Tosoh
+    length_mm: 150
+    id_mm: 6.0
+    particle_um: null
+    pore_A: null
+    count: 2
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 0.6
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Refractive index detector (RID) in the second dimension.
+modulation:
+  type: heart_cut
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: The paper says the multi heart-cutting mode was used, sending only the needed polymer peaks to
+    the second column instead of the whole first-dimension effluent. Loop volume and cycle time are not
+    stated.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 8
+  injection_volume_uL: 20
+  dissolution: Seven polymers (PEMA excluded) mixed in equal amounts; the 8 mg/mL is stated for the eight-polymer
+    blend of the GPEC run.
+detection:
+- type: ri
+  settings: Second dimension, 2D-HPLC of the Tosoh system
+results:
+  elution_order: null
+  observations: Mw from 2D-HPLC for PMA, PMMA, PEA, PBMA, PCMA, PEHMA and PLMA are 38, 330, 72, 180, 89,
+    110 and 240 kg/mol against 34, 370, 68, 200, 82, 95 and 280 kg/mol by SEC of the single polymers (Table
+    1).
+pitfalls: null
+references:
+- key: kagawa2022characterization
+  locator: Section 3.2 and 4.1, Table 1, Table 3 (first column), Fig. 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

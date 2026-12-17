@@ -1,0 +1,97 @@
+id: MTH-0171
+title: Parent homopolymers from PS-b-PMMA by LC LCD on Kromasil 60 bare silica, THF/toluene 60:40 eluent
+  with toluene and THF/toluene 35:65 barriers
+summary: The same two-barrier scheme on a wider-pore bare silica column with more THF in the eluent gives
+  a more robust separation of PS, block copolymer and PMMA. Barrier 1 is neat toluene and barrier 2 is
+  THF/toluene 35/65, each 1 mL. Thirteen commercial PS-b-PMMA samples are screened and their homopolymer
+  contents estimated from peak areas.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 17.5
+  - 233
+  behaviour: Not hindered by either barrier; elutes first at about 6.5 mL; spiked PS standards of 17.5,
+    100 and 233 kg/mol, the smaller two not fully excluded from the pores.
+- polymer: polystyrene-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 14
+  - 1170
+  behaviour: Passes barrier 2 and elutes between the homopolymers; 13 samples with total Mw from 14 to
+    1170 kg/mol and 44 to 77 wt percent PS.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 16
+  - 294
+  behaviour: Held by barrier 2 and elutes last at about 12.4 mL, in the limiting-conditions mode irrespective
+    of molar mass (spiked 16, 103 and 294 kg/mol).
+goals:
+- block_copolymer_analysis
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil 60
+    vendor: Eka Chemicals
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: null
+    pore_A: 60
+    count: 1
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: toluene
+    elution: isocratic
+    isocratic:
+      A: 60
+      B: 40
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Barrier 1 neat toluene; barrier 2 THF/toluene 35/65 w/w (65 wt percent toluene); barrier volume
+    1 mL each (printed 1 000 mL in the Experimental Part, with the micro sign lost, and 1 mL in the figure
+    captions). Time interval between barrier 1 and barrier 2: 240 s (Figs. 7 and 8). Barriers containing
+    between 72.5 and 62.5 wt percent toluene all held PMMA of 16 kg/mol and up while copolymers broke
+    through (results not shown). The column inner diameter is 7.5 mm in the Experimental Part but 8 mm
+    in one later sentence. Particle size printed as 10 mm (micro sign lost), left empty. Sample volume
+    not given; loops were 20 to 50 (printed mL). A 1 mL THF pulse after ten injections produced no peak.
+    Ten replicate injections of sample 4 (140 k) gave relative standard deviations of the apparent homopolymer
+    contents better than 7 percent.'
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: null
+  dissolution: Dissolved and injected in the eluent at 1 mg/mL for the copolymers. Spiking solutions of
+    homopolymers 0.3 to 1.0 mg/mL added to 1 mL of copolymer stock.
+detection:
+- type: elsd
+  settings: Model 1000, Polymer Laboratories; evaporating chamber 80 C
+results:
+  elution_order: PS first (about 6.5 mL), block copolymer, PMMA last (about 12.4 mL).
+  observations: Table 1 lists PS and PMMA homopolymer contents from peak areas for the 13 samples. Every
+    sample contained some PS homopolymer (0.1 to 6.0 wt percent), and PMMA ranged from 0.4 to 31.6 wt
+    percent; sample 12 and sample 9 stand out with 21.3 and 31.6 wt percent PMMA. The ELS detector response
+    is nonlinear so the values are semi-quantitative.
+pitfalls: The ELS detector is nonlinear and may be affected by the barrier liquids. The peaks X and Y
+  can contain part of the block copolymer when the blocks differ much in size, and the barriers dilute
+  while migrating, giving possible extra peaks. Peaks should be assigned by spiking or an independent
+  method.
+references:
+- key: berek2008separationb
+  locator: Experimental Part pp. 698-699; Results and Discussion pp. 703-704, Figs. 7 and 8, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.id_mm
+  - dimensions.0.notes

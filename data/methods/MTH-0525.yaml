@@ -1,0 +1,85 @@
+id: MTH-0525
+title: GPEC of styrene-butadiene rubber with PB and PS references, acetonitrile/THF 70/30 to THF gradient
+  on TSKgel ODS-80Ts
+summary: SBR samples (3.2 to 22.6 mol percent styrene) with polybutadiene and polystyrene are eluted from
+  a C18 column by a gradient starting at acetonitrile/THF 70/30 and ending in THF. PS elutes first, then
+  SBR with higher styrene content. The retention volume against styrene content curve bulges slightly
+  toward low retention.
+analytes:
+- polymer: poly-styrene-co-butadiene
+  molar_mass_range_kg_mol:
+  - 270
+  - 540
+  behaviour: Elutes by styrene content, later with lower styrene content. Range is the Mw of SBR-2 to
+    SBR-5 in Table 6 (SBR-1 390, SBR-6 349 also within it).
+- polymer: polybutadiene
+  molar_mass_range_kg_mol:
+  - 390
+  - 390
+  behaviour: Reference homopolymer.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 320
+  - 320
+  behaviour: Elutes first.
+goals:
+- chemical_composition_distribution
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: TSKgel ODS-80Ts
+    vendor: Tosoh
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 70
+        B: 30
+    - time_min: 25
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.4
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Agilent 1290 Infinity II 2D-LC system used as a single-dimension HPLC. Injection volume 20 uL.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: null
+detection:
+- type: elsd
+  settings: ELSD; the paper gives the Varian ELSD 380-LC settings (evaporator 70 C, nebuliser 40 C, gas
+    1.6 L/min) for the Tosoh system and does not repeat them for this Agilent system
+results:
+  elution_order: PS first, then SBR from high to low styrene content.
+  observations: Peak-top retention volume plotted against styrene content gives a slightly curved line
+    (Fig. 19).
+pitfalls: null
+references:
+- key: kagawa2022characterization
+  locator: Section 4.4, Table 2 (last column), Table 6, Figs. 18 and 19 (Ref. 30 in the paper).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

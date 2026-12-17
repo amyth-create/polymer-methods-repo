@@ -1,0 +1,101 @@
+id: MTH-0425
+title: Composition separation of ethylene-propylene copolymers, EGMBE/TCB gradient on silica at 140 C
+  with ELSD and FTIR
+summary: Amorphous EP copolymers are injected in a solvent that keeps them dissolved and eluted from a
+  Nucleosil 500 silica column with a gradient from 100 percent ethylene glycol monobutyl ether to 100
+  percent 1,2,4-trichlorobenzene. Propylene-rich chains elute in the initial eluent, and ethylene-rich
+  chains elute with the TCB gradient, a precipitation-redissolution mechanism. Offline FTIR of the fractions
+  confirmed the composition trend.
+analytes:
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol:
+  - 270
+  - 757
+  behaviour: 'Three elution regions: material in the EGMBE initial eluent (propylene-rich), material with
+    the sample solvent peak (medium ethylene), and material with the TCB gradient (ethylene-rich). Range
+    is Mw by SEC of EP1 to EP4 (Table 1), ethylene 26 to 49 wt percent by FTIR.'
+goals:
+- chemical_composition_distribution
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 500
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: ethylene-glycol-monobutyl-ether
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 2
+      percent:
+        A: 100
+        B: 0
+    - time_min: 5
+      percent:
+        A: 0
+        B: 100
+    - time_min: 8
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 140
+  dwell_volume_mL: null
+  notes: 'Gradient as described: 100 percent EGMBE for 2 min, TCB raised linearly to 100 percent in 3
+    min, held 3 min, then the initial conditions are re-established (time not given). The text says "volume
+    fraction" of TCB. The gradient reaches the detector 5.03 min late (column void volume plus dwell volume),
+    no separate dwell volume in mL. The 140 C is printed as 140 8C and read as degrees Celsius. Particle
+    size printed as 5 mm and read as 5 um.'
+sample:
+  solvent: 1-2-4-trichlorobenzene
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: 'Experimental part: dissolved in TCB at 1 to 1.2 mg/mL at 150 C, 50 uL injected. The abstract
+    and the Fig. 3 caption instead give n-decanol as the sample solvent (1.3 mg/mL in the caption). The
+    experimental value is entered. Autosampler and injection parts at 140 C.'
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebulisation 160 C, evaporation 270 C, air flow 1.5 mL/min.
+- type: ir
+  settings: LC-Transform FTIR interface, germanium disc, nozzle temperature programmed from 90 to 151
+    C. Spectra on a Nicolet Protege 460.
+results:
+  elution_order: Propylene-rich copolymer first, ethylene-rich last. The CH3/CH2 band ratio falls with
+    elution volume.
+  observations: Samples EP1 to EP4 have no crystallising fractions by CRYSTAF. Material elutes at 1.5
+    to 2.2 mL in EGMBE, at the n-decanol peak near 2.3 mL, and with the TCB gradient at 7 to 9 mL. A PP-PE
+    blend gave two peaks, PP at about 2 mL and PE later.
+pitfalls: The authors state the gradient is steep, so peak positions of the copolymers hardly differ,
+  and a shallower gradient is needed for better resolution. The high-boiling n-decanol spreads on the
+  FTIR disc and broadens peaks.
+references:
+- key: albrecht2007separation
+  locator: Experimental Part, High-Temperature Chromatograph PL XT-220, p. 47. Results and Discussion,
+    pp. 48 to 53, Figs. 2, 3 and 7, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

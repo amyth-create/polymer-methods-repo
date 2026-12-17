@@ -1,0 +1,78 @@
+id: MTH-0530
+title: Screening of PEGdiol impurities in mPEG by isocratic reversed-phase LC, acetonitrile/water 40/60
+  on a C18 monolithic silica column
+summary: On a Chromolith RP-18e monolithic column an isocratic acetonitrile/water 40/60 eluent separates
+  PEGdiol from mPEG of similar molar mass (1 to 10 kg/mol) in a few minutes, in the partition/adsorption
+  regime. The diol impurity is detected as a shoulder or separate peak and was confirmed by MALDI-TOF
+  MS of collected fractions. Amounts below 1 percent of diol in a 1 mg/mL mPEG sample could be estimated
+  using the ELSD response.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 1
+  - 10
+  behaviour: mPEG elutes later than PEGdiol of similar molar mass between 1 and 10 kg/mol; above 10 kg/mol
+    retention is dominated by chain adsorption and the end group selectivity is lost. Smaller diols are
+    resolved from larger mPEG, larger diols elute after the mPEG.
+goals:
+- end_group_functionality
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Chromolith HighResolution RP-18 endcapped
+    vendor: Merck
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 150
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 40
+      B: 60
+  flow_mL_min: 1.0
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'The column temperature is not given in the main text; the authors mention adjusting separation
+    temperature as future work. Column properties: porosity above 80 percent, macropores 1.1 um, mesopores
+    15 nm, surface area 250 m2/g. Instrument: adapted Agilent 1200 system from PSS with column oven.'
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: null
+  dissolution: Samples 0.1 to 2.0 mg/mL dissolved in the mobile phase; the 1 mg/mL is the concentration
+    of the mPEG used for the diol quantification.
+detection:
+- type: elsd
+  settings: Nitrogen as carrier gas, no further settings in the main text
+results:
+  elution_order: PEGdiol before mPEG of similar molar mass between 1 and 10 kg/mol.
+  observations: In a mPEG made with deliberately added water, a shoulder at shorter elution time was collected
+    and identified as PEGdiol (Mn about 1.5 kg/mol by MALDI-TOF) against mPEG Mn about 2.1 kg/mol, with
+    about 8 percent diol estimated from the ELSD response. No baseline resolution because the diol has
+    a broad molar mass distribution.
+pitfalls: Selectivity between mPEG and PEGdiol vanishes above about 10 kg/mol. ELSD response is nonlinear,
+  so quantitation needs calibration in a log-log plot. A gradient run resolved individual oligomers but
+  did not improve mPEG/PEGdiol distinction.
+references:
+- key: brunzel2018fast
+  locator: Section 2, Section 3, Figs. 2 to 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C

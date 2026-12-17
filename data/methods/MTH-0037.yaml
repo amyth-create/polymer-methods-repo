@@ -1,0 +1,110 @@
+id: MTH-0037
+title: Two-dimensional separation of star-shaped poly(L-lactide)s, critical conditions on bare silica
+  in 1,4-dioxane and n-hexane coupled to size exclusion in tetrahydrofuran
+summary: A mixture of equal masses of poly(L-lactide) stars with 2, 3, 4 and 6 hydroxyl-terminated arms
+  is separated by number of arms at critical conditions in the first dimension and by molar mass in a
+  fast size exclusion second dimension. The contour plot shows separate regions for the 2-arm and 3-arm
+  stars together, the 4-arm stars and the 6-arm stars.
+analytes:
+- polymer: poly-l-lactide
+  molar_mass_range_kg_mol: null
+  behaviour: In the first dimension the stars elute in order of the number of hydroxyl-terminated arms,
+    with the 2-arm and 3-arm stars hardly separated. In the second dimension each fraction is spread by
+    molar mass. The contours turn more counter-clockwise the more arms the star has.
+goals:
+- branching_topology
+- end_group_functionality
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Si-100
+    vendor: Macherey-Nagel
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: 100
+  - stationary_phase: bare-silica
+    product: Si-300
+    vendor: Macherey-Nagel
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-4-dioxane
+    - label: B
+      solvent: n-hexane
+    elution: isocratic
+    isocratic:
+      A: 56.25
+      B: 43.75
+  flow_mL_min: 0.025
+  temperature_C: 50
+  dwell_volume_mL: null
+  notes: The flow rate is given as 25 µL per minute. Column dimensions and particle size are not stated.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PSS-SDV high speed column
+    vendor: null
+    length_mm: 50
+    id_mm: 20
+    particle_um: 5
+    pore_A: 1000
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 4
+  temperature_C: 50
+  dwell_volume_mL: null
+  notes: The paper names the product but not the chemistry of the packing. The temperature statement covers
+    the columns without distinguishing the two dimensions. Pump Waters 510.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 200
+  cycle_time_min: null
+  notes: An electrically driven eight-port valve (Valco EHC8 W) with two storage loops of 200 µL each
+    transfers the fractions automatically. The paper does not use the word comprehensive and gives no
+    transfer time. The type is entered from the description of the set-up and should be checked.
+sample:
+  solvent: null
+  concentration_mg_mL: 40
+  injection_volume_uL: 100
+  dissolution: null
+detection:
+- type: uv
+  settings: 235 nm, Waters 486, after the second dimension
+- type: elsd
+  settings: Model ELSD 500, after the second dimension. No settings given.
+results:
+  elution_order: First dimension by rising number of hydroxyl-terminated arms, second dimension by falling
+    molar mass.
+  observations: Separate contours are seen for the 2-arm and 3-arm stars together, the 4-arm stars and
+    the 6-arm stars. The authors explain the turning of the contours either by end groups that become
+    less accessible as arm number and molar mass rise, or by a broader spread of arm lengths in stars
+    with more arms.
+pitfalls: The 2-arm and 3-arm stars are not resolved in the first dimension. The injection volume entered
+  is the volume of the injection loop. The sample solvent is not stated.
+references:
+- key: biela2003characterization
+  locator: Section 2.6 for the set-up and conditions. Section 3.3 and Fig. 6 for the result.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

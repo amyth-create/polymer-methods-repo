@@ -1,0 +1,19 @@
+id: poly-ethylene-oxide-graft-poly-vinyl-acetate
+name: Poly(ethylene glycol)-graft-poly(vinyl acetate)
+abbreviations: []
+synonyms: []
+class: polyether
+architecture: graft_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [ethylene-oxide, vinyl-acetate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: PEG backbone (1.5k, 6k, 12k) grafted with vinyl acetate, PEG feed 15, 50 or 85 % w/w.
+curation_status: draft

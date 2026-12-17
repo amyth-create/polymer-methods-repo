@@ -1,0 +1,82 @@
+id: MTH-0412
+title: Polyether surfactants (alcohol, nonylphenol, amide ethoxylates) by isocratic methanol/water on
+  a C18 column with ESI-MS
+summary: A mixed solution of three ethoxylate surfactants is injected on an ODS Hypersil column and eluted
+  isocratically with methanol/water 80:20. Each chromatographic peak corresponds to one alkyl chain length
+  containing the whole ethoxy chain length distribution, and larger alkyl homologs elute later. ESI-MS
+  in positive mode identifies the compounds in each peak.
+analytes:
+- polymer: fatty-alcohol-ethoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: Separated by alkyl chain length (C10 to C16 alcohol ethoxylates in Table 1), larger alkyl
+    chains later; not by degree of ethoxylation.
+- polymer: oligoethylene-glycol-nonylphenyl-ether
+  molar_mass_range_kg_mol: null
+  behaviour: Nonylphenol ethoxylate; its peak overlaps in elution with a hexadecanol ethoxylate in the
+    7.7 to 7.9 min region as reported.
+- polymer: octanoyl-amide-ethoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: Amide ethoxylate, detected as sodiated ions in both solvent systems.
+goals:
+- oligomer_separation
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: HP ODS Hypersil
+    vendor: Hewlett-Packard
+    length_mm: 125
+    id_mm: 4
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 80
+      B: 20
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The experimental section gives the isocratic solvent as methanol:H2O or 0.5 % acetic acid aqueous
+    80:20; the second run (Fig. 2) is described in the results as containing 0.1 % acetic acid, which
+    conflicts with the 0.5 % in the experimental section. Only the acid-free composition is entered here.
+    Column temperature is not stated. Composition basis is not stated. The vendor is inferred from the
+    HP designation of the column and instrument; it is not separately named.
+sample:
+  solvent: methanol
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: The three ethoxylates were dissolved together in methanol/water 80:20 and injected directly.
+detection:
+- type: dad
+  settings: 210 nm, in-line before the ESI interface
+- type: ms
+  settings: Bruker Esquire-LC ion trap, positive ESI, m/z 100 to 900
+results:
+  elution_order: Smaller alkyl chain homologs before larger ones (peaks at 3.8, 4.2, 5.0, 6.3, 7.9, 9.9
+    and 11.1 min in Table 1).
+  observations: Reversed-phase retention depends on alkyl chain length, so ethoxy chain length cannot
+    be determined by HPLC alone and MS is needed. Acetic acid shortens retention times.
+pitfalls: Lower ethoxylates of a long alkyl hydrophobe can overlap with higher ethoxylates of a shorter
+  one, so resolution of broadly distributed hydrophobes is not possible.
+references:
+- key: zhu2003esi
+  locator: Section 2.2 for the column and solvents, Section 3.1 and 3.4, Table 1, Figs. 1 and 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.vendor

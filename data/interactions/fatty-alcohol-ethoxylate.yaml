@@ -1,0 +1,20 @@
+polymer: fatty-alcohol-ethoxylate
+records:
+  - id: int-fatty-alcohol-ethoxylate-001
+    stationary_phase: bare-silica
+    column: {product: Chromolith Si, vendor: Merck, length_mm: 100, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-propanol, percent: 88}, {solvent: water, percent: 12}]
+    temperature_C: null
+    regime: adsorption
+    observation: >-
+      Monolithic bare silica separates the ethoxylate oligomers by number of ethylene oxide
+      units, shortest first, with each oxide unit acting as an adsorbing point. The end group
+      has little influence for chains shorter than C14, though longer end groups (C16, C18) made
+      oligomers elute slightly earlier. The temperature is not stated for this separation.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: raust2010two, locator: "Section 2.3, Section 3.2, Figs. 2 to 4."}

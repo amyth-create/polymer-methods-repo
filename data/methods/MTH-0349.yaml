@@ -1,0 +1,72 @@
+id: MTH-0349
+title: LC-CC of PEG-g-PVAc copolymers at the critical point of PVAc, THF/water on a C18 column, quantifying
+  free PVAc
+summary: Graft copolymers of PEG and vinyl acetate are run on a C18 column at the critical conditions
+  of PVAc (THF/water 71.8:28.2, 35 C). The copolymer and any free PEG elute early in size exclusion mode,
+  while non-grafted PVAc elutes in a separate peak at about 3 mL regardless of its molar mass, so it can
+  be detected and quantified with a calibrated ELSD.
+analytes:
+- polymer: poly-ethylene-oxide-graft-poly-vinyl-acetate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in broad peaks (PEG 1.5k series) or narrow peaks (6k, 12k series) before the PVAc
+    homopolymer; co-elutes with free PEG.
+- polymer: poly-vinyl-acetate
+  molar_mass_range_kg_mol: null
+  behaviour: Free homopolymer elutes at the critical point at about 3 mL, independent of molar mass.
+goals:
+- block_copolymer_analysis
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleodur C18 Pyramid
+    vendor: Macherey & Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 110
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 71.8
+      B: 28.2
+  flow_mL_min: 1
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: The flow rate is from the caption of Fig. 1. THF was distilled; water was tridistilled.
+sample:
+  solvent: null
+  concentration_mg_mL: 5
+  injection_volume_uL: 30
+  dissolution: Dissolved in the mobile phase.
+detection:
+- type: elsd
+  settings: PL-ELS 2100, Polymer Laboratories. Response depends on polymer type and molar mass, so each
+    system was calibrated (Fig. 2, Table 2 for PVAc content).
+results:
+  elution_order: Copolymer and free PEG first, free PVAc last (about 3 mL).
+  observations: Only samples with 15% w/w PEG in the feed contained clearly detectable free PVAc (8 to
+    10 % w/w by the 12k PVAc calibration, Table 2). Fractions taken across the copolymer peaks were similar
+    in composition by 1H NMR.
+pitfalls: The ELSD response of PVAc is much lower than that of PEG and falls with molar mass, so PVAc
+  is under-detected in the one-dimensional run and quantification needs a calibration for each system.
+references:
+- key: knecht2006multidimensional
+  locator: Sections 2.2 to 2.5; Section 3.1; Fig. 1; Fig. 2; Table 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

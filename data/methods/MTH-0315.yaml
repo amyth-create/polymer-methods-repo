@@ -1,0 +1,83 @@
+id: MTH-0315
+title: Recovery check for polyamide-6,6 at near-critical conditions, isocratic HFIP and phosphoric acid
+  then gradient on Nucleosil 120-5C8
+summary: A run on a C8 column holds near-critical HFIP and 10 mM phosphoric acid conditions and then ramps
+  to a stronger eluent, so that material not recovered isocratically shows up as a late peak. The authors
+  used it to detect a recovery problem on C8 for high molar mass polyamide-6,6.
+analytes:
+- polymer: polyamide-6-6
+  molar_mass_range_kg_mol: null
+  behaviour: Mw 3000 and Mw 20 000 samples elute near the dead volume, the larger one slightly earlier
+    (slightly exclusion-driven), but a signal for the larger sample appears again in the gradient step,
+    indicating incomplete isocratic recovery.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c8-silica
+    product: Nucleosil 120-5C8
+    vendor: Macherey-Nagel
+    length_mm: 125
+    id_mm: 2.1
+    particle_um: null
+    pore_A: 120
+    count: 3
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: hexafluoroisopropanol
+    - label: B
+      solvent: water
+    additives:
+    - name: phosphoric acid
+      amount: 10 mM
+      in: B
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 82
+        B: 18
+    - time_min: 5
+      percent:
+        A: 82
+        B: 18
+    - time_min: 15
+      percent:
+        A: 92
+        B: 8
+  flow_mL_min: 0.2
+  temperature_C: 23
+  dwell_volume_mL: null
+  notes: The pressure drop was 200 atm. The 5 minute isocratic part is the critical step; the gradient
+    after it checks recovery.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 1
+  dissolution: null
+detection:
+- type: uv
+  settings: Diode-array detector, wavelength not stated
+results:
+  elution_order: null
+  observations: The high molar mass sample eluted a few seconds before the low molar mass sample, so the
+    system was slightly exclusion-driven.
+pitfalls: At 82 wt% HFIP the conditions lie only 10 wt% above the reported cloud point of the polymer
+  (72 wt% HFIP), and the high molar mass polymer may precipitate on top of the column.
+references:
+- key: mengerink2002endgroup
+  locator: Section 3.2, Fig. 11 and its caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

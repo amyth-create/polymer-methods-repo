@@ -1,0 +1,124 @@
+polymer: poly-decyl-methacrylate
+records:
+  - id: int-poly-decyl-methacrylate-001
+    stationary_phase: bare-silica
+    column: {product: Chromolith Si, vendor: Merck, length_mm: 100, id_mm: 4.6, particle_um: null, pore_A: 130}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-butanone, percent: 4.0}, {solvent: cyclohexane, percent: 96.0}]
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      Critical composition by isocratic runs, 4.00 % MEK; the gradient estimate from Mp 598
+      kg/mol was 5.37 %, higher than the true value, which the authors link to slow
+      redissolution near the precipitation threshold.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bashir2005fast, locator: "Table 1, Table 2, Section 3."}
+
+  - id: int-poly-decyl-methacrylate-002
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 3.34}, {solvent: cyclohexane, percent: 96.66}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical eluent composition of PDMA on silica as listed in Table 1. The paper does not use
+      it for a blend separation; it moves PDMA to a reversed phase instead. No temperature or
+      flow rate is stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographic, locator: "Results p. 4080, Table 1 (last row)."}
+
+  - id: int-poly-decyl-methacrylate-003
+    stationary_phase: c18-silica
+    column: {product: 'Nucleosil 5C18, 300 and 1000 Å (two-column set; text says RP-18)', vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 79}, {solvent: acetonitrile, percent: 21}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Critical point of adsorption of PDMA on C18 silica, from the critical diagram of Fig. 6a.
+      Because a positive solvent peak overlapped the PDMA peak, the blend runs used 77/23
+      instead. Particle size is not stated. No temperature or flow rate is given. The companion
+      paper (Polymer 1998, 11) gives 78.5:21.5 for the same system.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographic, locator: "Results p. 4082, Fig. 6a. Experimental p. 4079 for the column."}
+
+  - id: int-poly-decyl-methacrylate-004
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 2-butanone, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      PDMA elutes in size exclusion mode in pure MEK on the silica set (Fig. 1).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographic, locator: "Results p. 4080, Fig. 1."}
+
+  - id: int-poly-decyl-methacrylate-005
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 70}, {solvent: cyclohexane, percent: 30}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      At the critical composition of PMMA the PDMA calibration curve is stated to be unchanged
+      from the pure MEK curve, so it keeps eluting by size exclusion.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographic, locator: "Results p. 4080."}
+
+  - id: int-poly-decyl-methacrylate-006
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 72}, {solvent: cyclohexane, percent: 28}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      PDMA elutes in ideal size exclusion mode at the PMMA critical conditions and the paper
+      suggests it as the calibrant for the universal calibration curve.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographicb, locator: "Results p. 2698, Fig. 6."}
+
+  - id: int-poly-decyl-methacrylate-007
+    stationary_phase: c18-silica
+    column: {product: 'Nucleosil 5C18, 300 and 1000 Å (two-column set)', vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 78.5}, {solvent: acetonitrile, percent: 21.5}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      PDMA fractions of different molar mass elute at one retention volume on C18 silica at this
+      composition, which allowed blends with PMMA to be separated. Particle size is not stated
+      apart from the product name. Temperature and flow rate are not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1998chromatographic, locator: "Section 3, Fig. 2 and Fig. 3 captions, Table 2."}

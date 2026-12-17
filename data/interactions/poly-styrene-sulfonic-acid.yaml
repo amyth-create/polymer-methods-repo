@@ -1,0 +1,21 @@
+polymer: poly-styrene-sulfonic-acid
+records:
+  - id: int-poly-styrene-sulfonic-acid-001
+    stationary_phase: diol-hybrid-sec
+    column: {product: X-Bridge BEH SEC Column, vendor: Waters, length_mm: 300, id_mm: 7.8, particle_um: 3.5, pore_A: 200}
+    mobile_phase:
+      basis: null
+      components: [{solvent: water, percent: 70}, {solvent: acetonitrile, percent: 30}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      With 30% acetonitrile PSSA elutes as one broad band over about 10 min, read by the authors
+      as a wide range of hydrodynamic volumes and dispersity. Complete elution is reported.
+      In-line light scattering showed molar mass falling from about 1e8 to 1e5 g/mol across the
+      band, partly attributed by the authors to aggregation. At lower acetonitrile content PSSA
+      gave two bands, and these runs are not entered. Temperature is not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: wysor2023two, locator: "Section 3.1.1, Fig. 2d and Fig. 3b."}

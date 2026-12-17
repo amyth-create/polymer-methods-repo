@@ -1,0 +1,101 @@
+id: MTH-0526
+title: GPEC x SEC heart-cut analysis of solution and emulsion SBR, acetonitrile/THF 70/30 to THF on ODS-80Ts
+  then SuperHM-M
+summary: Solution-polymerised SBR-3 and emulsion-polymerised SBR-4 are analysed by GPEC x SEC on an Agilent
+  1290 Infinity II 2D-LC. SBR-3 shows a bimodal narrow molar mass distribution with constant average styrene
+  content. SBR-4 has broad molar mass and composition distributions and a higher styrene content at low
+  molar mass.
+analytes:
+- polymer: poly-styrene-co-butadiene
+  molar_mass_range_kg_mol: null
+  behaviour: SBR-3 constant average styrene content over molar mass; SBR-4 higher styrene content at low
+    molar mass and about constant elsewhere.
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: TSKgel ODS-80Ts
+    vendor: Tosoh
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 70
+        B: 30
+    - time_min: 25
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.4
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Injection volume 20 uL.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: TSKgel SuperHM-M
+    vendor: Tosoh
+    length_mm: 150
+    id_mm: 6.0
+    particle_um: null
+    pore_A: null
+    count: 2
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 0.6
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: ELSD in the second dimension. Intensity corrected for the non-linear ELSD response.
+modulation:
+  type: heart_cut
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: Multi heart-cutting is stated for the 2D-HPLC work in general; the Agilent switching valve has
+    12 sample loops. Loop volume is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: null
+detection:
+- type: elsd
+  settings: Agilent 1290 Infinity II 2D-LC system
+results:
+  elution_order: null
+  observations: The method shows clear differences between solution and emulsion polymerised SBR in molar
+    mass and composition distribution.
+pitfalls: null
+references:
+- key: kagawa2022characterization
+  locator: Section 4.4, Table 3 (last column), Figs. 20 and 21 (Ref. 30 in the paper).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

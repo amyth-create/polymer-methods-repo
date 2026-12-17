@@ -1,0 +1,87 @@
+id: MTH-0511
+title: Polylactide stereochemistry by chloroform and 2-propanol gradient started at the critical point
+  on a Nucleosil silica column at 35 C
+summary: The second gradient starts isocratically at the critical point of adsorption for pristine PLA
+  (chains of different molar mass co-elute), then ramps to a stronger 2-propanol-containing eluent so
+  that chains with stereochemical defects or acid end groups desorb later. Preparative fractions were
+  characterised by NMR and MALDI-TOF.
+analytes:
+- polymer: poly-l-lactide
+  molar_mass_range_kg_mol:
+  - 0.93
+  - 53.85
+  behaviour: Standards from PLA 0.5 K to 28 K co-elute at about 4.82 mL in the isocratic part. PLA 18
+    K and 28 K show a further peak on the gradient near 7.19 and 7.16 mL, PLA 72 K a single peak at 7.07
+    mL.
+goals:
+- tacticity_microstructure
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 100
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: 2-propanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 98.15
+        B: 1.85
+    - time_min: 5
+      percent:
+        A: 96
+        B: 4
+  flow_mL_min: null
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: 'Time zero is the start of the 5 min gradient, which the text places after the isocratic part
+    (at 5.4 mL elution volume, the isocratic hold time is not stated). The composition is calculated from
+    the recipe: start 81.5:18.5 of amylene-stabilised chloroform and the same chloroform with 10 vol %
+    2-propanol, end 60:40 of the two. The two points are the only ones given in the text. Fig. 7a holds
+    the full programme. Flow rate not stated.'
+sample:
+  solvent: chloroform
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Sample dissolution and injection as in the first gradient (1 to 1.2 mg/mL, 10 uL), taken
+    from the shared Interaction Chromatography section.
+detection:
+- type: uv
+  settings: null
+- type: elsd
+  settings: Agilent ELSD 1260 Infinity II
+results:
+  elution_order: Pristine chains at about 4.8 mL, then components with stereochemical defects or acid
+    end groups on the gradient at about 7.1 to 7.5 mL.
+  observations: The fraction at 4.8 mL showed no stereochemical heterogeneity in decoupled NMR. The later
+    fraction showed meso-lactide-derived sequences and, by MALDI-TOF, acid end groups, so the authors
+    conclude that racemisation occurs mainly on acid-functionalised chains.
+pitfalls: null
+references:
+- key: eselembungu2024stereochemical
+  locator: Results and Discussion, second gradient, Fig. 7 and Fig. 8, pp. 4721-4723.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.columns.0.stationary_phase

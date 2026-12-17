@@ -1,0 +1,123 @@
+id: MTH-0451
+title: Comprehensive GELC x SEC of PMMA standards, chloroform-methanol precipitation gradient on glass
+  beads with post-autosampler mixing
+summary: Three PMMA standards are separated in the first dimension by a chloroform into methanol gradient
+  on a non-porous glass-bead column, where retention arises only from precipitation and redissolution.
+  The mobile phase is mixed after the autosampler so that the injection plug is pure chloroform diluted
+  on-line; the second-dimension SEC on PLgel shows that no breakthrough of high molar mass PMMA occurs.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 14.9
+  - 141.5
+  behaviour: With mixing after the autosampler only low molar mass PMMA elutes near the dead time; high
+    molar mass PMMA is refocused at the column inlet and elutes later in the gradient. With the conventional
+    mixer before the autosampler massive breakthrough of all three standards occurs. The range is the
+    three standards, Mw 14.9, 49.6 and 141.5 kDa.
+goals:
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: glass-beads-nonporous
+    product: null
+    vendor: null
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 40
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 10
+        B: 90
+    - time_min: 30
+      percent:
+        A: 10
+        B: 90
+    - time_min: 120
+      percent:
+        A: 100
+        B: 0
+    - time_min: 130
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 0.05
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The paper starts the gradient after 30 min at 10 % chloroform, then raises chloroform by 1 %
+    per min to 100 % and holds 10 min; the time of 120 min for 100 % is calculated (90 % at 1 %/min).
+    Column re-equilibration was 2 min at 10:90 and 0.5 mL/min. Chloroform contained 1 % ethanol as stabiliser.
+    In the alternative setup only the pump with the strong solvent (chloroform, also the sample solvent)
+    feeds the autosampler and methanol is added in a 150 uL mixer after it; the flow through the autosampler
+    is about 10 % of the total 50 uL/min at start. The temperature of 30 C is stated for the GELC x SEC
+    experiments in general.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PLgel 5 um Mix-C
+    vendor: Polymer Labs/Varian
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: chloroform
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Pure chloroform. The temperature of 30 C is stated for the GELC x SEC experiments in general,
+    not for this column alone.
+modulation:
+  type: comprehensive
+  loop_volume_uL: 100
+  cycle_time_min: 1
+  notes: Two 100 uL sample loops on a two-position ten-port switching valve actuated every 1 min.
+sample:
+  solvent: chloroform
+  concentration_mg_mL: 0.5
+  injection_volume_uL: 50
+  dissolution: Blend of three PMMA standards, about 0.5 mg/mL of each, in chloroform.
+detection:
+- type: cad
+  settings: esa CAD plus, after the second dimension
+results:
+  elution_order: In the first dimension low molar mass PMMA elutes unretained near the dead time, higher
+    molar mass PMMA later in the gradient.
+  observations: The glass-bead column showed neither adsorption nor size exclusion. Raising the initial
+    methanol above 90 % also refocused the low molar mass PMMA. The unretained peak appeared at about
+    20 min in the conventional setup and about 30 min, broader, in the new setup because of the lower
+    flow through the autosampler.
+pitfalls: Mixing after the autosampler broadens unretained and barely retained peaks through extra dead
+  volume, needs a high-pressure gradient system, and works only for analytes with steep retention versus
+  composition curves, since they must be refocused on the column.
+references:
+- key: reingruber2010alternative
+  locator: Sections 2.2 and 2.3 for conditions, Section 3.2-3.3 and Fig. 2 for the outcome, Section 3.4
+    for limitations.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

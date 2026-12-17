@@ -1,0 +1,122 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: Polymer elution behaviour records
+description: >-
+  One file per polymer in data/interactions/<polymer-id>.yaml. Each record states how the polymer
+  behaves on one stationary phase in one mobile phase at one temperature. A single-solvent record
+  classifies that solvent as adsorption- or desorption-promoting. A binary record with regime
+  `critical` is a critical point of adsorption. Together the records are the polymer's map of
+  elution behaviour.
+type: object
+additionalProperties: false
+required: [polymer, records]
+properties:
+  polymer: {type: string, description: "id from data/polymers/. Must equal the file name."}
+  records:
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [id, stationary_phase, mobile_phase, regime, evidence, curation_status, provenance]
+      properties:
+        id:
+          description: "int-<polymer-id>-NNN, numbered within the file. Never renumber."
+          type: string
+          pattern: "^int-[a-z0-9-]+-[0-9]{3}$"
+        stationary_phase: {type: string, description: "id from data/stationary_phases.yaml"}
+        column:
+          description: The specific column used. Critical points shift with brand, pore size and bonding density.
+          type: ["object", "null"]
+          additionalProperties: false
+          properties:
+            product: {type: ["string", "null"]}
+            vendor: {type: ["string", "null"]}
+            length_mm: {type: ["number", "null"]}
+            id_mm: {type: ["number", "null"]}
+            particle_um: {type: ["number", "null"]}
+            pore_A: {type: ["number", "null"]}
+        mobile_phase:
+          type: object
+          additionalProperties: false
+          required: [components]
+          properties:
+            basis:
+              oneOf:
+                - {x-vocab: composition_basis}
+                - {type: "null"}
+            components:
+              type: array
+              minItems: 1
+              items:
+                type: object
+                additionalProperties: false
+                required: [solvent, percent]
+                properties:
+                  solvent: {type: string, description: "id from data/solvents.yaml"}
+                  percent: {type: ["number", "null"], minimum: 0, maximum: 100}
+            percent_is_approximate:
+              description: True when the composition is a rough value that must be re-determined on the user's column.
+              type: boolean
+            additives:
+              type: array
+              items:
+                type: object
+                additionalProperties: false
+                required: [name]
+                properties:
+                  name: {type: string}
+                  amount: {type: ["string", "null"]}
+        temperature_C: {type: ["number", "null"]}
+        regime: {x-vocab: regime}
+        molar_mass_range_kg_mol:
+          description: Lowest and highest molar mass for which the regime was observed.
+          type: ["array", "null"]
+          minItems: 2
+          maxItems: 2
+          items: {type: number, minimum: 0}
+        recovery_percent: {type: ["number", "null"], minimum: 0, maximum: 110}
+        observation: {type: ["string", "null"]}
+        evidence: {x-vocab: evidence}
+        curation_status: {x-vocab: curation_status}
+        provenance:
+          description: >-
+            Who entered the record and who checked it. `extractor` and `reviewed_by` start with the
+            person's name; anything after a comma is a comment. A record can only be `reviewed` when
+            the two names differ and `review_hash` matches the current content. Sign with
+            scripts/review.py, never by hand.
+          type: object
+          additionalProperties: false
+          required: [extracted_by, extracted_on, extractor]
+          properties:
+            extracted_by: {enum: [human, llm_assisted, foundry_run]}
+            extracted_on: {type: string, pattern: "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}
+            extractor: {type: string, minLength: 1}
+            reviewed_by: {type: ["string", "null"]}
+            reviewed_on: {type: ["string", "null"], pattern: "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}
+            review_hash: {type: ["string", "null"], pattern: "^[0-9a-f]{16}$"}
+        runs:
+          description: >-
+            Foundry runs in which this record was measured. The source of an in-house record.
+            Every record needs at least one reference or at least one run. The validator enforces it.
+          type: array
+          items: {type: string, pattern: "^RUN-[0-9]{4}$"}
+        validations:
+          description: Foundry runs that tested this published record in the laboratory, with the outcome.
+          type: array
+          items:
+            type: object
+            additionalProperties: false
+            required: [run, outcome]
+            properties:
+              run: {type: string, pattern: "^RUN-[0-9]{4}$"}
+              outcome: {x-vocab: validation_outcome}
+              note: {type: ["string", "null"], description: "What shifted or what was observed instead."}
+        references:
+          description: The publication the data was taken from, each with a locator where possible.
+          type: array
+          items:
+            type: object
+            additionalProperties: false
+            required: [key]
+            properties:
+              key: {type: string}
+              locator: {type: ["string", "null"]}

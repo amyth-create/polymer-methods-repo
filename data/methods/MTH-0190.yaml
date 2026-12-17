@@ -1,0 +1,110 @@
+id: MTH-0190
+title: Comprehensive SGIC x SEC of ethylene/1-octene copolymers, 1-decanol to TCB gradient on Hypercarb
+  then SEC in TCB at 160 °C
+summary: The composition distribution of ethylene/1-octene copolymers is linked to molar mass by a slow
+  solvent gradient on Hypercarb in the first dimension, with fractions of the eluent collected in loops
+  and injected into SEC in TCB. IR detection makes the response quantitative, and the 2D data show that
+  the high octene content part of each sample has lower molar mass.
+analytes:
+- polymer: poly-ethylene-co-1-octene
+  molar_mass_range_kg_mol: null
+  behaviour: The high 1-octene content portion elutes first in the gradient dimension and has lower molar
+    mass than the low-content portion; samples EO1, EO4 and EO8 were examined.
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Fisher Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 200
+      percent:
+        A: 100
+        B: 0
+    - time_min: 700
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.02
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: After the gradient the column was purged for 40 min with 1-decanol at 0.8 mL/min to restore the
+    adsorption equilibrium. The paper gives the end of the gradient as "1-decanol to TCB" without stating
+    that 100% TCB is reached; the final step of 100% TCB at 700 min is taken from that wording and is
+    listed as unverified. The column length is given as 100 × 4.6 (L x I.D.), taken as millimetres.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PLgel Mixed B
+    vendor: Agilent Technologies
+    length_mm: 300
+    id_mm: 7.8
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-4-trichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 1.5
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: The mobile phase eluting from the first column was collected in 100 µL sample loops, which were
+    injected into the SEC column in 5 min intervals. Calibration of the SEC axis used polystyrene standards
+    recalculated for polyethylene by Mark-Houwink constants, so molar masses of the copolymers are approximate.
+    Stationary phase chemistry of the SEC column is not stated in the paper.
+sample:
+  solvent: 1-decanol
+  concentration_mg_mL: 2
+  injection_volume_uL: 200
+  dissolution: Heated in an external heater to 160 °C for about four hours, and again to 160 °C for 1.5
+    h in the autosampler.
+detection:
+- type: ir
+  settings: Integrated IR4 detector (PolymerChar) on the SEC dimension
+- type: elsd
+  settings: PL ELS 1000, coupled additionally; settings not given for this set-up
+results:
+  elution_order: The first dimension elutes high 1-octene content material before low content material.
+  observations: Splitting EO8 into two parts gave Mw 88.7 and 138.5 kg/mol, so the two composition regions
+    differ in molar mass. IR and ELSD projections onto the gradient axis agreed closely.
+pitfalls: Dilution in the second dimension hides material in very low concentration and narrows the apparent
+  distribution. The steeper gradient used here changes the shape of the elution profiles relative to analytical
+  SGIC.
+references:
+- key: arndt2020depth
+  locator: Section 2.7 for the conditions, Section 3.2, Figs. 8 to 15, Table 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient

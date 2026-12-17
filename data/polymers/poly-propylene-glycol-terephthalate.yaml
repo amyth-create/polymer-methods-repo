@@ -1,0 +1,21 @@
+id: poly-propylene-glycol-terephthalate
+name: Poly(propylene glycol terephthalate) derivatised with hexahydrophthalic anhydride
+abbreviations: []
+synonyms: []
+class: polyester
+architecture: alternating_copolymer
+cas: null
+repeat_unit_smiles: "*OCC(C)OC(=O)c1ccc(cc1)C(=O)*"
+repeat_units: [propylene-terephthalate]
+structure_note: "Only the main-chain unit is drawn, not the groups added by derivatisation."
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Industrial propylene glycol-terephthalic acid copolyester with end groups from propylene glycol,
+  terephthalic acid and hexahydrophthalic anhydride (HHPA). Mn about 1880 Da by SEC against polystyrene.
+curation_status: draft

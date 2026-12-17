@@ -1,0 +1,84 @@
+id: MTH-0314
+title: Critical gradient chromatography of polyamide-6,6, HFIP and water with a phosphoric acid gradient
+  on Nucleosil 300-5C18
+summary: The HFIP content is kept at the critical value while the phosphoric acid concentration in the
+  aqueous part is raised from 0 to 50 mM over 40 min. The backbone stays critical, so the end group series
+  separate by chain length independent elution but elute faster as the acid weakens their interaction
+  with the stationary phase.
+analytes:
+- polymer: polyamide-6-6
+  molar_mass_range_kg_mol: null
+  behaviour: Samples of Mw 3000, 8000 (amine-rich), 3000 (acid-rich) and 678 (cyclic) run as separate
+    traces in Fig. 10.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil 300-5C18
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: null
+    pore_A: 300
+    count: 2
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: hexafluoroisopropanol
+    - label: B
+      solvent: water
+    - label: C
+      solvent: water
+    additives:
+    - name: phosphoric acid
+      amount: 50 mM stock solution
+      in: C
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 84
+        B: 16
+        C: 0
+    - time_min: 40
+      percent:
+        A: 84
+        B: 0
+        C: 16
+  flow_mL_min: 0.3
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The mobile phase is mixed on line from water, 50 mM phosphoric acid and HFIP, with HFIP constant
+    at 84 vol%. Component C is the 50 mM phosphoric acid stock, so the acid concentration of the aqueous
+    part goes from 0 to 50 mM. The end percentages are calculated from this description. The column temperature
+    for Figs. 9 and 10 is not stated. 84 vol% HFIP is equal to 89.5 wt% according to the paper.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 1
+  dissolution: Polyamide-6,6 at 1 to 2.5 mg/mL dissolved in HFIP and water 84:16 v/v.
+detection:
+- type: uv
+  settings: 200 nm
+results:
+  elution_order: null
+  observations: The acid gradient separates end group series without losing the critical condition for
+    the backbone.
+pitfalls: null
+references:
+- key: mengerink2002endgroup
+  locator: Section 3.1, Fig. 9, Fig. 10 and captions.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

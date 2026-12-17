@@ -1,0 +1,28 @@
+id: wang2024discrimination
+type: journal_article
+title: Discrimination of polysorbate 20 by high-performance liquid chromatography-charged aerosol detection
+  and characterization for components by expanding compound database and library
+authors:
+- Wang, S.
+- Zhao, X.
+- Zhang, L.
+- Zhao, Y.
+- Chen, L.
+- Zhang, J.
+- Wang, B.
+- Tang, S.
+- Yuan, T.
+- Yuan, Y.
+- Zhang, M.
+- Lee, H. K.
+- Shi, H.
+year: 2024
+container: Journal of Pharmaceutical Analysis
+volume: '14'
+pages: '100929'
+doi: 10.1016/j.jpha.2023.12.019
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0502. Not entered: The UHPLC-Q-TOF-MS run uses the same gradient and was not staged as a separate method. Column screening of seven columns and the gradient and run-time optimisation are only in the Supplementary data or Fig. S2. No behaviour records, since the method is a gradient."

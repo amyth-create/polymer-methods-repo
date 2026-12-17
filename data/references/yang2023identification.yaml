@@ -1,0 +1,19 @@
+id: yang2023identification
+type: journal_article
+title: Identification and quantification of polymeric impurity in block copolymer by one-dimensional and
+  two-dimensional liquid chromatography coupled to high-resolution mass spectrometry and evaporative light
+  scattering detector
+authors:
+- Yang, P.
+- Gao, W.
+- Wasserman, E.
+year: 2023
+container: Journal of Chromatography A
+volume: '1694'
+pages: '463909'
+doi: 10.1016/j.chroma.2023.463909
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0141, MTH-0142. Not entered: No behaviour records: the paper does not state a regime for a polymer on a stated phase and eluent. The 1D SEC-ELSD/HRMS method is a plain size exclusion measurement and is not staged. Wrap-around peaks on C8 and C18 columns and the breakthrough without ASM are data not shown. The paper names the reference triblock PBO-PEO-PBO in most places but PEO-PBO-PEO once in Section 3.2; the curator should check which is meant."

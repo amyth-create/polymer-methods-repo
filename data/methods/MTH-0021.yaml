@@ -1,0 +1,78 @@
+id: MTH-0021
+title: Polystyrene standards separated by solubility, gradient from methanol to tetrahydrofuran on C8
+  silica
+summary: The polystyrene standards are eluted in a linear gradient from methanol to tetrahydrofuran. Methanol
+  is so poor a solvent that the polymer redissolves only above its critical composition, so no critical
+  point of adsorption is reached and each standard elutes by solubility. Retention depends strongly on
+  molar mass over the whole range.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 0.474
+  - 2890
+  behaviour: Retention rises with molar mass over the whole range, without the plateau seen in the acetonitrile
+    gradient.
+goals:
+- molar_mass_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c8-silica
+    product: SymmetryShield RP8
+    vendor: Waters
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: 5
+    pore_A: 90
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 30
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 35
+  dwell_volume_mL: 0.6
+  notes: The caption of Fig. 9 names the SymmetryShield RP8 column, while the text says the conditions
+    were otherwise identical to those of Fig. 5, which was run on Nova-Pak C18. The column entered follows
+    the caption. Fig. 10 compares a broad polystyrene (NBS 706) in the acetonitrile and methanol gradients
+    on Nova-Pak C18.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: Unstabilised tetrahydrofuran. Concentration 0.03 to 0.5 % (v/v as printed) depending on
+    molar mass.
+detection:
+- type: elsd
+  settings: Alltech Model 500 with LTA module, drift tube 40 °C, nitrogen 1.75 L/min
+results:
+  elution_order: Increasing molar mass.
+  observations: The standard set of the acetonitrile gradient was extended by one of 2890000 g/mol. The
+    broad polystyrene gives a much wider peak in the methanol gradient than in the acetonitrile gradient.
+pitfalls: The column of this run is uncertain, see the notes of the dimension.
+references:
+- key: brun2002gradient
+  locator: Section 2 for system, columns, flow, sample and detectors. Figs. 9 and 10 and Section 4.1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,16 @@
+id: vandamme1995microcolumn
+type: journal_article
+title: Microcolumn liquid chromatography of macromolecules in the critical mode
+authors:
+- Van Damme, F.
+- Streck, R.
+year: 1995
+container: Biomedical Chromatography
+volume: '9'
+pages: 273-275
+doi: 10.1002/bmc.1130090613
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives int-poly-caprolactone-004. Not entered: Extended abstract. The n-heptane/THF eluent for the polybutadiene diol is garbled in the cached text (printed \"9223 v/v\"), so no record was made; the microcolumn epoxy resin separation (Zorbax SIL, 62 cm x 0.25 mm) gives no eluent composition; the polystyrene transition shown in Fig. 1 is from earlier work by other authors; no detector is stated for the oligocaprolactone separation, so no method was staged."

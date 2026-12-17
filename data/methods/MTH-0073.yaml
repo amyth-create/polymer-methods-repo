@@ -1,0 +1,77 @@
+id: MTH-0073
+title: Purity of three-arm polystyrene stars by reversed-phase temperature gradient interaction chromatography,
+  dichloromethane and acetonitrile on C18
+summary: Crude and fractionated asymmetric polystyrene stars (two 90 kg/mol arms and one 10 to 32 kg/mol
+  arm) are run by RP-TGIC at constant eluent composition. TGIC resolves uncoupled long arm, part-coupled
+  linear chain and fully coupled star, which SEC cannot, and shows traces of impurity left after fractionation.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: 'Three-arm stars (Star10, 16, 20, 32 and a symmetric Star90) and their by-products. Elution
+    is the reverse of SEC: the highest molar mass star elutes last, uncoupled long arm and part-coupled
+    linear material earlier.'
+goals:
+- branching_topology
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+    count: 1
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: temperature_gradient
+    isocratic:
+      A: 55
+      B: 45
+  flow_mL_min: 0.25
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The temperature programme is not given in the main text; it is presumably in the supporting information
+    (Figs. S5 and S6), which is not available, so no steps are entered. The column temperature is controlled
+    by a circulating bath.
+sample:
+  solvent: null
+  concentration_mg_mL: 2
+  injection_volume_uL: 100
+  dissolution: Approximately 2 mg/mL dissolved in the eluent mixture.
+detection:
+- type: ri
+  settings: Modified Viscotek TDA 302 system.
+- type: viscometer
+  settings: Part of the same Viscotek TDA 302.
+- type: mals
+  settings: Right angle and low angle light scattering (RALS, LALS). dn/dc 0.213 mL/g for polystyrene
+    in the mixed eluent.
+- type: uv
+  settings: External Knauer detector, used as concentration detector for deconvolution of peak areas.
+    Wavelength not stated.
+results:
+  elution_order: Uncoupled long arm and part-coupled linear chain before the fully coupled star.
+  observations: Impurities in fractionated stars were mostly below 5 percent, from Gaussian deconvolution
+    of UV traces.
+pitfalls: SEC of the same samples showed monomodal traces after fractionation and missed the by-products.
+references:
+- key: agostini2013synthesis
+  locator: Section 2.2 for conditions, Section 4.10 and Figs. 12 and 13.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

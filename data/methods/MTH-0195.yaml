@@ -1,0 +1,83 @@
+id: MTH-0195
+title: Recycling gradient LC of polystyrene standards on 4000 A C18 columns, 20-80% THF in acetonitrile
+summary: Narrow polystyrene standards (4.29 to 113 kDa) are run through a 3-min THF in acetonitrile gradient
+  that is recycled between two identical wide-pore C18 columns. With increasing cycles the molar mass
+  influence on elution composition shrinks, so the standards co-elute near a pseudo critical composition.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 4.29
+  - 113
+  behaviour: Difference in elution composition between PS1 and PS6 falls with cycle number; the paper
+    gives the figure 17 percent to below 0.1 percent for the non-porous column, and says the C18 4000
+    A columns behave likewise.
+goals:
+- molar_mass_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18 4000 A
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 4000
+    count: 2
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 80
+        B: 20
+    - time_min: 3
+      percent:
+        A: 20
+        B: 80
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The 3-min gradient is created once and then recycled continuously between the two columns (20
+    cycles shown for the last chromatogram of the set). Basis v/v is taken from the paper's use of volume
+    fraction for the mobile phase; the paper does not print "v/v" for these gradients. The 120 A C18 columns
+    failed (gradient deformation, THF breakthrough) with a 0-100 percent gradient. System A is the default;
+    the paper does not say which system produced this figure. Column temperature 30 C is the stated default
+    unless otherwise mentioned.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: dad
+  settings: In-line pressure-resistant UV cell (Acquity PDA on system A); wavelength not stated.
+results:
+  elution_order: 'First cycle: elution composition rises with molar mass; after recycling the standards
+    elute at nearly the same composition.'
+  observations: Peak fronting decreased and tailing increased with cycle number. SEC of collected fractions
+    showed the tailing is dispersion, not selectivity.
+pitfalls: Small-pore (120 A) C18 columns could not be recycled with the full gradient because of slow
+  equilibration and solvent de-mixing. Column-to-column pressure and packing differences cause a zig-zag
+  in peak width between cycles.
+references:
+- key: niezen2022recycling
+  locator: Section 2.3.1, Section 3.1.3, Fig. 3B, Fig. 4B.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.basis

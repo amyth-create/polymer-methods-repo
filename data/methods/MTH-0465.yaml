@@ -1,0 +1,100 @@
+id: MTH-0465
+title: Oligomer and by-product separation of DGEBA epoxy resins by water, acetonitrile and THF gradient
+  on a C18 column with UV and MS detection
+summary: Solid bisphenol A diglycidyl ether resins are resolved into individual oligomers and by-products
+  on a 3 um C18 column with a water-acetonitrile gradient, followed by a shallow THF gradient that elutes
+  the higher molar mass part. The eluate goes to UV at 230 nm and to an APCI or ESI mass spectrometer.
+analytes:
+- polymer: bisphenol-a-epoxy-resin
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers resolve up to about n = 24 for a slightly modified solid resin; even-numbered homologues
+    are more intense than odd ones. Small peaks between them are glycols, chlorohydrins, chain-terminated
+    species and solvent adducts, identified by MS. The paper gives Mn and Mw of the example resins (Mn
+    2200 and 2500 g/mol) but no range for the method.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Ultremex 3C18
+    vendor: Phenomenex
+    length_mm: 125
+    id_mm: 4.6
+    particle_um: 3
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    - label: C
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 60
+        B: 40
+        C: 0
+    - time_min: 30
+      percent:
+        A: 15
+        B: 85
+        C: 0
+    - time_min: 55
+      percent:
+        A: 0
+        B: 85
+        C: 15
+    - time_min: 65
+      percent:
+        A: 0
+        B: 85
+        C: 15
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The paper says ambient temperature, about 21 degrees C, so the temperature is left null. Equilibration
+    before each injection was 20 min. Gradient from Table I. The mechanism is not discussed, so the mode
+    follows the C18 gradient format. A second gradient (methanol and water, Table III) is given for a
+    glycidyl ester crosslinker (Araldite PT 910); it is not staged because the paper does not state its
+    column and the analyte is a small molecule mixture.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 3
+  injection_volume_uL: 10
+  dissolution: 0.3% (w/v) in freshly distilled THF (distilled over lithium aluminium hydride).
+detection:
+- type: uv
+  settings: 230 nm
+- type: ms
+  settings: APCI (heated nebulizer 490 C) or ESI with postcolumn buffer addition; first quadrupole scanned
+    m/z 300 to 1200.
+results:
+  elution_order: Low molar mass by-products and the monomer first, then oligomers of rising n; the THF
+    step elutes the higher oligomers.
+  observations: Good separation up to about n = 24 for Araldite GT 6084; ESI gives higher yield for the
+    monomer and dimer, APCI for higher homologues such as the octamer.
+pitfalls: Acetonitrile alone is too weak a solvent to elute the higher molar mass part of solid resins,
+  while THF alone gives lower selectivity, hence the combined gradient.
+references:
+- key: fuchslueger1999high
+  locator: Experimental, Chromatography (p. 914) and Table I; Results and Discussion pp. 914-915 and Fig.
+    2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL
+  - dimensions.0.columns.0.id_mm

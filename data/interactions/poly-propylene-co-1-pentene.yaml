@@ -1,0 +1,19 @@
+polymer: poly-propylene-co-1-pentene
+records:
+  - id: int-poly-propylene-co-1-pentene-001
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: full_retention
+    observation: >-
+      Propene/1-pentene copolymers with syndiotactic propene sequences (0.7 to 4.5 mol%
+      1-pentene) are strongly retained from 1-decanol and elute only in the TCB gradient. More
+      comonomer shortens the syndiotactic sequences and lowers the retention volume.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2009separationb, locator: "Section 3, Fig. 4 and Fig. 6; Table 2."}

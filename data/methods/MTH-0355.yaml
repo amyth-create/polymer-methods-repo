@@ -1,0 +1,94 @@
+id: MTH-0355
+title: HT-TGIC of ethylene/1-octene copolymers and blends, o-dichlorobenzene on Hypercarb, 160 to 35 to
+  160 C
+summary: Chains are adsorbed on porous graphitic carbon from o-dichlorobenzene by cooling the column from
+  160 to 35 C, then desorbed by heating back to 160 C at constant eluent composition. Peak temperature
+  falls linearly with 1-octene content. The authors recommend a cooling rate of 5 C/min, a heating rate
+  of 3 C/min and an elution flow of 0.5 mL/min.
+analytes:
+- polymer: poly-ethylene-co-1-octene
+  molar_mass_range_kg_mol:
+  - 56.4
+  - 67.1
+  behaviour: Peak temperature of desorption falls from 132.6 C at 1.93 mol% octene to 50.5 C at 25.92
+    mol% (Table 3), and the profiles broaden. The weight fraction that is not adsorbed rises from 0.54
+    to 33.04 (Table 3 units as printed). The range given is the GPC average molar mass column of Table
+    2, whose header symbol is garbled in the cached text.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: null
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-dichlorobenzene
+    elution: temperature_gradient
+    isocratic:
+      A: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  temperature_program:
+  - time_min: 0
+    temperature_C: 160
+  - time_min: 10
+    temperature_C: 160
+  - time_min: 35
+    temperature_C: 35
+  - time_min: 38
+    temperature_C: 35
+  - time_min: 43
+    temperature_C: 35
+  - time_min: 84.67
+    temperature_C: 160
+  dwell_volume_mL: null
+  notes: 'Programme shown is the recommended one (cooling 5 C/min, heating 3 C/min), with times calculated
+    by me from the stated rates: 10 min stabilisation at 160 C, cooling 125 C at 5 C/min (25 min), 3 min
+    hold at 35 C, 5 min at the elution flow at 35 C, then heating 125 C at 3 C/min (41.67 min). Flow was
+    0.02 mL/min during cooling, 0.5 mL/min during heating in the recommended set (0.1 mL/min was the low
+    level), and 1 mL/min for 10 min to clean the column. Cooling rates of 3 and 5 C/min and heating rates
+    of 1 and 3 C/min were compared in a factorial design. Column was run in a Polymer Char CEF oven, vendor
+    of the column is not stated.'
+sample:
+  solvent: 1-2-dichlorobenzene
+  concentration_mg_mL: 1
+  injection_volume_uL: 100
+  dissolution: 8 mL of o-dichlorobenzene in 10 mL vials at 160 C for 1 h in the autosampler; 1 mg/mL for
+    single resins and 2 mg/mL for blends.
+detection:
+- type: ir
+  settings: IR4 detector, Polymer Char
+results:
+  elution_order: Chains with more octene comonomer desorb at lower temperature.
+  observations: Calibration line of peak temperature against mol% octene is T = -3.38x + 135.22 (R2 0.99,
+    Fig. 4). Cooling rate had no significant effect on peak temperature or breadth; heating rate and elution
+    flow rate did. Blend components partly co-desorb, and the recommended conditions gave the lowest co-desorption
+    index.
+pitfalls: Higher octene content leaves a larger fraction unadsorbed (a purge peak). Slow elution flow
+  and fast heating raise the apparent peak temperature and broaden peaks. Components of binary blends
+  affect each other's profiles.
+references:
+- key: alkhazaal2014characterization
+  locator: Section 2.3 Polymer Analysis (HT-TGIC), Fig. 2, Table 3, Fig. 4, Table 4, Table 5 and Section
+    3.3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - analytes.0.molar_mass_range_kg_mol

@@ -1,0 +1,92 @@
+id: MTH-0097
+title: PS-b-PI-b-PS triblock copolymer by on-line RP-TGIC x HT-SEC, C18 with CH2Cl2/CH3CN 80/20 temperature
+  gradient, second dimension SEC at 110 C
+summary: A commercial triblock sample is separated by PI block length in a temperature gradient on C18,
+  then by size in the SEC. Four peaks show the triblock, a coupled-precursor diblock, PS precursor and
+  a small molecule additive.
+analytes:
+- polymer: polystyrene-block-polyisoprene-block-polystyrene
+  molar_mass_range_kg_mol:
+  - 140
+  - 140
+  behaviour: Mw 140 kg/mol, 17 percent PS, from Aldrich; PS block hardly interacts, PI block sets retention.
+goals:
+- block_copolymer_analysis
+mode: two_dimensional
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil
+    vendor: null
+    length_mm: 100
+    id_mm: 2.1
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: temperature_gradient
+    isocratic:
+      A: 80
+      B: 20
+  flow_mL_min: 0.015
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The temperature programme of the first dimension is shown only in Fig. 4 and is not given in
+    the text, so it is not entered.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PolyPore
+    vendor: Polymer Laboratories
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 1.7
+  temperature_C: 110
+  dwell_volume_mL: null
+  notes: SEC run repeated every 1.6 min.
+modulation:
+  type: comprehensive
+  loop_volume_uL: null
+  cycle_time_min: 1.6
+  notes: Two-loop switching valve, SEC every 1.6 min; loop volume not given.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: null
+detection:
+- type: uv
+  settings: 260 nm
+results:
+  elution_order: null
+  observations: null
+pitfalls: null
+references:
+- key: im2009two
+  locator: Section 3, p. 4609, Fig. 4 and caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

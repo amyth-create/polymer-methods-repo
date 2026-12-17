@@ -1,0 +1,23 @@
+id: adrian1999analytical
+type: journal_article
+title: New analytical methods for epoxy resins, 1. Liquid chromatography at the critical point of adsorption
+  and MALDI-TOF mass spectrometry
+authors:
+- Adrian, J.
+- Braun, D.
+- Rode, K.
+- Pasch, H.
+year: 1999
+container: Die Angewandte Makromolekulare Chemie
+volume: '267'
+pages: 73-81
+doi: 10.1002/(sici)1522-9505(19990601)267:1<73::aid-apmc73>3.0.co;2-c
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: >-
+  Full text read (publisher PDF, retrieved through the Wiley text-mining interface from the
+  institute network). Gives MTH-0012 and two behaviour records. The paper states neither the flow
+  rate nor the temperature of the critical-conditions separation. Part 2 of the series, on the
+  coupling to size exclusion chromatography, is a separate paper.

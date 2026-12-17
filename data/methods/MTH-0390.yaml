@@ -1,0 +1,77 @@
+id: MTH-0390
+title: PVP-block-PVAc copolymers at the PVP critical point, HFIP and acetonitrile 35/65 on a cyanopropyl
+  column
+summary: Block copolymers of N-vinylpyrrolidone and vinyl acetate are run on a cyanopropyl silica column
+  at the critical composition of PVP, HFIP/acetonitrile 35/65 by volume, with fractions sprayed offline
+  for FT-IR and MALDI-TOF MS. A sample with VP/VAc 15.6/84.4 gave two peaks, but the two fractions both
+  contained only VAc units by MALDI, so resolution was not sufficient.
+analytes:
+- polymer: poly-vinylpyrrolidone-block-poly-vinyl-acetate
+  molar_mass_range_kg_mol: null
+  behaviour: Two peaks at 2.1 and 3.4 mL for a VP/VAc 15.6/84.4 sample; FT-IR shows the VAc amount falling
+    between them, but both fractions show only 86 Da (VAc) repeat unit spacing in MALDI.
+goals:
+- block_copolymer_analysis
+- chemical_composition_distribution
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: cyano-silica
+    product: Discovery-Cyano
+    vendor: Supelco
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 180
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: hexafluoroisopropanol
+    - label: B
+      solvent: acetonitrile
+    elution: isocratic
+    isocratic:
+      A: 35
+      B: 65
+  flow_mL_min: 0.5
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Critical composition set with PVP homopolymer standards of 5, 11 and 20 kg/mol. The DMAc/AcN
+    30/70 system was not used for the coupling.
+sample:
+  solvent: null
+  concentration_mg_mL: 4
+  injection_volume_uL: 20
+  dissolution: Solutions and solvents filtered through PTFE filters of 0.2 µm pore size.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebulizer 70 °C, evaporator 110 °C for HFIP/AcN
+- type: ir
+  settings: Offline FT-IR after spraying fractions through an LC-Transform interface
+- type: ms
+  settings: Offline MALDI-TOF MS of sprayed fractions
+results:
+  elution_order: Peaks at 2.1 and 3.4 mL retention volume for the 15.6/84.4 sample.
+  observations: The VAc content, measured offline by FT-IR, falls between the two peaks, but MALDI shows
+    VAc repeat units in both.
+pitfalls: The authors judge the resolution at the critical point insufficient to separate the two structural
+  units, which led them to a gradient.
+references:
+- key: fandrich2010characterization
+  locator: Experimental Part; Results, Analysis at Critical Conditions, Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - sample.injection_volume_uL
+  - dimensions.0.columns.0.particle_um
+  - dimensions.0.columns.0.pore_A

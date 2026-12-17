@@ -1,0 +1,91 @@
+# Search strings for scripts/harvest_crossref.py. Add a query, rerun the harvest, screen the new rows.
+# Keep ids stable: they are written to the queue so every candidate can be traced to its query.
+
+queries:
+  - id: critical-conditions
+    query: liquid chromatography at critical conditions polymer
+  - id: critical-adsorption-point
+    query: critical point of adsorption chromatography polymer
+  - id: critical-end-groups
+    query: liquid chromatography critical conditions functionality type distribution end groups
+  - id: gradient-polymer-elution
+    query: gradient polymer elution chromatography
+  - id: gradient-copolymer-composition
+    query: gradient HPLC copolymer chemical composition distribution
+  - id: solvent-gradient-interaction
+    query: solvent gradient interaction chromatography polymer
+  - id: temperature-gradient-interaction
+    query: temperature gradient interaction chromatography polymer
+  - id: limiting-conditions
+    query: liquid chromatography under limiting conditions of desorption polymer
+  - id: high-temperature-polyolefin
+    query: high-temperature liquid adsorption chromatography polyolefin porous graphitic carbon
+  - id: two-dimensional-polymer
+    query: two-dimensional liquid chromatography synthetic polymer copolymer
+  - id: precipitation-redissolution
+    query: precipitation redissolution liquid chromatography polymer blend
+  - id: adsorption-retention-polymer
+    query: polymer retention adsorption silica eluent strength chromatography
+
+# Search strings for scripts/harvest_wide.py. Each is run once per publisher prefix (Elsevier,
+# Wiley) with 200 results, and only titles that look like polymer liquid chromatography are kept.
+wide_queries:
+  - {id: lccc-block, query: liquid chromatography critical conditions block copolymer}
+  - {id: lccc-functionality, query: critical conditions functionality type distribution telechelic polymer}
+  - {id: lccc-homopolymer, query: critical point of adsorption homopolymer silica eluent composition}
+  - {id: gradient-copolymer, query: gradient elution liquid chromatography copolymer chemical composition}
+  - {id: gpec-resin, query: gradient polymer elution chromatography resin}
+  - {id: np-gradient, query: normal phase gradient HPLC copolymer separation}
+  - {id: rp-gradient, query: reversed phase gradient HPLC polymer separation oligomers}
+  - {id: adsorption-lc, query: liquid adsorption chromatography of polymers}
+  - {id: interaction-lc, query: interaction chromatography of polymers}
+  - {id: tgic, query: temperature gradient interaction chromatography}
+  - {id: two-d-sec, query: two-dimensional liquid chromatography polymer size exclusion}
+  - {id: comprehensive-2d, query: comprehensive two-dimensional liquid chromatography copolymer}
+  - {id: ht-hplc-polyolefin, query: high temperature HPLC polyolefin}
+  - {id: polyolefin-gradient, query: solvent gradient chromatography polyethylene polypropylene graphite}
+  - {id: limiting-conditions, query: liquid chromatography limiting conditions barrier polymer}
+  - {id: full-adsorption, query: full adsorption desorption polymer size exclusion chromatography}
+  - {id: polyether-oligomers, query: HPLC ethoxylates poly(ethylene glycol) oligomers separation}
+  - {id: polyester-critical, query: liquid chromatography polyester critical conditions}
+  - {id: polyamide-polycarbonate, query: liquid chromatography polyamide polycarbonate critical conditions}
+  - {id: silicone, query: HPLC polysiloxane silicone copolymer gradient}
+  - {id: ccd-hplc, query: chemical composition distribution HPLC copolymer}
+  - {id: blend-hplc, query: polymer blend separation HPLC}
+  - {id: elsd-gradient, query: polymer HPLC evaporative light scattering gradient elution}
+  - {id: precipitation-lc, query: precipitation liquid chromatography polymer}
+  - {id: styrene-acrylate, query: liquid chromatography statistical copolymer styrene acrylate methacrylate}
+  - {id: lccc-sec, query: liquid chromatography critical conditions size exclusion two-dimensional}
+  - {id: epoxy-prepolymer, query: HPLC epoxy resin prepolymer oligomer separation}
+  - {id: star-branched, query: interaction chromatography star branched polymer}
+  - {id: biodegradable, query: liquid chromatography polylactide polycaprolactone critical conditions gradient}
+  - {id: sec-gradient, query: gradient size exclusion chromatography polymer adsorption threshold}
+  - {id: rubber-hplc, query: gradient HPLC rubber elastomer polybutadiene polyisoprene}
+  - {id: polyurethane, query: liquid chromatography polyurethane polyol critical conditions}
+
+# Search strings for scripts/harvest_vendor.py, run against vendor web sites only.
+vendor_queries:
+  - {id: v-lccc, query: liquid chromatography at critical conditions polymer application note}
+  - {id: v-gpec, query: gradient polymer elution chromatography application note}
+  - {id: v-2dlc, query: two-dimensional liquid chromatography polymer copolymer application note}
+  - {id: v-polyolefin, query: high temperature HPLC polyolefin interaction chromatography application note}
+  - {id: v-tgic, query: thermal gradient interaction chromatography polyolefin composition}
+  - {id: v-sgic, query: solvent gradient interaction chromatography polyolefin Hypercarb}
+  - {id: v-ccd, query: copolymer chemical composition distribution gradient HPLC application}
+  - {id: v-elsd, query: polymer gradient HPLC evaporative light scattering detector application note}
+  - {id: v-peg, query: polyethylene glycol oligomer HPLC separation application note}
+  - {id: v-endgroup, query: polymer end group functionality HPLC separation application}
+  - {id: v-epoxy, query: epoxy resin oligomer HPLC gradient application note}
+  - {id: v-polyol, query: polyether polyol polyester polyol HPLC application note}
+  - {id: v-surfactant, query: ethoxylated surfactant oligomer distribution HPLC application note}
+  - {id: v-blend, query: polymer blend separation gradient HPLC application note}
+  - {id: v-acrylate, query: acrylate methacrylate copolymer gradient HPLC application note}
+  - {id: v-rubber, query: styrene butadiene rubber copolymer gradient HPLC composition application}
+  - {id: v-apc, query: polymer gradient analysis reversed phase UPLC copolymer composition}
+  - {id: v-interaction, query: interaction polymer chromatography application note column}
+
+# With --per-polymer, each polymer name in data/polymers is combined with each suffix below.
+per_polymer_suffixes:
+  gradient: gradient HPLC
+  critical: chromatography critical conditions
+  interaction: interaction chromatography

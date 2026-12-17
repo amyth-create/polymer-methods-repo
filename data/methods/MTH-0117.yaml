@@ -1,0 +1,89 @@
+id: MTH-0117
+title: Gradient HPLC of polypropylene stereoisomers on porous graphitic carbon, decalin to 1,2,4-trichlorobenzene,
+  120 to 170 C
+summary: The three polypropylene stereoisomers are injected in decalin and eluted by a 10 min linear gradient
+  to TCB on Hypercarb at fixed column temperatures from 120 to 170 C. The three isomers elute at nearly
+  the same volumes, so decalin does not separate them.
+analytes:
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: null
+- polymer: syndiotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: null
+- polymer: atactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: null
+goals:
+- tacticity_microstructure
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+    count: 1
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: decalin
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+    - time_min: 35
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'The column temperature was varied in steps and is not a single value: 120 to 170 C (Figs. 9
+    and 10, Tables 4 and 5). A 15 to 20 C margin to the boiling point of the adsorption promoting solvent
+    was kept. The gradient runs from 100 percent decalin to 100 percent TCB in 10 min (5 mL) after injection,
+    is held for 25 min, then the start conditions are restored; the hold time of 25 min gives the third
+    step. The text calls the volume fraction of TCB, so the basis is read as v/v. The flow rate of 0.5
+    mL/min is stated for all experiments. Sample dissolution conditions and solvent are not given for
+    the HPLC runs (molar masses were measured from TCB solution at 150 C by SEC). Triplicate runs, error
+    of elution volume 0.01 mL.'
+sample:
+  solvent: null
+  concentration_mg_mL: 1.2
+  injection_volume_uL: 50
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 1000, gas flow 1.5 L/min, nebuliser 160 C, evaporator 270 C
+results:
+  elution_order: Retained fractions of the three isomers elute close together (about 2.8 to 3.1 mL).
+  observations: The authors state that the three stereoisomers cannot be separated with decalin as adsorption
+    promoting solvent. Unretained fractions elute in size exclusion mode and grow with temperature for
+    iPP and aPP.
+pitfalls: null
+references:
+- key: ndiripo2020retention
+  locator: Section 2.2, Section 3.2, Figs. 9 and 10, Tables 4 and 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

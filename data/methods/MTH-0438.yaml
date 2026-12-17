@@ -1,0 +1,74 @@
+id: MTH-0438
+title: TGIC of polyisoprene by molar mass on C18 silica with dichloromethane and acetonitrile 80/20
+summary: Polyisoprene standards from 0.9 to 308 kg/mol are separated by molar mass in order of increasing
+  retention, using a premixed isocratic eluent and a programmed rise of column temperature. Resolution
+  is better than in SEC, especially at high molar mass.
+analytes:
+- polymer: polyisoprene
+  molar_mass_range_kg_mol:
+  - 0.9
+  - 308
+  behaviour: Elution in order of increasing molar mass. The two highest molar mass samples have cloud
+    points near 18 degrees but elute by sorption well above it.
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18 (home-packed)
+    vendor: Alltech
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: temperature_gradient
+    isocratic:
+      A: 80
+      B: 20
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The temperature programme is shown only in the figure, as five linear segments from 5 to 34 degrees
+    (the abstract gives 5 to 34, the caption 5 to 348C with the degree sign lost); start, rates and times
+    are not in the text, so no programme is entered. Column home-packed into Alltech 250 x 4.6 mm empty
+    columns from 5 um Nucleosil C18; water circulated through a jacket from a Neslab bath.
+sample:
+  solvent: null
+  concentration_mg_mL: 2
+  injection_volume_uL: 20
+  dissolution: Dissolved in a portion of the elution solvent, filtered through a 0.45 um PTFE membrane.
+detection:
+- type: uv
+  settings: LDC SpectroMonitor 3200, wavelength not stated for Fig. 1
+- type: elsd
+  settings: Polymer Laboratories PL-EMD950
+results:
+  elution_order: Low molar mass first, high molar mass last, opposite to SEC.
+  observations: Mw/Mn from TGIC was below the SEC values but not as much as for polystyrene. The low molecular
+    weight range is poorly resolved at this composition.
+pitfalls: The calibration curve is irregular and steep at low molar mass, which limits resolution there;
+  peaks of the lowest samples overlap the injection solvent peak. Microstructure differences and storage
+  degradation of polyisoprene may widen the distributions.
+references:
+- key: lee2000characterization
+  locator: Abstract, Experimental part, Fig. 1, Fig. 2, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.flow_mL_min

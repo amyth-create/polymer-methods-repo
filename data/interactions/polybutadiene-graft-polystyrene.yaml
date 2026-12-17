@@ -1,0 +1,21 @@
+polymer: polybutadiene-graft-polystyrene
+records:
+  - id: int-polybutadiene-graft-polystyrene-001
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 300-7 and Nucleosil 1000-7 (two columns), vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 7, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 52.4}, {solvent: n-hexane, percent: 47.6}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      At the critical composition of polystyrene the graft copolymer elutes with the
+      polybutadiene backbone in size exclusion mode, because the polystyrene side chains are
+      invisible and the backbone governs elution. Free polystyrene elutes later at the critical
+      volume. No copolymer stays on the column, so the grafted polystyrene can be quantified
+      from the UV area (grafting yield up to about 2.5 %).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: galindo2009polybutadiene, locator: "Section 3.3, Section 4."}

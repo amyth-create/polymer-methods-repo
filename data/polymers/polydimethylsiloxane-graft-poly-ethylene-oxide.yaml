@@ -1,0 +1,20 @@
+id: polydimethylsiloxane-graft-poly-ethylene-oxide
+name: Poly(dimethylsiloxane)-graft-poly(ethylene oxide) polyglycol
+abbreviations: []
+synonyms: []
+class: polysiloxane
+architecture: graft_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [dimethylsiloxane, ethylene-oxide]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: PDMS backbone with pendant CH2CH(EO)nOH polyglycol units (n = 4, 7, 12) or CH2CH(EO)6(PO)6OH; backbone
+  DP about 100 with 10 mol% SiH.
+curation_status: draft

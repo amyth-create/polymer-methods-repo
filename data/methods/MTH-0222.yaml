@@ -1,0 +1,89 @@
+id: MTH-0222
+title: Comparison of two co-polyester resins by GPEC with a three-segment THF-water gradient on Nova-Pak
+  C18
+summary: Two closely related adipic acid, isophthalic acid and dipropoxylated bisphenol A co-polyesters
+  (PE2 and PE3) are compared with a slightly convex three-segment THF-water gradient. Molar mass distributions
+  are alike, but the peak ratio of the adipic and isophthalic diol-acid products in the low-molar-mass
+  part differs, showing a different composition distribution.
+analytes:
+- polymer: poly-adipate-isophthalate-bisphenol-a-dipropoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: Samples PE2 and PE3 have similar oligomer distributions; the peak area ratio of the diol-adipic
+    acid to diol-isophthalic acid product is 0.29 for PE2 and 0.62 for PE3.
+goals:
+- chemical_composition_distribution
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: NovaPak C18
+    vendor: Waters
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: 4
+    pore_A: 60
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    additives:
+    - name: acetic acid
+      amount: 200 uL per litre of each solvent
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 35
+        B: 65
+    - time_min: 14
+      percent:
+        A: 60
+        B: 40
+    - time_min: 20
+      percent:
+        A: 68
+        B: 32
+    - time_min: 43
+      percent:
+        A: 85
+        B: 15
+  flow_mL_min: 1.0
+  temperature_C: 35
+  dwell_volume_mL: 4.0
+  notes: Particle size printed as dp=4 mm in the text, read as 4 um. Column length of 15 cm is stated
+    in the figure captions.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 40
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: uv
+  settings: 277 nm
+results:
+  elution_order: Oligomers elute in order of increasing chain length, with the diol, diol-adipic acid
+    and diol-isophthalic acid species early.
+  observations: The distributions of PE2 and PE3 end at about the same percent solvent. The diol peak
+    shape differs, and the DA to DI peak ratio is 0.29 for PE2 and 0.62 for PE3, against NMR molar ratios
+    of adipic to isophthalic acid of 0.32 and 0.43.
+pitfalls: null
+references:
+- key: philipsen1996characterization
+  locator: Section 3 on sample comparison, Fig. 7 and Table 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um

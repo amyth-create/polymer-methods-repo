@@ -1,0 +1,95 @@
+id: MTH-0502
+title: Gradient RP-HPLC-CAD of polysorbate 20 by degree of esterification, water and acetonitrile with
+  formic acid on C18
+summary: 'Polysorbate 20 is separated on an XBridge C18 column with a 16 min gradient from 15 to 100 %
+  acetonitrile, held at 100 % to 56 min. Eighteen peaks result: the ethoxylated cores first, then mono-,
+  di- and higher laurate esters. The same gradient was used on UHPLC-Q-TOF-MS to assign the peaks.'
+analytes:
+- polymer: polysorbate
+  molar_mass_range_kg_mol: null
+  behaviour: Polyoxyethylene, sorbitan and isosorbide cores elute first (peaks 1-2, about 1.5 to 7 min),
+    then monoesters (about 8.5 to 18.5 min), diesters (about 10 to 30 min) and tri- and tetraesters (about
+    16 to 45 min). Within a class sorbitol esters elute before sorbitan esters before isosorbide esters.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: XBridge C18
+    vendor: Waters
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: formic acid
+      amount: 0.05%
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 85
+        B: 15
+    - time_min: 15.99
+      percent:
+        A: 0
+        B: 100
+    - time_min: 56
+      percent:
+        A: 0
+        B: 100
+    - time_min: 56.2
+      percent:
+        A: 85
+        B: 15
+    - time_min: 60
+      percent:
+        A: 85
+        B: 15
+  flow_mL_min: 1
+  temperature_C: 50
+  dwell_volume_mL: null
+  notes: Particle size is 5 um in the experimental section but 3.5 um in the results section; the experimental
+    value is entered. Percent of A is the complement of the stated percent B.
+sample:
+  solvent: acetonitrile
+  concentration_mg_mL: 1
+  injection_volume_uL: 10
+  dissolution: Dissolved at 1 mg/mL in acetonitrile for HPLC-CAD; 0.5 mg/mL, diluted with acetonitrile
+    and filtered through 0.22 um, for MS.
+detection:
+- type: cad
+  settings: Vanquish; nebulization temperature 50 C, power rate 1.00, 20 Hz, power function value 1.00
+- type: ms
+  settings: Agilent 6550 Q-TOF, ESI, with the same gradient on an Agilent 1290 UHPLC; m/z 100-3000
+results:
+  elution_order: Ethoxylated cores (PS, PI, POE), then monoesters, diesters, then tri- and tetraesters.
+  observations: Eighteen peaks are resolved. Classes overlap partly because fatty acid mixtures make esters
+    of different degree of esterification similar in polarity. Peak areas of the 18 peaks distinguish
+    sources and grades of PS20 by principal component analysis.
+pitfalls: Different esters cannot be completely separated on the reversed-phase column, only their approximate
+  retention ranges. The laurate reference standards were not pure, with PIM-laurate and PID-di-laurate
+  co-eluting.
+references:
+- key: wang2024discrimination
+  locator: Section 2.3 and 2.4 (HPLC-CAD and UHPLC-Q-TOF-MS analysis); Section 3.1 and 3.2, Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

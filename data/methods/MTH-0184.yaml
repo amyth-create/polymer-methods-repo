@@ -1,0 +1,83 @@
+id: MTH-0184
+title: Polystyrene by size exclusion in toluene on bare silica with PMMA fully retained, single column
+  single eluent
+summary: A bare silica gel column with toluene as the only eluent is used so that polystyrene elutes by
+  size exclusion while PMMA in the same sample is fully adsorbed. The molar mass distribution of polystyrene
+  is the same as when it is injected alone. After many injections the column is flushed with tetrahydrofuran
+  to remove the PMMA.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes by size exclusion in toluene, unaffected by PMMA until about 3 mg PMMA per gram of
+    silica is adsorbed.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Fully retained on the silica from toluene at ambient temperature; desorbed by a flush of
+    tetrahydrofuran.
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: SGX-500
+    vendor: Tessek
+    length_mm: 250
+    id_mm: 6
+    particle_um: null
+    pore_A: 500
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: toluene
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: No barrier liquid is used; the mode entry limiting_conditions is the nearest vocabulary term
+    for this full adsorption plus exclusion arrangement and the curator may prefer another. About 3.5
+    g of silica packed in the column. Pressure of several MPa. Ambient temperature (no number). Regeneration
+    after a series of analyses with 25 mL tetrahydrofuran, then 20 mL toluene to re-equilibrate. Detection
+    by refractive index and an evaporative light scattering detector. Injection volumes are printed as
+    "10 pL" and "200 pL" in the cached text with the micro sign garbled, so the injection volume is left
+    empty. PS calibration standards 666 g/mol to 6.77 M g/mol; PMMA 8 kg/mol broad sample for the capacity
+    test.
+sample:
+  solvent: toluene
+  concentration_mg_mL: 1
+  injection_volume_uL: null
+  dissolution: PS standards 1.0 mg/mL for the refractive index detector and 0.5 mg/mL for the light scattering
+    detector, in toluene. PMMA 10 mg/mL in toluene for the adsorption tests. Mixtures of PS and PMMA were
+    1:1 by weight.
+detection:
+- type: ri
+  settings: RIDK 102
+- type: elsd
+  settings: Model DDL-21 (Cunow); no settings given
+results:
+  elution_order: PS elutes by size exclusion; PMMA stays on the column.
+  observations: Mw, Mn and Mw/Mn of a broad PS (about 15 kg/mol) agreed within the paper's comparison
+    when injected alone, with PMMA, and on a polystyrene gel column (Table I). At least 600 analyses of
+    1:1 mixtures are estimated before flushing is needed.
+pitfalls: Beyond about 10 mg PMMA trapped on the column the PS calibration shifts to lower retention volume.
+  At saturation (28.5 mg PMMA per gram of silica) PMMA starts to elute with poor peak shape. The limit
+  has to be checked for each column, solvent and polymer pair.
+references:
+- key: janco1995liquid
+  locator: Experimental p. 394-395; Results and Discussion pp. 395-397, Figs. 1 to 3, Table I.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - mode
+  - sample.injection_volume_uL

@@ -1,0 +1,107 @@
+id: MTH-0256
+title: LC x SEC of polystyrene and hydroxyl-terminated polystyrene at critical conditions, bare silica
+  in THF and n-hexane, then SEC
+summary: Micro-bore bare silica at the near-critical composition for polystyrene (THF/n-hexane 42/58,
+  55 degC) is coupled on-line to fast SEC through a 10-way valve. Plain and mono-hydroxyl polystyrene
+  standards separate by end group in the first dimension and by size in the second.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 2.45
+  - 200
+  behaviour: Plain standards (Mw 2450, 7000, 22 000, 200 000) elute as the first LC peak at near-critical
+    conditions; the largest is largely excluded from the pores.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 10
+  - 100
+  behaviour: Mono-hydroxyl terminated standards (Mw 10 000 and 100 000) elute as the second peak because
+    the OH end group interacts with silica. The 100 000 standard nearly coincides with the plain 200 000
+    standard in the first dimension and gives a very broad peak.
+goals:
+- end_group_functionality
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Hypersil "bare" silica (home-packed)
+    vendor: ThermoQuest
+    length_mm: 250
+    id_mm: 1.0
+    particle_um: 3
+    pore_A: 120
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-hexane
+    elution: isocratic
+    isocratic:
+      A: 42
+      B: 58
+  flow_mL_min: 0.004
+  temperature_C: 55
+  dwell_volume_mL: null
+  notes: Flow is 4 uL/min (Fig. 8 caption); the experimental section says 3 or 4 uL/min. Toluene (1 mg/mL)
+    was added to this eluent as a retention marker for the second dimension.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: Mixed-C
+    vendor: Polymer Laboratories
+    length_mm: 75
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 0.4
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The experimental section gives 0.4 mL/min for the SEC columns; the Fig. 8 caption gives 0.6 mL/min.
+    The experimental value is entered. A 50 x 7.5 mm Mixed-E column is also named there for other runs.
+    The 5 um particle size comes from the Fig. 6 and 8 captions.
+modulation:
+  type: comprehensive
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: Symmetrical 10-way air-actuated valve with two loops of equal volume (4 to 40 uL used). The second-dimension
+    analysis time is about 2 to 2.5 min; the paper gives no exact cycle time for this run.
+sample:
+  solvent: null
+  concentration_mg_mL: 2
+  injection_volume_uL: 1
+  dissolution: null
+detection:
+- type: uv
+  settings: 254 nm on the SEC dimension (Kratos Spectroflow 757).
+results:
+  elution_order: Plain polystyrene first, mono-hydroxyl polystyrene second in the first dimension.
+  observations: Retention in the first dimension still depends slightly on molar mass, so conditions are
+    near-critical only. The 2 mg/mL concentration is stated for the polystyrene standards.
+pitfalls: Large standards are largely excluded from the 120 Angstrom pores, which blurs the end-group
+  separation; the authors suggest larger pores.
+references:
+- key: vanderhorst2003comprehensive
+  locator: Sections 2.1 to 2.3, Section 3.2, Fig. 8.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.1.columns.0.particle_um

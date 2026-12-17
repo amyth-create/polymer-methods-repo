@@ -1,0 +1,102 @@
+id: MTH-0223
+title: Gradient RP-HPLC of acetylated polypropylene glycol amines (Jeffamines), acetonitrile-water on
+  C4 silica with ELSD
+summary: Jeffamine polyoxypropylene di- and triamines are converted to acetamides with acetic anhydride
+  and pyridine and separated by molar mass in a linear acetonitrile-water gradient. Retention rises with
+  molar mass, but the high molar mass samples (about 2000 to 5000) are poorly eluted on the more hydrophobic
+  phases and best on the C4 phase.
+analytes:
+- polymer: poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Acetylated polypropylene glycol di- and triamines (Jeffamine D 230, D 400, D 2000, T 403,
+    T 3000, T 5000). Low molar mass samples elute completely with good resolution; resolution falls and
+    recovery of the high molar mass samples is low, especially for T 5000, and rises in the order C18,
+    C8, C6, C4.
+goals:
+- molar_mass_separation
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c4-silica
+    product: Nucleosil C4
+    vendor: Macherey-Nagel
+    length_mm: 125
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 0
+        B: 100
+    - time_min: 40
+      percent:
+        A: 100
+        B: 0
+    - time_min: 50
+      percent:
+        A: 100
+        B: 0
+    - time_min: 51
+      percent:
+        A: 0
+        B: 100
+    - time_min: 65
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The gradient is Table 1, whose cached text has the columns run together (times 0, 40, 50, 51,
+    65; organic 0, 100, 100, 0, 0; water 100, 0, 0, 100, 100), so the grid was reassembled from it. The
+    same programme was used for acetonitrile and for methanol. The paper gives ambient temperature (printed
+    as ca. 22 with the degree sign lost), so temperature is left null. The text says the best column is
+    C4 with either modifier, but the figure captions for the acetonitrile runs print the column garbled;
+    the Nucleosil C4 column (125 x 4.6 mm, 5 um, 100 A) is taken as the one meant, and the packing name
+    is printed as SC4 in the cached text.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: About 25 mg of the amine was dissolved in 100 uL pyridine-acetic anhydride (1:1, v/v) and
+    heated at 60 C for 30 min; the excess reagent was converted to the methyl ester with 1.5 mL methanol
+    at 60 C for 10 min. The solution was injected without further cleaning.
+detection:
+- type: elsd
+  settings: Sedex 45 (SEDERE); nebulization chamber 40 C; nitrogen 4.5 L/min, inlet pressure 200 kPa
+results:
+  elution_order: Samples elute in order of increasing molar mass (retention time rises with molar mass).
+  observations: With acetonitrile only the low molar mass Jeffamines D 230, D 400 and T 403 eluted fully
+    from C18, C8, C6 and C4; D 2000 and T 3000 nearly fully on C4, T 5000 still with low recovery. The
+    C1 phase eluted all samples but gave a leveling of retention and poor resolution of low molar mass
+    oligomers.
+pitfalls: Underivatized amines gave no response on any reversed-phase or bonded-phase column without additives,
+  and trifluoroacetic acid additive gave broader peaks, lower resolution and a shorter column lifetime.
+  Buffers are incompatible with ELSD. Solvents must be tested for ELSD background.
+references:
+- key: rissler1994separation
+  locator: Sections 2.1 to 2.4, Section 3, Table 1, Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.columns.0.product
+  - dimensions.0.columns.0.particle_um

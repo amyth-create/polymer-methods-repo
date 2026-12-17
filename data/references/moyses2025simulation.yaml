@@ -1,0 +1,15 @@
+id: moyses2025simulation
+type: journal_article
+title: Simulation of the Chromatography of Oligomers and Polymers with HypercarbTM Column
+authors:
+- Moyses, S.
+year: 2025
+container: Journal of Chromatography A
+volume: '1740'
+pages: '465590'
+doi: 10.1016/j.chroma.2024.465590
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives no records. Not entered: Simulation study; the chromatograms and calibration data it compares with are from an earlier publication (its ref. 11), not measured in this paper, so no behaviour record or method is staged."

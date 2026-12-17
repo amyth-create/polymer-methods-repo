@@ -1,0 +1,67 @@
+id: MTH-0046
+title: Functionality of poly(bisphenol A carbonate) at critical conditions, chloroform and diethyl ether
+  on silica with UV detection
+summary: Hydrolytic degradation of PC is detected as a growing second peak of chains with OH end groups
+  in LC-CC on a silica column in chloroform with 1.5 % diethyl ether. Peaks were identified off-line by
+  FT-IR and MALDI-TOF-MS on a deposition interface.
+analytes:
+- polymer: poly-bisphenol-a-carbonate
+  molar_mass_range_kg_mol: null
+  behaviour: Virgin PC (tert-butyl ended chains plus cyclic oligomers) elutes near the void time; chains
+    with one tert-butyl and one OH end elute at 6 to 7 min.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Inertsil platinum silica
+    vendor: Chrompack
+    length_mm: 150
+    id_mm: 3.2
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: diethyl-ether
+    elution: isocratic
+    isocratic:
+      A: 98.5
+      B: 1.5
+  flow_mL_min: 0.3
+  temperature_C: 33
+  dwell_volume_mL: null
+  notes: Pore size given as 300 um in the paper, taken as a typing slip and left empty.
+sample:
+  solvent: chloroform
+  concentration_mg_mL: 10
+  injection_volume_uL: 2
+  dissolution: Dissolved in chloroform, about 10 mg/ml.
+detection:
+- type: dad
+  settings: Waters PDA 996; wavelength for LC-CC not stated
+results:
+  elution_order: Chains with tert-butyl ends and cyclic oligomers together near the void time, then chains
+    with one OH end at 6 to 7 min.
+  observations: The OH-end peak grew with ageing time and appeared after a few days, earlier than changes
+    in FT-IR or SEC molar mass.
+pitfalls: Cyclic oligomers and tert-butyl terminated chains are not separated. MALDI-TOF-MS shows discrimination
+  by molar mass or functionality.
+references:
+- key: coulier2006towards
+  locator: Section 2.2.2, Sections 3.2, 3.3 and 3.4, Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

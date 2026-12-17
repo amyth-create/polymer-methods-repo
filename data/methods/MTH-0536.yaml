@@ -1,0 +1,91 @@
+id: MTH-0536
+title: GPEC of styrene/HEMA copolymers, water/methanol to THF/methanol gradient on C18 with ELSD
+summary: Copolymers of styrene and 2-hydroxyethyl methacrylate are separated by composition with a precipitation-redissolution
+  gradient from water/methanol to THF/methanol on a C18 column. The retention time is calibrated against
+  composition with the bulk copolymers and the two homopolymers, which turns the chromatogram into a chemical
+  composition distribution. It was applied to three emulsion copolymers made at different monomer-to-water
+  ratios.
+analytes:
+- polymer: poly-styrene-co-2-hydroxyethyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Chains elute in order of rising styrene content; HEMA-rich material elutes first.
+goals:
+- chemical_composition_distribution
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: Nova-Pak C18
+    vendor: Waters
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: methanol
+    - label: C
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 80
+        B: 20
+        C: 0
+    - time_min: 1
+      percent:
+        A: 80
+        B: 20
+        C: 0
+    - time_min: 81
+      percent:
+        A: 0
+        B: 20
+        C: 80
+    - time_min: 86
+      percent:
+        A: 0
+        B: 20
+        C: 80
+  flow_mL_min: 0.9
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Water/methanol 80/20 for 1 min, then a linear change to THF/methanol 80/20 over 80 min, held
+    5 min (times calculated from these durations). Flow is printed as 0.9 cm3/min. Column temperature
+    is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Sample dissolved in a good solvent and injected into an eluent rich in non-solvent; the
+    solvent is not named.
+detection:
+- type: elsd
+  settings: Applied Chromatography Systems Model 750/14, nitrogen nebulisation.
+results:
+  elution_order: Retention rises with styrene content, calibrated with a second-order polynomial.
+  observations: The calibration used low-conversion bulk copolymers, high molar mass poly(HEMA) and poly(styrene).
+    Emulsion copolymers with styrene feed fraction 0.75 gave composition distributions that shifted to
+    higher HEMA content as the monomer-to-water ratio rose (Fig. 4), and a low-retention shoulder that
+    the authors attribute to low molar mass HEMA-rich material.
+pitfalls: Molar mass influences retention at low degree of polymerization, and low molar mass HEMA-rich
+  material may elute early and give an apparently negative styrene fraction.
+references:
+- key: schoonbrood1995determination
+  locator: Experimental Section (Gradient Polymer Elution Chromatography), p. 5520, Fig. 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

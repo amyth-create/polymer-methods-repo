@@ -1,0 +1,89 @@
+id: MTH-0521
+title: GPEC of ethylene-vinyl acetate copolymers and poly(vinyl acetate), acetonitrile to chloroform gradient
+  on TSKgel ODS-80Ts
+summary: EVA samples with 6.9 to 56.7 mol percent vinyl acetate and six PVAc samples are eluted from a
+  C18 column by a gradient from acetonitrile to chloroform. PVAc elutes first, then EVA in order of decreasing
+  vinyl acetate content, independent of molar mass for all EVA except the least polar one (EVA-18). Retention
+  correlates with VAc content.
+analytes:
+- polymer: poly-ethylene-co-vinyl-acetate
+  molar_mass_range_kg_mol:
+  - 83
+  - 310
+  behaviour: Elutes by VAc content and independent of molar mass, except EVA-18 whose two highest-molar-mass
+    fractions are delayed, attributed to slow redissolution of a crystalline, high-molar-mass sample.
+    Range is the Mw of the seven EVA samples (Table 4).
+- polymer: poly-vinyl-acetate
+  molar_mass_range_kg_mol:
+  - 20
+  - 940
+  behaviour: Elutes first; low molar mass samples show increased retention, so PVAc may elute in SEC mode
+    rather than at a critical point. Range is the Mw of PVAc-1 to PVAc-6.
+goals:
+- chemical_composition_distribution
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: TSKgel ODS-80Ts
+    vendor: Tosoh
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: chloroform
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 10
+      percent:
+        A: 0
+        B: 100
+    - time_min: 15
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.8
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: The Table 2 entry reads 100/0 to 0/100 over 10 min, then 0/100 for 5 min; the time points are
+    summed from these durations. Injection volume 10 uL.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: elsd
+  settings: Varian ELSD 380-LC, evaporator 70 C, nebuliser 40 C, gas 1.6 L/min
+results:
+  elution_order: PVAc first, then EVA from high to low vinyl acetate content (EVA-80 to EVA-18).
+  observations: Peak-top retention volume correlates well with VAc content for EVA, but the PVAc points
+    do not fall on the extension of that line. The chloroform content in the eluent when EVA elutes in
+    GPEC agrees well with the critical composition found in separate chloroform/acetonitrile LCCC runs
+    (Fig. 8). The LCCC compositions themselves are only in a figure and are not entered.
+pitfalls: EVA-18, with the lowest VAc content, is crystalline enough that high molar mass fractions redissolve
+  late and elute later than their composition predicts.
+references:
+- key: kagawa2022characterization
+  locator: Section 4.2, Table 2, Table 4, Figs. 5 to 8 (Ref. 18 in the paper).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

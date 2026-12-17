@@ -1,0 +1,77 @@
+id: MTH-0149
+title: Polystyrene molar mass separation by normal-phase TGIC on bare silica, chloroform/n-hexane 38.5:61.5
+  with a falling temperature gradient
+summary: Seven polystyrene standards are separated by lowering the column temperature from 40 to 0 °C
+  at constant eluent near the critical composition. Retention of PS in this system rises with temperature,
+  so cooling elutes the chains in order of molar mass.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 2.63
+  - 4480
+  behaviour: Seven Tosoh standards (Mw 2.63 to 4480 kg/mol) are separated effectively by the lowering
+    temperature gradient; sample numbers confirmed by single-standard injections.
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 100Å
+    vendor: Chemco
+    length_mm: 150
+    id_mm: 4.0
+    particle_um: null
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: n-hexane
+    elution: temperature_gradient
+    isocratic:
+      A: 38.5
+      B: 61.5
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The text gives the direction and range of the gradient only (negative, from 40 to 0 °C); the
+    temperature programme is shown in the right-hand axis of Fig. 4 and no rate or time is stated in the
+    text, so no temperature_program is entered. Column immersed in a programmable water bath, with the
+    eluent pre-cooled in a long tube in the bath. The positive temperature dependence of retention (more
+    retention when hot) is the reason for cooling. Chloroform was distilled after passing molecular sieves
+    to remove the stabiliser.
+sample:
+  solvent: null
+  concentration_mg_mL: 0.25
+  injection_volume_uL: null
+  dissolution: About 0.25 mg/mL of each standard (1.75 mg/mL total), filtered through a 0.50 µm membrane;
+    prepared in a solvent of approximately the critical composition or in the pure solvent. A 20 µL sample
+    loop was used; injected volume not stated.
+detection:
+- type: uv
+  settings: 254 nm
+- type: elsd
+  settings: Polymer Laboratories PL-ELS 1000; settings not given
+results:
+  elution_order: Increasing molar mass (sample 1 first to sample 7 last, from the lowering gradient).
+  observations: All seven standards separated; the critical composition was located first by isocratic
+    runs at 30 °C.
+pitfalls: Pure CHCl3 injection solvent gave small solvent-like peaks near 3.5 min that contained no polymer
+  by ELSD.
+references:
+- key: teramachi2005direction
+  locator: Section 2; Section 3 (System I), Figs. 2 to 4; Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

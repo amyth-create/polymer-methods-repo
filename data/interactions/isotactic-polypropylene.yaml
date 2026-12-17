@@ -1,0 +1,380 @@
+polymer: isotactic-polypropylene
+records:
+  - id: int-isotactic-polypropylene-001
+    stationary_phase: porous-graphitic-carbon
+    column: null
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: not_retained
+    observation: >-
+      Isotactic polypropylene is fully eluted in 1-decanol at 160 C while the other polyolefins stay adsorbed.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: "2026-11-18", extractor: "Claude, from the publisher abstract"}
+    references:
+      - {key: macko2009separation, locator: "Abstract. Full text not yet consulted."}
+
+  - id: int-isotactic-polypropylene-002
+    stationary_phase: porous-graphitic-carbon
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 250, product: Hypercarb, vendor: ThermoFisher Scientific}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 83, solvent: 2-octanol}, {percent: 17, solvent: 1-2-dichlorobenzene}]
+    temperature_C: 160
+    regime: critical
+    observation: >-
+      Critical composition found with one isotactic polypropylene standard of 348.3 kg/mol
+      weight average and dispersity 8.01. The sample was injected at stepwise rising
+      1,2-dichlorobenzene content, each run followed by a purge with pure 1,2-dichlorobenzene.
+      This is the first composition at which the whole sample elutes in one peak and nothing
+      comes off in the purge. With more 2-octanol the high molar mass part stays adsorbed. The
+      paper reports complete recovery by this criterion but gives no figure. Table 2 lists
+      83/17, 81/19 and 80.5/19.5 from three older procedures for the same pair. Molar mass
+      independence was not tested with a series of standards in this paper.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhati2016estimation, locator: "Section 2.2 for the column, Section 2.3 for the temperature, Section 3.1 with Fig. 2e and Table 2 for the composition."}
+
+  - id: int-isotactic-polypropylene-003
+    stationary_phase: porous-graphitic-carbon
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 250, product: Hypercarb, vendor: ThermoFisher Scientific}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 88, solvent: 2-ethyl-1-hexanol}, {percent: 12, solvent: 1-2-4-trichlorobenzene}]
+    temperature_C: 160
+    regime: critical
+    observation: >-
+      Critical composition by the recovery procedure, given only as a value in Table 2. No
+      chromatograms are shown for this pair. Table 2 lists 88/12, 87.9/12.1 and 86.5/13.5 from
+      three older procedures. The table names only the column brand. The column dimensions
+      entered are those of the one column described in the experimental part, on the assumption
+      that the new values were measured on it.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhati2016estimation, locator: "Table 2 for the composition, column brand and temperature. Section 2.2 for the column dimensions."}
+
+  - id: int-isotactic-polypropylene-004
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: decalin, percent: 100}]
+    temperature_C: null
+    regime: full_retention
+    observation: >-
+      Seen at every column temperature tested from 120 to 130 C (2 runs), so no single
+      temperature is entered. Isotactic PP injected from decalin in a decalin to TCB gradient is
+      largely retained at this temperature and elutes in narrow profiles after the start of the
+      gradient. At higher temperatures much of the sample elutes in size exclusion mode instead.
+      Table 4 gives the retained area as 99.3 percent at 120 C and 98.9 percent at 130 C. No
+      isocratic run in pure decalin is shown. Sample Mw 270.6 kg/mol (polystyrene equivalent).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ndiripo2020retention, locator: "Section 3.2 with Fig. 9e and Table 4."}
+
+  - id: int-isotactic-polypropylene-005
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Most of the isotactic PP of the heterophasic copolymer samples elutes between 1.0 and 1.6
+      mL in size exclusion mode at the start of the 1-decanol to TCB gradient; the authors
+      attribute this peak to the low molar mass part of the PP, not retained in 1-decanol. A
+      smaller PP part elutes just after the gradient starts (weak interaction). The column
+      temperature is not stated in the text.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: magagula2020heterophasic, locator: "Section 2.5 for the column, Section 3.1 (Fig. 3) and Section 3.2 (Fig. 9) for the elution."}
+
+  - id: int-isotactic-polypropylene-006
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: exclusion
+    observation: >-
+      Low molar mass isotactic polypropylene is not adsorbed on the carbon column and leaves in
+      neat 1-decanol, in the isocratic stretch before the TCB gradient reaches the column. The
+      authors call this SEC mode. Seen for every TREF fraction of the two impact copolymer
+      samples; the share of this component rises with the TREF temperature. A molar mass range
+      is not given for this behaviour.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: cheruthazhekatt2013comprehensive, locator: "Section 2.5.1 for column, flow and temperature; Section 3 (HT HPLC of the TREF fractions) and Figs. 3 and 4 for the elution."}
+
+  - id: int-isotactic-polypropylene-007
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Fischer Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: not_retained
+    observation: >-
+      Low molar mass isotactic polypropylene standards elute in 1-decanol and are not adsorbed.
+      Higher molar mass standards are only partly adsorbed, giving a second peak after the TCB
+      gradient starts, and the share in that peak rises with molar mass. The molar mass limit
+      between the two behaviours is not stated. The authors note that earlier work found iPP
+      eluting only in 1-decanol and that a different 1-decanol batch is the probable reason for
+      the change.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2012separation, locator: "Section 2.1 for column and temperature, Section 3 and Fig. 5."}
+
+  - id: int-isotactic-polypropylene-008
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Fischer Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-octanol, percent: 100}]
+    temperature_C: 160
+    regime: full_retention
+    observation: >-
+      With 1-octanol in place of 1-decanol the isotactic polypropylene elutes only in the TCB
+      gradient, which the authors describe as fully adsorbed. The samples were dissolved in
+      1-decanol because polyethylene of 260 kg/mol did not dissolve in 1-octanol.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2012separation, locator: "Section 3, Fig. 6 and its caption."}
+
+  - id: int-isotactic-polypropylene-009
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Fisher Scientific, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-octanol, percent: 87}, {solvent: 1-2-4-trichlorobenzene, percent: 13}]
+    temperature_C: 160
+    regime: critical
+    observation: >-
+      Critical point of iPP found from the elution order of iPP standards (Mw 1.2 to 348.3
+      kg/mol in Table 1) in binary eluents. Cools' method gave 86/14 and Bashir's method
+      87.4/12.6, so the point is known to about one percent.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhati2015liquid, locator: "Section 3.1, Fig. 3c and Table 3; column in Section 2.2; temperature in Section 2.3."}
+
+  - id: int-isotactic-polypropylene-010
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Fisher Scientific, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-ethyl-1-hexanol, percent: 88}, {solvent: 1-2-4-trichlorobenzene, percent: 12}]
+    temperature_C: 160
+    regime: critical
+    observation: >-
+      Critical composition of iPP in 2-ethyl-1-hexanol and trichlorobenzene from the
+      elution-order plot; Bashir's method gave 87.9/12.1 and Cools' method 86.5/13.5.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhati2015liquid, locator: "Table 3 (SEC-LCCC plot column), Fig. 4 and Fig. 5b; Section 3.1."}
+
+  - id: int-isotactic-polypropylene-011
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Fisher Scientific, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-octanol, percent: 83}, {solvent: 1-2-dichlorobenzene, percent: 17}]
+    temperature_C: 160
+    regime: critical
+    observation: >-
+      Critical composition of iPP in 2-octanol and o-dichlorobenzene from the elution-order
+      plot; Bashir's method gave 81/19 and Cools' method 80.5/19.5, a wider spread than for the
+      other systems. More o-dichlorobenzene is needed than trichlorobenzene.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhati2015liquid, locator: "Table 3 (SEC-LCCC plot column), Fig. 5c; Section 3.1."}
+
+  - id: int-isotactic-polypropylene-012
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Fisher Scientific, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-ethyl-1-hexanol, percent: 84.5}, {solvent: 1-2-dichlorobenzene, percent: 15.5}]
+    temperature_C: 160
+    regime: critical
+    observation: >-
+      Critical composition of iPP in 2-ethyl-1-hexanol and o-dichlorobenzene; the elution-order
+      plot and Bashir's method agree at 84.5/15.5 and Cools' method gives 83.2/16.8. The text
+      gives 15.5 vol% o-dichlorobenzene for this point. Full recovery was confirmed by flushing
+      with the pure desorbing solvent.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhati2015liquid, locator: "Table 3 (SEC-LCCC plot column), Fig. 5d; Section 3.3 for recovery."}
+
+  - id: int-isotactic-polypropylene-013
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Fisher Scientific, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 1-2-4-trichlorobenzene, percent: 100}]
+    temperature_C: 160
+    regime: exclusion
+    observation: >-
+      In neat trichlorobenzene the iPP standards elute in size exclusion order; adding 2-octanol
+      moves the system towards the critical point and then into adsorption.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhati2015liquid, locator: "Fig. 3a and Section 3.1."}
+
+  - id: int-isotactic-polypropylene-014
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Fisher Scientific, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-octanol, percent: 92}, {solvent: 1-2-4-trichlorobenzene, percent: 8}]
+    temperature_C: 160
+    regime: adsorption
+    observation: >-
+      At this composition, richer in 2-octanol than the critical point, iPP elutes in adsorption
+      order.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhati2015liquid, locator: "Fig. 3d."}
+
+  - id: int-isotactic-polypropylene-015
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: exclusion
+    molar_mass_range_kg_mol: [8.5, 198]
+    observation: >-
+      iPP is not adsorbed on graphite from 1-decanol and elutes ahead of the gradient in size
+      exclusion order, with small differences in elution volume. A small later peak belongs to
+      atactic PP present in the iPP, which is adsorbed. The range is the weight-average molar
+      mass of the iPP in the test blends.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2009separationb, locator: "Section 3 and Fig. 1; Table 1 for the molar masses; Section 2.1 for the column."}
+
+  - id: int-isotactic-polypropylene-016
+    stationary_phase: zeolite-sh-300
+    column: {product: Zeolite SH-300, vendor: Alsi-Penta, length_mm: 150, id_mm: 4.6, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: decalin, percent: 100}]
+    temperature_C: 140
+    regime: not_retained
+    observation: >-
+      Isotactic polypropylene eluted from the SH-300 column in decalin, giving the peaks seen in
+      Fig. 1, while PE was fully retained. The paper does not say whether the order is exclusion
+      or critical.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2003adsorption, locator: "Section 3, Fig. 1, Table 1."}
+
+  - id: int-isotactic-polypropylene-017
+    stationary_phase: zeolite-cbv-780
+    column: {product: USY CBV-780, vendor: Zeolyst Int., length_mm: 50, id_mm: 4.6, particle_um: 0.5, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: decalin, percent: 100}]
+    temperature_C: 140
+    regime: exclusion
+    observation: >-
+      Polypropylene eluted from the mesoporous CBV-780 column in decalin in size exclusion mode
+      (Fig. 4); elution volume decreased with molar mass.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2003adsorption, locator: "Section 3, Fig. 4."}
+
+  - id: int-isotactic-polypropylene-018
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 500, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: ethylene-glycol-monobutyl-ether, percent: 100}]
+    temperature_C: 140
+    regime: exclusion
+    observation: >-
+      Polypropylene injected in n-decanol dissolves in the ethylene glycol monobutyl ether
+      eluent at the start of the gradient and elutes in size exclusion mode, well before the
+      polyethylene. This is the commercial PP Moplen HP 400R (Mw 305 kg/mol), called isotactic
+      in the figure caption.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: heinz2005high, locator: "Section 3.1 (Fig. 2A) and the Fig. 2 caption."}
+
+  - id: int-isotactic-polypropylene-019
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Fisher Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 200}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: exclusion
+    molar_mass_range_kg_mol: [1, 200]
+    observation: >-
+      Isotactic polypropylene is not retained on the carbon packing in 1-decanol and elutes
+      before the start of the gradient in size exclusion mode. The elution volume differs by
+      only 0.2 mL between 1 and 200 kg/mol because the carbon packing has a small pore volume.
+      This allows the polyethylene and polypropylene to be separated as a blend.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2011characterization, locator: "Interactive liquid chromatography of PE and iPP; Fig. 1a."}
+
+  - id: int-isotactic-polypropylene-020
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: null, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: n-tetradecane, percent: 100}]
+    temperature_C: 160
+    regime: exclusion
+    observation: >-
+      In the gradient run that starts in n-tetradecane the iPP is not retained and elutes in
+      size exclusion mode before the gradient begins. The column length of the polypropylene
+      experiments is not stated (the paper used 10 to 300 mm columns overall, 100 mm being the
+      usual one). The regime is the authors' statement for the starting solvent of a gradient
+      run, not an isocratic run.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-03', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: ndiripo2020improving, locator: "Results, Polypropylene stereoisomers, Fig. 2b; column and temperature in Experimental and the same section."}

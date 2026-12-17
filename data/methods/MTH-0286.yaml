@@ -1,0 +1,87 @@
+id: MTH-0286
+title: Gradient HPLC of EPDM by ethylene and diene content, 1-decanol to TCB on porous graphite at 160
+  C
+summary: EPDM and EP copolymers are adsorbed on porous graphitic carbon from 1-decanol at 160 C and eluted
+  with a linear gradient to 1,2,4-trichlorobenzene, with ELSD. Retention increases with ethylene content
+  and with diene content, and the diene share is isolated by subtracting the elution volume expected for
+  an EP of the same ethylene content.
+analytes:
+- polymer: poly-ethylene-co-propylene-co-enb
+  molar_mass_range_kg_mol:
+  - 1200
+  - 1450
+  behaviour: Elution volume grows with ENB content at equal ethylene content; molar mass has no influence
+    in the tested range 1200 to 1450 kg/mol. Hydrogenated samples elute at the same volume as the parent.
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: Elution volume rises linearly with ethylene content, basically independent of molar mass.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 3
+      percent:
+        A: 100
+        B: 0
+    - time_min: 13
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: 3 min isocratic in 1-decanol, then a 10 min linear gradient (times are from the experimental
+    text and the gradient end hold is not stated). The gradient reached the detector with a delay of 3.7
+    min (stated as a time, not a volume). Temperature was also varied from 150 to 170 C for samples 17
+    and 20; elution volume fell with temperature and resolution peaked at 160 C. A 30 min gradient improved
+    resolution.
+sample:
+  solvent: 1-decanol
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: 1 to 2 mg/mL, dissolved for 2 to 5 h at 160 C
+detection:
+- type: elsd
+  settings: PL-ELS 1000; gas flow 1.5 L/min, nebulizer 160 C, evaporator 260 C
+results:
+  elution_order: Higher ethylene content and higher ENB content both increase retention; with VNB or DCPD
+    the retention also rises compared with the corresponding EP.
+  observations: Diene contribution is quantified as the difference between the elution volume of the EPDM
+    and that of an EP with the same ethylene content, linear in ENB content.
+pitfalls: The ELSD response may depend on mobile phase composition and analyte type, so peak heights are
+  not quantitative.
+references:
+- key: chitta2011separating
+  locator: Sections 2.2, 2.4 and 2.6, Section 3, Figs. 3 to 10.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,20 @@
+id: poly-lactic-acid
+name: Poly(lactic acid)
+abbreviations: []
+synonyms: []
+class: polyester
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*OC(C)C(=O)*"
+repeat_units: [lactic-acid]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: PLA samples e-L100 and a-L100 of this paper (ester- and acid-terminated); stereochemistry is not
+  stated in the text.
+curation_status: draft

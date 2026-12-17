@@ -1,0 +1,20 @@
+id: poly-ethyl-methacrylate
+name: Poly(ethyl methacrylate)
+abbreviations: []
+synonyms: []
+class: acrylic
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*CC(*)(C)C(=O)OCC"
+repeat_units: [ethyl-methacrylate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Tacticity not stated in the paper. The repository so far holds only the isotactic and syndiotactic
+  entries.
+curation_status: draft

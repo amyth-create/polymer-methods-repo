@@ -1,0 +1,19 @@
+id: polystyrene-block-polyisoprene
+name: Polystyrene-block-polyisoprene
+abbreviations: []
+synonyms: []
+class: polydiene
+architecture: block_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [styrene, isoprene]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Kraton laboratory samples with 15 and 22 percent PS.
+curation_status: draft

@@ -1,0 +1,95 @@
+id: MTH-0284
+title: Offline LCCC at PBO critical point on ODS, then LCCC at PEO critical point on diol phase, of PEO-b-PBO
+summary: The copolymer fraction from the semipreparative ODS LCCC is analysed a second time at the critical
+  point of PEO on a diol column in acetone-water, where the hydrophobic copolymer elutes in SEC mode and
+  free MeO-PEO initiator would elute at the void volume. No significant unreacted MeO-PEO was found in
+  the copolymer fraction.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-butylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Copolymer fraction 1 elutes in SEC mode at the PEO critical point.
+goals:
+- block_copolymer_analysis
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Spherisorb ODS2
+    vendor: PhaseSep
+    length_mm: 250
+    id_mm: 10
+    particle_um: 5
+    pore_A: 80
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 88
+      B: 12
+  flow_mL_min: 2.0
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Same first dimension as the SEC method; 92 wt% THF for the PHO copolymer.
+- mode: critical
+  columns:
+  - stationary_phase: diol-silica
+    product: Nucleosil 100-5 OH
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 75.7
+      B: 24.3
+  flow_mL_min: 0.5
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: 50 µL loop; water computed as complement of 75.7 wt% acetone; mobile phase mixed by mass and
+    checked by density.
+modulation:
+  type: offline
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: Fractions collected, freeze dried and redissolved in the second-dimension eluent.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: null
+detection:
+- type: ri
+  settings: Waters RI 2414 or SEDEX 45 ELSD connected to the density detector DDS 70
+- type: elsd
+  settings: SEDEX 45, nitrogen, 1.0 bar nebulizer pressure, evaporator 30 °C
+results:
+  elution_order: null
+  observations: No significant amount of unreacted MeO-PEO in the copolymer fraction.
+pitfalls: null
+references:
+- key: malik2010characterization
+  locator: Section 2, Section 3.5, Fig. 8.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

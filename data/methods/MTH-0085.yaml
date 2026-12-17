@@ -1,0 +1,76 @@
+id: MTH-0085
+title: Parent homopolymers from PS-b-PMMA by LC LCD on Kromasil 60 bare silica, DMF/1-chlorobutane 30:70
+  eluent with two barriers
+summary: With a strong desorption-promoting component (DMF) and an efficient adsorli (1-chlorobutane),
+  PS, block copolymer and PMMA are separated in narrow, well-defined peaks. Barrier 1 holds 2 wt% DMF
+  and barrier 2 12 wt% DMF in 1-chlorobutane. The author calls the separation excellent.
+analytes:
+- polymer: polystyrene-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 106
+  - 106
+  behaviour: Sample Nr. 3 elutes as the middle peak, behind PS, in front of PMMA.
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolymer, first peak.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolymer, held by barrier 2, last peak.
+goals:
+- block_copolymer_analysis
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil 60
+    vendor: Eka Chemicals
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: 10
+    pore_A: 60
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: n-n-dimethylformamide
+    - label: B
+      solvent: 1-chlorobutane
+    elution: isocratic
+    isocratic:
+      A: 30
+      B: 70
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Fig. 6b: barrier 1 DMF/CLB 2:98, barrier 2 DMF/CLB 12:88, time delays 0-2-4 min; barrier 2 compositions
+    with 10 to 20 wt% DMF gave practically identical results. ELSD evaporator at 180 °C because DMF is
+    present. The text writes ''DMF/DCB 2:98'' once, read as a typing slip for DMF/CLB. The Fig. 6 caption
+    says sample Nr. 3 and Kromasil 60. Temperature from the general thermostat statement.'
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 50
+  dissolution: Dissolved and injected in the mobile phase (general method).
+detection:
+- type: elsd
+  settings: Evaporator 180 °C ('Method 6')
+results:
+  elution_order: PS homopolymer (A), block copolymer (B), PMMA homopolymer (C).
+  observations: Very narrow, well-defined peaks and great selectivity; a 30:70 eluent makes barrier 2
+    impermeable for PMMA and for block copolymer fractions rich in PMMA.
+pitfalls: 'The same system with DMF/CLB 50:50 eluent is too strong: the block copolymer partly passes
+  even the 2:98 barrier.'
+references:
+- key: berek2010separation
+  locator: Section 4.2, pp. 3488-3489, Fig. 6b and caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

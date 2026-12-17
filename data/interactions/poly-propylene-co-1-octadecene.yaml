@@ -1,0 +1,18 @@
+polymer: poly-propylene-co-1-octadecene
+records:
+  - id: int-poly-propylene-co-1-octadecene-001
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: full_retention
+    observation: >-
+      Copolymers with 1.5, 4.5 and 7.6 mol% 1-octadecene are strongly retained and elute in the
+      gradient, later with more comonomer.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2009separationb, locator: "Abstract, Section 3, Fig. 3b and Fig. 6; Table 2."}

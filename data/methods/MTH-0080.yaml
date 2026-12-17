@@ -1,0 +1,82 @@
+id: MTH-0080
+title: Fast styrene-ethyl acrylate copolymer separation, hexane to THF 70/30 to 41/59 on bare silica,
+  11 min gradient
+summary: A steeper, shorter gradient with lower final THF content separates the copolymers in 11 minutes.
+  Resolution is very good except for the two samples with the highest ethyl acrylate content.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes first.
+- polymer: poly-styrene-co-ethyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Resolved except the highest ethyl acrylate samples.
+- polymer: poly-ethyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Not resolved from the 93 percent copolymer.
+goals:
+- chemical_composition_distribution
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: bare-silica
+    product: Hibar LiChrosorb SI 60
+    vendor: Merck
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+    count: 1
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: n-hexane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 70
+        B: 30
+    - time_min: 1
+      percent:
+        A: 55
+        B: 45
+    - time_min: 11
+      percent:
+        A: 41
+        B: 59
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: 5
+  notes: Total analysis time given as 11 min, consistent with 1 + 10 min. Flow rate and temperature not
+    stated. OCR of the caption shows '41 /59'.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: elsd
+  settings: Cunow DDL21; nebulisation chamber 40 degrees C.
+results:
+  elution_order: Polystyrene first, poly(ethyl acrylate) last.
+  observations: Retention time reproducibility better than 1 percent.
+pitfalls: No linear calibration over the whole range with fast gradients; the gradient has to be chosen
+  for the composition range of interest.
+references:
+- key: chiantore1999precipitation
+  locator: Results and Discussion, Fig. 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient

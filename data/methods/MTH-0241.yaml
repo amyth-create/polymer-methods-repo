@@ -1,0 +1,70 @@
+id: MTH-0241
+title: Quantitative carboxyl functionality analysis of PnBA by near-critical LC-ELSD, ACN and DCM with
+  acetic acid on bare silica at 25 C
+summary: The same silica column is used at 25 degrees C with 6 % acetonitrile and 1.0 % acetic acid in
+  DCM for quantitative analysis of RAFT-made PnBA. ELSD calibration curves for mono and difunctional chains
+  gave the share of each in the samples.
+analytes:
+- polymer: poly-n-butyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Monofunctional and difunctional chains resolved; quantified by ELSD calibration curves.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Hypersil silica, laboratory packed
+    vendor: Shandon
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 3
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: dichloromethane
+    additives:
+    - name: acetic acid
+      amount: 1.0 %
+      in: null
+    elution: isocratic
+    isocratic:
+      A: 6
+      B: 94
+  flow_mL_min: 0.5
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: DCM is taken as the remainder of 6 % ACN. The text names the conditions as 6 % ACN, 1.0 % HAc
+    in DCM at 25 C, flow 0.5 mL/min.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: elsd
+  settings: Sedex 55, 62 C, N2 pressure 2.2 bar; exponential calibration A = a m^b (Table 5)
+results:
+  elution_order: Monofunctional before difunctional chains.
+  observations: The RAFT samples were mostly difunctional (97 to 99 %), with 1 to 3 % monofunctional (Table
+    6).
+pitfalls: Molar mass effect on ELSD response was assumed negligible in the low molar mass range. Injection
+  volume 10 uL comes from the figure captions of the 55 C runs and is taken to apply here.
+references:
+- key: jiang2004separation
+  locator: Section 3.2, Fig. 4, Tables 5 and 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

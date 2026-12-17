@@ -1,0 +1,76 @@
+id: MTH-0134
+title: Star-shaped polybutadiene by number of arms, TGIC on C18 silica in 1,4-dioxane with triple detection
+summary: Regular star polybutadienes with 35, 88 and 100 kg/mol arms are separated by molar mass, and
+  therefore by number of arms, in a temperature gradient on a C18 column with 1,4-dioxane as eluent. The
+  eluent is a theta solvent for polybutadiene, so radius of gyration and intrinsic viscosity from the
+  triple detector can be compared with theory for each resolved species.
+analytes:
+- polymer: polybutadiene
+  molar_mass_range_kg_mol: null
+  behaviour: Linear precursor arms, 2-arm species and stars with 3 to 6 arms elute as separate peaks in
+    order of molar mass; 5 and 6 arm stars with 35 kg/mol arms are resolved although their molar mass
+    differs by only 20 percent. Linear standards of 43, 80, 104 and 286 kg/mol are used for calibration.
+goals:
+- branching_topology
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18
+    vendor: null
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 7
+    pore_A: 500
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-4-dioxane
+    elution: temperature_gradient
+    isocratic:
+      A: 100
+  flow_mL_min: 0.4
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The temperature programme is not given in the text; the paper states only that the column temperature
+    is shown in the plot of Fig. 1c and 1d, so it is not reconstructed here. Column temperature was controlled
+    by circulating fluid from a programmable bath through a home-made jacket. The detectors were held
+    at 27 C, close to the theta temperature of polybutadiene in 1,4-dioxane. Table 1 is titled "in 1,4-dioxane
+    at 42 C"; the paper does not say whether that is a column temperature, so it is not entered.
+sample:
+  solvent: 1-4-dioxane
+  concentration_mg_mL: 5
+  injection_volume_uL: 100
+  dissolution: Polymers dissolved in a small volume of the eluent; concentration given as about 5 mg/mL.
+detection:
+- type: lals
+  settings: Malvern Viscotek TDA 302 light scattering detector
+- type: ri
+  settings: Viscotek TDA 302 refractive index detector
+- type: viscometer
+  settings: Viscotek TDA 302 viscosity detector
+- type: mals
+  settings: Wyatt TREOS multi-angle detector for radius of gyration
+results:
+  elution_order: 'Increasing molar mass: linear precursor arm, 2-arm species, then stars of 3, 4, 5 and
+    6 arms.'
+  observations: TGIC resolves the stars almost completely by number of arms, where SEC in THF gives broad
+    unresolved peaks. The branch numbers from g' with epsilon 0.6 agree with the true arm numbers.
+pitfalls: Viscosity detection is sensitive to temperature, so the effluent temperature had to be held
+  constant after the column. Low concentration of 5 and 6 arm stars raised the error.
+references:
+- key: lee2017branching
+  locator: Section 2 (Experimental section) for the column, eluent, flow and detectors; Fig. 1c and 1d
+    and Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,75 @@
+id: MTH-0330
+title: Epoxy resin (bisphenol A, Epikote DER 671) oligomer separation by gradient RP-HPLC, p-dioxane and
+  water on C18
+summary: A bisphenol A epoxy resin is separated into oligomers up to n = 16 on a reversed-phase C18 column
+  using a linear gradient from 50 to 85 percent p-dioxane in water. The small odd-numbered peaks indicate
+  a fusion-process resin.
+analytes:
+- polymer: bisphenol-a-epoxy-resin
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers are fractionated individually up to n = 16.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: µBondapak C18
+    vendor: Waters
+    length_mm: 300
+    id_mm: 3.9
+    particle_um: 10
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: 1-4-dioxane
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 50
+        B: 50
+    - time_min: 60
+      percent:
+        A: 15
+        B: 85
+  flow_mL_min: 0.8
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The column temperature is printed garbled in the cached text (a value of 200 for a water jacket)
+    and is not entered. The paper says all gradients are started at the injection point, the column is
+    returned to the start in 5 min by the reverse gradient and re-equilibrated for 15 min.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: 100 ug of resin in p-dioxane-water (80:20); the sample size and volume are garbled in the
+    cached text.
+detection:
+- type: uv
+  settings: 270 nm, 0.5 a.u.f.s.
+results:
+  elution_order: Oligomers by increasing n.
+  observations: Much more detailed than SEC for this resin type.
+pitfalls: null
+references:
+- key: vandermaeden1978oligomer
+  locator: Experimental (columns), Epoxy resins, Fig. 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.product
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

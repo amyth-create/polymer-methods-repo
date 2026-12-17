@@ -1,0 +1,78 @@
+id: MTH-0069
+title: Fatty alcohol ethoxylates and PEG at the critical point of the oxyethylene unit, methanol-water
+  on wide-pore C18 silica
+summary: At 85.8 wt% methanol in water on a wide-pore C18 silica column, polyethylene glycol is at its
+  critical adsorption point, so oxyethylene chains of any length elute together. Alkyl ethoxylates are
+  then retained only through their hydrophobic alkyl group, which allows separation by alkyl length. The
+  paper uses the system for a thermodynamic study from 15 to 35 C.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: PEG elutes at the void volume (critical). Monoalkyl ethers of PEG (fatty alcohol ethoxylates)
+    are retained according to the length of the alkyl group, independent of the number of oxyethylene
+    units.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Zorbax 300 C18
+    vendor: null
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 3.5
+    pore_A: 300
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 85.8
+      B: 14.2
+  flow_mL_min: 0.5
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Temperature was varied from 15 to 35 C in the order 25, 15, 35, 20, 30 C, with overnight equilibration,
+    to avoid a drift from evaporation of methanol. The paper describes two set-ups (system A with a 50
+    uL loop and RI plus density detection, system B with a 20 uL loop and ELSD plus density detection)
+    and says the columns were used in both, so the injection volume and detector for this column are not
+    assigned.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: ri
+  settings: Bischoff 8110 in system A, coupled to a DDS 70 density detector
+- type: elsd
+  settings: SEDEX 45 in system B, evaporator 30 C, nebulizer nitrogen 1.0 bar
+results:
+  elution_order: PEG of all sizes at the void volume. Fatty alcohol ethoxylates elute later, in order
+    of alkyl chain length.
+  observations: Retention parameters of the oxyethylene and methylene groups barely change between 15
+    and 35 C. A methylene interaction parameter between 3 and 4 allows C12 to C18 ethoxylates to be separated
+    in reasonable time. Diesters of PEG are retained too strongly in this mobile phase, and sharp peaks
+    are only obtained at 95 percent methanol, which is beyond the critical point.
+pitfalls: Evaporation of methanol shifts the composition and bends the van't Hoff plots, so the reservoir
+  has to be closed and the composition checked by density. The PEG peak overlaps the solvent peak at the
+  critical point.
+references:
+- key: trathnigg2005liquid
+  locator: Sections 3, 4.1, 4.3 and 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

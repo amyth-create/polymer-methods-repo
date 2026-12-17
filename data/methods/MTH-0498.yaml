@@ -1,0 +1,124 @@
+id: MTH-0498
+title: HT-HPLC x SEC of polyethylene, 1-decanol to TCB gradient on Hypercarb graphitic carbon, then PLgel
+  Olexis SEC
+summary: Polyethylene homopolymer and metallocene ethylene copolymers are fractionated in the first dimension
+  by a very slow 1-decanol to 1,2,4-trichlorobenzene gradient on porous graphitic carbon. Fractions of
+  100 uL are transferred every 10 min to a single SEC column in TCB at 160 C, giving a chemical composition
+  by molar mass map. The paper concerns calibration of the SEC axis, not the optimisation of the HPLC
+  step.
+analytes:
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: NIST SRM 1475 linear polyethylene, run as a reference. Molar mass of the SEC fractions rises
+    slightly with HPLC elution volume, which the authors cannot yet explain.
+- polymer: poly-ethylene-co-1-hexene
+  molar_mass_range_kg_mol:
+  - 60
+  - 190
+  behaviour: Metallocene 1-hexene copolymers (and one 1-butene copolymer with no id in the repository)
+    elute in order of short-chain branching, most branched first. The range is the weight-average molar
+    mass span quoted for the four copolymers in the text.
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Fisher Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 200
+      percent:
+        A: 100
+        B: 0
+    - time_min: 700
+      percent:
+        A: 0
+        B: 100
+    - time_min: 800
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.01
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'Gradient times follow the stated volumes and times: 2 mL (200 min) of 1-decanol, a linear gradient
+    to TCB over 5 mL (500 min), then 100 min (1 mL) held. After this the column was flushed 40 min with
+    1-decanol at 0.8 mL/min to restore the start. The text gives the 160 C only for the second-dimension
+    SEC column and for SEC mode, so the temperature of the first dimension is not stated here. Sample
+    loop 200 uL.'
+- mode: sec
+  columns:
+  - stationary_phase: ps-dvb
+    product: PLgel Olexis
+    vendor: Agilent Technologies
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-4-trichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 1.5
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: The paper names polystyrene-divinylbenzene gel as the filling of all its SEC columns. Fractions
+    are collected in 100 uL loops of the interface and injected every 10 min; the paper does not call
+    the modulation comprehensive, heart-cut or offline, so the method modulation is null. Residual 1-decanol
+    in the injected fraction shifts the polyethylene elution volume, which is why a single sample integral
+    calibration is used.
+sample:
+  solvent: null
+  concentration_mg_mL: 8
+  injection_volume_uL: 200
+  dissolution: null
+detection:
+- type: ir
+  settings: IR6 detector (PolymerChar)
+- type: elsd
+  settings: Agilent 1260 Infinity II High-Temperature ELSD; transfer line and nebulizer 160 C, evaporator
+    120 C, nitrogen 0.2 L/min. The ELSD was used for the calibrated data.
+results:
+  elution_order: Components with the most short-chain branching elute first in the HPLC dimension.
+  observations: Molar mass averages from the single sample integral calibration agree with SEC-MALS and
+    literature within the expected error. The molar mass of the HPLC fractions increases with each later
+    fraction for all samples.
+pitfalls: 1-decanol carried over from the first dimension overlaps the low molar mass end of the SEC chromatogram
+  and shifts polyethylene to higher elution volume, so calibration with polystyrene standards and Mark-Houwink
+  constants is unreliable. Concentration of 8 g/L is approximate.
+references:
+- key: deslauriers2025quantitative
+  locator: Materials and Methods, 2D-LC (p. 565); Results, Comparison of MM and MMD from SEC and 2D-LC.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

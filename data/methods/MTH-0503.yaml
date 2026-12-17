@@ -1,0 +1,74 @@
+id: MTH-0503
+title: LCCC of PEG fatty acid esters at the PEG critical point, 90 % acetone in water on a C18 monolith
+summary: Lauric acid ethoxylates, PEG 400 monolaurate and PEG 600 are run isocratically at the critical
+  composition of PEG on a C18 silica monolith. PEG repeat units become invisible, so the separation is
+  by the fatty acid ester end groups, resolving PEG, mono- and diesters. It is also the second dimension
+  of an on-line NP-LAC x LCCC separation.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: PEG 600 and PEG 900 are used as the non-esterified components.
+- polymer: peg-laurate
+  molar_mass_range_kg_mol: null
+  behaviour: Monoesters and diesters of lauric acid ethoxylates are resolved from PEG. The text does not
+    give the elution order of the classes.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Onyx C18 (silica-based monolith)
+    vendor: Phenomenex
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 90
+      B: 10
+  flow_mL_min: 2
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Water share (10 %) is the complement of the stated 90 % acetone. Percentage basis and column
+    temperature are not given. The internal diameter 4.6 mm is read from "100mm 4.6mm" where the multiplication
+    sign was lost. Monolith with 130 (unit lost) mesopores and 2 (unit lost) macropores, carbon load 18
+    %.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 2100 (Polymer Laboratories); no settings given
+results:
+  elution_order: null
+  observations: PEG 400 monolaurate contains diesters of higher fatty acids, which wrap over into the
+    next chromatogram when this separation is used as the second dimension of a comprehensive run.
+pitfalls: At 2 mL/min and 100 mm length the run time is short; later-eluting diesters of technical fatty
+  acids can wrap over to the following fraction in comprehensive 2D-LC.
+references:
+- key: trathnigg2010characterization
+  locator: Section 2 (columns) and Section 3, Fig. 3 and Fig. 4 caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.id_mm
+  - dimensions.0.mobile_phase.isocratic

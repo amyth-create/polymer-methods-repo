@@ -1,0 +1,75 @@
+id: MTH-0114
+title: Solvent gradient interaction chromatography of ethylene-propylene rubbers by ethylene content on
+  Hypercarb, 1-decanol to 1,2,4-trichlorobenzene at 160 C
+summary: Ethylene-propylene copolymers are run on a Hypercarb column at 160 C with a linear gradient from
+  1-decanol, the weak solvent, to 1,2,4-trichlorobenzene, the strong solvent, and elute in order of increasing
+  ethylene content. Elution volume at peak maximum correlates linearly with ethylene content from 26.8
+  to about 90 mol%, a wider range than temperature gradient interaction chromatography gives.
+analytes:
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol:
+  - 176
+  - 337
+  behaviour: Elute at 3.53 to 5.67 mL in order of rising ethylene content (Table 3). The range is the
+    weight-average molar mass of EPR1 to EPR6 by SEC-IR.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: null
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+  flow_mL_min: 0.5
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: Linear gradient from 100 % 1-decanol to 100 % TCB; the gradient duration, any initial hold and
+    the composition basis are not stated in the text (instrument details are in Section 1 of the Supporting
+    Information, not available), so no gradient steps are entered. The column was in an oven at 160 C.
+    Column dimensions and particle size are not stated in the text.
+sample:
+  solvent: null
+  concentration_mg_mL: 1.1
+  injection_volume_uL: 20
+  dissolution: null
+detection:
+- type: elsd
+  settings: No settings given in the text
+results:
+  elution_order: Order of rising ethylene content, polyethylene last. Homo-PP elutes before or at the
+    start of the gradient at about 1.5 mL (low molar mass) and 3 to 3.2 mL (high molar mass).
+  observations: 'Elution volumes at peak maximum (mL) and ethylene content (mol%): EPR1 3.53 and 26.8;
+    EPR2 3.70 and 32.5; EPR3 4.43 and 64.4; EPR6 5.26 and 75.1; EPR4 5.60 and 84.5; EPR5 5.67 and 90.1
+    (EPR5 is a blend of EPR with homo-PP, the 90.1 is the calculated ethylene content of its EPR). Linear
+    fit R-squared 0.958 with a = -68.0 and b = 27.7; the text does not say which quantity is y, the numbers
+    fit ethylene content against elution volume in mL.'
+pitfalls: EPR5 and EPR-PP reactor blends give complex patterns because homo-PP elutes early. Ethylene-propylene
+  components elute in a narrow window of 3.5 to 6.2 mL.
+references:
+- key: ndiripo2018chemical
+  locator: Section 2.2, Section 3 (SGIC part), Fig. 2 and Table 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.mobile_phase.basis

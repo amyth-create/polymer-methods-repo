@@ -1,0 +1,95 @@
+id: MTH-0440
+title: Simultaneous SEC and TGIC of polyisoprene with polystyrene or PMMA on three C18 silica columns,
+  dichloromethane and acetonitrile 80/20
+summary: In dichloromethane and acetonitrile 80/20 polystyrene and PMMA are good-solvent polymers and
+  elute by size exclusion before the injection peak, while polyisoprene is retained by interaction and
+  eluted by the temperature ramp. Both kinds of polymer are separated by molar mass in one run.
+analytes:
+- polymer: polyisoprene
+  molar_mass_range_kg_mol: null
+  behaviour: Fractionated by the interaction mechanism, eluting after the injection peak.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3.6
+  - 2890
+  behaviour: Size exclusion order before the injection solvent peak.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 17.9
+  - 2132
+  behaviour: Size exclusion order before the injection solvent peak.
+goals:
+- blend_separation
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil-C18
+    vendor: Alltech
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 1000
+  - stationary_phase: c18-silica
+    product: Nucleosil-C18
+    vendor: Alltech
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 500
+  - stationary_phase: c18-silica
+    product: Nucleosil-C18
+    vendor: Alltech
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: temperature_gradient
+    isocratic:
+      A: 80
+      B: 20
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The separation condition is stated to be the same as Fig. 1 apart from the three columns, so
+    flow and eluent are taken from there. The temperature programme is shown only in the Fig. 4a plot,
+    not in the text, so none is entered. Injection solvent peak at about 20 min. The polyisoprene samples
+    are named by the sample codes 2, 4, 6, 8 and 10 of Table 1, not by molar mass, so no polyisoprene
+    range is entered.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: Polymer Laboratories PL-EMD950; the solvent peak does not appear clearly with ELS detection
+results:
+  elution_order: PS and PMMA first, high molar mass to low, then the injection solvent peak, then polyisoprene
+    from low to high molar mass.
+  observations: Mixtures of five PS standards and four PMMA standards were each resolved from polyisoprene
+    samples 2, 4, 6, 8 and 10.
+pitfalls: null
+references:
+- key: lee2000characterization
+  locator: SEC-TGIC simultaneous separation section, Fig. 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.flow_mL_min

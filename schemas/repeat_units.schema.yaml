@@ -1,0 +1,38 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: Repeat unit table
+description: >-
+  data/repeat_units.yaml. One entry per constitutional repeat unit. Polymers point at these entries
+  with `repeat_units`. The structures are drawings made from the unit's chemical name, not
+  literature data, so every entry says whether its formula was checked against an outside source.
+type: object
+additionalProperties: false
+required: [repeat_units]
+properties:
+  repeat_units:
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [id, name, smiles, formula, molar_mass_g_mol, formula_check]
+      properties:
+        id: {type: string, pattern: "^[a-z0-9]+(-[a-z0-9]+)*$"}
+        name: {type: string}
+        smiles:
+          description: SMILES of the unit with * at the two attachment points.
+          type: string
+          pattern: "\\*"
+        formula: {type: string, description: "Formula of the unit, computed from the SMILES."}
+        molar_mass_g_mol: {type: number, exclusiveMinimum: 0, description: "Computed from the SMILES."}
+        building_blocks:
+          description: The compounds the unit is formally made from, by the names looked up in PubChem.
+          type: array
+          items: {type: string}
+        pubchem_cids: {type: array, items: {type: integer}}
+        formula_check:
+          description: >-
+            `matches`: the formulas of the building blocks, less any molecules lost, add up to the
+            formula of the unit. `not_checked`: no such comparison was made.
+          enum: [matches, not_checked]
+        check_basis: {type: ["string", "null"], description: "The comparison that was made, in words."}
+        checked_on: {type: ["string", "null"], pattern: "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}
+        note: {type: ["string", "null"], description: "What the drawing leaves out or assumes."}

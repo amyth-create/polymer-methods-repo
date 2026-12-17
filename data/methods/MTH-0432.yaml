@@ -1,0 +1,87 @@
+id: MTH-0432
+title: High-temperature gradient HPLC of PE-PP blends on bare silica, EGMBE to TCB at 140 C
+summary: The blend is dissolved in n-decanol and injected onto bare silica at 140 C in ethylene glycol
+  monobutyl ether, a non-solvent for PE. PP elutes by size exclusion with the solvent peak region, PE
+  stays precipitated and is eluted by the gradient to TCB. ELSD peak areas allow quantification of the
+  blend composition.
+analytes:
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Retained by precipitation until the TCB gradient reaches it, eluting near 8 mL. Complete
+    retention above about 40 to 50 kg/mol, lower masses partly elute early.
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes first in size exclusion mode, at a lower elution volume than PE.
+goals:
+- blend_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 500
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: ethylene-glycol-monobutyl-ether
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 2
+      percent:
+        A: 100
+        B: 0
+    - time_min: 5
+      percent:
+        A: 0
+        B: 100
+    - time_min: 8
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 140
+  dwell_volume_mL: null
+  notes: Times are those at the pump. The paper states the gradient reaches the detector with a shift
+    of 5 min, from the dead volume of the system, and then re-establishes the initial conditions. Prototype
+    PL XT-220 system, column compartment 140 C, injector and transfer line 150 C, sample block 160 C.
+    Basis is read from the phrase volume fraction of TCB.
+sample:
+  solvent: 1-decanol
+  concentration_mg_mL: 1
+  injection_volume_uL: 50
+  dissolution: About 3 mg of blend was dissolved in 2 mL of n-decanol for the blend runs (about 1.5 mg/mL
+    in the Fig. 3 caption). Standard runs used 1 mg/mL, 50 microlitre.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebulization 160 C, evaporation 270 C, air 1.5 L/min
+results:
+  elution_order: PP first (size exclusion), then PE with the gradient.
+  observations: Blends with 16 to 80 wt% PE separate cleanly with no breakthrough peak. ELSD response
+    is exponential for PP and asymptotic above 50 micrograms for PE.
+pitfalls: Other good sample solvents (1,2-dichlorobenzene, decalin, cyclohexanone and others) gave a PE
+  breakthrough peak at the solvent front. Low molar mass PE co-elutes with PP.
+references:
+- key: heinz2005high
+  locator: Section 2.1 and 2.3, Section 3.1 to 3.3, Figs. 1 to 5, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

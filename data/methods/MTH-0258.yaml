@@ -1,0 +1,118 @@
+id: MTH-0258
+title: LC x SEC of polystyrene, PMMA and styrene-MMA copolymers by THF in acetonitrile gradient on C18,
+  then SEC
+summary: A micro-bore C18 column with a slow THF in acetonitrile gradient separates PS, PMMA and styrene-co-MMA
+  standards by composition, and fast SEC in THF separates them by size. Detection by ELSD and UV is compared.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 2.9
+  - 840
+  behaviour: Homopolymer standards resolved by composition in the gradient dimension.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 2.45
+  - 900
+  behaviour: Homopolymer standards resolved by composition in the gradient dimension.
+- polymer: poly-styrene-co-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 250
+  - 400
+  behaviour: Four random copolymers nominally 20, 40, 60 and 80 % styrene, eluting between the two homopolymers
+    in order of composition.
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18 (home-packed)
+    vendor: Macherey-Nagel
+    length_mm: 150
+    id_mm: 1.0
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 95
+        B: 5
+    - time_min: 300
+      percent:
+        A: 30
+        B: 70
+  flow_mL_min: 0.004
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Two pumps feed a 5 uL high-pressure mixer. The paper gives no composition basis. The vendor is
+    printed as "Machery Nagel" in the text. The caption of Fig. 11 gives the same gradient and 40 degC.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: Mixed-C
+    vendor: Polymer Laboratories
+    length_mm: 75
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 0.4
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The experimental section gives 0.4 mL/min; the Fig. 11 caption gives 0.6 mL/min. The experimental
+    value is entered.
+modulation:
+  type: comprehensive
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: Symmetrical 10-way valve with two equal loops (4 to 40 uL used); second-dimension analysis time
+    about 2 to 2.5 min.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Injection solvent was dichloromethane, a weak eluent on bare silica; no breakthrough peaks
+    were seen.
+detection:
+- type: elsd
+  settings: Fig. 11a; more sensitive and free of gradient-solvent signal but nonlinear. No instrument
+    settings given.
+- type: uv
+  settings: 254 nm (Fig. 11b); PMMA homopolymer shows hardly any absorbance.
+results:
+  elution_order: Separated by composition in the first dimension; the one-dimensional chromatogram shows
+    six peaks.
+  observations: The 5 to 70 % THF gradient is from the Section 2.2 text and the Fig. 11 caption. The paper
+    notes that copolymer molar masses obtained from homopolymer SEC calibrations are inaccurate.
+pitfalls: ELSD response is nonlinear and UV response depends strongly on composition, which limits quantitation.
+references:
+- key: vanderhorst2003comprehensive
+  locator: Section 2.2, Section 3.3, Figs. 10 and 11.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient

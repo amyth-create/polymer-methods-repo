@@ -1,0 +1,101 @@
+polymer: polyamide-6-6
+records:
+  - id: int-polyamide-6-6-001
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 50-5, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: formic-acid, percent: 80}, {solvent: 1-propanol, percent: 20}]
+    temperature_C: 39
+    regime: critical
+    observation: >-
+      Normal-phase critical system of the kind used earlier for polyamide-6 on two columns in
+      series. The figure caption calls it a critical separation of low molar mass polyamide-6,6,
+      but the text says the different end group types were not baseline separated, so it was not
+      pursued. The phase is taken as bare silica from the normal-phase description; the paper
+      does not state the surface chemistry.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mengerink2002endgroup, locator: "Section 3.1, Fig. 2 and its caption."}
+
+  - id: int-polyamide-6-6-002
+    stationary_phase: c18-silica
+    column: {product: Nucleosil 300-5C18, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: hexafluoroisopropanol, percent: 89.5}, {solvent: water, percent: 10.5}]
+      additives: [{name: phosphoric acid, amount: 10 mM in the water part}]
+    temperature_C: 39
+    regime: critical
+    observation: >-
+      Two columns in series. Under these conditions cyclic oligomers, diacid, acid-amine and
+      diamine chains separate by end group independent of chain length. The conditions are for
+      Mw about 700 to 10 000 samples and flow of 0.3 mL/min. The critical point shifted with
+      flow (pressure), temperature and pore size.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mengerink2002endgroup, locator: "Section 3.1, Fig. 3 and its caption."}
+
+  - id: int-polyamide-6-6-003
+    stationary_phase: c18-silica
+    column: {product: Nucleosil-50C18, vendor: Macherey-Nagel, length_mm: null, id_mm: null, particle_um: null, pore_A: 50}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: hexafluoroisopropanol, percent: 85}, {solvent: water, percent: 15}]
+      additives: [{name: phosphoric acid, amount: 10 mM in the water part}]
+    temperature_C: 42
+    regime: critical
+    observation: >-
+      Critical conditions for polyamide-6,6 of Mw 3000 on the 50 Angstrom pore column, flow 0.3
+      mL/min and pressure drop 180 atm. Cyclic species could not be distinguished on this
+      column. Column length and diameter are not given for Fig. 8.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mengerink2002endgroup, locator: "Section 3.1, Fig. 8a and its caption."}
+
+  - id: int-polyamide-6-6-004
+    stationary_phase: c18-silica
+    column: {product: Nucleosil-120C18, vendor: Macherey-Nagel, length_mm: null, id_mm: null, particle_um: null, pore_A: 120}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: hexafluoroisopropanol, percent: 88.5}, {solvent: water, percent: 11.5}]
+      additives: [{name: phosphoric acid, amount: 10 mM in the water part}]
+    temperature_C: 42
+    regime: critical
+    observation: >-
+      Critical conditions for polyamide-6,6 of Mw 3000 on the 120 Angstrom pore column, flow 0.3
+      mL/min and pressure drop 145 atm. Cyclic species could not be distinguished here either.
+      The text also says that on this phase at 42 to 43 degrees C truly critical conditions were
+      not reached (slightly adsorptive at 42, slightly exclusion-driven at 43) in the Fig. 4
+      study with 89.5 % HFIP, which is not staged.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mengerink2002endgroup, locator: "Section 3.1, Fig. 8b and its caption."}
+
+  - id: int-polyamide-6-6-005
+    stationary_phase: c18-silica
+    column: {product: Nucleosil-300C18, vendor: Macherey-Nagel, length_mm: null, id_mm: null, particle_um: null, pore_A: 300}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: hexafluoroisopropanol, percent: 89}, {solvent: water, percent: 11}]
+      additives: [{name: phosphoric acid, amount: 10 mM in the water part}]
+    temperature_C: 39
+    regime: critical
+    observation: >-
+      Critical conditions for polyamide-6,6 of Mw 3000 on the 300 Angstrom pore column, flow 0.3
+      mL/min and pressure drop 170 atm. This column resolved cyclic structures from the three
+      linear end group types. The composition differs slightly from the 89.5:10.5 of Fig. 3 on
+      the same phase.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mengerink2002endgroup, locator: "Section 3.1, Fig. 8c and its caption."}

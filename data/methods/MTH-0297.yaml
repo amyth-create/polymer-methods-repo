@@ -1,0 +1,72 @@
+id: MTH-0297
+title: Minor species in PS-b-PEO by isocratic LC at PS critical conditions, THF and water on C18 silica
+summary: At the critical point of PS on C18 silica the PS block is invisible, so the copolymer elutes
+  by its PEO block. This resolves PEO-b-PS-b-PEO triblock, the diblock and homopolystyrene as separate
+  peaks, with peaks of residual macroinitiator found by 2D.
+analytes:
+- polymer: polystyrene-block-poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 14
+  - 14
+  behaviour: Main peak (3) is the diblock; earlier, more polar shoulder (1) is triblock; last peak (4)
+    is homopolystyrene.
+goals:
+- block_copolymer_analysis
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Macrosphere RP 300
+    vendor: Alltech
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 87.4
+      B: 12.6
+  flow_mL_min: 1
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Eluent prepared by weighing and kept in sealed bottles; a 0.1% change in composition required
+    a new sample solvent.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Sample solvent was always identical to the critical eluent.
+detection:
+- type: uv
+  settings: 254 nm
+- type: ri
+  settings: Waters 2414; used in 2D second dimension
+results:
+  elution_order: Peak 1 (triblock, most polar), peak 2 (residual macroalkoxyamine), peak 3 (diblock),
+    peak 4 (homopolystyrene).
+  observations: Fractions were about 2.5% triblock, below 1% macroalkoxyamine, 95% diblock and 1.5% homopolystyrene
+    from the 2D chromatogram.
+pitfalls: Peak 4 had a stair-like shape; collecting 100 uL fractions did not fully separate peak 3 from
+  4.
+references:
+- key: beaudoin2006polystyrene
+  locator: Sections 2.4, 3.2, 3.3, Fig. 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

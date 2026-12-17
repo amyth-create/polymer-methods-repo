@@ -1,0 +1,19 @@
+id: tang2012separation
+type: journal_article
+title: Separation and detection of bis-maleimide-polyethylene glycol and mono-maleimide-polyethylene glycol
+  by reversed-phase high pressure liquid chromatography
+authors:
+- Tang, L.
+- Jariwala, F.
+- Bolgar, M.
+- Lloyd, D. K.
+year: 2012
+container: Journal of Chromatography A
+volume: '1246'
+pages: 117-122
+doi: 10.1016/j.chroma.2012.03.044
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0308. Not entered: No behaviour records; the paper states no regime for a polymer in a defined eluent. Method conditions for the derivatization chemistry itself are only summarised."

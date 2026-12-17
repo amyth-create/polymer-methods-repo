@@ -1,0 +1,100 @@
+id: MTH-0477
+title: HT two-dimensional LC (SGIC on porous graphite by SEC) of a 60 C TREF fraction of impact polypropylene
+  copolymer in TCB and 1-decanol at 160 C
+summary: The 60 C fraction from preparative TREF of the impact copolymer is analysed by coupling HT-SGIC
+  on Hypercarb to HT-SEC on a PL Rapid H column, both at 160 C. The contour plot shows low and high molar
+  mass iPP, high molar mass ethylene-propylene copolymer and PE homopolymer.
+analytes:
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Low and high molar mass iPP found in the fraction.
+- polymer: poly-ethylene-co-propylene
+  molar_mass_range_kg_mol: null
+  behaviour: High molar mass EP copolymer with varying E/P content or sequence length distribution.
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Significant amounts of PE homopolymer found.
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 1-decanol
+    - label: B
+      solvent: 1-2-4-trichlorobenzene
+    elution: solvent_gradient
+  flow_mL_min: 0.05
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: The paper says the gradient is the same as for the one-dimensional run, adjusted for the longer
+    analysis time, and gives no gradient times, so none are entered. The 1D dwell volume of 1.7 mL was
+    for 0.5 mL/min and is not carried over. A 110 uL loop (printed 110 mL) was used for injection into
+    the first dimension.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PL Rapid H
+    vendor: Polymer Laboratories
+    length_mm: 100
+    id_mm: 10
+    particle_um: 6
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-4-trichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 2.75
+  temperature_C: 160
+  dwell_volume_mL: null
+  notes: Column size is printed as 100 x 10 mm id with a lost multiplication sign, and particle size as
+    6 mm, read as 6 um. Placed in the top heated oven. Transfer by an eight-port valve with two 100 uL
+    loops (printed 100 mL).
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 110
+  dissolution: Sample is the 60 C fraction of preparative TREF of impact copolymer 3V A. The paper does
+    not give the dissolution conditions or concentration for the 2D run.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, gas flow 1.5 SLM, nebuliser 160 C, evaporator 270 C
+results:
+  elution_order: null
+  observations: Resolves EP copolymers of similar molar mass but different microstructure from iPP and
+    PE. Fig. 5 is the contour plot.
+pitfalls: null
+references:
+- key: cheruthazhekatt2014fractionation
+  locator: Experimental Part, High Temperature Two-Dimensional Liquid Chromatography, pp. 53 to 54. Results
+    and Discussion pp. 56 to 57, Fig. 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.1.temperature_C
+  - dimensions.1.columns.0.particle_um
+  - sample.injection_volume_uL

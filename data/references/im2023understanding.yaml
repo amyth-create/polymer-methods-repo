@@ -1,0 +1,22 @@
+id: im2023understanding
+type: journal_article
+title: Understanding and Control of Polymer Distribution in Photoresists Using Liquid Chromatography for
+  Enhanced Lithography Performance
+authors:
+- Im, K.
+- Lee, C. H.
+- Kim, M.
+- Giannopoulos, I.
+- Kazazis, D.
+- Ekinci, Y.
+- Kwak, Y.
+year: 2023
+container: ACS Applied Polymer Materials
+volume: '5'
+pages: 10091-10096
+doi: 10.1021/acsapm.3c01953
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives no records. Not entered: The LAC separation (RP-amide column 50 x 4.6 mm, 3 um, 90 A, water and 2-propanol, 0.5 mL/min, 40 C, PDA 230 nm, Fig. 1c) is described only as a gradient elution. The text, table and captions give no gradient steps or start and end compositions, so no method could be staged (a gradient programme must not be reconstructed from a figure). No behaviour record: all elution is in gradient. The gradient may be in the Supporting Information, which is not in the cached text."

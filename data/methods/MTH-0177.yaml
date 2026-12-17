@@ -1,0 +1,68 @@
+id: MTH-0177
+title: Polystyrene by reversed-phase TGIC on C18 silica with dichloromethane/acetonitrile 57:43 eluent
+summary: The same polystyrene standards are separated by temperature gradient on a C18 silica column with
+  CH2Cl2/CH3CN for direct comparison with the normal-phase method. Results agree in molar mass averages
+  and distribution.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 32.7
+  - 1530
+  behaviour: Elute in order of increasing molar mass as temperature rises; the Fig. 2 mixture holds seven
+    standards.
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18
+    vendor: Alltech
+    length_mm: 250
+    id_mm: 2.1
+    particle_um: null
+    pore_A: null
+    count: 1
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: temperature_gradient
+    isocratic:
+      A: 57
+      B: 43
+  flow_mL_min: 0.1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The temperature programme is shown in Fig. 2b and is not given as numbers in the text, so no
+    temperature_program is entered. The pore size of the C18 column is not stated for this column.
+sample:
+  solvent: null
+  concentration_mg_mL: 1.0
+  injection_volume_uL: null
+  dissolution: Samples dissolved in the corresponding mobile phase at 1.0 mg/mL.
+detection:
+- type: uv
+  settings: variable-wavelength UV-Vis detector (TSP, SC-100); wavelength not stated
+results:
+  elution_order: Increasing molar mass.
+  observations: Table 2 gives Mw and Mw/Mn for five standards that agree closely with the normal-phase
+    values.
+pitfalls: Long run times as for the normal-phase method.
+references:
+- key: lee2001characterization
+  locator: Section 3.2; Fig. 2b with caption; Table 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

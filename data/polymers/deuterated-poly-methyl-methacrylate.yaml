@@ -1,0 +1,20 @@
+id: deuterated-poly-methyl-methacrylate
+name: Deuterated poly(methyl methacrylate) (D-PMMA)
+abbreviations: []
+synonyms: []
+class: acrylic
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*C([2H])([2H])C(*)(C([2H])([2H])[2H])C(=O)OC([2H])([2H])[2H]"
+repeat_units: [methyl-methacrylate-d8]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Fully deuterated PMMA made by group transfer polymerisation, supplied by PSS; paper treats it as
+  a separate species from protonated PMMA.
+curation_status: draft

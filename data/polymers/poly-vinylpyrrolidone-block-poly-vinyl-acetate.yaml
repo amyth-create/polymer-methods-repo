@@ -1,0 +1,19 @@
+id: poly-vinylpyrrolidone-block-poly-vinyl-acetate
+name: Poly(N-vinylpyrrolidone)-block-poly(vinyl acetate)
+abbreviations: []
+synonyms: []
+class: vinyl
+architecture: block_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [n-vinylpyrrolidone, vinyl-acetate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: RAFT/MADIX product; the paper shows it is largely a blend of PVP-rich and PVAc-rich chains
+curation_status: draft

@@ -1,0 +1,77 @@
+id: MTH-0049
+title: Separation of PtBMA blends with PnBMA and PDMA near the PtBMA critical point on silica, MEK and
+  cyclohexane
+summary: Blends containing PtBMA are run on silica at MEK/cyclohexane 18.6/81.4 by volume, near the PtBMA
+  critical point and slightly on the adsorption side. Even the similar PtBMA and PnBMA are resolved completely.
+analytes:
+- polymer: poly-tert-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Slight adsorption mode near its critical point.
+- polymer: poly-n-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Separated from PtBMA in the blend of Fig. 5.
+- polymer: poly-decyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Second blend partner of PtBMA in Fig. 5.
+goals:
+- blend_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: LiChrospher Si-300
+    vendor: Merck
+    length_mm: 200
+    id_mm: 4
+    particle_um: 10
+    pore_A: 300
+  - stationary_phase: bare-silica
+    product: LiChrospher Si-1000
+    vendor: Merck
+    length_mm: 200
+    id_mm: 4
+    particle_um: 10
+    pore_A: 1000
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-butanone
+    - label: B
+      solvent: cyclohexane
+    elution: isocratic
+    isocratic:
+      A: 18.6
+      B: 81.4
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Flow rate and temperature are not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: ri
+  settings: Waters differential refractometer R 401. A positive solvent peak forms because cyclohexane
+    is adsorbed.
+results:
+  elution_order: null
+  observations: Fig. 5 shows blends of PtBMA with PnBMA and with PDMA, with nominal molar masses written
+    on the peaks. The elution order is not stated in the text.
+pitfalls: The solvent peak limits the method, which the authors state in their conclusion.
+references:
+- key: pasch1996chromatographic
+  locator: Results p. 4081, Fig. 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

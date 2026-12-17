@@ -1,0 +1,99 @@
+id: MTH-0261
+title: Dead dormant PMA separated from PMA-b-PMOEA block copolymer by silica gradient elution, DCM, acetonitrile
+  and methanol/DCM
+summary: Normal-phase gradient polymer elution chromatography on silica separates unextended RAFT poly(methyl
+  acrylate) (dead dormant species) from its block copolymer with the more polar poly(2-methoxyethyl acrylate).
+  Detection at 360 nm responds only to chains that still carry the carbazole dithiocarbamate end group,
+  so the peak areas give the dead dormant species content.
+analytes:
+- polymer: poly-methyl-acrylate
+  molar_mass_range_kg_mol:
+  - 4.38
+  - 22.03
+  behaviour: RAFT PMA homopolymer (dead dormant species) elutes at about 9 min in the test run, before
+    the block copolymer. The range is the Mn by GPC of the PMA samples prepared at 60 C in Table 1.
+- polymer: poly-methyl-acrylate-block-poly-2-methoxyethyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Block copolymer elutes later, at about 19 min in the test run with the more polar eluent.
+goals:
+- block_copolymer_analysis
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil silica gel
+    vendor: Scienhome Science Instruments
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    - label: C
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 89.3
+        B: 10
+        C: 0.7
+    - time_min: 30
+      percent:
+        A: 81.7
+        B: 10
+        C: 8.3
+    - time_min: 35
+      percent:
+        A: 81.7
+        B: 10
+        C: 8.3
+  flow_mL_min: 1.0
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'The paper programs three channels: DCM, acetonitrile and a premix of methanol/DCM 1/9 (v/v),
+    called MD1/9. Start 10% ACN, 83% DCM, 7% MD1/9; linear change over 30 min to 10% ACN, 7% DCM, 83%
+    MD1/9; then 5 min isocratic. The MD1/9 premix was converted here to its methanol and dichloromethane
+    content (methanol 0.7 and DCM 6.3 % of the total at the start, methanol 8.3 and DCM 74.7 at the end,
+    added to the free DCM share), so components A and C above are calculated, not printed in the paper;
+    the composition basis of the percentages is not stated. The text gives column dimensions as ''300
+    mm, 4.6 x 250 mm'', conflicting; 250 x 4.6 mm is entered. The solvent peak is at 3.5 min.'
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: null
+detection:
+- type: uv
+  settings: 360 nm, Agilent 1100 variable wavelength detector; the N-carbazolecarbodithioate end group
+    absorbs at 360 nm, while MA, MOEA and conventional polymers do not absorb above 300 nm
+results:
+  elution_order: Dead dormant PMA homopolymer first, then the PMA-b-PMOEA block copolymer.
+  observations: Complete separation of the two species allowed the dead dormant species content to be
+    taken from the 360 nm peak areas. Binary DCM/acetonitrile gradients did not elute PMOEA fully, while
+    DCM/methanol did.
+pitfalls: Precipitation and slow redissolution were to be avoided, and a binary DCM/acetonitrile gradient
+  left the PMOEA block on the column. Acetonitrile at 10% was added to suppress baseline interference
+  from polar impurities in methanol.
+references:
+- key: zhang2020determination
+  locator: Section 2.2 and Fig. 3 for the choice of eluent, Section 4 (Gradient Polymer Elution Chromatography
+    Analysis) for the conditions.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.length_mm
+  - dimensions.0.mobile_phase.gradient

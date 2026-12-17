@@ -1,0 +1,40 @@
+polymer: poly-vinylpyrrolidone
+records:
+  - id: int-poly-vinylpyrrolidone-001
+    stationary_phase: cyano-silica
+    column: {product: Discovery-Cyano, vendor: Supelco, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 180}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: n-n-dimethylacetamide, percent: 30}, {solvent: acetonitrile, percent: 70}]
+    temperature_C: 40
+    regime: critical
+    molar_mass_range_kg_mol: [5, 20]
+    observation: >-
+      Critical point found by raising the acetonitrile share until PVP of 5, 11 and 20 kg/mol
+      eluted at nearly the same volume (Fig. 1A). This system was not used further because DMAc
+      does not evaporate in the FT-IR transfer interface.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: fandrich2010characterization, locator: "Section Experimental Part, Liquid Chromatography; Results, Determination of Critical Conditions, Fig. 1A."}
+
+  - id: int-poly-vinylpyrrolidone-002
+    stationary_phase: cyano-silica
+    column: {product: Discovery-Cyano, vendor: Supelco, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 180}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: hexafluoroisopropanol, percent: 35}, {solvent: acetonitrile, percent: 65}]
+    temperature_C: 40
+    regime: critical
+    molar_mass_range_kg_mol: [5, 20]
+    observation: >-
+      Critical point of PVP in HFIP/acetonitrile. The 5 and 11 kg/mol samples overlap almost
+      completely, while the 20 kg/mol sample, made in aqueous solvent with more polar end
+      groups, tails to higher volume (Fig. 1B). This is the system used for the
+      critical-condition runs and the FT-IR and MALDI coupling.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: fandrich2010characterization, locator: "Results, Determination of Critical Conditions, Fig. 1B."}

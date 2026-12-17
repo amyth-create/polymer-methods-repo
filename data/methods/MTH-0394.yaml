@@ -1,0 +1,82 @@
+id: MTH-0394
+title: PMMA-grafted epoxidized natural rubber at the critical point of PMMA, THF and cyclohexane 63.3/36.7
+  w/w on cyanopropyl silica
+summary: At the PMMA critical composition on Nucleosil CN columns, free PMMA elutes as one peak independent
+  of molar mass, while ENR50 and grafted ENR50 co-elute by size. The method separates PMMA homopolymer
+  from rubber and grafted rubber and is the first dimension of the LCCC by SEC coupling.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Free PMMA elutes at 4.6 mL independent of its molar mass.
+- polymer: epoxidized-natural-rubber-graft-poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes with the ungrafted rubber in the size exclusion region at 3.7 to 3.9 mL, shifting
+    to higher molar mass with more grafting.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: cyano-silica
+    product: Nucleosil 300 CN
+    vendor: Knauer
+    length_mm: 250
+    id_mm: 4
+    particle_um: 7
+    pore_A: null
+  - stationary_phase: cyano-silica
+    product: Nucleosil 500 CN
+    vendor: null
+    length_mm: 250
+    id_mm: 4
+    particle_um: 7
+    pore_A: null
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: cyclohexane
+    elution: isocratic
+    isocratic:
+      A: 63.3
+      B: 36.7
+  flow_mL_min: 1.0
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Two columns, Nucleosil 300 CN and Nucleosil 500 CN, are named; the text does not say whether
+    they were coupled. Pore sizes are not stated apart from the product names, so they are left null.
+    The mobile phase was premixed because the pump could not make gradients.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: uv
+  settings: Waters 486 at 254 nm (not usable for PMMA)
+- type: elsd
+  settings: Alltech ELSD 500
+results:
+  elution_order: Rubber and grafted rubber (3.7 to 3.9 mL), then PMMA homopolymer (4.6 mL).
+  observations: Free PMMA is clearly seen for samples M6, M8 and M10. Higher initiator levels lowered
+    the solubility of the samples.
+pitfalls: UV cannot be used for PMMA, so ELSD gives retention data without quantitative composition.
+references:
+- key: graef2003use
+  locator: Experimental, LCCC; Results, Critical point analysis; Fig. 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - dimensions.0.columns.1.particle_um

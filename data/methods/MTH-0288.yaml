@@ -1,0 +1,72 @@
+id: MTH-0288
+title: Styrene oligomer separation on nitrile-bonded silica, isocratic isooctane-dichloromethane 13:1
+summary: Oligomers of polystyrene standard PS600 are resolved by isocratic adsorption chromatography on
+  a nitrile-bonded silica column with isooctane-dichloromethane 13:1 by volume, at ambient temperature.
+  UV at 254 nm and fluorescence detection were used; fluorescence is far more sensitive.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 0.6
+  - 0.73
+  behaviour: Oligomers elute in order of degree of polymerization, with log k' linear in degree of polymerization.
+    PS730 was run at 12:1.
+goals:
+- oligomer_separation
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: cyano-silica
+    product: CN-Micropak
+    vendor: Varian
+    length_mm: 250
+    id_mm: 2
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: dichloromethane
+    elution: isocratic
+    isocratic:
+      A: 92.86
+      B: 7.14
+  flow_mL_min: 0.333
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Flow 20 mL/h converted to mL/min. Percentages calculated from the volume ratio 13:1; PS730 was
+    run at 12:1 (92.31 and 7.69). Temperature stated only as ambient.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: 0.002
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: uv
+  settings: 254 nm
+- type: fluorescence
+  settings: excitation 270 nm, emission 320 nm
+results:
+  elution_order: Lower oligomers first, retention rising with degree of polymerization.
+  observations: About 10 oligomers are covered isocratically, with k' varying by a factor of about 50
+    over that range; the tallest peak is the tetramer in PS600 and the pentamer in PS730.
+pitfalls: Isocratic elution covers only about 10 degrees of polymerization; the log k' lines for the two
+  eluent ratios converge at higher degree of polymerization.
+references:
+- key: lai1982separation
+  locator: Experimental, Figs. 1, 2, 4 and 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.concentration_mg_mL
+  - dimensions.0.flow_mL_min

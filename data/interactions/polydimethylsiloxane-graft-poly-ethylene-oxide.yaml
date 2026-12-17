@@ -1,0 +1,20 @@
+polymer: polydimethylsiloxane-graft-poly-ethylene-oxide
+records:
+  - id: int-polydimethylsiloxane-graft-poly-ethylene-oxide-001
+    stationary_phase: cyano-silica
+    column: {product: Nova-Pak CN guard column, vendor: Waters, length_mm: 20, id_mm: 3.9, particle_um: 4, pore_A: 60}
+    mobile_phase:
+      basis: null
+      components: [{solvent: water, percent: 100}]
+    temperature_C: null
+    regime: precipitation
+    observation: >-
+      Graft copolymers injected in THF precipitate on the CN guard column in water and are
+      redissolved as the isopropanol content rises. Retention follows polarity of the grafted
+      chains, with EO12 eluting first, then EO7 and EO4, and the EO6PO6 graft last, in line with
+      titrimetric cloud points of 63, 55, 54 and 51 percent non-solvent.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: verhelst2000analysis, locator: "Section 3.2, p. 272, Fig. 2 and Table 3."}

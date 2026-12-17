@@ -1,0 +1,17 @@
+# Copy to data/references/<id>.yaml. The file name must equal the id.
+# Schema: schemas/reference.schema.yaml
+
+id: author2020firstword             # first author + year + first title word, lower case
+type: journal_article               # vocab.yaml > reference_type
+title: Full title
+authors: ["Family, G.", "Family, G."]
+year: 2020
+container: Journal or publisher
+volume: null
+pages: null
+doi: null                           # 10.xxxx/...
+url: null
+open_access: null
+doi_verified: false                 # set true after resolving the DOI and matching the title
+mining_status: not_started          # not_started | in_progress | mined | background_only
+notes: null

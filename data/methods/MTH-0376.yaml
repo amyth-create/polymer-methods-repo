@@ -1,0 +1,89 @@
+id: MTH-0376
+title: Gradient elution of polystyrene standards on a monolithic poly(styrene-co-divinylbenzene) rod,
+  methanol to THF
+summary: Eight polystyrene standards from 0.519 to 2950 kg/mol are separated on a 50 x 8 mm molded polystyrene-divinylbenzene
+  rod with a gradient from 90 percent methanol to pure THF. The gradient time and flow rate can be scaled
+  together (20 min at 2 mL/min or 5 min at 8 mL/min) with little loss of resolution, and with 12 s gradients
+  at 20 mL/min three standards are separated in 4 s. Retention is attributed mainly to precipitation and
+  redissolution.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 0.519
+  - 2950
+  behaviour: Standards elute in order of molar mass as the THF content rises. For the 9.68 kg/mol standard
+    isocratic elution gives a main peak whose retention time stays put between 43 and 40 percent THF,
+    complete retention below 40 percent and none above 43 percent, which indicates precipitation as a
+    strong effect even at low molar mass.
+goals:
+- molar_mass_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: ps-dvb
+    product: molded monolithic poly(styrene-co-divinylbenzene) rod
+    vendor: null
+    length_mm: 50
+    id_mm: 8
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 10
+        B: 90
+    - time_min: 20
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 2
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'Conditions of Fig. 2e: gradient from 90 to 0 percent methanol in THF in 20 min at 2 mL/min.
+    Fig. 2f uses 5 min at 8 mL/min. The very fast separations (Fig. 4) used linear gradients from 100
+    to 0 percent methanol in 30 s or 12 s at 20 mL/min, with a system dead volume of 6.5 mL, and a single
+    step from methanol to THF did not fully separate. The rod was made by polymerizing styrene and divinylbenzene
+    at 70 (degree sign lost in the cached text) in the column. The column temperature of the separations
+    is not stated.'
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 3
+  injection_volume_uL: 30
+  dissolution: 3 mg/ml of each standard in tetrahydrofuran (Fig. 2 caption). 10 mg/ml and 9 uL are used
+    for the isocratic and retention curve runs.
+detection:
+- type: uv
+  settings: 254 nm (Waters 486 absorbance detector). A Hewlett Packard 1050 UV detector was used at 20
+    mL/min.
+results:
+  elution_order: Polystyrene standards elute in order of increasing molar mass as THF content rises.
+  observations: Resolution was almost the same at 2 and 8 mL/min, so the time was cut from 16 to 4 min.
+    The porous-bead column showed a large peak at the void volume from pre-elution that is smaller on
+    the rod.
+pitfalls: 'Too short a gradient volume ruins the separation: 12 s at 20 mL/min was not enough on a bead
+  column, and a single step was not enough on the rod. The non-porous bead column gave co-precipitation
+  and poor resolution. Large injection volumes increase the pre-eluted peak on porous beads.'
+references:
+- key: petro1996molded
+  locator: Section 3.2.3 and Fig. 2e, 2f, Fig. 4, Section 3.3, Figs. 5 and 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.injection_volume_uL
+  - dimensions.0.columns.0.id_mm

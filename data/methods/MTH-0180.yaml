@@ -1,0 +1,90 @@
+id: MTH-0180
+title: Simultaneous SEC of polyisoprene and TGIC of polystyrene on three bare silica columns, isooctane/THF
+  55:45
+summary: Three silica columns of 100, 500 and 1000 A pore size in series with the NP-TGIC eluent for polystyrene
+  let polyisoprene elute by size exclusion before the solvent peak while polystyrene is separated by the
+  temperature gradient after it.
+analytes:
+- polymer: polyisoprene
+  molar_mass_range_kg_mol:
+  - 2.7
+  - 208
+  behaviour: Separated by the size exclusion mechanism before the solvent peak.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 10.3
+  - 1530
+  behaviour: Separated by the interaction mechanism after the solvent peak, as the temperature rises.
+goals:
+- blend_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 100
+    count: 1
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 500
+    count: 1
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 1000
+    count: 1
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: temperature_gradient
+    isocratic:
+      A: 55
+      B: 45
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The temperature programme is shown in Fig. 7a and not given as numbers, so no temperature_program
+    is entered. Solvent peak near 11 mL.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Mixture of PI and PS standards; concentration not stated for this run.
+detection:
+- type: uv
+  settings: variable-wavelength UV-Vis detector (TSP, SC-100); wavelength not stated
+results:
+  elution_order: PI by SEC before the solvent peak (near 11 mL), then PS in order of increasing molar
+    mass.
+  observations: Reversed elution order relative to the reversed-phase system.
+pitfalls: The text says five PI samples while the caption lists four molar masses.
+references:
+- key: lee2001characterization
+  locator: Section 3.4; Fig. 7a with caption; Section 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - analytes.0.molar_mass_range_kg_mol

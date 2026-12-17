@@ -1,0 +1,20 @@
+id: poly-ethylene-co-propylene
+name: Poly(ethylene-co-propylene)
+abbreviations: []
+synonyms: []
+class: polyolefin
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [ethylene, propylene]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Statistical EP copolymers made with single-site catalysts, ethylene/propylene ratio 0.7 to 1.7
+  mol/mol.
+curation_status: draft

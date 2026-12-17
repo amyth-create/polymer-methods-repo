@@ -1,0 +1,21 @@
+id: fitzpatrick2004characterisation
+type: journal_article
+title: Characterisation of fluorinated copolymers using liquid chromatography coupled on-line to mass
+  spectrometry, with automated data interpretation
+authors:
+- Fitzpatrick, F.
+- Ramaker, H.
+- Schoenmakers, P.
+- Beerends, R.
+- Verheggen, M.
+- Phillipsen, H.
+year: 2004
+container: Journal of Chromatography A
+volume: '1043'
+pages: 239-248
+doi: 10.1016/j.chroma.2004.05.064
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0290, int-perfluoropolyether-cf2o-cf2cf2o-001. Not entered: Fig. 1 caption gives an injection volume of 5 uL, whereas Section 2.1 gives 7 uL; the experimental value (7) was entered. The isocratic freon-acetone 97:3 run is described only as three poorly resolved peaks, so no behaviour record was made."

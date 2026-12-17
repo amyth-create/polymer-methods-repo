@@ -1,0 +1,67 @@
+id: MTH-0227
+title: End-group separation of bisphenol A polycarbonate at critical conditions, chloroform/dichlorobenzene
+  on porous graphitic carbon
+summary: Same system as the trichlorobenzene method, with dichlorobenzene as desorption-promoting solvent
+  at 85/15 chloroform/DCB by volume and 25 degrees C. The fractions of PC1 were analysed by MALDI-TOF-MS
+  and confirmed separation by hydroxyl end groups.
+analytes:
+- polymer: poly-bisphenol-a-carbonate
+  molar_mass_range_kg_mol:
+  - 7.4
+  - 57.7
+  behaviour: Three peaks for PC1 by end group; the third fraction contained only the structure with two
+    hydroxyl ends.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: Hypercarb
+    vendor: ThermoFisher Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: 1-2-dichlorobenzene
+    elution: isocratic
+    isocratic:
+      A: 85
+      B: 15
+  flow_mL_min: 0.7
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Flow rate and column from the general LCCC section. Chromatograms in DCB are not shown in the
+    main text.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebulizer 160 degrees C, evaporation 260 degrees C, nitrogen 1.5 L/min
+results:
+  elution_order: Chains with more hydroxyl end groups elute later.
+  observations: Fractions collected by an automated valve and analysed by MALDI-TOF-MS.
+pitfalls: null
+references:
+- key: apel2017selective
+  locator: Sections 3.1 and 3.3, Fig. 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

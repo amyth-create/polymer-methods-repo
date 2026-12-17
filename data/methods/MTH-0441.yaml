@@ -1,0 +1,86 @@
+id: MTH-0441
+title: Gradient elution of styrene-acrylonitrile copolymers by composition, n-hexane to chloroform on
+  ODS silica
+summary: Random SAN copolymers of 14.8 to 32.3 wt% acrylonitrile are injected in chloroform onto an ODS
+  silica column and eluted by a linear gradient from n-hexane to chloroform. They elute in order of increasing
+  acrylonitrile content, with a linear relation between retention volume and composition and no molar
+  mass dependence reported.
+analytes:
+- polymer: poly-styrene-co-acrylonitrile
+  molar_mass_range_kg_mol: null
+  behaviour: Four samples elute in order of increasing acrylonitrile content. Polystyrene standards with
+    Mr above 10^5 elute at 10.0 mL, so molar mass has little effect at high mass.
+goals:
+- chemical_composition_distribution
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: Develosil ODS
+    vendor: Nomura Chemical
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: n-hexane
+    - label: B
+      solvent: chloroform
+    additives:
+    - name: ethanol
+      amount: 1 % as stabiliser
+      in: B
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 30
+      percent:
+        A: 0
+        B: 100
+    - time_min: 45
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.5
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Linear gradient from 100 % n-hexane to 100 % chloroform in 30 min, then chloroform for a further
+    15 min (end time 45 min calculated). After the gradient the column was flushed with n-hexane for 70
+    min to minimise the extra peak at 3.0 mL. Temperature printed as 25 C.
+sample:
+  solvent: chloroform
+  concentration_mg_mL: null
+  injection_volume_uL: 100
+  dissolution: Dissolved in chloroform at 0.05 or 0.1 % (w/v basis not stated).
+detection:
+- type: uv
+  settings: 270 nm for the gradient runs, 260 nm for isocratic runs; Jasco Uvidec-100 VI
+results:
+  elution_order: Increasing acrylonitrile content, P(S-AN)-15 first and P(S-AN)-33 last.
+  observations: A linear relation between retention volume and acrylonitrile content was found. A large
+    peak at 3.0 mL, attributed to turbidity of the effluent and partial precipitation, remains for the
+    15 % sample.
+pitfalls: Samples injected in chloroform show a sample solvent peak at 3.0 mL and an extra peak at 6.5
+  mL. The 3.0 mL peak is large for the low acrylonitrile sample. Retention in the pre-precipitation state
+  depends on the experimental conditions.
+references:
+- key: mori1993elution
+  locator: Experimental; Gradient elution; Figs. 6 and 7.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C

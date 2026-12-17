@@ -1,0 +1,19 @@
+id: poly-styrene-co-acrylonitrile
+name: Poly(styrene-co-acrylonitrile)
+abbreviations: []
+synonyms: []
+class: styrenic
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [styrene, acrylonitrile]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: SAN samples from Bayer, 0.0 to 61.3 wt% acrylonitrile by elemental analysis.
+curation_status: draft

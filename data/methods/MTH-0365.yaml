@@ -1,0 +1,119 @@
+id: MTH-0365
+title: Off-line 2D LC of PEG-b-PCL, LCCC on ODS in acetonitrile/water then LEAC on C12 silica in acetone/water
+summary: Block copolymers of ethylene oxide and caprolactone are first fractionated by number of CL units
+  at the critical point of EO on a preparative ODS column, using acetonitrile/water. The fractions are
+  collected and each is run in a second step on a dodecyl-silica column in acetone/water, where the EO
+  oligomers resolve to baseline.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-caprolactone
+  molar_mass_range_kg_mol: null
+  behaviour: First dimension separates by number of CL units (9 peaks for the main sample, 1 to 9 CL units);
+    second dimension separates each fraction by number of EO units, the smallest oligomer eluting last.
+goals:
+- block_copolymer_analysis
+- oligomer_separation
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Spherisorb ODS2 (semi-preparative)
+    vendor: PhaseSep
+    length_mm: null
+    id_mm: null
+    particle_um: 5
+    pore_A: 80
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 69.06
+      B: 30.94
+  flow_mL_min: 2.0
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Composition mixed by mass and checked by density (69.06 wt-% in the fractionation of Fig. 3;
+    Fig. 1 and Fig. 2 give 69.12 wt-%). Column size garbled in the cached text (25 x 300 mm in 4.3, 250
+    x 10 mm in the Fig. 2 caption), left null. Manual injection through a 500 uL loop (the unit is garbled).
+    Fractions were collected with a fraction collector.
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c12-silica
+    product: Synergi Fusion RP
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 4
+    pore_A: 80
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 68
+      B: 32
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'Liquid exclusion adsorption chromatography. The acetone content is tuned to the CL number of
+    the fraction: 68 vol-% for the fraction with 7 CL units (Fig. 4), 55 vol-% for fractions with 4 and
+    5 CL units (Fig. 5), 70 vol-% for 7 and 8 CL units (Fig. 6); retention rises as acetone falls. The
+    68 percent value is entered as representative. A gradient is also described (start 40% acetone, ramp
+    to 70 and 90%) but its time steps are ambiguous and it is not staged. Column temperature not stated.
+    The Fig. 4 caption gives 5 um particles; the experimental section gives 4 um, which is entered.'
+modulation:
+  type: offline
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: Fractions from the first dimension collected, placed in autosampler vials and injected in the
+    second; injection volume depended on the fraction volume.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Sample is a block copolymer made with PEG-MME 350 as initiator (average CL degree of polymerisation
+    5).
+detection:
+- type: density
+  settings: DDS 70 with RI detector LCD 201, first dimension
+- type: ri
+  settings: LCD 201 (Sicon), first dimension
+- type: elsd
+  settings: PL-ELS 2100, second dimension
+results:
+  elution_order: 'First dimension: increasing number of CL units. Second dimension: EO oligomers elute
+    in size-exclusion order, the smallest last.'
+  observations: More than 10 EO oligomers resolved to baseline in the second dimension; fractions with
+    3 or fewer CL units resolved less well. Overall analysis time below 5 to 6 h.
+pitfalls: Overlap of the EO series when fractions with several CL numbers are mixed; the first-dimension
+  critical composition is only approximate. EO oligomer resolution needs an acetone content adjusted to
+  each CL fraction.
+references:
+- key: ahmed2009characterizationb
+  locator: Sections 4.3 and 5, Figs. 1 to 9.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.columns.0.particle_um
+  - dimensions.0.columns.0.pore_A
+  - dimensions.1.columns.0.length_mm
+  - dimensions.1.columns.0.id_mm
+  - dimensions.1.columns.0.particle_um
+  - dimensions.1.columns.0.pore_A

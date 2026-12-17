@@ -1,0 +1,78 @@
+id: MTH-0087
+title: PS-b-PEO and PPO-b-PEO with parent homopolymers by fast LC LCD on a small Silpearl bare silica
+  column, DMF/toluene 20:80 eluent
+summary: The same barrier system as for the larger column is run on a small 250 x 4 mm Silpearl column
+  with 20 µL sample and 200 µL barrier loops. The sample is injected immediately after barrier 2, giving
+  a fast separation at the price of lower capacity and no room for the low-molecular impurity peak.
+analytes:
+- polymer: polystyrene-block-poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 23.5
+  - 23.5
+  behaviour: PS-b-PEO of 23.5 kg/mol with 45 wt% PEO elutes between PS and PEO.
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide
+  molar_mass_range_kg_mol:
+  - 116
+  - 116
+  behaviour: PPO-b-PEO of 116 kg/mol with 60 wt% PEO elutes between PPO and PEO.
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Held by barrier 2, last.
+goals:
+- block_copolymer_analysis
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Silpearl
+    vendor: Glassworks Votice
+    length_mm: 250
+    id_mm: 4
+    particle_um: null
+    pore_A: 50
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: n-n-dimethylformamide
+    - label: B
+      solvent: toluene
+    elution: isocratic
+    isocratic:
+      A: 20
+      B: 80
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Fig. 7a (PS-b-PEO) and 7b (PPO-b-PEO): barrier 1 neat toluene, barrier 2 DMF/toluene 10:90,
+    sample injected immediately after barrier 2. The delay is printed in a garbled form in the cached
+    caption, so no value is entered. The same eluent and barrier conflicts as for the Kromasil method
+    apply. Loops 20 µL sample and 200 µL barrier (micro sign lost in the cached text). Temperature from
+    the general thermostat statement.'
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 20
+  dissolution: Dissolved and injected in the mobile phase (general method).
+detection:
+- type: elsd
+  settings: Evaporator 180 °C ('Method 6')
+results:
+  elution_order: PS or PPO homopolymer (A), block copolymer (B), PEO homopolymer (C).
+  observations: Fast separation, but the Kromasil column is much more selective and can take larger sample
+    amounts.
+pitfalls: Lower sample capacity, and the low-molecular impurity peak cannot be accommodated on the chromatograms.
+references:
+- key: berek2010separation
+  locator: Section 4.2, p. 3489, Fig. 7a and 7b with caption; Section 3 for the column.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

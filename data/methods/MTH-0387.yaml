@@ -1,0 +1,115 @@
+id: MTH-0387
+title: Offline SEC-gradient HPLC cross fractionation of EPDM-g-PMMA, THF SEC then isooctane/THF on cyano
+  silica
+summary: The grafting product is first separated by SEC in THF. Sixteen 1 mL fractions from five runs
+  are evaporated, redissolved in THF and each is run through the isooctane/THF gradient on cyano silica.
+  The stacked chromatograms give a qualitative two-dimensional map of composition and molar mass.
+analytes:
+- polymer: ethylene-propene-diene-rubber-graft-poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: High molar mass fractions elute as broad graft peaks; retention tends to rise with molar
+    mass, in line with rising MMA content.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Low molar mass fractions give PMMA peaks that broaden as molar mass falls.
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: TSK GMH6
+    vendor: Toyo Soda
+    length_mm: 600
+    id_mm: 7.5
+    particle_um: null
+    pore_A: null
+    count: 2
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Fraction collection experiments used 2 g/L polymer and 0.2 mL injections; 16 fractions of 1 mL
+    from five repeated runs. UV and RI detection.
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: cyano-silica
+    product: Nucleosil 5 CN cartridge
+    vendor: Knauer
+    length_mm: 60
+    id_mm: 4
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 99
+        B: 1
+    - time_min: 1
+      percent:
+        A: 99
+        B: 1
+    - time_min: 7
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Same gradient as the one-dimensional method; 7 min end time is calculated from the 1 min hold
+    and the 6 min ramp. Only five percent of each concentrated fraction was injected.
+modulation:
+  type: offline
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: Fractions evaporated to dryness and redissolved in 0.1 mL THF.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 2
+  injection_volume_uL: 200
+  dissolution: Fractions redissolved in 0.1 mL THF after evaporation.
+detection:
+- type: elsd
+  settings: Mass Detector 750 (Zinsser-ACS), for the HPLC dimension.
+- type: ri
+  settings: ERMA 7510, SEC dimension, with a UV detector at 239 nm.
+results:
+  elution_order: In the HPLC dimension, EPDM first, graft copolymer, then PMMA.
+  observations: Pre-fractionation by SEC removes most of the overlap between the graft and PMMA peaks
+    seen in the unfractionated run. About 2 mg of polymer in total was enough for the five SEC runs.
+pitfalls: Small unexplained peaks at about 0.6 and 0.8 min may be trace compounds, oxidation products,
+  or sweep-through.
+references:
+- key: augenstein1990gradientb
+  locator: Experimental part (SEC separations and Cross fractionation), section SEC-HPLC cross fractionation,
+    Figs. 8 and 9.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.1.mobile_phase.gradient
+  - sample.injection_volume_uL
+  - sample.concentration_mg_mL

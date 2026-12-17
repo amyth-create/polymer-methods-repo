@@ -1,0 +1,69 @@
+id: MTH-0191
+title: Isocratic RPLC of end-group varied polystyrene oligomers on C18 in 100% methanol, 15 to 60 °C
+summary: Polystyrene oligomers carrying n-butyl, sec-butyl or tert-butyl end groups are separated into
+  individual oligomers on an in-house packed Nucleosil C18 column with methanol. The end group shifts
+  retention noticeably, so molar mass calibration needs an end-group matched standard. Retention factors
+  use the oligomer exclusion volume in THF, measured at each temperature.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers elute in order of degree of polymerisation; at n=10 the n-butyl and tert-butyl
+    oligomers differ by about 4.5 mL in elution volume, equivalent to 1.5 styrene units.
+goals:
+- oligomer_separation
+- end_group_functionality
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18
+    vendor: null
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 10
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: methanol
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 1.0
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Column and pre-column tubing, including a 2 mL loop, were thermostated in a water bath (±0.2
+    °C) and the retention was studied from 15 to 60 °C, so a single temperature is not entered. The 10
+    nm pore diameter is entered as 100 Å. The Fig. 2 calibration was at 20 °C.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: null
+  injection_volume_uL: 5
+  dissolution: Standards made up in dichloromethane to concentrations of approximately 10 mg/mL; the paper's
+    Fig. 2 caption gives 10 mg/mL.
+detection:
+- type: uv
+  settings: 262 nm, Shimadzu SPD-10Avp
+results:
+  elution_order: Increasing degree of polymerisation; for equal n, tert-butyl end group elutes earliest
+    and n-butyl latest.
+  observations: Van't Hoff plots were linear over the whole range. Enthalpy-entropy compensation was linear
+    above about six to eight repeat units and non-linear below, taken as a change of mechanism.
+pitfalls: Retention factors depend on the exclusion volume, which varies with temperature and molecular
+  mass, so a single temperature measurement of it introduces errors up to about 12% for early eluting
+  oligomers.
+references:
+- key: kayillo2002retention
+  locator: Sections 2.2 to 2.4, Section 3, Figs. 1 and 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

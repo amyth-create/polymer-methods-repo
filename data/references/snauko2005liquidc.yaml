@@ -1,0 +1,16 @@
+id: snauko2005liquidc
+type: journal_article
+title: Liquid chromatography of polymers under limiting conditions of desorption
+authors:
+- Šnauko, M.
+- Berek, D.
+year: 2005
+container: Journal of Chromatography A
+volume: '1094'
+pages: 42-48
+doi: 10.1016/j.chroma.2005.07.085
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0121, MTH-0122, int-polystyrene-049. Not entered: No behaviour record for PMMA, which elutes behind the barrier independent of molar mass, because no regime term fits the barrier mode. Statements on PMMA weakly adsorbing in THF and on polystyrene in toluene are taken from earlier work cited in the paper and were not entered. The break-out chromatogram of Fig. 2 (PMMA 294 kg/mol in toluene as sample solvent) shows a partial SEC peak but no composition is stated for that run."

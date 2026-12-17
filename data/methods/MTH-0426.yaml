@@ -1,0 +1,82 @@
+id: MTH-0426
+title: Gradient adsorption chromatography of PS-graft-PEO reaction mixtures, toluene to toluene/DMF on
+  silica
+summary: Raw dispersion copolymerisation products are dissolved in toluene and eluted from a microporous
+  silica column with a linear gradient from pure toluene to toluene/DMF 60/40. Homo-polystyrene leaves
+  at the column void volume in toluene, the graft copolymer elutes later in the gradient, and the later
+  retention reflects the lower styrene content.
+analytes:
+- polymer: polystyrene-graft-poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Graft copolymer elutes as a second peak during the gradient, its retention rising only slightly
+    in the sequence of samples C1 to C4. It is well separated from PEO homopolymer.
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Homo-polystyrene by-product elutes at the void volume of the column in pure toluene, before
+    the gradient acts.
+goals:
+- block_copolymer_analysis
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Develosil
+    vendor: Nomura Chemical
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 30
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: toluene
+    - label: B
+      solvent: n-n-dimethylformamide
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 30
+      percent:
+        A: 60
+        B: 40
+  flow_mL_min: null
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The gradient endpoint is given as toluene/DMF (60/40), without stating the composition basis.
+    The flow rate is not stated. The pore size is read as 30 angstrom, as printed in the text. The column
+    is described as microporous spherical silica.
+sample:
+  solvent: toluene
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Samples were dissolved in toluene to avoid aggregation of the graft copolymer.
+detection:
+- type: elsd
+  settings: Eurosep DDL-21
+results:
+  elution_order: Homo-polystyrene at the void volume first, then the graft copolymer during the gradient.
+  observations: Samples with higher initiator concentration gave a larger homo-polystyrene to copolymer
+    peak area ratio. The authors could not assess the composition distribution because no well-characterised
+    graft model samples were available.
+pitfalls: In pure DMF the graft copolymer forms stable aggregates, so DMF-rich eluents cannot be used
+  for the SEC step. Toluene as sample solvent avoids this.
+references:
+- key: nguyen2000polystyrene
+  locator: Experimental, Liquid Chromatographic Instruments, p. 2286. Coupled Liquid Chromatographic Techniques,
+    p. 2288 and Fig. 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

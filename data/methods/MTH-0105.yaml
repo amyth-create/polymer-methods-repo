@@ -1,0 +1,73 @@
+id: MTH-0105
+title: Polystyrene on bare silica by LC under limiting conditions of adsorption, cyclohexane/THF 85/15
+  eluent with sample injected in THF
+summary: Polystyrene standards are injected in THF into a bare silica column flushed with cyclohexane
+  containing 15 wt.% THF, which acts as adsorption-promoting eluent for PS. The experiment was run only
+  to look at recovery and gave split peaks, so only a qualitative result is reported.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 10.1
+  - 498
+  behaviour: Sample recovery was well below 100 percent; peaks split because of refractive index changes
+    during passage of the THF zone. Results not shown.
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Silpearl
+    vendor: Glasswork, Votice
+    length_mm: 300
+    id_mm: 7
+    particle_um: 10
+    pore_A: 60
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: cyclohexane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 85
+      B: 15
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Eluent is given as 15 wt.% THF in cyclohexane; the 85 percent cyclohexane is the remainder. The
+    paper says column no. 1 was used. Flow rate and temperature are not given for this experiment (the
+    general values of the paper are 1 mL/min and 30 C for most experiments). Narrow PS standards 10.1,
+    37.0, 233.0 and 498.0 kg/mol (Pressure Co). The paper states cyclohexane is a theta solvent for PS
+    at 34.8 C and that 10 percent THF improves PS solubility at ambient temperature.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 1
+  injection_volume_uL: 50
+  dissolution: Dissolved and injected in pure THF; concentration generally 1 mg/mL and standard volume
+    50 uL for the paper as a whole.
+detection:
+- type: uv
+  settings: 254 nm
+results:
+  elution_order: null
+  observations: Split peaks prevented quantitative evaluation; THF pulses after the run released further
+    polymer, so recovery was well below 100 percent. The chromatograms are not shown.
+pitfalls: Changing refractive index during passage of the THF zone causes split UV peaks.
+references:
+- key: snauko2005liquid
+  locator: Section 2.1 (UV 254 nm), Section 2.2 (cyclohexane/THF), Section 2.3 (PS standards), Section
+    3 last paragraphs.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

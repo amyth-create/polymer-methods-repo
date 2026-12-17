@@ -1,0 +1,80 @@
+id: MTH-0422
+title: Quantitation of PEG stearates as single peaks, water/methanol gradient on C18 silica with ELSD
+summary: PEG-40 and PEG-55 stearate are eluted as two or three peaks, assigned to C14, C16 and C18 acyl
+  homologues, on a C18 column in a water/methanol gradient. The peaks are used for log-log ELSD calibration
+  and for determination in lotion and cream.
+analytes:
+- polymer: peg-stearate
+  molar_mass_range_kg_mol: null
+  behaviour: The whole EO distribution co-elutes as one peak per acyl homologue.
+goals:
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Wakosil 10 C18
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 10
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 60
+        B: 40
+    - time_min: 10
+      percent:
+        A: 20
+        B: 80
+    - time_min: 30
+      percent:
+        A: 20
+        B: 80
+    - time_min: 45
+      percent:
+        A: 60
+        B: 40
+  flow_mL_min: null
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Flow rate programmed in Table 1B: 1 mL/min at 0 min, 2 mL/min from 10 to 30 min, 1 mL/min at
+    45 min. Stop time 45 min, equilibration 10 min. The composition basis is not stated.'
+sample:
+  solvent: methanol
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: Calibration standards 126.2 to 763.1 ug/mL in methanol. Cosmetic samples dissolved in methanol,
+    centrifuged and filtered.
+detection:
+- type: elsd
+  settings: Alltech 3300, 45 C, nitrogen 1.5 L/min.
+results:
+  elution_order: Acyl homologue peaks of each PEG stearate; early peaks are other ingredients and residual
+    PEG.
+  observations: Detection limits about 50 ug/mL, repeatability 3.7 percent or better, recoveries 98 to
+    101 percent in cosmetics (Tables 3 and 4).
+pitfalls: null
+references:
+- key: lee2008separation
+  locator: Section 2.2, Table 1B, Fig. 4, Section 3.1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

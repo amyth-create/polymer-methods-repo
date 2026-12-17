@@ -1,0 +1,19 @@
+polymer: poly-n-cyclohexylmaleimide
+records:
+  - id: int-poly-n-cyclohexylmaleimide-001
+    stationary_phase: bare-silica
+    column: {product: Silica gel 60G (self-packed), vendor: Merck, length_mm: 300, id_mm: 21.4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: chlorobenzene, percent: 100}]
+    temperature_C: 90
+    regime: full_retention
+    observation: >-
+      The N-cyclohexylmaleimide homopolymer is hardly eluted by chlorobenzene and stays adsorbed
+      on silica gel, and 99 percent of it is recovered with THF. The CB/THF 90/10 step eluted
+      almost all of it in a separate test whose data are not shown.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-03', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: okamura1994separation, locator: "Section 3 and Table 1."}

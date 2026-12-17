@@ -1,0 +1,98 @@
+id: MTH-0487
+title: Gradient HPLC of poloxamer 407 (Pluronic F127), aqueous acetonitrile to tetrahydrofuran on a C18
+  column, charged aerosol detection (vendor note)
+summary: 'A card in a vendor applications notebook, headed characterization of poloxamer 407. A gradient
+  from 50 % aqueous acetonitrile to tetrahydrofuran on a sub-2-micrometre C18 column splits the product
+  into four regions. The card does not say what the regions are.'
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide-block-poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Poloxamer 407 (Pluronic F127). Elutes in four regions, labelled Poloxamer-1 to Poloxamer-4
+    in the figure legend. Their identity is not stated.
+goals:
+- block_copolymer_analysis
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Accucore Vanquish C18
+    vendor: Thermo Scientific
+    length_mm: 150
+    id_mm: 2.1
+    particle_um: 1.5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    - label: C
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 50
+        B: 50
+        C: 0
+    - time_min: 3
+      percent:
+        A: 50
+        B: 50
+        C: 0
+    - time_min: 25
+      percent:
+        A: 25
+        B: 25
+        C: 50
+    - time_min: 33
+      percent:
+        A: 5
+        B: 5
+        C: 90
+    - time_min: 34
+      percent:
+        A: 50
+        B: 50
+        C: 0
+  flow_mL_min: 0.4
+  temperature_C: 50
+  dwell_volume_mL: null
+  notes: The card uses two lines, A aqueous acetonitrile 50 % (v/v) and B tetrahydrofuran without BHT,
+    with the table (min, % A, % B) -6 100 0, 0 100 0, 3 100 0, 25 50 50, 33 10 90, 34 100 0. The three-solvent
+    percentages entered here are calculated from that table. The row at -6 min is the equilibration before
+    injection. The pore size of the column is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 2
+  dissolution: Sample solvent and concentration are not stated.
+detection:
+- type: cad
+  settings: null
+results:
+  elution_order: null
+  observations: The card points to a vendor poster on characterization and lot-to-lot variability of complex
+    surfactants, which was not read.
+pitfalls: null
+references:
+- key: thermofisher2019surfactants
+  locator: Card "Characterization of poloxamer 407 (Pluronic F127)", nonionic surfactants section; glossary
+    entry on poloxamers.
+evidence: vendor_note
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-24'
+  extractor: Claude, from the text of the vendor's notebook PDF, read without the quote-checking script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - goals
+  - mode
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.columns.0.stationary_phase

@@ -1,0 +1,438 @@
+# LEADS, NOT DATA. Nothing in this file is part of the repository's records and nothing here is
+# shown on the site. These values were entered from general knowledge during scaffolding and have
+# no located source. Use them only as hints for what to look up. A lead becomes a record in data/
+# once its value has been read from a paper and cited with a locator. Delete leads as they are
+# resolved, or delete this file outright.
+
+behaviour_leads:
+- polymer: poly-ethylene-oxide
+  stationary_phase: c18-silica
+  mobile_phase:
+    basis: v/v
+    components:
+    - solvent: acetonitrile
+      percent: 100
+  temperature_C: 25
+  regime: exclusion
+  observation: Desorption-promoting on C18. Strong solvent B for reversed-phase gradients from water.
+- polymer: poly-ethylene-oxide
+  stationary_phase: c18-silica
+  mobile_phase:
+    basis: v/v
+    components:
+    - solvent: water
+      percent: 100
+  temperature_C: 25
+  regime: adsorption
+  observation: Soluble in water but retained on C18, with retention rising with chain length.
+- polymer: poly-ethylene-oxide
+  stationary_phase: c18-silica
+  mobile_phase:
+    basis: v/v
+    components:
+    - solvent: acetonitrile
+      percent: 45
+    - solvent: water
+      percent: 55
+    percent_is_approximate: true
+  temperature_C: null
+  regime: critical
+  observation: Critical conditions for the ethylene oxide chain on C18 are commonly quoted at roughly 40 to 50 percent
+    acetonitrile in water, depending on the column. Used to separate by end group. Replace with sourced values.
+- polymer: poly-methyl-methacrylate
+  stationary_phase: bare-silica
+  mobile_phase:
+    basis: v/v
+    components:
+    - solvent: dichloromethane
+      percent: 100
+  temperature_C: 25
+  regime: full_retention
+  observation: Good solvent but adsorption-promoting on silica.
+- polymer: poly-methyl-methacrylate
+  stationary_phase: bare-silica
+  mobile_phase:
+    basis: v/v
+    components:
+    - solvent: 2-butanone
+      percent: 70
+    - solvent: cyclohexane
+      percent: 30
+    percent_is_approximate: true
+  temperature_C: null
+  regime: critical
+  observation: A 2-butanone and cyclohexane mixture is a commonly quoted critical eluent for PMMA on silica. Composition
+    and basis (volume or weight) need to be taken from the primary source.
+- polymer: polystyrene
+  stationary_phase: c18-silica
+  mobile_phase:
+    basis: v/v
+    components:
+    - solvent: tetrahydrofuran
+      percent: 100
+  temperature_C: 25
+  regime: exclusion
+  observation: THF is a strong desorption-promoting eluent for polystyrene on C18.
+- polymer: polystyrene
+  stationary_phase: c18-silica
+  mobile_phase:
+    basis: v/v
+    components:
+    - solvent: acetonitrile
+      percent: 100
+  temperature_C: 25
+  regime: insoluble
+  observation: Non-solvent. Usable as the weak solvent A in a reversed-phase gradient towards THF or dichloromethane.
+- polymer: polystyrene
+  stationary_phase: c18-silica
+  mobile_phase:
+    basis: v/v
+    components:
+    - solvent: tetrahydrofuran
+      percent: 50
+    - solvent: acetonitrile
+      percent: 50
+    percent_is_approximate: true
+  temperature_C: null
+  regime: critical
+  observation: Critical conditions are commonly quoted near equal volumes of THF and acetonitrile. The exact value
+    depends on column brand, pore size and temperature and must be found by an isocratic series on the user's own
+    column. First record to replace with sourced values during the critical-conditions mining wave (see macko2003liquid).
+- polymer: polystyrene
+  stationary_phase: bare-silica
+  mobile_phase:
+    basis: v/v
+    components:
+    - solvent: tetrahydrofuran
+      percent: 100
+  temperature_C: 25
+  regime: exclusion
+  observation: Polystyrene is not adsorbed on silica from THF.
+solubility_leads:
+- polymer: isotactic-polypropylene
+  solvent: 1-2-4-trichlorobenzene
+  quality: good
+  temperature_C: 160
+  note: Soluble only at high temperature.
+- polymer: isotactic-polypropylene
+  solvent: 1-decanol
+  quality: good
+  temperature_C: 160
+- polymer: poly-ethylene-oxide
+  solvent: water
+  quality: good
+  temperature_C: 25
+- polymer: poly-ethylene-oxide
+  solvent: acetonitrile
+  quality: good
+  temperature_C: 25
+- polymer: poly-ethylene-oxide
+  solvent: chloroform
+  quality: good
+  temperature_C: 25
+- polymer: poly-ethylene-oxide
+  solvent: dichloromethane
+  quality: good
+  temperature_C: 25
+- polymer: poly-ethylene-oxide
+  solvent: n-n-dimethylformamide
+  quality: good
+  temperature_C: 25
+- polymer: poly-ethylene-oxide
+  solvent: tetrahydrofuran
+  quality: poor
+  temperature_C: 25
+  note: High molar mass material needs warming to dissolve and can crystallise out on standing.
+- polymer: poly-ethylene-oxide
+  solvent: methanol
+  quality: poor
+  temperature_C: 25
+  note: Low molar mass grades dissolve readily. High molar mass grades need warming.
+- polymer: poly-ethylene-oxide
+  solvent: n-heptane
+  quality: nonsolvent
+  temperature_C: 25
+- polymer: poly-methyl-methacrylate
+  solvent: tetrahydrofuran
+  quality: good
+  temperature_C: 25
+- polymer: poly-methyl-methacrylate
+  solvent: chloroform
+  quality: good
+  temperature_C: 25
+- polymer: poly-methyl-methacrylate
+  solvent: dichloromethane
+  quality: good
+  temperature_C: 25
+- polymer: poly-methyl-methacrylate
+  solvent: toluene
+  quality: good
+  temperature_C: 25
+- polymer: poly-methyl-methacrylate
+  solvent: acetone
+  quality: good
+  temperature_C: 25
+- polymer: poly-methyl-methacrylate
+  solvent: 2-butanone
+  quality: good
+  temperature_C: 25
+- polymer: poly-methyl-methacrylate
+  solvent: ethyl-acetate
+  quality: good
+  temperature_C: 25
+- polymer: poly-methyl-methacrylate
+  solvent: acetonitrile
+  quality: theta
+  temperature_C: null
+  note: Near-theta solvent around room temperature. Solubility depends on temperature and tacticity.
+- polymer: poly-methyl-methacrylate
+  solvent: methanol
+  quality: nonsolvent
+  temperature_C: 25
+- polymer: poly-methyl-methacrylate
+  solvent: n-heptane
+  quality: nonsolvent
+  temperature_C: 25
+- polymer: poly-methyl-methacrylate
+  solvent: cyclohexane
+  quality: nonsolvent
+  temperature_C: 25
+- polymer: poly-methyl-methacrylate
+  solvent: water
+  quality: nonsolvent
+  temperature_C: 25
+- polymer: polyethylene
+  solvent: 1-2-4-trichlorobenzene
+  quality: good
+  temperature_C: 160
+  note: Soluble only above roughly 130 C. Keep injector, column and transfer lines hot.
+- polymer: polyethylene
+  solvent: 1-decanol
+  quality: good
+  temperature_C: 160
+  note: Dissolves at 160 C but promotes adsorption on porous graphitic carbon.
+- polymer: polyethylene
+  solvent: tetrahydrofuran
+  quality: nonsolvent
+  temperature_C: 25
+- polymer: polyethylene
+  solvent: toluene
+  quality: nonsolvent
+  temperature_C: 25
+- polymer: polystyrene
+  solvent: tetrahydrofuran
+  quality: good
+  temperature_C: 25
+- polymer: polystyrene
+  solvent: toluene
+  quality: good
+  temperature_C: 25
+- polymer: polystyrene
+  solvent: chloroform
+  quality: good
+  temperature_C: 25
+- polymer: polystyrene
+  solvent: dichloromethane
+  quality: good
+  temperature_C: 25
+- polymer: polystyrene
+  solvent: ethyl-acetate
+  quality: good
+  temperature_C: 25
+- polymer: polystyrene
+  solvent: 2-butanone
+  quality: good
+  temperature_C: 25
+- polymer: polystyrene
+  solvent: n-n-dimethylformamide
+  quality: good
+  temperature_C: 25
+- polymer: polystyrene
+  solvent: cyclohexane
+  quality: theta
+  temperature_C: 34.5
+  note: Classic theta system. Phase separates below the theta temperature.
+- polymer: polystyrene
+  solvent: acetone
+  quality: poor
+  temperature_C: 25
+  note: Dissolves only low molar mass polystyrene.
+- polymer: polystyrene
+  solvent: acetonitrile
+  quality: nonsolvent
+  temperature_C: 25
+- polymer: polystyrene
+  solvent: methanol
+  quality: nonsolvent
+  temperature_C: 25
+- polymer: polystyrene
+  solvent: n-heptane
+  quality: nonsolvent
+  temperature_C: 25
+- polymer: polystyrene
+  solvent: water
+  quality: nonsolvent
+  temperature_C: 25
+solvent_value_leads:
+- solvent: n-hexane
+  hansen:
+    dD: 14.9
+    dP: 0.0
+    dH: 0.0
+  boiling_point_C: 68.7
+  viscosity_mPas_25C: 0.3
+  refractive_index_20C: 1.375
+  uv_cutoff_nm: 195
+  notes: Neurotoxic. n-Heptane is the usual substitute.
+- solvent: n-heptane
+  hansen:
+    dD: 15.3
+    dP: 0.0
+    dH: 0.0
+  boiling_point_C: 98.4
+  viscosity_mPas_25C: 0.39
+  refractive_index_20C: 1.388
+  uv_cutoff_nm: 200
+- solvent: cyclohexane
+  hansen:
+    dD: 16.8
+    dP: 0.0
+    dH: 0.2
+  boiling_point_C: 80.7
+  viscosity_mPas_25C: 0.89
+  refractive_index_20C: 1.426
+  uv_cutoff_nm: 200
+  notes: Freezes at 6.5 C.
+- solvent: toluene
+  hansen:
+    dD: 18.0
+    dP: 1.4
+    dH: 2.0
+  boiling_point_C: 110.6
+  viscosity_mPas_25C: 0.56
+  refractive_index_20C: 1.497
+  uv_cutoff_nm: 284
+  notes: UV detection is not practical below about 290 nm.
+- solvent: chloroform
+  hansen:
+    dD: 17.8
+    dP: 3.1
+    dH: 5.7
+  boiling_point_C: 61.2
+  viscosity_mPas_25C: 0.54
+  refractive_index_20C: 1.446
+  uv_cutoff_nm: 245
+  notes: Stabiliser (ethanol or amylene) changes eluent strength on silica. Record which was used.
+- solvent: dichloromethane
+  boiling_point_C: 39.8
+  viscosity_mPas_25C: 0.41
+  refractive_index_20C: 1.424
+  uv_cutoff_nm: 233
+  notes: Hansen values differ between handbook editions. Left empty until one edition is chosen.
+- solvent: tetrahydrofuran
+  hansen:
+    dD: 16.8
+    dP: 5.7
+    dH: 8.0
+  boiling_point_C: 66.0
+  viscosity_mPas_25C: 0.46
+  refractive_index_20C: 1.407
+  uv_cutoff_nm: 212
+  notes: UV cutoff is for unstabilised THF. BHT-stabilised grades absorb strongly. Forms peroxides.
+- solvent: ethyl-acetate
+  hansen:
+    dD: 15.8
+    dP: 5.3
+    dH: 7.2
+  boiling_point_C: 77.1
+  viscosity_mPas_25C: 0.42
+  refractive_index_20C: 1.372
+  uv_cutoff_nm: 256
+- solvent: 2-butanone
+  hansen:
+    dD: 16.0
+    dP: 9.0
+    dH: 5.1
+  boiling_point_C: 79.6
+  viscosity_mPas_25C: 0.41
+  refractive_index_20C: 1.379
+  uv_cutoff_nm: 329
+- solvent: acetone
+  hansen:
+    dD: 15.5
+    dP: 10.4
+    dH: 7.0
+  boiling_point_C: 56.1
+  viscosity_mPas_25C: 0.31
+  refractive_index_20C: 1.359
+  uv_cutoff_nm: 330
+- solvent: acetonitrile
+  hansen:
+    dD: 15.3
+    dP: 18.0
+    dH: 6.1
+  boiling_point_C: 81.6
+  viscosity_mPas_25C: 0.37
+  refractive_index_20C: 1.344
+  uv_cutoff_nm: 190
+- solvent: 2-propanol
+  hansen:
+    dD: 15.8
+    dP: 6.1
+    dH: 16.4
+  boiling_point_C: 82.3
+  viscosity_mPas_25C: 2.04
+  refractive_index_20C: 1.378
+  uv_cutoff_nm: 205
+  notes: High viscosity. Watch back pressure in gradients.
+- solvent: methanol
+  hansen:
+    dD: 15.1
+    dP: 12.3
+    dH: 22.3
+  boiling_point_C: 64.7
+  viscosity_mPas_25C: 0.54
+  refractive_index_20C: 1.329
+  uv_cutoff_nm: 205
+  notes: Hansen dD differs between handbook editions (15.1 or 14.7). Confirm on review.
+- solvent: water
+  hansen:
+    dD: 15.5
+    dP: 16.0
+    dH: 42.3
+  boiling_point_C: 100.0
+  viscosity_mPas_25C: 0.89
+  refractive_index_20C: 1.333
+  uv_cutoff_nm: 190
+  notes: Strongest eluent on polar adsorbents, weakest on reversed phases.
+- solvent: n-n-dimethylformamide
+  hansen:
+    dD: 17.4
+    dP: 13.7
+    dH: 11.3
+  boiling_point_C: 153.0
+  viscosity_mPas_25C: 0.79
+  refractive_index_20C: 1.431
+  uv_cutoff_nm: 268
+  notes: Low volatility. Check ELSD evaporator settings.
+- solvent: n-n-dimethylacetamide
+  hansen:
+    dD: 16.8
+    dP: 11.5
+    dH: 10.2
+  boiling_point_C: 165.0
+  viscosity_mPas_25C: 0.93
+  refractive_index_20C: 1.438
+  uv_cutoff_nm: 268
+- solvent: hexafluoroisopropanol
+  boiling_point_C: 58.2
+  refractive_index_20C: 1.275
+  notes: Dissolves polyamides and polyesters at room temperature. Expensive and corrosive.
+- solvent: 1-2-4-trichlorobenzene
+  boiling_point_C: 213.5
+  refractive_index_20C: 1.572
+  uv_cutoff_nm: 308
+  notes: Standard high-temperature solvent for polyolefins. Usually stabilised with BHT.
+- solvent: 1-decanol
+  refractive_index_20C: 1.437
+  notes: Adsorption-promoting solvent for polyethylene on porous graphitic carbon at high temperature.

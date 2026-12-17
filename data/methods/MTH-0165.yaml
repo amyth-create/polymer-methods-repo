@@ -1,0 +1,75 @@
+id: MTH-0165
+title: Molar mass separation of poly(methyl methacrylate) standards by temperature gradient on C18 silica
+  of 300 A pores, dichloromethane/acetonitrile 10/90
+summary: 'A mixture of four poly(methyl methacrylate) standards (M1 to M4, Table 1) is separated in order
+  of increasing molar mass by raising the column temperature at a constant critical eluent composition
+  (found at 30 degrees) on a 300 A octadecyl silica column. The study compares three pore sizes: samples
+  elute earlier, at lower temperature, as the pore size grows.'
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elute in order of increasing molar mass as the temperature rises; retention volume falls
+    as the pore size grows.
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil
+    vendor: Chemco
+    length_mm: 150
+    id_mm: 4.0
+    particle_um: 7
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: temperature_gradient
+    isocratic:
+      A: 10
+      B: 90
+  flow_mL_min: 0.3
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The text gives no numbers for the temperature programme. It is drawn as a dotted line in Figs.
+    1 and 2 and is the same for each column, so no temperature programme is entered. The text states only
+    that the sample was injected at a low temperature of 5 degrees. Eluent composition is the critical
+    composition at 30 degrees for this column. A long preheating tube and a programmable bath hold the
+    column and tube.
+sample:
+  solvent: null
+  concentration_mg_mL: 0.25
+  injection_volume_uL: 20
+  dissolution: Dissolved in the mixed solvent at the critical composition for the respective sample; filtered
+    through 0.50 micrometre membrane. About 0.25 mg/mL for each standard.
+detection:
+- type: uv
+  settings: 254 nm
+- type: elsd
+  settings: Polymer Laboratories PL-ELS 1000, no settings given
+results:
+  elution_order: Increasing molar mass of the standards.
+  observations: The retention volume of each standard falls as the pore size of the column rises. Apparent
+    partition coefficients (Eq. 5) fall with pore diameter on log-log plots (Figs. 3 and 4). Molar masses
+    of the standards are in Table 1 without unit and are not entered.
+pitfalls: The column temperature program is not tabulated in the text, so the method cannot be repeated
+  from the text alone. The critical composition must be re-determined for each column.
+references:
+- key: matsumoto2006effect
+  locator: Section 3 Experimental; Section 4 Results and discussion, Figs. 1 and 2 and Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='iso-8859-1'?>
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='260px' height='170px' viewBox='0 0 260 170'>
+<!-- END OF HEADER -->
+<rect style='opacity:1.0;fill:#FFFFFF;stroke:none' width='260.0' height='170.0' x='0.0' y='0.0'> </rect>
+<path class='bond-0 atom-0 atom-1' d='M 211.5,25.4 L 208.0,50.5' style='fill:none;fill-rule:evenodd;stroke:#191919;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 208.0,50.5 L 204.5,75.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 204.5,75.5 L 157.6,94.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 157.6,94.3 L 154.1,119.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 154.1,119.3 L 150.5,144.4' style='fill:none;fill-rule:evenodd;stroke:#191919;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-2 atom-4' d='M 157.6,94.3 L 117.8,63.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 117.8,63.2 L 71.0,82.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 71.0,82.1 L 31.2,51.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 204.6,74.2 L 204.5,75.5 L 202.1,76.4' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 119.8,64.8 L 117.8,63.2 L 115.5,64.2' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 73.3,81.1 L 71.0,82.1 L 69.0,80.5' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-1' d='M194.857,23.0875 C194.592,24.963 196.974,25.2999 197.239,23.4244 C197.504,21.5488 199.886,21.8857 199.62,23.7612 C199.355,25.6368 201.737,25.9737 202.002,24.0981 C202.267,22.2226 204.649,22.5595 204.384,24.435 C204.118,26.3105 206.5,26.6474 206.765,24.7719 C207.031,22.8964 209.412,23.2332 209.147,25.1088 C208.882,26.9843 211.263,27.3212 211.529,25.4456 C211.794,23.5701 214.176,23.907 213.91,25.7825 C213.645,27.6581 216.027,27.9949 216.292,26.1194 C216.557,24.2439 218.939,24.5808 218.673,26.4563 C218.408,28.3318 220.79,28.6687 221.055,26.7932 C221.32,24.9176 223.702,25.2545 223.437,27.13 C223.171,29.0056 225.553,29.3425 225.818,27.4669' style='fill:none;stroke:#7F7F7F;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='atom-2' d='M167.2,146.713 C167.466,144.837 165.084,144.5 164.819,146.376 C164.553,148.251 162.172,147.914 162.437,146.039 C162.702,144.163 160.321,143.826 160.055,145.702 C159.79,147.577 157.408,147.241 157.674,145.365 C157.939,143.489 155.557,143.153 155.292,145.028 C155.027,146.904 152.645,146.567 152.91,144.691 C153.176,142.816 150.794,142.479 150.529,144.354 C150.264,146.23 147.882,145.893 148.147,144.017 C148.413,142.142 146.031,141.805 145.766,143.681 C145.5,145.556 143.119,145.219 143.384,143.344 C143.649,141.468 141.268,141.131 141.002,143.007 C140.737,144.882 138.355,144.545 138.621,142.67 C138.886,140.794 136.504,140.458 136.239,142.333' style='fill:none;stroke:#7F7F7F;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+</svg>

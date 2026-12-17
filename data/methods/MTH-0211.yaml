@@ -1,0 +1,81 @@
+id: MTH-0211
+title: Reversed-phase gradient polymer elution chromatography of polystyrene and copolyester oligomers,
+  THF-water on NovaPak C18
+summary: Low molar mass polystyrene and a bisphenol-A based copolyester are resolved into oligomer peaks
+  on a C18 column with a 140 min THF-water gradient from 20 to 90 % THF. The gradient run was used to
+  identify oligomers for the isocratic van't Hoff study of the same paper.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers resolved up to degree of polymerisation 30 (standard of Mp 2900 g/mol).
+- polymer: poly-adipate-isophthalate-bisphenol-a-dipropoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers resolved, up to p = 13 used in the analysis. Peaks are composite because of different
+    end group combinations.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: NovaPak C18
+    vendor: Waters
+    length_mm: 75
+    id_mm: 3.9
+    particle_um: 4
+    pore_A: 60
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    additives:
+    - name: acetic acid
+      amount: 200 uL per litre, in both solvents
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 20
+        B: 80
+    - time_min: 140
+      percent:
+        A: 90
+        B: 10
+  flow_mL_min: 1.0
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: Conditions are from the caption of Fig. 1. The isocratic experiments of the paper used 2.0 mL/min
+    and 10 to 70 C.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: For the isocratic runs the samples were 10 mg/mL polystyrene 2900 and 40 mg/mL polyester
+    in THF, 10 uL injected. Not stated for the gradient run.
+detection:
+- type: uv
+  settings: 'Fig. 1 caption: 263 nm (PS) and 277 nm (PE). Section 3.2 gives 254 nm for the Jasco 975 detector
+    used in the isocratic work.'
+results:
+  elution_order: Oligomers elute in order of increasing degree of polymerisation.
+  observations: Oligomer peaks of PS up to p = 30 and of the polyester up to p = 13 were used in the van't
+    Hoff analysis.
+pitfalls: null
+references:
+- key: philipsen1997study
+  locator: Fig. 1 caption, Section 3.1 and 3.2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,19 @@
+id: poly-propylene-co-1-butene
+name: Poly(propene-co-1-butene)
+abbreviations: []
+synonyms: []
+class: polyolefin
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [propylene, 1-butene]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: metallocene-made, isotactic backbone, 5.8 and 18.8 mol% 1-butene
+curation_status: draft

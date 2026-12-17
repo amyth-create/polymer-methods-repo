@@ -1,0 +1,75 @@
+id: MTH-0017
+title: Molar-mass-independent elution of PMMA under limiting conditions of adsorption, acetonitrile/dichloromethane
+  on bare silica, sample injected in acetonitrile
+summary: PMMA elutes independently of molar mass from bare silica when the eluent is an adsorption-promoting
+  acetonitrile/dichloromethane mixture and the sample is injected in pure acetonitrile, which desorbs
+  it. The chains stay inside the zone of their injection solvent because the surrounding eluent adsorbs
+  them. The paper shows the effect only for PMMA homopolymers; no mixture was separated.
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes independently of molar mass inside the zone of acetonitrile. Chromatograms are shown
+    for 1.1, 65 and 461 kg/mol. Injected in the eluent itself, the same samples are adsorbed and the higher
+    molar masses do not elute.
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Biospher SI-100
+    vendor: Labio
+    length_mm: 250
+    id_mm: 4
+    particle_um: null
+    pore_A: 100
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: dichloromethane
+    elution: isocratic
+    isocratic:
+      A: 41
+      B: 59
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The same behaviour is shown with 36 and 30 wt.% acetonitrile on this column and with 41 and 30
+    wt.% acetonitrile on Biospher SI-300 (30 nm pores, same dimensions). Eluents were made up by weighing.
+    Particle size is not given.
+sample:
+  solvent: acetonitrile
+  concentration_mg_mL: 1
+  injection_volume_uL: 50
+  dissolution: Dissolved and injected in pure acetonitrile, a theta solvent for PMMA. Solutions were pre-heated
+    before the column.
+detection:
+- type: elsd
+  settings: DDL-21, Eurosep. No settings given.
+results:
+  elution_order: null
+  observations: Retention is independent of molar mass in eluents from 41 down to 30 wt.% acetonitrile.
+    Peaks have a sharp front and a tail and are narrower than at the critical point.
+pitfalls: The goal entered is the use the author names for limiting conditions in general; this paper
+  does not separate a blend. The author cites earlier work in which recovery of high molar mass samples
+  was reduced in this mode, unlike under limiting conditions of desorption. The polymer elutes inside
+  the solvent zone, which rules out non-specific detectors such as refractive index. All retention times
+  in the paper are about 10 % too long because of a data system fault. The injection loop is printed as
+  "50 mL" in the cached text, the micro sign being lost.
+references:
+- key: berek2005critical
+  locator: Experimental Part, pp. 136-137. Figs. 3, 5 and 12b, p. 138 and p. 141.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,19 @@
+polymer: poly-propylene-co-1-butene
+records:
+  - id: int-poly-propylene-co-1-butene-001
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: exclusion
+    observation: >-
+      Samples with 5.8 and 18.8 mol% 1-butene eluted before the start of the gradient and were
+      not adsorbed. The abstract describes size exclusion mode, and the text says elution volume
+      differences reflect only the molar mass distributions.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2009separationb, locator: "Abstract, Section 3 and Fig. 2a; Table 2."}

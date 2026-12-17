@@ -1,0 +1,106 @@
+id: MTH-0533
+title: End-group-selective SEC-MS of acid- and ester-terminated PLA and PLGA, TEA to formic acid gradient
+  in ethyl acetate/THF 80/20 on a diol SEC column
+summary: Chains with a carboxylic acid end group are held on the diol column under triethylamine and released
+  by a fast switch to formic acid, while ester-terminated and cyclic chains pass in size-exclusion order.
+  Acid-terminated chains elute later and then separate by size. The column outlet is coupled to ESI-QTOF-MS
+  with a post-column caesium iodide make-up flow.
+analytes:
+- polymer: poly-lactic-acid
+  molar_mass_range_kg_mol: null
+  behaviour: Ester-terminated and cyclic PLA elute early (about 4 to 5 min); acid-terminated PLA is retained
+    and elutes after the gradient (about 15 to 17 min).
+- polymer: poly-lactide-co-glycolide
+  molar_mass_range_kg_mol: null
+  behaviour: Same end-group selectivity; used for the hydrolytic degradation study of e-L75-S.
+goals:
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: diol-silica
+    product: TSKgel SuperSW3000
+    vendor: Tosoh
+    length_mm: 300
+    id_mm: 1.0
+    particle_um: 4
+    pore_A: 250
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: ethyl-acetate
+    - label: B
+      solvent: ethyl-acetate
+    additives:
+    - name: triethylamine
+      amount: 0.1% (v/v)
+      in: A
+    - name: formic acid
+      amount: 0.1% (v/v)
+      in: B
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 3
+      percent:
+        A: 100
+        B: 0
+    - time_min: 4
+      percent:
+        A: 0
+        B: 100
+    - time_min: 13
+      percent:
+        A: 0
+        B: 100
+    - time_min: 14
+      percent:
+        A: 100
+        B: 0
+    - time_min: 30
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 0.05
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: Both eluents A and B are ethyl acetate/THF 80/20 (v/v), differing only in the additive; THF is
+    not listed as a component because the gradient runs between the two additives, not between solvents.
+    The pore size 250 A is stated in the text for the TSKgel column. Post-column make-up flow of methanol/water
+    90/10 (v/v) with 100 uM CsI at the same flow rate (1:1 mixing). Column dead time about 2.1 min.
+sample:
+  solvent: ethyl-acetate
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Samples redissolved in ethyl acetate after degradation or cyclization; 1.0 mg/mL in ethyl
+    acetate is stated for the esSEC experiments, which may not apply to the MS runs.
+detection:
+- type: ms
+  settings: Agilent Revident QTOF, ESI positive, CsI cationisation; base peak and extracted ion chromatograms.
+results:
+  elution_order: Non-acid-terminated (ester and cyclic) chains in the size-exclusion window, then acid-terminated
+    chains after the formic acid switch.
+  observations: Retention time against log molar mass shows size-based order for both groups. Cyclic PLA
+    from acid-terminated PLA (TEA in toluene, 90 C, 1 day) elutes with the non-acid group. Minor acid-terminated
+    signals in nominally ester-terminated PLA may partly come from in-source dissociation.
+pitfalls: The retention mechanism is a working hypothesis. Some adsorption remains in the THF/EA 20/80
+  eluent, so the mass distribution differs from conventional SEC. Higher THF content weakens retention
+  of acid-terminated chains (weak early features at 30 and 40 % THF).
+references:
+- key: serizawa2026end
+  locator: Section 2.3.4 for the conditions, Sections 3.1 to 3.4, Figs. 4 and 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

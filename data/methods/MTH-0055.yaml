@@ -1,0 +1,117 @@
+id: MTH-0055
+title: Two-dimensional LC-CC by SEC analysis of a PBA graft on poly(styrene-block-butadiene) with FTIR
+  detection
+summary: The crude product of butyl acrylate grafting onto a styrene-butadiene diblock is separated in
+  the first dimension at the critical point of PBA on silica in THF and cyclohexane, which separates by
+  styrene to butadiene ratio, and fractions are transferred through storage loops to a size exclusion
+  column in THF. UV and ELSD give contour plots, and a quasi on-line FTIR interface identifies the composition
+  of selected fractions.
+analytes:
+- polymer: poly-n-butyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Critical in the first dimension, invisible, eluting at about 5 mL, and resolved by size in
+    the second.
+- polymer: polybutadiene
+  molar_mass_range_kg_mol: null
+  behaviour: Size exclusion mode in the first dimension.
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Adsorption mode in the first dimension, retained longer.
+- polymer: polystyrene-block-polybutadiene
+  molar_mass_range_kg_mol: null
+  behaviour: Separated by styrene to butadiene ratio, styrene-rich fractions retained longer; also graft
+    copolymer, dimer, and degraded chains.
+goals:
+- block_copolymer_analysis
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Si 300 + 1000 (two-column set)
+    vendor: Knauer
+    length_mm: 250
+    id_mm: 4
+    particle_um: 10
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: cyclohexane
+    elution: isocratic
+    isocratic:
+      A: 15.5
+      B: 84.5
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Isocratic ISCO 100 DX syringe pump, Rheodyne six-port valve with a 50 uL loop. The paper does
+    not state flow rate or temperature of either dimension.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PL Mixed D
+    vendor: null
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Waters model 510 pump. Fig. 2 and its caption name PL MixedD+MixedE for the SEC of the block
+    copolymer, whereas Section 2.2 lists only PL Mixed D. Molar mass calibration is based on polystyrene.
+    The vendor is not named in the text.
+modulation:
+  loop_volume_uL: 100
+  cycle_time_min: null
+  notes: Eight-port Valco valve and two storage loops of 100 uL each connect the chromatographs, controlled
+    by PSS-2D-GPC software. The paper does not label the transfer as comprehensive or heart-cut.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: About 2 mg of sample was injected on the first column. The injection volume is the loop
+    size. The dissolving solvent is not stated.
+detection:
+- type: uv
+  settings: Waters 486 tunable UV detector at 254 nm, after the second dimension.
+- type: elsd
+  settings: Alltech ELSD 500, after the second dimension.
+- type: ir
+  settings: LC Transform Model 400 FTIR interface; effluent split about 1:1 between UV/ELSD and the interface;
+    band assignments 1601 PS, 966 PB, 1735 cm-1 PBA.
+results:
+  elution_order: 'First dimension: butadiene-rich fractions before styrene-rich ones; PBA near 5 mL; the
+    dead volume fraction is a stabiliser.'
+  observations: Block copolymer plus a coupled dimer at twice the molar mass and a small PS fraction.
+    After peroxide treatment or grafting, partially degraded block copolymer with higher styrene content
+    appears, and PBA and a probable butyl acrylate-maleic acid copolymer are found.
+pitfalls: Fractions reach the FTIR interface in the ng range, and the interface gives lower peak resolution
+  than UV or ELSD.
+references:
+- key: adrian2000two
+  locator: Sections 2.1 to 2.6 and Section 3, Figs. 1 to 10.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

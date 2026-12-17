@@ -1,0 +1,47 @@
+polymer: polyamide-6
+records:
+  - id: int-polyamide-6-001
+    stationary_phase: bare-silica
+    column: {product: Nucleosil 50-5 (two columns in series), vendor: Macherey-Nagel, length_mm: 200, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: formic-acid, percent: 81.6}, {solvent: 1-propanol, percent: 18.4}]
+      percent_is_approximate: true
+    temperature_C: 38
+    regime: critical
+    observation: >-
+      Near-critical conditions at which linear polyamide-6 chains elute as a first peak and the
+      cyclic oligomers as a second peak, so separation follows end-group functionality and not
+      chain length. The first (linear) peak still showed a slight molar mass dependence, so the
+      point is described as near-critical, and the authors advise working at very slight
+      exclusion to keep recovery high. The paper does not name the packing as silica; bare
+      silica is read from the Nucleosil name and the description as a normal-phase system.
+      Linear PA-6 samples of 16, 24 and 35 kD were analysed but a molar mass range for the
+      critical behaviour is not given.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mengerink2001separation, locator: "Section 3 for the column and mobile phase, Section 4.1 and Fig. 3 and Fig. 4 captions for temperature and flow, Section 4.3 and 5 for the near-critical remark."}
+
+  - id: int-polyamide-6-002
+    stationary_phase: c18-silica
+    column: {product: Nucleosil 120-5C18, vendor: Machery-Nagel, length_mm: 250, id_mm: 4, particle_um: null, pore_A: null}
+    mobile_phase:
+      basis: null
+      components: [{solvent: water, percent: 99}, {solvent: acetonitrile, percent: 1}]
+      additives: [{name: phosphoric acid, amount: 10 mM}]
+    temperature_C: null
+    regime: precipitation
+    observation: >-
+      Polyamide-6 dissolved in formic acid precipitates when it meets the aqueous acidified
+      starting eluent (1% acetonitrile) or pure acetonitrile, which the authors call
+      non-solvents, and blocks injector capillaries. Only low oligomers elute; the polymer stays
+      on the column and is removed with a formic acid plug. The percent values are the starting
+      eluent of the gradient, the water share taken as the rest. Column temperature and the
+      composition basis are not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: mengerink2000analysis, locator: "Section 2 for the column and eluents, Section 3.1 for the precipitation."}

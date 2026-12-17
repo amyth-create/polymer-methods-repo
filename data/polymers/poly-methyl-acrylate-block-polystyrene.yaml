@@ -1,0 +1,20 @@
+id: poly-methyl-acrylate-block-polystyrene
+name: Poly(methyl acrylate)-block-polystyrene
+abbreviations: []
+synonyms: []
+class: acrylic
+architecture: block_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [methyl-acrylate, styrene]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Linear diblock and 3-arm star (polyMA-polySt)3 made by AGET ATRP in miniemulsion, with polyMA-Br
+  as macroinitiator.
+curation_status: draft

@@ -1,0 +1,85 @@
+id: MTH-0034
+title: Poly(ethylene oxide)-block-poly(trimethylene carbonate) at the critical conditions of poly(ethylene
+  oxide), tetrahydrofuran and dimethylformamide on bare silica
+summary: Di- and triblock copolymers are run isocratically on bare silica in tetrahydrofuran and dimethylformamide
+  98.7:1.3 by volume, the critical point of adsorption of poly(ethylene glycol). The carbonate block is
+  excluded, so the copolymer elutes ahead of any unreacted macro-initiator and its elution volume gives
+  an estimate of the carbonate block length from a calibration with carbonate homopolymers.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-trimethylene-carbonate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes before the macro-initiator in size exclusion order of the carbonate block. Diblocks
+    were made from methoxy poly(ethylene glycol) 5000 and triblocks from poly(ethylene glycol) 4000, at
+    mass feed ratios of 3:1, 1:1 and 1:3.
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Critical. The diol elutes at 6.2 mL and the monomethyl ether at 4.5 mL, each independent
+    of molar mass.
+- polymer: poly-trimethylene-carbonate
+  molar_mass_range_kg_mol: null
+  behaviour: Size exclusion order. Used as the calibration for the carbonate block. Coelutes with the
+    block copolymer.
+goals:
+- block_copolymer_analysis
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: PhenoSphere-Next 5u Sil
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 120
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-n-dimethylformamide
+    elution: isocratic
+    isocratic:
+      A: 98.7
+      B: 1.3
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Agilent 1200 series with binary pump, autosampler and column oven. The paper says the solvents
+    were mixed by volume and vacuum-degassed, and does not say whether the eluent was premixed or blended
+    by the pump.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 100
+  dissolution: Concentration between 1 and 5 mg/mL. The sample solvent is not stated.
+detection:
+- type: elsd
+  settings: 40 °C, nitrogen carrier gas at 50 psi
+results:
+  elution_order: Block copolymer, earlier the longer the carbonate block, then monomethoxy poly(ethylene
+    glycol) at 4.5 mL or poly(ethylene glycol) at 6.2 mL.
+  observations: No free macro-initiator was found in any sample. Table 1 gives the carbonate block length
+    from this method as peak molar mass, 1600, 6500 and 14600 g/mol for the diblocks and 1700, 7200 and
+    15300 g/mol for the triblocks at feed ratios of 3:1, 1:1 and 1:3. The columns of the table are read
+    from flattened text.
+pitfalls: The critical window is very narrow, 1.2 % dimethylformamide is still on the adsorption side
+  and 1.5 % on the exclusion side. Hydroxyl end groups are retained on this 120 Å silica, so the critical
+  elution volume depends on the number of hydroxyl ends and lies well above the void volume. Carbonate
+  homopolymer is not separated from the block copolymer. The authors note that the critical block may
+  still influence the elution volume of the copolymer.
+references:
+- key: abdulkarim2024determination
+  locator: Section 2.3.2 for the system. Figs. 2 to 4 and the Results text on the critical point of PEG.
+    Table 1 for the block lengths.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

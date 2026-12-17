@@ -1,0 +1,18 @@
+id: cheng2011separation
+type: journal_article
+title: Separation of statistical poly[(N-vinyl pyrrolidone)-co-(vinyl acetate)]s by reversed-phase gradient
+  liquid chromatography
+authors:
+- Cheng, G.
+- Cullen, J.
+- Wu, C.
+year: 2011
+container: Journal of Chromatography A
+volume: '1218'
+pages: 237-241
+doi: 10.1016/j.chroma.2010.11.017
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0420. Not entered: No behaviour records, because the paper gives no regime statement for a polymer in a defined eluent, only gradient retention times."

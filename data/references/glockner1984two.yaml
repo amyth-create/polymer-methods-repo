@@ -1,0 +1,20 @@
+id: glockner1984two
+type: journal_article
+title: Two-dimensional analysis of copolymers by size-exclusion chromatography and gradient-elution reversed-phase
+  precipitation chromatography
+authors:
+- Glöckner, G.
+- Van Den Berg, J. H.
+- L.J. Meijerink, N.
+- Scholte, T. G.
+- Koningsveld, R.
+year: 1984
+container: Journal of Chromatography A
+volume: '317'
+pages: 615-624
+doi: 10.1016/s0021-9673(01)91700-5
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0434. Not entered: No behaviour records, because the paper states no regime for a stated eluent. Gradient steps of the second dimension are not entered because the cached gradient table is garbled."

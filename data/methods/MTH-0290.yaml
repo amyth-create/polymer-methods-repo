@@ -1,0 +1,82 @@
+id: MTH-0290
+title: End-group separation of hydroxy perfluoropolyether oils by freon to MTBE gradient on bare silica
+  with ELSD and ESI-TOF-MS
+summary: Perfluoropolyether oils are retained on silica through their polar end groups and eluted with
+  a gradient of methyl tert-butyl ether in freon 113. Non-functional, mono-functional and di-functional
+  chains come out as separate peaks, and the eluent is split to a negative-ion ESI-TOF mass spectrometer
+  for end-group assignment.
+analytes:
+- polymer: perfluoropolyether-cf2o-cf2cf2o
+  molar_mass_range_kg_mol: null
+  behaviour: Three ELSD peaks for two of the oils, tentatively non-functional (about 1.6 min), mono-functional
+    (about 7 min) and di-functional chains (about 10 to 12 min). The purified oil shows essentially one
+    peak.
+goals:
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: Macherey-Nagel
+    length_mm: 150
+    id_mm: 2.1
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-1-2-trichlorotrifluoroethane
+    - label: B
+      solvent: methyl-tert-butyl-ether
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 99.9
+        B: 0.1
+    - time_min: 15
+      percent:
+        A: 80
+        B: 20
+  flow_mL_min: 0.4
+  temperature_C: 35
+  dwell_volume_mL: null
+  notes: The gradient is stated as 0.1 to 20% MTBE in freon in 15 min, taken here as linear between the
+    two end points; the composition basis is not given. A mixture of isopropanol and water (50:50) was
+    added post-column at 20 uL/min for ionisation, and the flow was split 90:10 between ELSD and MS. An
+    isocratic freon-acetone 97:3 run gave three peaks with poor resolution.
+sample:
+  solvent: null
+  concentration_mg_mL: 10
+  injection_volume_uL: 7
+  dissolution: null
+detection:
+- type: elsd
+  settings: SEDEX 55; settings not given
+- type: ms
+  settings: Micromass ESI-TOF, negative ion, capillary 3 kV, cone voltage 50 V, desolvation 350 C, source
+    120 C
+results:
+  elution_order: Non-functional chains first, then mono-functional, then di-functional chains. This assignment
+    was tentative and was supported by the mass spectra.
+  observations: Only one peak appeared for the refined HF2000 oil. Mass-spectral matching placed the standard
+    CF2CH2OH end groups in the main peak, and the later peak of one oil was matched to carboxyl end groups.
+pitfalls: The polymers dissolve only in a few unusual solvents and are insoluble in MTBE and acetone,
+  so the eluent must be polar enough to desorb but not so polar that the polymer precipitates on the column.
+  The polymer is not ionised without a polar post-column additive.
+references:
+- key: fitzpatrick2004characterisation
+  locator: Sections 2.1, 2.2, 3.1 to 3.3; Fig. 2 for the gradient chromatograms.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

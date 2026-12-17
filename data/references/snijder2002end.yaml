@@ -1,0 +1,18 @@
+id: snijder2002end
+type: journal_article
+title: 'End‐group modification of poly(butyl acrylate) prepared by atom transfer radical polymerization:
+  Mechanistic study using gradient polymer elution chromatography'
+authors:
+- Snijder, A.
+- Klumperman, B.
+- Van Der Linde, R.
+year: 2002
+container: 'Journal of Polymer Science Part A: Polymer Chemistry'
+volume: '40'
+pages: 2350-2359
+doi: 10.1002/pola.10321
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0372. Not entered: Particle size, pore size and injection volume are not stated, so they are null. Retention times of single end-group products are given only in the text and figures, not entered as records."

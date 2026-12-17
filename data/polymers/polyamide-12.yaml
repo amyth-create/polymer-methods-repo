@@ -1,0 +1,19 @@
+id: polyamide-12
+name: Polyamide 12
+abbreviations: []
+synonyms: []
+class: polyamide
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*NCCCCCCCCCCCC(=O)*"
+repeat_units: [laurolactam]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Nylon 12 from laurolactam or aminolauric acid.
+curation_status: draft

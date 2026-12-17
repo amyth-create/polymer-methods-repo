@@ -1,0 +1,22 @@
+id: dreier2022end
+type: journal_article
+title: 'End Group Functionality of 95–99%: Epoxide Functionalization of Polystyryl‐Lithium Evaluated via
+  Solvent Gradient Interaction Chromatography'
+authors:
+- Dreier, P.
+- Ahn, J.
+- Chang, T.
+- Frey, H.
+year: 2022
+container: Macromolecular Rapid Communications
+volume: '43'
+pages: '2200560'
+doi: 10.1002/marc.202200560
+url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/marc.202200560
+open_access: true
+doi_verified: true
+mining_status: in_progress
+notes: >-
+  Main text read (published open-access PDF, retrieved through the Wiley text-mining interface).
+  Gives MTH-0011. The column, flow rate, temperature, sample preparation and detector are in the
+  Supporting Information, which was not retrieved.

@@ -1,0 +1,88 @@
+id: MTH-0159
+title: PS-b-PEO-b-PS triblock copolymers from PS and PEO homopolymers by LC LCD on bare silica, DMF/1-chlorobutane
+  eluent with two barriers
+summary: Triblock copolymer samples are separated from residual PS and PEO homopolymers in one isocratic
+  run on home-packed bare silica. Barrier 1 (neat 1-chlorobutane) holds back the block copolymer, barrier
+  2 (DMF/1-chlorobutane 23/77) holds back PEO, and PS passes both in size exclusion mode. The paper uses
+  the method to test how the PS content and the PEO block length affect each barrier.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes first, in size exclusion mode, at 5.4 to 6.6 mL; not retarded by the barriers.
+- polymer: polystyrene-block-poly-ethylene-oxide-block-polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Held at the edge of barrier 1 and elutes at about 8.5 to 10 mL (peak near 9.2 mL). Samples
+    with high PS content partly break through barrier 1; samples with low PS content (about 5 to 26 wt%
+    PS in some series) are partly retained by barrier 2.
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 10
+  - 20
+  behaviour: Residual PEO (from macroinitiators of about 10 and 20 kg/mol) is retained by barrier 2 and
+    elutes at about 10.4 mL.
+goals:
+- block_copolymer_analysis
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil 60
+    vendor: null
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: 10
+    pore_A: 60
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: n-n-dimethylformamide
+    - label: B
+      solvent: 1-chlorobutane
+    elution: isocratic
+    isocratic:
+      A: 40
+      B: 60
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Column home-packed. Compositions are weight parts. Barrier 1 is neat 1-chlorobutane; barrier
+    2 is DMF/1-chlorobutane 23/77. Barrier loop 1000 microlitres (manual valve). Time delays 0-2-3 min
+    10 s: barrier 1 at 0 min, barrier 2 at 2 min, sample at 3 min 10 s after barrier 1; data recording
+    starts at sample injection. The delays were found by independent experiments. The interstitial volume
+    of the column was about 5.7 mL.'
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: Dissolved in the eluent at 0.5 wt% (a weight percentage, not converted to mg/mL) and filtered
+    with a 0.2 micrometre PTFE filter; injected by autosampler.
+detection:
+- type: elsd
+  settings: Polymer Laboratories/Agilent PL-ELS 2100; evaporation 90 C, nebulization 40 C, nitrogen at
+    1.2 L/min. Response is not linear, so peak areas are only compared approximately.
+results:
+  elution_order: PS homopolymer, then block copolymer at the edge of barrier 1, then PEO homopolymer behind
+    barrier 2.
+  observations: Barrier 2 retains PEO only if the block copolymer contains enough PS; block copolymers
+    with low PS content (about 5 wt% from the 20 kg/mol macroinitiator; 6 and 26 wt% from the 10 kg/mol
+    one) are partly retained by it, while those with 15 to 55 wt% PS from the 20 kg/mol macroinitiator
+    and 42 to 76 wt% from the 10 kg/mol one are judged to pass it. Barrier 1 lets part of the high-PS
+    block copolymers through (shoulders near 8 to 9 mL).
+pitfalls: Barrier 2 must be re-tuned to the PS content and PEO block length of the block copolymer. Barrier
+  1 is already pure 1-chlorobutane and cannot be strengthened, so block copolymers with high PS content
+  cannot be fully held. ELSD response depends on composition, so residual homopolymer amounts are estimates.
+references:
+- key: rollet2016separation
+  locator: Section 2.5; Section 3.1 to 3.3; Figs. 2 to 6 and Tables 1 and 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

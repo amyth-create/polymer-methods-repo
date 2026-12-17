@@ -1,0 +1,96 @@
+id: MTH-0453
+title: Chemical composition distribution of styrene-ethyl acrylate copolymers by gradient HPLC on C18
+  with THF and acetonitrile
+summary: Random copolymers of styrene and ethyl acrylate are separated by composition in order of increasing
+  styrene content with a linear THF in acetonitrile gradient on a C18 column and ELSD. Between about 10
+  and 1000 kg/mol retention is independent of molar mass. Low-conversion copolymers calibrate retention
+  time against composition; mechanism is a mixture of precipitation and adsorption.
+analytes:
+- polymer: poly-styrene-co-ethyl-acrylate
+  molar_mass_range_kg_mol:
+  - 70
+  - 215
+  behaviour: Elutes in order of increasing styrene content. Broadness of the peak reflects the chemical
+    composition distribution, which widens with conversion. The range is the Mw of the copolymer samples
+    in Table 1; the PS and PEA standards in Fig. 1 span 10 to 1000 kg/mol with retention independent of
+    molar mass.
+goals:
+- chemical_composition_distribution
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil C18
+    vendor: Macherey & Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 10
+        B: 90
+    - time_min: 3
+      percent:
+        A: 10
+        B: 90
+    - time_min: 23
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Experimental section gives the gradient as 90 vol.-% AcN to 100 vol.-% THF in 20 min; the results
+    section adds an isocratic hold of 3 mL at 10:90 before the gradient, which at 1 mL/min is 3 min (calculated),
+    so the end is at 23 min. HPLC was run at room temperature, no number given. Column dimensions are
+    read from garbled text ("25064,6 mm" as 250 x 4.6 mm), and particle size and injection volume from
+    text with a lost micro sign (see unverified_fields).
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 3
+  injection_volume_uL: 20
+  dissolution: Samples dissolved in THF-acetonitrile 50:50 v/v at 3 mg/mL and injected by autosampler.
+    The minimum THF content needed to dissolve the copolymer rises with styrene content (40 vol.-% THF
+    for 90 mol-% styrene).
+detection:
+- type: elsd
+  settings: Alltech model 500, tube 61 C, gas flow 2.3 slpm; response depends on composition (PS about
+    twice PEA)
+- type: dad
+  settings: Waters 996 photodiode array, in the system; not used for the reported traces
+results:
+  elution_order: Increasing styrene content with increasing retention time; PEA-rich copolymers first.
+  observations: High-conversion copolymers with high ethyl acrylate content gave broad, non-uniform distributions;
+    for the 10/90 feed, copolymer compositions spanned about 5 to 35 mol-% styrene. Retention did not
+    change with injected amount up to 660 ug, indicating a balance of adsorption and precipitation.
+pitfalls: ELSD response depends on composition, so concentration across the peak carries 10 to 20 % error.
+  The molar mass independence is not universal; other eluents (methanol-dichloromethane) give retention
+  rising with molar mass.
+references:
+- key: braun1999phase
+  locator: HPLC measurements p. 950; Results and discussion pp. 951-954; Fig. 1, Figs. 3-4, Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.length_mm
+  - dimensions.0.columns.0.id_mm
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

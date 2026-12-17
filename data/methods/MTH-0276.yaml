@@ -1,0 +1,78 @@
+id: MTH-0276
+title: Oligomer separation of sulphated and non-sulphated nonylphenol ethoxylates on C18, 2-propanol and
+  water with CTAB
+summary: Partly sulphated Serdox NNP 4, 5 and 8 ethoxylates are separated in one isocratic run on C18
+  silica with 45 percent 2-propanol in water containing 0.04 mol/L cetyltrimethylammonium bromide. Non-sulphated
+  oligomers elute first as one group of resolved peaks and sulphated oligomers form a second group; within
+  each group retention falls as the number of oxyethylene units rises.
+analytes:
+- polymer: oligoethylene-glycol-nonylphenyl-ether
+  molar_mass_range_kg_mol: null
+  behaviour: Resolved oligomers in two groups. Without CTAB the sulphated oligomers elute at the dead
+    volume in one peak. Retention of the sulphated series passes a maximum near 0.02 mol/L CTAB.
+goals:
+- oligomer_separation
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Silasorb SPH C18
+    vendor: Lachema
+    length_mm: 300
+    id_mm: 3.8
+    particle_um: 7.5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: 2-propanol
+    additives:
+    - name: cetyltrimethylammonium bromide (CTAB)
+      amount: 0.04 mol/L
+      in: null
+    elution: isocratic
+    isocratic:
+      A: 55
+      B: 45
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Column packed in the laboratory. Water is the balance of the 45 percent 2-propanol. The HP 1090M
+    had a thermostatted compartment but no column temperature is stated. The paper also gives retention
+    data at 35 to 65 percent 2-propanol and 0.005 to 0.08 mol/L CTAB (Tables 1 and 2), and 0.04 mol/L
+    CTAB in 45 percent 2-propanol is called the most suitable by the authors.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Samples were dissolved in the mobile phase; concentrations not stated.
+detection:
+- type: uv
+  settings: 230 nm (HP 1090M diode array); some other experiments used 254 nm
+results:
+  elution_order: Non-sulphated oligomers first, then sulphated oligomers; within each series the oligomers
+    with more oxyethylene units elute earlier (reversed-phase order).
+  observations: Non-sulphated oligomers elute within 30 min. Groups are resolved without overlap for mixtures
+    with up to 12 to 13 oxyethylene units. Shorter-chain ion-pairing salts and methanol or acetonitrile
+    in place of 2-propanol gave low oligomer selectivity.
+pitfalls: Efficiency is modest because of the viscosity of the 2-propanol mobile phase. Higher oligomers
+  need less 2-propanol, which lengthens the run.
+references:
+- key: jandera1995comparison
+  locator: Section 3 (Experimental), Section 4 and Fig. 1, Section 5 Conclusions.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - dimensions.0.columns.0.length_mm

@@ -1,0 +1,86 @@
+id: MTH-0018
+title: Gradient elution of polystyrene standards at the critical point of adsorption, acetonitrile to
+  tetrahydrofuran on C18 silica
+summary: Narrow polystyrene standards are eluted in a linear gradient from acetonitrile to tetrahydrofuran
+  on a C18 column. Oligomers are resolved by molar mass, while all standards of high molar mass leave
+  the column together at an eluent composition close to the isocratic critical point of 48 % tetrahydrofuran.
+  The paper uses the separation to test its theory of gradient elution at the critical point of adsorption.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 0.474
+  - 710
+  behaviour: Retention rises with molar mass for the low standards and becomes independent of molar mass
+    for the high ones, which elute close to 48 % tetrahydrofuran. Standards below 2000 g/mol give several
+    peaks each.
+goals:
+- oligomer_separation
+- molar_mass_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Nova-Pak C18
+    vendor: Waters
+    length_mm: 300
+    id_mm: 3.9
+    particle_um: 4
+    pore_A: 60
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 30
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 35
+  dwell_volume_mL: 0.6
+  notes: Waters Alliance 2690 with a low-pressure quaternary gradient pump. The dwell volume is the lag
+    volume to the column inlet given in the paper. The same gradient was also run over 10 min (Fig. 6),
+    and a third gradient rate appears in Fig. 7. The hold of 5 min in the initial eluent is stated only
+    for the normal-phase gradients. Exclusion volume 0.81 mL and pore volume 1.1 mL.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: Unstabilised tetrahydrofuran. Concentration 0.03 to 0.5 % (v/v as printed) depending on
+    molar mass.
+detection:
+- type: elsd
+  settings: Alltech Model 500 with LTA module, drift tube 40 °C, nitrogen 1.75 L/min
+- type: dad
+  settings: Waters 996, before the light scattering detector, used to monitor the eluent composition online
+results:
+  elution_order: Increasing molar mass for the low standards. The high standards coelute near the critical
+    composition.
+  observations: The measured eluent composition at elution agrees with the theory for three gradient rates
+    with one fitted constant. The resolution of the oligomers is far better than in size exclusion on
+    the same column.
+pitfalls: Standards of 100000 g/mol and above precipitate when injected into pure acetonitrile and elute
+  only after redissolving, slightly above the critical composition. With methanol in place of acetonitrile
+  no critical point is reached and the elution is governed by solubility.
+references:
+- key: brun2002gradient
+  locator: Section 2 for system, columns, flow, sample and detectors. Figs. 5 to 7 and Section 4.1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

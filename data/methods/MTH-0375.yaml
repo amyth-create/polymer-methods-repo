@@ -1,0 +1,103 @@
+id: MTH-0375
+title: High-temperature gradient HPLC of ethylene-acrylate copolymers on bare silica, decalin to cyclohexanone
+  at 140 C
+summary: Ethylene-methyl acrylate and ethylene-butyl acrylate copolymers are adsorbed on bare silica from
+  decalin at 140 C and desorbed by a cyclohexanone gradient, eluting in order of increasing acrylate content.
+  The first tested system, with a 1000 A silica, separates EMA samples better than EBA, and is the basis
+  of the later systems on a 300 A silica.
+analytes:
+- polymer: poly-ethylene-co-methyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: EMA 1 (23.5 wt-% MA) elutes before EMA 2 (27 wt-%). EMA 10 and 11 give broader peaks, so
+    a broader composition distribution. A sharp peak at 11.8 mL comes from weakly adsorbing fractions.
+- polymer: poly-ethylene-co-n-butyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elution follows butyl acrylate content (11.8, 31.7, 58.4, 59.3 wt-%), but EBA 1 at 1.9 to
+    3.3 mL is not distinguished from polyethylene standards and EBA 2 to 4 elute at 11.85, 12.00 and 12.05
+    mL, too close to resolve.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Polygosil 1000
+    vendor: MZ Analysentechnik
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 10
+    pore_A: 1000
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: decalin
+    - label: B
+      solvent: cyclohexanone
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 5.5
+      percent:
+        A: 100
+        B: 0
+    - time_min: 25.5
+      percent:
+        A: 50
+        B: 50
+    - time_min: 27.5
+      percent:
+        A: 0
+        B: 100
+    - time_min: 29.5
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 140
+  dwell_volume_mL: null
+  notes: 'Times are calculated from the stated steps: 5.5 min of decalin, a linear rise to 50 percent
+    cyclohexanone in 20 min, to 100 percent in 2 min, held 2 min, then the start conditions were restored.
+    The gradient reaches the detector 6.26 min late (void volume plus dwell volume), that is at 11.76
+    min for the start of the rise. The dwell volume alone is not given. The degree sign is lost in the
+    cached text for 140 C and the micro sign in the particle size and injection volume.'
+sample:
+  solvent: decalin
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: Dissolved for 2 h at 140 C in TCB or decalin at 1 to 1.2 mg/mL. Sample solvent decalin
+    for this system.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebulisation 160 C, evaporation 270 C, air flow 1.5 mL/min
+- type: ir
+  settings: LC-Transform FT-IR interface (Lab Connections), germanium disc, stage 150 C, nozzle 129 C.
+    Used with the 300 A column system.
+results:
+  elution_order: In order of increasing polarity, that is of increasing acrylate content.
+  observations: The system has poor resolution for EBA. A better separation of EBA needed a 300 A silica
+    (Perfectsil 300) and a second gradient slope, and dibenzyl ether as the desorption-promoting solvent,
+    whose gradient is shown only in figures.
+pitfalls: ELSD response falls strongly with the cyclohexanone or dibenzyl ether content, so quantification
+  is hard. A small peak appears at the start of the gradient from the sample solvent alone.
+references:
+- key: albrecht2008analysing
+  locator: Experimental (High-Temperature Chromatograph PL XT-220, Stationary Phases), Results pp. 1911
+    to 1912, Fig. 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL

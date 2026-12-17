@@ -1,0 +1,19 @@
+polymer: poly-ethyl-methacrylate
+records:
+  - id: int-poly-ethyl-methacrylate-001
+    stationary_phase: bare-silica
+    column: {product: LiChrospher Si-300 + Si-1000 (two-column set), vendor: Merck, length_mm: 200, id_mm: 4, particle_um: 10, pore_A: null}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: 2-butanone, percent: 72}, {solvent: cyclohexane, percent: 28}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      PEMA is plotted in the universal calibration of Fig. 6 among the polymethacrylates that
+      elute by ideal size exclusion at the PMMA critical conditions. Tacticity of the PEMA is
+      not stated. The paper names PEMA only in the legend.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: pasch1996chromatographicb, locator: "Results p. 2698, Fig. 6 legend."}

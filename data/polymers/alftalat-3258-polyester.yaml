@@ -1,0 +1,20 @@
+id: alftalat-3258-polyester
+name: Alftalat 3258 (technical polyester resin)
+abbreviations: []
+synonyms: []
+class: polyester
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+structure_note: "No structure is given: the composition of this technical product is not stated in the source it was entered from."
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Terephthalic acid, isophthalic acid, neopentylglycol and two unidentified alcohols according to
+  preliminary 13C NMR
+curation_status: draft

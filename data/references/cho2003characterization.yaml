@@ -1,0 +1,20 @@
+id: cho2003characterization
+type: journal_article
+title: Characterization of a 4-miktoarm star copolymer of the (PS-b-PI)3 PS type by temperature gradient
+  interaction chromatography
+authors:
+- Cho, D.
+- Park, S.
+- Chang, T.
+- Avgeropoulos, A.
+- Hadjichristidis, N.
+year: 2003
+container: European Polymer Journal
+volume: '39'
+pages: 2155-2160
+doi: 10.1016/s0014-3057(03)00154-x
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0182, int-polystyrene-078, int-polystyrene-block-polyisoprene-005. Not entered: SEC measurements on mixed-bed columns in THF (Fig. 1, Table 1) are plain size exclusion and are not entered. Peak assignments and compositions of the star species are in the method results, not as behaviour records."

@@ -1,0 +1,22 @@
+id: verduin2023characterization
+type: journal_article
+title: Characterization of Dye-Loaded Poly(lactic-co-glycolic acid) Nanoparticles by Comprehensive Two-Dimensional
+  Liquid Chromatography Combining Hydrodynamic and Reversed-Phase Liquid Chromatography
+authors:
+- Verduin, J.
+- Tutiš, L.
+- Becking, A. J.
+- Famili, A.
+- Zhang, K.
+- Pirok, B. W. J.
+- Somsen, G. W.
+year: 2023
+container: Analytical Chemistry
+volume: '95'
+pages: 18767-18775
+doi: 10.1021/acs.analchem.3c03356
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives no records. Not entered: Nothing entered. The first dimension is hydrodynamic chromatography of intact nanoparticles (not a polymer interaction or size exclusion separation) and the second dimension separates small-molecule dyes (curcumin, coumarin-6, Sudan IV) by RPLC, so the polymer itself is never separated by an interaction mode. No polymer behaviour records are stated."

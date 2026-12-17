@@ -1,0 +1,19 @@
+id: poly-ethylene-oxide
+name: Poly(ethylene oxide)
+abbreviations: [PEO, PEG]
+synonyms: [poly(ethylene glycol), polyoxyethylene]
+class: polyether
+architecture: homopolymer
+cas: 25322-68-3
+repeat_unit_smiles: "*CCO*"
+repeat_units: [ethylene-oxide]
+bigsmiles: "{[$]CCO[$]}"
+crystallinity: semicrystalline
+hansen: null
+detection:
+  uv_chromophore: false
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: null
+curation_status: draft

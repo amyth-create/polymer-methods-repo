@@ -1,0 +1,86 @@
+id: MTH-0411
+title: Polystyrene standards by precipitation-redissolution gradient, methylene chloride/methanol on a
+  C18 silica column
+summary: Polystyrene standards of 3.57 to 900 kg/mol are eluted from a 25 cm C18 column by a linear gradient
+  from 45:55 methylene chloride/methanol to pure methylene chloride over 27.5 minutes. Retention rises
+  with molar mass while the peaks of high polymers become narrower, and the authors explain this by precipitation
+  and redissolution controlled by the mobile phase rather than by adsorption.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 3.57
+  - 900
+  behaviour: Net elution volume increases with molar mass (8.0 mL for 3.57 kg/mol to 18.7 mL for 900 kg/mol
+    in Table I at 25 cm column length). High polymers elute at nearly the same volume whatever the column
+    length or bonded phase.
+goals:
+- molar_mass_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c18-silica
+    product: Partisil 10 ODS-3
+    vendor: Whatman
+    length_mm: 250
+    id_mm: null
+    particle_um: 10
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: methanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 45
+        B: 55
+    - time_min: 27.5
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The paper states neither flow rate, temperature nor column inner diameter. The gradient rate
+    is 2 vol % per minute (Table III); the same column was also run at 1, 3 and 4 vol % per minute and
+    with 10, 5 and 4 cm lengths and with C8, C2 and propylnitrile phases. The cached text prints the solvent
+    as methylene and the abbreviation "ODS 3"; the 25 cm ODS-3 column is taken from Table I and the Experimental
+    section. Composition basis is not stated.
+sample:
+  solvent: dichloromethane
+  concentration_mg_mL: 0.5
+  injection_volume_uL: 10
+  dissolution: null
+detection:
+- type: uv
+  settings: 254 nm for polystyrene and poly(alpha-methylstyrene); 240 nm for polyisoprene
+results:
+  elution_order: Increasing molar mass.
+  observations: Band width at half height falls with molar mass in the gradient (Table I). Shorter columns
+    give narrower peaks for high polymers. Steeper gradients reduce retention and peak width. The stationary
+    phase chemistry has little effect on high polymers. Less sample injected gives slightly smaller elution
+    volumes (Table IV). Poly(alpha-methylstyrene) and polyisoprene are said to behave analogously, but
+    their gradient is not stated.
+pitfalls: Low molar mass polystyrene (below about 9 kg/mol) elutes in a transition region with broad peaks,
+  and the very low ones elute at the void volume on C2 or propylnitrile phases.
+references:
+- key: bui1984evaluation
+  locator: Experimental (p. 16), Table I (p. 21), Table II (p. 21), Table III (p. 22), Table IV (p. 22).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.product
+  - sample.injection_volume_uL
+  - dimensions.0.mobile_phase.gradient

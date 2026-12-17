@@ -1,0 +1,108 @@
+id: MTH-0458
+title: Comonomer distribution of polyolefins by high temperature thermal gradient interaction chromatography
+  on Hypercarb in o-dichlorobenzene
+summary: Polyolefin chains adsorb on a porous graphite column from isocratic o-dichlorobenzene during
+  cooling and elute during a heating ramp, so elution temperature tracks comonomer content over a wider
+  range than crystallization-based fractionation. Multiple detectors (two-channel IR, light scattering,
+  viscometer) give composition and molar mass across the distribution. A blend of aPP, iPP and HDPE and
+  eight ethylene-octene copolymers are demonstrated.
+analytes:
+- polymer: poly-ethylene-co-1-octene
+  molar_mass_range_kg_mol:
+  - 84.2
+  - 235.68
+  behaviour: Elution temperature falls as octene content rises from 0 to 21.7 mol%; the 32.5 mol% sample
+    was only partially retained. Octene content above 10 mol% is mostly amorphous yet is still retained
+    here.
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: HDPE in the blend elutes at the highest temperature, about 50 C higher than in CEF. The paper
+    gives its Mw as 115 kg/mol in the experimental text and 98 kg/mol in the light-scattering discussion.
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol:
+  - 265
+  - 265
+  behaviour: Crystallises on the column at about 78 C during cooling and elutes at 116 C on heating; it
+    elutes between HDPE and aPP.
+- polymer: atactic-polypropylene
+  molar_mass_range_kg_mol:
+  - 20
+  - 20
+  behaviour: Does not crystallise and appears at the lowest elution temperature, as the soluble fraction.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: porous-graphitic-carbon
+    product: HYPERCARB
+    vendor: Thermo Scientific
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 7
+    pore_A: 250
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-dichlorobenzene
+    additives:
+    - name: BHT
+      amount: 600 ppm
+      in: A
+    elution: temperature_gradient
+    isocratic:
+      A: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  temperature_program:
+  - time_min: 0
+    temperature_C: 140
+  - time_min: 16.67
+    temperature_C: 40
+  - time_min: 61.67
+    temperature_C: 175
+  dwell_volume_mL: null
+  notes: The programme code 140_40_175_6_3_0.03_0.5 means stabilisation at 140 C, cooling to 40 C at 6
+    C/min, heating to 175 C at 3 C/min, flow 0.03 mL/min during cooling and 0.5 mL/min during elution.
+    Times are calculated from the stated rates (100 C at 6 C/min is 16.67 min; 135 C at 3 C/min is 45
+    min more) and the stabilisation time is not stated. The flow shown is the elution flow. A different
+    code (150_40_180_10_2_0.035_0.5) appears only in the nomenclature explanation. The temperature signs
+    in the cached text are printed as "8C".
+sample:
+  solvent: 1-2-dichlorobenzene
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Samples were weighed directly into the CEF instrument vial; dissolution conditions are
+    not stated.
+detection:
+- type: ir
+  settings: PolymerChAR IR-4, two channels (CH stretch and a channel more sensitive to CH3).
+- type: lals
+  settings: Two-angle light scattering (Precision Detectors), 90 degree signal used.
+- type: viscometer
+  settings: Three-capillary viscometer.
+results:
+  elution_order: HDPE (highest temperature), then iPP, then aPP (lowest, soluble fraction).
+  observations: Ten consecutive runs on a dual-reactor ethylene-octene product overlay well. Resolution
+    is lower than CEF on this column, attributed partly to band broadening from interaction with the graphite.
+pitfalls: Resolution is lower than CEF with this column and the same time frame, and band broadening is
+  attributed to the Hypercarb interaction. Column performance is reported elsewhere to deteriorate with
+  time at high temperature; long-term reproducibility is not yet studied.
+references:
+- key: cong2012high
+  locator: Experimental Part, Results and Discussion pp. 110 to 113, captions of Figs. 1, 3 and 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_program
+  - dimensions.0.columns.0.particle_um

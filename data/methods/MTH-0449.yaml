@@ -1,0 +1,105 @@
+id: MTH-0449
+title: Gradient separation of low molar mass polystyrene oligomers on a reversed-phase silica column with
+  THF, acetonitrile, methanol and water
+summary: The oligomer fraction of crystal and impact polystyrene is isolated by dissolving the polymer
+  in THF and precipitating the high molar mass part with methanol. The extract is separated on a reversed-phase
+  column with a 35 min gradient from a water-rich THF mixture to a water-free one. Two groups of oligomers
+  (degree of polymerization below and above 5) are distinguished by their elution before and after about
+  25 min.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Twelve oligomer peaks elute between 9 and 29 min with the same UV spectrum. Oligomers with
+    fewer than five units elute before 25 min and those with more than five units after 25 min; styrene
+    monomer elutes at 4.6 min. The assignment rests on a commercial oligomer standard (Mp 580) and on
+    calculated hydrophobicity, not on a molar mass calibration.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: rp-silica-unspecified
+    product: LiChrospher RP-Select B
+    vendor: Merck
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    - label: C
+      solvent: methanol
+    - label: D
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 40
+        B: 10
+        C: 10
+        D: 40
+    - time_min: 7
+      percent:
+        A: 40
+        B: 10
+        C: 10
+        D: 40
+    - time_min: 35
+      percent:
+        A: 66.67
+        B: 16.67
+        C: 16.66
+        D: 0
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The paper defines two premixed eluents, phase A THF-acetonitrile-methanol-water 40:10:10:40 v/v
+    and phase B THF-acetonitrile-methanol 40:10:10 v/v, and a gradient from 100 % A to 100 % B (0 to 7
+    min hold at A, 35 min end). The percentages of the four solvents are calculated from these ratios;
+    the end point of 66.67 / 16.67 / 16.66 is 40:10:10 renormalised to 100. The column temperature is
+    not stated. The paper says only RP-Select B and does not name the ligand. The dimensions 250 x 4.6
+    mm and 5 um are read from garbled text (see unverified_fields).
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: 1 g polystyrene dissolved in 100 mL THF with magnetic stirring for 30 min, the high molar
+    mass part precipitated with 150 mL methanol and filtered, the extract evaporated to dryness and the
+    residue dissolved in 1 mL THF. The evaporation temperature is garbled in the cached text.
+detection:
+- type: dad
+  settings: Waters 990 photodiode array; oligomers absorb at about 220 and 250 nm, 250 nm used for peak
+    areas
+results:
+  elution_order: Styrene first (4.6 min), then oligomers of increasing size; n below 5 before 25 min,
+    n above 5 after 25 min.
+  observations: The ratio of the larger to the smaller oligomer fraction was 1 to 4 in both polystyrenes.
+    The crystal polystyrene gave more oligomers than the impact polystyrene, which contained additives.
+    A phenolic antioxidant (Irganox 1076) co-eluted at 28 min and was left out of the oligomer calculation.
+pitfalls: Additives in the impact polystyrene (antioxidants, mineral oil) also elute in the oligomer window.
+  Martin's law could not be used for the degree of polymerization because the gradient has four solvents.
+references:
+- key: elmansouri1997qualitative
+  locator: Section 2.2 and 2.3 for extraction, column and gradient; Section 3, Figs. 1-3 and Tables 1-2
+    for results.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - dimensions.0.columns.0.length_mm
+  - dimensions.0.columns.0.id_mm
+  - sample.injection_volume_uL

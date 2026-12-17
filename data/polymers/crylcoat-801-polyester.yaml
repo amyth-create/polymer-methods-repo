@@ -1,0 +1,19 @@
+id: crylcoat-801-polyester
+name: Crylcoat 801 (technical polyester resin)
+abbreviations: []
+synonyms: []
+class: polyester
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+structure_note: "No structure is given: the composition of this technical product is not stated in the source it was entered from."
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Commercial resin from UCB; composition is not given in this paper.
+curation_status: draft

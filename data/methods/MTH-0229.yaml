@@ -1,0 +1,97 @@
+id: MTH-0229
+title: Composition distribution of PMMA-graft-PS by reversed-phase gradient on C4 silica, tetrahydrofuran
+  in acetonitrile
+summary: Graft copolymers of methyl methacrylate and a polystyrene macromonomer (samples A to E) are fractionated
+  by composition with a THF gradient in acetonitrile on a butyl-modified silica column. Samples with less
+  polystyrene macromonomer elute earlier. Peak positions are converted to composition distributions with
+  a calibration of peak elution volume against average macromonomer content.
+analytes:
+- polymer: poly-methyl-methacrylate-graft-polystyrene
+  molar_mass_range_kg_mol:
+  - 64
+  - 138
+  behaviour: Elution volume rises with the polystyrene macromonomer content. Chromatograms are broad for
+    all samples. The range is Mn of the five samples by osmometry (Table 1).
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c4-silica
+    product: Bondasphere C4-100A
+    vendor: Waters
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 1
+        B: 99
+    - time_min: 15
+      percent:
+        A: 55
+        B: 45
+    - time_min: 20
+      percent:
+        A: 55
+        B: 45
+    - time_min: 21
+      percent:
+        A: 100
+        B: 0
+    - time_min: 31
+      percent:
+        A: 100
+        B: 0
+    - time_min: 46
+      percent:
+        A: 1
+        B: 99
+  flow_mL_min: 1.0
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: THF is given in vol% and acetonitrile is the balance. The paper says the fractionation took place
+    in the linear gradient from 1 to 55 vol% THF (0 to 15 min). The degree sign is missing in the cached
+    text ("was 30,"), read as 30 degrees C. The particle size reads "5 gin" in the cached text (micrometre
+    sign lost), taken as 5 um.
+sample:
+  solvent: null
+  concentration_mg_mL: 0.3
+  injection_volume_uL: 100
+  dissolution: null
+detection:
+- type: uv
+  settings: 254 nm
+results:
+  elution_order: The lower the polystyrene macromonomer content, the earlier the graft copolymer elutes.
+  observations: Composition distributions from this mode agree with those from the cyano normal-phase
+    mode, so the molar mass effect is judged negligible. Blank gradients were run between samples to recover
+    the baseline.
+pitfalls: Peak maximum elution volume does not correspond exactly to the average composition, so an iterative
+  calibration was used. The authors call the certainty of the distributions not very high.
+references:
+- key: tanaka1995determination
+  locator: Experimental, H.p.l.c. measurements, pp. 2220 to 2221. Fig. 1, 2 and 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - dimensions.0.columns.0.particle_um

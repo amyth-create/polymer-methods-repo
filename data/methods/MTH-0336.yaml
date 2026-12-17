@@ -1,0 +1,95 @@
+id: MTH-0336
+title: Branched polystyrene by LCCC x SEC two-dimensional LC with critical conditions on C18 and THF size
+  exclusion
+summary: Branched polystyrene is separated by number of branches at the critical condition of polystyrene
+  on C18 in the first dimension, and each fraction is then analysed on a fast SEC column in THF. The resolution
+  was lower than for RP-TGIC x LCCC, mainly because SEC does not separate these branched polymers well.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Branched polystyrenes BS49 and BS65; SEC retention falls and LCCC retention rises as the
+    number of branches increases.
+goals:
+- branching_topology
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Kromasil C18
+    vendor: null
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: dichloromethane
+    - label: B
+      solvent: acetonitrile
+    elution: isocratic
+    isocratic:
+      A: 53
+      B: 47
+  flow_mL_min: 0.02
+  temperature_C: 53.3
+  dwell_volume_mL: null
+  notes: Same conditions as the second-dimension LCCC of the other method except for the flow rate.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: PSS SDV linear M
+    vendor: null
+    length_mm: 50
+    id_mm: 20
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 4.0
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The column temperature of the SEC dimension is not stated.
+modulation:
+  type: comprehensive
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: The valve, loops and switching time are described in the paper only for the RP-TGIC x LCCC set-up,
+    so none are entered here.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Polymers dissolved in the eluent.
+detection:
+- type: uv
+  settings: 260 nm, as stated for the LCCC and TGIC set-up
+results:
+  elution_order: Larger molecular size, meaning more branches, gives earlier SEC elution and later LCCC
+    elution.
+  observations: Differently branched species appear as separate spots but with poorer resolution than
+    in RP-TGIC x LCCC. A strong injection solvent peak appears in the SEC dimension because the first-dimension
+    effluent is a different solvent.
+pitfalls: Dichloromethane and acetonitrile effluent injected into THF gives a large solvent peak in the
+  second dimension.
+references:
+- key: im2006separation
+  locator: Section 2.5, Fig. 7, Fig. 10.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,67 @@
+id: MTH-0270
+title: End-group separation of hydroxyl polystyrene at critical conditions, THF and n-hexane on bare silica
+summary: Hydroxyl-terminated polystyrene is separated from non-functional polystyrene at the critical
+  composition of polystyrene on silica, THF/hexane 44.2:55.8 by weight at 25 degrees C. Non-functional
+  chains elute at 3.5 min and omega-hydroxyl chains at 4.4 min regardless of molar mass.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 1
+  - 135
+  behaviour: Non-functional chains and omega-hydroxyl chains elute as two groups independent of molar
+    mass.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil (column 1)
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-hexane
+    elution: isocratic
+    isocratic:
+      A: 44.2
+      B: 55.8
+  flow_mL_min: 1
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Eluents were prepared by weighing. Temperature is from the Fig. 1 caption.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Dissolved in the eluent at 0.15 to 0.3 wt.%. The 20 uL is the injection loop volume.
+detection:
+- type: uv
+  settings: 261 nm
+results:
+  elution_order: Non-functional polystyrene first, omega-hydroxyl polystyrene second.
+  observations: In pure THF the two are not separated, and in adsorption mode at 40:60 the separation
+    is poor.
+pitfalls: Critical composition shifts with adsorbent, eluent pair and temperature; it must be found for
+  each column.
+references:
+- key: baran2001fractionation
+  locator: Section 2, Section 3.1, Fig. 1 and Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

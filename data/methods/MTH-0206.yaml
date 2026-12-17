@@ -1,0 +1,74 @@
+id: MTH-0206
+title: Determination of free PEG in ethoxylated surfactants by isocratic RPLC, methanol-water 95:5 on
+  Separon 40-S
+summary: Free polyethylene glycol is the most polar component of ethoxylated surfactants and elutes first
+  on a C18-derivatised hydroxyethyl methacrylate copolymer sorbent in methanol/water 95:5. Adducts and
+  unreacted hydrophobic starting compounds are retained longer. Quantification is by refractive index
+  against PEG calibration.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol:
+  - 0.2
+  - 10.6
+  behaviour: Free PEG elutes first with a retention time independent of molar mass; peaks broaden at higher
+    molar mass.
+goals:
+- blend_separation
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: c18-polymer
+    product: Separon 40-S
+    vendor: Laboratory Instruments Works
+    length_mm: 250
+    id_mm: 8
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 95
+      B: 5
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The flow rate is printed as 100 ml/h in the captions, but the text is garbled (read as 100 mlfia
+    and 100 in.l/h), so it is left null. Particle size is a range of 25 to 30 micrometres. Water content
+    can be raised to improve separation of the PEG fraction at the expense of run time. Sorbent is regenerated
+    with methanol-diethyl ether 1:1 after 100 to 150 samples.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Samples diluted with the eluent to a ca. 20 % solution; 0.5 to 2.5 microlitres injected
+    (the unit is garbled in the cached text).
+detection:
+- type: ri
+  settings: RIDK 101 differential refractometer, 10 microlitre cell
+results:
+  elution_order: Free PEG first, then the surfactant adduct, then unreacted hydrophobic starting component.
+  observations: Complete separation of the PEG fraction for fatty alcohol, alkylphenol, fatty acid and
+    glyceride adducts; incomplete for sorbitans and alkanolamides. LC gave results within 4 to 5 % of
+    true values, while Weibull extraction was more than 10 % low.
+pitfalls: Phosphates and sterols do not dissolve in the eluent without residue. Detector response and
+  peak width depend on the PEG molar mass, so peak area should be used, not height.
+references:
+- key: coupkova1978determination
+  locator: Experimental, Methods; Results and discussion; Figs. 2 and 3, Tables I to III.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

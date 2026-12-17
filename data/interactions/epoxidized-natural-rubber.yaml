@@ -1,0 +1,19 @@
+polymer: epoxidized-natural-rubber
+records:
+  - id: int-epoxidized-natural-rubber-001
+    stationary_phase: cyano-silica
+    column: {product: Nucleosil 300 CN and Nucleosil 500 CN, vendor: Knauer, length_mm: 250, id_mm: 4, particle_um: 7, pore_A: null}
+    mobile_phase:
+      basis: w/w
+      components: [{solvent: tetrahydrofuran, percent: 63.3}, {solvent: cyclohexane, percent: 36.7}]
+    temperature_C: 40
+    regime: exclusion
+    observation: >-
+      At the PMMA critical composition ENR50 and the grafted ENR50 co-elute in the size
+      exclusion region, ordered by molar mass; their peaks appear at 3.7 to 3.9 mL in Fig. 5.
+      The text states the exclusion behaviour for the rubber together with the grafted rubber.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: graef2003use, locator: "Results, Critical point analysis; Fig. 5."}

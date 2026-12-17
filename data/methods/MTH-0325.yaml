@@ -1,0 +1,69 @@
+id: MTH-0325
+title: Blends of protonated and deuterated polystyrene at critical conditions of d-PS, THF/cyclohexane
+  23:77 on silica
+summary: On Nucleosil Si the deuterated polystyrene is at its critical point and h-PS elutes in size exclusion
+  order, earlier. Both blends tested split into two components that are not baseline separated.
+analytes:
+- polymer: deuterated-polystyrene
+  molar_mass_range_kg_mol:
+  - 28.4
+  - 49
+  behaviour: Elutes later, at critical conditions.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 38.64
+  - 72.45
+  behaviour: Elutes earlier in SEC mode.
+goals:
+- blend_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil Si 300Å
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: cyclohexane
+    elution: isocratic
+    isocratic:
+      A: 23
+      B: 77
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Instrument 1. The mobile phase was pre-mixed by volume.
+sample:
+  solvent: null
+  concentration_mg_mL: 2
+  injection_volume_uL: 50
+  dissolution: Each component 2 mg/mL, dissolved in the mobile phase composition.
+detection:
+- type: elsd
+  settings: Polymer Laboratories ELS 1000; nebulisation 40 C, evaporation 90 C, nitrogen 1.0 SLM
+results:
+  elution_order: h-PS first (SEC), d-PS last (critical).
+  observations: Two components in both blends, not baseline separated.
+pitfalls: null
+references:
+- key: sinha2012comprehensive
+  locator: Sections 2.3 and 3.5, Table 1, Fig. 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,21 @@
+id: unsaturated-polyester-resin
+name: Unsaturated polyester resin (propylene glycol, maleic and phthalic anhydride)
+abbreviations: []
+synonyms: []
+class: polyester
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [propylene-maleate, propylene-phthalate]
+structure_note: "Only the polyester units are drawn, not a crosslinking monomer."
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Technical polycondensation product of 1,2-propylene glycol with maleic and phthalic anhydride;
+  branched by side reactions.
+curation_status: draft

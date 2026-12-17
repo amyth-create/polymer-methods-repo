@@ -1,0 +1,78 @@
+id: MTH-0086
+title: PPO-b-PEO and its parent homopolymers by LC LCD on Kromasil 60 bare silica, DMF/toluene 20:80 eluent
+  with a toluene barrier and a DMF/toluene barrier
+summary: A block copolymer with a highly adsorptive PEO block is separated from its parent PPO and PEO
+  homopolymers. Barrier 1 is neat toluene and barrier 2 a DMF/toluene mixture that lets the copolymer
+  through but holds PEO. The larger Kromasil column gives better selectivity than the small Silpearl column.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide
+  molar_mass_range_kg_mol:
+  - 116
+  - 116
+  behaviour: PPO-b-PEO of 116 kg/mol with 60 wt% PEO elutes between PPO and PEO.
+- polymer: poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Parent homopolymer, breaks through the toluene barrier, first peak.
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Parent homopolymer, held by barrier 2, last peak.
+goals:
+- block_copolymer_analysis
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil 60
+    vendor: Eka Chemicals
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: 10
+    pore_A: 60
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: n-n-dimethylformamide
+    - label: B
+      solvent: toluene
+    elution: isocratic
+    isocratic:
+      A: 20
+      B: 80
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Fig. 7c: barrier 1 neat toluene, barrier 2 DMF/toluene 10:90, time delays 0-4-5 min. Conflicts
+    inside the paper: Section 3 names the eluent for PEO-containing block copolymers as DMF/toluene 80:20
+    while the Fig. 7 caption and Section 4.2 give 20:80; the text says barrier 2 compositions of 14 to
+    18 wt% DMF let the copolymers through while the caption lists 10:90. Entered here as 20:80 and 10:90
+    following the caption. ELSD evaporator 180 °C. Temperature from the general thermostat statement.'
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 50
+  dissolution: Dissolved and injected in the mobile phase (general method).
+detection:
+- type: elsd
+  settings: Evaporator 180 °C ('Method 6')
+results:
+  elution_order: PPO homopolymer (A), block copolymer (B), PEO homopolymer (C), then spiked tri-p-tolyl
+    phosphate (D).
+  observations: The samples contained rather large amounts of both parent homopolymers; retention volumes
+    were confirmed by spiking. The narrow barrier window signals medium robustness.
+pitfalls: Barrier 2 composition has to stay within a narrow window (14 to 18 wt% DMF according to the
+  text).
+references:
+- key: berek2010separation
+  locator: Section 4.2, p. 3489, Fig. 7c and caption; Section 3 for the eluent statement.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

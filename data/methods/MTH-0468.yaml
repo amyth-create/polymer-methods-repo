@@ -1,0 +1,69 @@
+id: MTH-0468
+title: Fast end-group separation of poly(ethylene oxide)s at critical conditions in methanol and water
+  79:21 on a short 3 um C18 column
+summary: Technical alkyl and aryl ethoxylates and PEG are separated by end group at the critical composition
+  of PEO on a 30 mm C18 column with small particles. The run takes about 6 min against 30 to 40 min on
+  a 200 mm, 5 µm column.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Each peak is one functionality fraction (PEG, C10, octylphenyl, C12, C13, C15 and C16 alkyl
+    ethers), nearly baseline separated.
+goals:
+- end_group_functionality
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Phenomenex Luna RP-18
+    vendor: Phenomenex
+    length_mm: 30
+    id_mm: 4.6
+    particle_um: 3
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 79
+      B: 21
+  flow_mL_min: 3
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The 3 mL/min follows the statement that the lower back pressure lets the flow rate rise to 3
+    mL/min. Temperature not given. Particle size is printed as 3 mm (µm read).
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Injection loop of 50 µL (printed mL) in the system description; no sample preparation given.
+detection:
+- type: ri
+  settings: Waters 410 differential refractometer available; the paper does not say which detector produced
+    Fig. 2.
+- type: uv
+  settings: Waters 486, wavelength not stated.
+results:
+  elution_order: 'Peak order of Fig. 2D: PEG, then C10, octylphenyl, C12, C13, C15 and C16 alkyl PEOs.'
+  observations: Resolution comparable to the conventional column; total separation time 6 min.
+pitfalls: null
+references:
+- key: pasch2003fast
+  locator: Experimental Part; Methods for High-Throughput HPLC pp. 106-107, Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um

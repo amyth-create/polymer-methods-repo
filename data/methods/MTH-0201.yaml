@@ -1,0 +1,87 @@
+id: MTH-0201
+title: Separation of PS and PMMA from PS-b-PMMA by preloaded barriers, limiting conditions of desorption,
+  toluene/THF on bare silica
+summary: An automated limiting-conditions method on bare silica in toluene/THF 40/60 (v/v), where three
+  autosampler injections load a pure toluene barrier, a toluene/THF 76/24 (w/w) barrier and then the sample.
+  Polystyrene passes unhindered, the diblock copolymer is held by the first barrier and PMMA by the second,
+  giving three peaks in about 6 minutes.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes at the column exclusion volume, about 1.82 min, unaffected by the barriers.
+- polymer: polystyrene-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Retained by the first barrier but passes the second, eluting at about 2.7 min.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Retained by the second barrier, eluting at about 3.5 min.
+goals:
+- block_copolymer_analysis
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil silica
+    vendor: Sigma-Aldrich
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 60
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: toluene
+    - label: B
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 40
+      B: 60
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: 0.65
+  notes: 'Barrier sequence. Barrier 1 is 100 uL of toluene injected at 0.3 mL/min with a run time of 0.3
+    min. Barrier 2 is 100 uL of toluene/THF 76/24 (w/w), same flow and run time. The sample (1 uL, about
+    1 mg/mL in THF) is injected immediately after, at 0.01 mL/min, changed to 1 mL/min at 0.01 min and
+    kept for 6 min. Delay volume between the barriers was set at about 1/3 to 1/2 of the column exclusion
+    volume (1.82 mL; total volume 3.3 mL). The 76/24 composition is critical: at 74 percent toluene the
+    PMMA standards crossed barrier 2. Barriers were introduced with the autosampler because pump-made
+    barriers were broader. The 1 mL/min is the flow after the sample injection.'
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: 1
+  injection_volume_uL: 1
+  dissolution: Dissolved in THF at approximately 1 mg/mL.
+detection:
+- type: uv
+  settings: 280 nm, Agilent 1260 VWD; used to monitor the toluene barriers.
+- type: elsd
+  settings: Alltech ELSD 3300, evaporating chamber at 80 C. Used for quantitation with log-log calibration
+    curves.
+results:
+  elution_order: PS (about 1.82 min), then PS-b-PMMA (about 2.7 min), then PMMA (about 3.5 min).
+  observations: Blends of PS or PMMA with a 50 wt percent PMMA diblock showed no co-elution of homopolymer
+    and copolymer, and ELSD quantitation agreed with the prepared amounts to within 1 to 2 percent. About
+    2.6 wt percent residual PS was found in the 50 wt percent PMMA copolymer.
+pitfalls: 'Highly asymmetrical copolymers are not separated by these barriers: a copolymer with 90 wt
+  percent PMMA was held like PMMA homopolymer, and the one with 90 wt percent PS showed a PS shoulder.
+  A preloaded continuous toluene to toluene/THF gradient failed because THF is strongly taken up by the
+  bare silica, which distorted the gradient into a pseudo barrier and left PMMA and the copolymer co-eluting
+  at about 3 min. The cause of satellite toluene peaks after the barriers is not known.'
+references:
+- key: li2016fundamental
+  locator: Sections 2.2.1 and 3.1 to 3.4, Figs. 3 to 11, Tables 4 and 5; Section 3.5 and Figs. 12 and
+    13 for the gradient failure.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

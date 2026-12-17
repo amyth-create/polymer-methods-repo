@@ -1,0 +1,211 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: HPLC method record
+description: >-
+  One file per method in data/methods/MTH-NNNN.yaml. A method is a complete, reproducible set of
+  conditions taken from one source. Never merge conditions from different sources into one record.
+  Use null for anything the source does not state.
+type: object
+additionalProperties: false
+required: [id, title, analytes, goals, mode, dimensions, detection, evidence, curation_status, provenance]
+properties:
+  id: {type: string, pattern: "^MTH-[0-9]{4}$"}
+  title: {type: string, minLength: 10}
+  summary:
+    description: Two or three sentences on what is separated from what, and why the conditions work.
+    type: ["string", "null"]
+  analytes:
+    type: array
+    minItems: 1
+    items:
+      type: object
+      additionalProperties: false
+      required: [polymer]
+      properties:
+        polymer: {type: string, description: "id from data/polymers/"}
+        molar_mass_range_kg_mol: {$ref: "#/$defs/range"}
+        behaviour: {type: ["string", "null"], description: "How this analyte elutes in the method."}
+  goals:
+    type: array
+    minItems: 1
+    items: {x-vocab: goal}
+  mode: {x-vocab: mode}
+  dimensions:
+    description: One entry for a one-dimensional method, two for a two-dimensional method.
+    type: array
+    minItems: 1
+    maxItems: 2
+    items: {$ref: "#/$defs/dimension"}
+  modulation:
+    description: Two-dimensional methods only.
+    type: ["object", "null"]
+    additionalProperties: false
+    properties:
+      type: {enum: [comprehensive, heart_cut, stop_flow, offline]}
+      loop_volume_uL: {type: ["number", "null"]}
+      cycle_time_min: {type: ["number", "null"]}
+      notes: {type: ["string", "null"]}
+  sample:
+    type: object
+    additionalProperties: false
+    properties:
+      solvent: {type: ["string", "null"], description: "id from data/solvents.yaml"}
+      concentration_mg_mL: {type: ["number", "null"]}
+      injection_volume_uL: {type: ["number", "null"]}
+      dissolution: {type: ["string", "null"], description: "Temperature, time, stabiliser, filtration."}
+  detection:
+    description: Empty only while a draft is waiting for the full text. Required for review.
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [type]
+      properties:
+        type: {x-vocab: detector}
+        settings: {type: ["string", "null"]}
+  results:
+    type: object
+    additionalProperties: false
+    properties:
+      elution_order: {type: ["string", "null"]}
+      observations: {type: ["string", "null"]}
+  pitfalls:
+    description: Known failure modes. Breakthrough peaks, poor recovery, memory effects, solvent mismatch.
+    type: ["string", "null"]
+  references:
+    description: The publication the method was taken from. Every method needs a reference or a run.
+    $ref: "#/$defs/citations"
+  runs:
+    description: Foundry runs in which this method was developed. The source of an in-house method.
+    type: array
+    items: {type: string, pattern: "^RUN-[0-9]{4}$"}
+  validations:
+    description: Foundry runs that tested this published method in the laboratory, with the outcome.
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [run, outcome]
+      properties:
+        run: {type: string, pattern: "^RUN-[0-9]{4}$"}
+        outcome: {x-vocab: validation_outcome}
+        note: {type: ["string", "null"]}
+  evidence: {x-vocab: evidence}
+  curation_status: {x-vocab: curation_status}
+  provenance:
+    type: object
+    additionalProperties: false
+    required: [extracted_by, extracted_on]
+    properties:
+      extracted_by: {enum: [human, llm_assisted, foundry_run]}
+      extracted_on: {type: string, pattern: "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}
+      extractor: {type: ["string", "null"]}
+      reviewed_by: {type: ["string", "null"]}
+      reviewed_on: {type: ["string", "null"], pattern: "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}
+      review_hash:
+        description: >-
+          Fingerprint of the content the reviewer signed, written by scripts/review.py. The
+          validator rejects a reviewed method whose content no longer matches it.
+        type: ["string", "null"]
+        pattern: "^[0-9a-f]{16}$"
+      unverified_fields:
+        description: Dotted paths of fields the extractor could not confirm in the source.
+        type: array
+        items: {type: string}
+$defs:
+  range:
+    type: ["array", "null"]
+    minItems: 2
+    maxItems: 2
+    items: {type: number, minimum: 0}
+  citations:
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [key]
+      properties:
+        key: {type: string}
+        locator: {type: ["string", "null"]}
+  percent_map:
+    description: "Percent of each labelled component, for example {A: 60, B: 40}."
+    type: object
+    minProperties: 1
+    additionalProperties: {type: number, minimum: 0, maximum: 100}
+  dimension:
+    type: object
+    additionalProperties: false
+    required: [mode, columns, mobile_phase]
+    properties:
+      mode: {x-vocab: mode}
+      columns:
+        type: array
+        minItems: 1
+        items:
+          type: object
+          additionalProperties: false
+          required: [stationary_phase]
+          properties:
+            stationary_phase: {type: string, description: "id from data/stationary_phases.yaml"}
+            product: {type: ["string", "null"]}
+            vendor: {type: ["string", "null"]}
+            length_mm: {type: ["number", "null"]}
+            id_mm: {type: ["number", "null"]}
+            particle_um: {type: ["number", "null"]}
+            pore_A: {type: ["number", "null"]}
+            count: {type: integer, minimum: 1}
+      mobile_phase:
+        type: object
+        additionalProperties: false
+        required: [components, elution]
+        properties:
+          basis:
+            oneOf:
+              - {x-vocab: composition_basis}
+              - {type: "null"}
+          components:
+            type: array
+            minItems: 1
+            items:
+              type: object
+              additionalProperties: false
+              required: [label, solvent]
+              properties:
+                label: {type: string, pattern: "^[A-D]$"}
+                solvent: {type: string, description: "id from data/solvents.yaml"}
+          additives:
+            type: array
+            items:
+              type: object
+              additionalProperties: false
+              required: [name]
+              properties:
+                name: {type: string}
+                amount: {type: ["string", "null"]}
+                in: {type: ["string", "null"], description: "Component label, or null for all."}
+          elution: {x-vocab: elution}
+          isocratic: {$ref: "#/$defs/percent_map"}
+          gradient:
+            type: array
+            minItems: 2
+            items:
+              type: object
+              additionalProperties: false
+              required: [time_min, percent]
+              properties:
+                time_min: {type: number, minimum: 0}
+                percent: {$ref: "#/$defs/percent_map"}
+      flow_mL_min: {type: ["number", "null"], exclusiveMinimum: 0}
+      temperature_C: {type: ["number", "null"]}
+      temperature_program:
+        type: array
+        items:
+          type: object
+          additionalProperties: false
+          required: [time_min, temperature_C]
+          properties:
+            time_min: {type: number, minimum: 0}
+            temperature_C: {type: number}
+      dwell_volume_mL:
+        description: Gradient delay volume of the instrument, if reported. Needed to transfer gradient methods.
+        type: ["number", "null"]
+      notes: {type: ["string", "null"]}

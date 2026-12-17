@@ -1,0 +1,75 @@
+id: MTH-0127
+title: PS and PMMA homopolymers from PS-b-PMMA by LC LCD on Kromasil 300 bare silica, THF/toluene 70/30
+  eluent with toluene and THF/toluene 35/65 barriers
+summary: Same separation of sample Nr. 4 on a 300 x 7.5 mm column of wide-pore (30 nm effective) bare
+  silica. Barrier 2 needs a little more THF (35/65) than on the narrower pore packings to let the block
+  copolymer through while PMMA stays held back.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: SEC elution; the peak is broadened by the SEC effect on this wide-pore packing (peak A).
+- polymer: polystyrene-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Sample Nr. 4, 140 kg/mol total (peak B).
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Held back by barrier 2 (peak C).
+goals:
+- block_copolymer_analysis
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil 300
+    vendor: Eka Chemicals
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: 10
+    pore_A: 300
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: toluene
+    elution: isocratic
+    isocratic:
+      A: 70
+      B: 30
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Other conditions as in Fig. 4 except barrier 2: barrier 1 neat toluene, barrier 2 THF/toluene
+    35/65, both 1000 uL, delays 0-3-5 min, 50 uL sample at about 2 mg/mL. Compositions are weight parts.'
+sample:
+  solvent: null
+  concentration_mg_mL: 2
+  injection_volume_uL: 50
+  dissolution: Samples dissolved and injected in the eluent.
+detection:
+- type: elsd
+  settings: PL-Agilent Model 1000; evaporator at 80 C (Method 1)
+results:
+  elution_order: PS (A), block copolymer (B), PMMA (C).
+  observations: PS of 2000 kg/mol and PMMA of 613 kg/mol were spiked for assignment; PS peak molar mass
+    106 kg/mol agrees with the producer value.
+pitfalls: Low molar mass PS (below about 37 kg/mol) added to the sample was not well discriminated from
+  the block copolymer on wide pore silica when PMMA and the low molar mass marker also had to be resolved.
+references:
+- key: berek2010separationb
+  locator: Fig. 6 caption (column, barrier 2), Fig. 4 caption (eluent, other conditions); Section 3; Section
+    4.2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.concentration_mg_mL
+  - dimensions.0.columns.0.particle_um

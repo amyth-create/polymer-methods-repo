@@ -1,0 +1,19 @@
+id: polyamide-4-6
+name: Polyamide 4,6 (PA46)
+abbreviations: []
+synonyms: []
+class: polyamide
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*NCCCCNC(=O)CCCCC(=O)*"
+repeat_units: [tetramethylene-adipamide]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Aliphatic semi-crystalline polyamide, Mw 35 000 Da by the paper.
+curation_status: draft

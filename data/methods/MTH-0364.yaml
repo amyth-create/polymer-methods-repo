@@ -1,0 +1,103 @@
+id: MTH-0364
+title: Oligomer separation of PEG and PEG methyl ethers by methanol/water gradient on ODS2 with density,
+  RI and ELS detection
+summary: Oligomers of poly(ethylene glycol) and its mono- and dimethyl ethers are separated by the number
+  of ethylene oxide units on a small-particle octadecyl column with a linear methanol/water gradient.
+  The paper uses the separation as a test bed for the response of an evaporative light scattering detector,
+  with coupled density and refractive index detection.
+analytes:
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers elute by increasing number of EO units; for equal EO number the order is diol,
+    then monomethyl ether, then dimethyl ether. Samples were PEG 200, PEG monomethyl ethers 350 and 550,
+    and PEG dimethyl ether 250.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Spherisorb ODS2 S3W
+    vendor: null
+    length_mm: 100
+    id_mm: 4.6
+    particle_um: 3
+    pore_A: 80
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 20
+        B: 80
+    - time_min: 2
+      percent:
+        A: 20
+        B: 80
+    - time_min: 32
+      percent:
+        A: 56
+        B: 44
+    - time_min: 35
+      percent:
+        A: 56
+        B: 44
+    - time_min: 37
+      percent:
+        A: 20
+        B: 80
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The paper defines two premixed solvents, methanol-water 20:80 (w/w) as solvent A and 60:40 (w/w)
+    as solvent B, and programmes 100 percent A, then linear to 90 percent B. The table above is the resulting
+    methanol content (w/w), calculated as 0.9 x 60 + 0.1 x 20 = 56 percent methanol at the end of the
+    ramp. The caption of Fig. 1 gives solvent A as methanol-water 30:70 (w/w) and a different wording
+    of the profile; the experimental section (20:80) is entered. The column dimensions are garbled in
+    the cached text ("100.6 mm"); 100 x 4.6 mm is read from the Fig. 2 caption. The column temperature
+    is not stated. A second column, Spherisorb S5X C18, 5 um, 300 A, 250 x 4.6 mm, was used for isocratic
+    work in methanol-water 20:80 (w/w).
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: null
+detection:
+- type: density
+  settings: DDS 70 (Chromtech), coupled with RI or ELSD
+- type: ri
+  settings: Bischoff 8110
+- type: elsd
+  settings: SEDEX 45, nitrogen at 2.0 bar; evaporator temperature 30 for most measurements
+results:
+  elution_order: By increasing number of EO units; diol before monomethyl ether before dimethyl ether
+    at equal EO number.
+  observations: Lower oligomers are underestimated by the ELSD, more so at higher evaporator temperature
+    and for the more volatile methyl ethers. Response is non-linear and fitted by a power law.
+pitfalls: ELSD response depends on evaporator temperature, nebuliser gas pressure and flow rate, and differs
+  for low oligomers; quantitation needs oligomer-specific calibration.
+references:
+- key: trathnigg1997liquid
+  locator: Section 2, Section 3.1, Figs. 1 to 3.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.length_mm
+  - dimensions.0.columns.0.id_mm
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL
+  - dimensions.0.mobile_phase.gradient

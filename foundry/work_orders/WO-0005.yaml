@@ -1,0 +1,29 @@
+id: WO-0005
+type: develop
+title: Commission the experimental line with polystyrene on C18 and bare silica
+status: open
+priority: 2
+targets:
+  gaps:
+    - {polymer: polystyrene, stationary_phase: c18-silica, goal: "Regime in each panel solvent, and the critical composition in one binary eluent"}
+    - {polymer: polystyrene, stationary_phase: bare-silica, goal: "Regime in each panel solvent"}
+hypothesis: >-
+  Unsourced leads in literature/leads/unsourced_seed_values.yaml suggest that on C18 polystyrene
+  elutes in exclusion order in tetrahydrofuran, does not dissolve in acetonitrile, and has a
+  critical composition near equal volumes of the two. They also suggest exclusion order in
+  tetrahydrofuran on bare silica. These are hints for planning the solvent series only.
+acceptance: >-
+  The scouting protocol, steps 1 to 3, has been run with at least three narrow polystyrene
+  standards. Each run file names column lot, eluent grades and raw data location. The measured
+  regimes and the critical composition are entered as behaviour records with evidence in_house
+  citing the runs. The solubility screen is entered in the polymer file citing its run.
+depends_on: []
+blocked_by: null
+assigned_to: null
+created_on: "2026-11-18"
+closed_on: null
+outputs: {runs: [], methods: [], records: [], references: []}
+notes: >-
+  Polystyrene is chosen because it is the best documented polymer. Once WO-0004 has produced
+  published values, comparing them with these runs shows how far results move between columns
+  and gives the tolerance to use in later replicate orders.

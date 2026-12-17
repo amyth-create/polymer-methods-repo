@@ -1,0 +1,20 @@
+id: poly-styrene-co-methyl-methacrylate
+name: Poly(styrene-co-methyl methacrylate)
+abbreviations: ["P(St-MMA)", "SMMA"]
+synonyms: []
+class: styrenic
+architecture: statistical_copolymer
+components: [polystyrene, poly-methyl-methacrylate]
+cas: null
+repeat_unit_smiles: null
+repeat_units: [styrene, methyl-methacrylate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: true
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: null
+curation_status: draft

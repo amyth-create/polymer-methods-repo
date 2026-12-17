@@ -1,0 +1,79 @@
+id: MTH-0050
+title: Separation of PDMA blends with other polymethacrylates on Nucleosil C18, tetrahydrofuran and acetonitrile
+summary: Blends with PDMA as the least polar component are run on a reversed phase at THF/ACN 77/23 by
+  volume, close to the PDMA critical point of 79/21. The more polar partner elutes in size exclusion mode
+  and both peaks can be quantified.
+analytes:
+- polymer: poly-decyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Critical point at 79/21; blends run at 77/23 to avoid the solvent peak.
+- polymer: poly-n-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Blend partner in Fig. 6b. Elution order in the text is only that the more polar polymer is
+    in size exclusion mode.
+- polymer: poly-tert-butyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Blend partner in Fig. 6b.
+goals:
+- blend_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil 5C18
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: null
+    pore_A: 300
+  - stationary_phase: c18-silica
+    product: Nucleosil 5C18
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4
+    particle_um: null
+    pore_A: 1000
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: isocratic
+    isocratic:
+      A: 77
+      B: 23
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Flow rate and temperature are not stated. Particle size is not stated. Which blend partners appear
+    in Fig. 6b is read from the figure labels only and is uncertain.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: ri
+  settings: Waters differential refractometer R 401.
+results:
+  elution_order: null
+  observations: A positive solvent peak overlaps the PDMA peak at 79/21 and is moved away at 77/23, where
+    both blend peaks are well separated and can be quantified.
+pitfalls: The solvent peak from preferential adsorption interferes with the PDMA peak at the exact critical
+  composition.
+references:
+- key: pasch1996chromatographic
+  locator: Results p. 4082, Fig. 6.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

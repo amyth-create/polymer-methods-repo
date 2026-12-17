@@ -1,0 +1,85 @@
+id: MTH-0072
+title: Molar mass separation of polystyrene standards by temperature gradient on C18 silica with THF/acetonitrile
+  49/51
+summary: Ten narrow polystyrene standards are separated in order of increasing molar mass by raising the
+  jacket temperature of a single C18 silica column in steps of decreasing rate at a constant THF/acetonitrile
+  eluent. Resolution down to the baseline is reported and is better than for SEC with four DVB gel columns.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 1.7
+  - 2890
+  behaviour: Elute in order of increasing molar mass as the temperature rises; the five standards marked
+    in Fig. 2A gave Mw and Mw/Mn by calibration in Table 1.
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil
+    vendor: Alltech
+    length_mm: 250
+    id_mm: 4.5
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: temperature_gradient
+    isocratic:
+      A: 49
+      B: 51
+  flow_mL_min: 0.5
+  temperature_C: null
+  temperature_program:
+  - time_min: 0
+    temperature_C: 0
+  - time_min: 10
+    temperature_C: 15
+  - time_min: 20
+    temperature_C: 25
+  - time_min: 50
+    temperature_C: 35
+  - time_min: 86
+    temperature_C: 44
+  dwell_volume_mL: null
+  notes: The time points are computed by the extractor from the stated heating rates (1.5 degrees per
+    minute from 0 to 15, 1 from 15 to 25, 0.333 from 25 to 35, 0.25 from 35 to 44); the paper gives rates,
+    not times. The temperatures are those of the circulating fluid in the column jacket, injection at
+    0, heating started soon after. The real column temperature was not measured. The cached text has lost
+    the degree marks and the units of the rates. The pore size is printed as "100 pore" without unit.
+    The paper gives the pore size as '100' without a unit, so it is left empty.
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 50
+  dissolution: Mixture of ten standards, each at 1 mg/mL. The paper does not name the sample solvent.
+detection:
+- type: uv
+  settings: 260 nm
+results:
+  elution_order: Increasing molar mass, 1.7 kg/mol first and 2890 kg/mol last.
+  observations: Near complete separation of all ten standards. The cloud point of the highest molar mass
+    standard at this eluent is stated to be near the low start temperature, so solubility may play a small
+    part at the start, but the authors consider interaction with the stationary phase the main mechanism.
+pitfalls: The authors say the conditions (packing, eluent, temperature program) have to be optimised for
+  each polymer. Temperature is jacket temperature only.
+references:
+- key: lee1996polymer
+  locator: Experimental; Results and discussion, p. 5747 to 5748, Fig. 2A and Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,18 @@
+id: kok2005comprehensive
+type: journal_article
+title: Comprehensive two-dimensional liquid chromatography with on-line Fourier-transform-infrared-spectroscopy
+  detection for the characterization of copolymers
+authors:
+- Kok, S.
+- Hankemeier, T.
+- Schoenmakers, P.
+year: 2005
+container: Journal of Chromatography A
+volume: '1098'
+pages: 104-110
+doi: 10.1016/j.chroma.2005.08.058
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0304. Not entered: No behaviour records, because the paper states no regime for any polymer in a stated eluent and column."

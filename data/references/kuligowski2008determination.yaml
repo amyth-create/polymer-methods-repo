@@ -1,0 +1,19 @@
+id: kuligowski2008determination
+type: journal_article
+title: Determination of critical eluent composition for polyethylenglycols using on-line liquid chromatography—Fourier
+  transform infrared spectrometry
+authors:
+- Kuligowski, J.
+- Quintás, G.
+- Garrigues, S.
+- de la Guardia, M.
+year: 2008
+container: Analytica Chimica Acta
+volume: '624'
+pages: 278-285
+doi: 10.1016/j.aca.2008.06.055
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives int-poly-ethylene-oxide-086. Not entered: The paper's gradient and isocratic LC-FTIR experiments (linear methanol/water 5 to 100% over 7 to 90 min; isocratic 86.5% methanol) are not staged as methods: the aim is locating the critical point and no goal in the vocabulary fits, and flow rate and column temperature are not stated."

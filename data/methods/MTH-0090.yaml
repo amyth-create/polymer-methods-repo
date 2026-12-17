@@ -1,0 +1,79 @@
+id: MTH-0090
+title: PET from PBT by LC LCD on Kromasil 60 bare silica, HFIP/chloroform/DMF eluent, barrier with 25
+  wt% dichloromethane
+summary: PET is more strongly adsorbed than PBT, so a barrier containing 25 wt% dichloromethane in the
+  eluent holds PET back while PBT elutes freely in the exclusion mode. Both low-solubility polyesters
+  are separated at ambient temperature with baseline resolution, also for traces of one in a matrix of
+  the other.
+analytes:
+- polymer: poly-ethylene-terephthalate
+  molar_mass_range_kg_mol: null
+  behaviour: Decelerated by the barrier, elutes behind it as a narrow peak.
+- polymer: poly-butylene-terephthalate
+  molar_mass_range_kg_mol: null
+  behaviour: Passes the barrier and elutes in the SEC mode.
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil 60
+    vendor: Eka Chemicals
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: hexafluoroisopropanol
+    - label: B
+      solvent: chloroform
+    - label: C
+      solvent: n-n-dimethylformamide
+    elution: isocratic
+    isocratic:
+      A: 2
+      B: 96
+      C: 2
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: 'Barrier: eluent containing 25 wt% dichloromethane, loop 1000 µL, time delay 0-2 min (sample
+    injected 2 min after barrier). Chloroform entered by difference. Not thermostated, laboratory 20 to
+    26 °C with retention volume drift under 3 percent. ELSD evaporator 100 °C. Fig. 3a; minor-constituent
+    runs in Fig. 4.'
+sample:
+  solvent: null
+  concentration_mg_mL: 5
+  injection_volume_uL: 50
+  dissolution: Polyester dissolved in a small known amount of HFIP, then slowly diluted with chloroform
+    to 98 vol% chloroform; freshly dissolved samples used because of slow precipitation with 2 wt% DMF.
+    Loop 50 µL.
+detection:
+- type: elsd
+  settings: PL-Agilent Model 1000, evaporator 100 °C
+results:
+  elution_order: PBT in the SEC mode first, PET behind the barrier.
+  observations: About 0.3 percent of either polymer in the other was discriminated at baseline (Fig. 4).
+    A baseline perturbation near 8 mL comes from a non-volatile residue in the dichloromethane of the
+    barrier.
+pitfalls: DMF is a non-solvent for PET and PBT above 1.25 wt%; precipitation of PBT begins after about
+  60 min and of PET after hours at 2 wt% DMF. Baseline disturbance near 8 mL can interfere with low molar
+  mass SEC-eluted polymer.
+references:
+- key: siskova2012liquid
+  locator: Sections 2.1, 2.3 and 3.1; Figs. 2, 3a and 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

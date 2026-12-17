@@ -1,0 +1,78 @@
+id: MTH-0007
+title: Gradient polymer elution chromatography of polystyrene in undiluted styrene monomer, water to tetrahydrofuran on a cyano column
+summary: >-
+  Undiluted styrene monomer is injected into water, a non-solvent in which monomer, oligomers
+  and polymer are held at the head of the column as a suspension. A linear gradient to
+  tetrahydrofuran redissolves and elutes them in order of rising molar mass. The method measures
+  traces of polymer formed in stored monomer and gives an indication of its molar mass, without
+  sample preparation.
+analytes:
+  - polymer: polystyrene
+    molar_mass_range_kg_mol: [2.02, 8000]
+    behaviour: >-
+      Elutes after the monomer in order of rising molar mass. Standards of 3000 and 8000 kg/mol
+      are not resolved from each other.
+goals: [molar_mass_separation, oligomer_separation]
+mode: gradient_precipitation
+dimensions:
+  - mode: gradient_precipitation
+    columns:
+      - stationary_phase: cyano-silica
+        product: Nova-Pak CN
+        vendor: Waters
+        length_mm: 150
+        id_mm: 3.6
+        particle_um: 4
+        pore_A: 60
+        count: 1
+    mobile_phase:
+      basis: null
+      components:
+        - {label: A, solvent: water}
+        - {label: B, solvent: tetrahydrofuran}
+      elution: solvent_gradient
+      gradient:
+        - {time_min: 0, percent: {A: 100, B: 0}}
+        - {time_min: 30, percent: {A: 0, B: 100}}
+    flow_mL_min: 1.0
+    temperature_C: 30
+    dwell_volume_mL: null
+    notes: >-
+      The inner diameter of 3.6 mm is as printed in the paper. Tetrahydrofuran without stabiliser.
+      The basis of the gradient percentages is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 5
+  dissolution: >-
+    Styrene monomer is injected as it is, without dilution. The test mixture of narrow polystyrene
+    standards had a concentration of 2.7 mg/mL in tetrahydrofuran.
+detection:
+  - type: dad
+    settings: Waters 996 photodiode array detector, scanning 200 to 345 nm.
+results:
+  elution_order: >-
+    Styrene monomer, oligomer (2.02 kg/mol), polystyrene of 50 kg/mol, 340 kg/mol, then 3000 and
+    8000 kg/mol together (Fig. 1).
+  observations: >-
+    Distilled styrene stored for one month at -4 C contained oligomer and polymer at a level of
+    about 1500 ppm. A broad polystyrene standard of 250 kg/mol spiked at 12000 ppm was detected
+    as a separate polymer peak.
+pitfalls: >-
+  From about 50 kg/mol upward the polymer elutes as a colloidal suspension in the water-
+  tetrahydrofuran mixture. Its UV spectrum differs from that of dissolved polystyrene, so two
+  response factors are needed, one for dissolved and one for turbid polymer. For detection at
+  10 ppm and below the authors advise solvents that are more transparent in the UV, such as
+  dichloromethane and cyclohexane. Polymers without UV absorption need an evaporative light
+  scattering detector.
+references:
+  - {key: staal1994monitoring, locator: "Experimental, p. 3193, for conditions. Results and discussion, pp. 3194-3198, and Figs. 1 to 3."}
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: "2026-11-18"
+  extractor: Claude, from the full text (publisher PDF in the TU Eindhoven repository, scanned; conditions checked against the page image)
+  reviewed_by: null
+  reviewed_on: null
+  unverified_fields: []

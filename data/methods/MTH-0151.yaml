@@ -1,0 +1,74 @@
+id: MTH-0151
+title: Polystyrene molar mass separation by normal-phase TGIC on amino-silica, THF/n-hexane 47.5:52.5
+  with a rising temperature gradient
+summary: In THF/n-hexane on the NH2-modified column retention falls as temperature rises, the usual sign,
+  so a positive temperature gradient separates the seven polystyrene standards by molar mass.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 2.63
+  - 4480
+  behaviour: Mixture separated with a positive temperature gradient (Fig. 7).
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: amino-silica
+    product: μ-Bondasphere 100Å
+    vendor: Waters
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: null
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-hexane
+    elution: temperature_gradient
+    isocratic:
+      A: 47.5
+      B: 52.5
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The text states only that the gradient is positive; the temperature programme is shown in Fig.
+    7 and neither range nor rate is in the text, so no temperature_program is entered. The critical composition
+    of 47.5 vol% THF was found at 30 °C. Same column-name conflict as for the CHCl3 system (Experimental
+    versus Fig. 7 caption).
+sample:
+  solvent: null
+  concentration_mg_mL: 0.25
+  injection_volume_uL: null
+  dissolution: About 0.25 mg/mL for each sample; filtered through 0.50 µm; 20 µL sample loop, injected
+    volume not stated.
+detection:
+- type: uv
+  settings: 254 nm
+- type: elsd
+  settings: Polymer Laboratories PL-ELS 1000; settings not given
+results:
+  elution_order: Increasing molar mass.
+  observations: Negative temperature dependence of retention suggested by the isothermal chromatograms
+    at different temperatures (not given in the text).
+pitfalls: None stated.
+references:
+- key: teramachi2005direction
+  locator: Section 3 (System III), Fig. 7, Table 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.product
+  - dimensions.0.columns.0.vendor
+  - dimensions.0.columns.0.id_mm

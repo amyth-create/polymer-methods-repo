@@ -1,0 +1,79 @@
+id: MTH-0011
+title: Normal-phase gradient separation of end-functional polystyrenes by end group, n-hexane to tetrahydrofuran on bare silica
+summary: >-
+  Polystyrenes of about 14 to 15 kg/mol that differ only in their end group are separated on bare
+  silica with a gradient from 25 to 75 % tetrahydrofuran in n-hexane. Retention rises with the
+  polarity of the end group, so unfunctionalised chains, hydroxyl-terminated chains with one, two
+  or three hydroxyl groups and carboxylic acid-terminated chains elute apart. The peak areas give
+  the end-capping and deprotection efficiency.
+analytes:
+  - polymer: polystyrene
+    molar_mass_range_kg_mol: [13.7, 15.0]
+    behaviour: >-
+      Unfunctionalised (proton-terminated) chains elute first, at an elution time comparable to a
+      polystyrene standard. Chains with a secondary hydroxyl end group and an acetal or ketal
+      protected group follow, the ketal-protected one later than the acetal-protected one. Then
+      come chains with one primary hydroxyl group, with two hydroxyl groups, with three hydroxyl
+      groups, and last chains with a carboxylic acid end group. The range is the number-average
+      molar mass of the samples by NMR.
+goals: [end_group_functionality]
+mode: gradient_adsorption
+dimensions:
+  - mode: gradient_adsorption
+    columns:
+      - stationary_phase: bare-silica
+        product: null
+        vendor: null
+        length_mm: null
+        id_mm: null
+        particle_um: null
+        pore_A: null
+    mobile_phase:
+      basis: v/v
+      components:
+        - {label: A, solvent: n-hexane}
+        - {label: B, solvent: tetrahydrofuran}
+      elution: solvent_gradient
+      gradient:
+        - {time_min: 0, percent: {A: 75, B: 25}}
+        - {time_min: 20, percent: {A: 75, B: 25}}
+        - {time_min: 50, percent: {A: 25, B: 75}}
+    flow_mL_min: null
+    temperature_C: null
+    dwell_volume_mL: null
+    notes: >-
+      The main text gives only the eluent programme: 25 vol% tetrahydrofuran held for 20 min, then
+      raised to 75 vol% over 30 min. The column product, dimensions and number of columns, the
+      flow rate and the temperature are not in the main text.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection: []
+results:
+  elution_order: >-
+    Unfunctionalised polystyrene, then acetal-protected and ketal-protected hydroxyl-terminated
+    polystyrene, then PS-OH, PS-(OH)2, PS-(OH)3 and PS-COOH.
+  observations: >-
+    The method found 0.7 to 4.0 % of unfunctionalised chains in samples that looked quantitatively
+    functionalised by NMR, and about 0.7 % of chains still carrying the protecting group after
+    deprotection. In the esterification of PS-OH with succinic anhydride it found 2.1 % of
+    unreacted PS-OH. Deprotection raises the elution time strongly compared with the protected
+    precursor.
+pitfalls: >-
+  A sharp peak at 12 min in the chromatograms of the two- and three-hydroxyl samples is a
+  non-polymeric impurity according to its light scattering signal, not a polymer fraction. The
+  separation was shown only for molar masses of 14 to 15 kg/mol.
+references:
+  - {key: dreier2022end, locator: "Section 2, the two paragraphs before Figure 3, for the conditions. Figures 3 and 4 and Tables 1 to 3 for the results."}
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: "2026-11-19"
+  extractor: Claude, from the main text of the published open-access PDF, without the Supporting Information
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

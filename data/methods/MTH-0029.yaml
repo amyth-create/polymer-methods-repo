@@ -1,0 +1,82 @@
+id: MTH-0029
+title: PPG oligomers and EO-PO diblock by a methanol and water gradient close to the critical conditions
+  of PEO on octadecyl silica 100 Å
+summary: A linear gradient from 80 to 90 % methanol in water stays between the two critical points of
+  PEO, so the EO block remains near critical while the retention of PO units falls during the run. This
+  resolves the oligomers of a broad PPG mixture and of the diblock EO22-PO17, which no single isocratic
+  composition does.
+analytes:
+- polymer: poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: A mixture of PPGs of broad molar mass range is resolved into oligomers in order of chain
+    length.
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: EO22-PO17 is baseline resolved by number of PO units. A PO-EO-PO triblock with a similar
+    number of PO units elutes earlier and is incompletely resolved.
+goals:
+- oligomer_separation
+- block_copolymer_analysis
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Prodigy ODS3
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 80
+        B: 20
+    - time_min: 30
+      percent:
+        A: 90
+        B: 10
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Conditions of Fig. 5. The product name is assigned from the 100 Å pore size. Flow rate and temperature
+    are the general settings of the Experimental part. Fig. 8 uses the same gradient over 40 min for EO22-PO17
+    at oven temperatures from 10 to 50 °C. The run time falls from more than 50 min to about 35 min and
+    the peaks sharpen as temperature rises.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Sample solvent not stated. Concentrations were in the range 3.0 to 10 mg/mL.
+detection:
+- type: elsd
+  settings: Agilent 1200 series ELSD, nitrogen 50 psi, 40 °C. A PL-ELS 2100 or a SEDEX 45 was used for
+    some experiments.
+results:
+  elution_order: Increasing number of PO units.
+  observations: The position of the critical block matters. With the EO block in the centre (PO-EO-PO)
+    the retention is lower and the oligomer separation incomplete under the same gradient.
+pitfalls: PO-EO-PO triblocks need a weaker eluent for PPO than this gradient offers. The paper turns to
+  a gradient between two critical eluents for them.
+references:
+- key: malik2020critical
+  locator: Section 3.2.3 and Fig. 5, Section 3.2.5 and Fig. 8, Section 2.2 for system and column.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

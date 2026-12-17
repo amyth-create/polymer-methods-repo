@@ -1,0 +1,125 @@
+polymer: deuterated-polystyrene
+records:
+  - id: int-deuterated-polystyrene-001
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300Å, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 49.5}, {solvent: acetonitrile, percent: 50.5}]
+    temperature_C: 31.5
+    regime: exclusion
+    molar_mass_range_kg_mol: [2.09, 112]
+    observation: >-
+      At the critical composition of protonated polystyrene the deuterated standards elute in
+      size exclusion order; the difference to the protonated polymer is small at low molar mass
+      and grows with molar mass. The range is the Mp range of the d-PS standards named in
+      Section 3.1; the sample list in Section 2.2 also has a 211 kg/mol standard.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012comprehensive, locator: "Section 3.1 and Fig. 1b; Section 2.2 for the standards."}
+
+  - id: int-deuterated-polystyrene-002
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Si 300Å, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 23}, {solvent: cyclohexane, percent: 77}]
+    temperature_C: 30
+    regime: critical
+    molar_mass_range_kg_mol: [2.09, 49]
+    observation: >-
+      Critical conditions of deuterated polystyrene on silica. Five d-PS standards (Mp 2.09 to
+      49 kg/mol) elute at one volume.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012comprehensive, locator: "Section 2.3 for column and temperature, Section 3.4 and Fig. 4a."}
+
+  - id: int-deuterated-polystyrene-003
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Si 300Å, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 30}, {solvent: cyclohexane, percent: 70}]
+    temperature_C: 30
+    regime: exclusion
+    molar_mass_range_kg_mol: [2.09, 49]
+    observation: >-
+      Size exclusion order of the deuterated standards in the stronger eluent on silica.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012comprehensive, locator: "Section 3.4 and Fig. 4a."}
+
+  - id: int-deuterated-polystyrene-004
+    stationary_phase: bare-silica
+    column: {product: Nucleosil Si 300Å, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 20}, {solvent: cyclohexane, percent: 80}]
+    temperature_C: 30
+    regime: adsorption
+    molar_mass_range_kg_mol: [2.09, 49]
+    observation: >-
+      Adsorption order of the deuterated standards in the weaker eluent on silica; low molar
+      mass elutes first.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012comprehensive, locator: "Section 3.4 and Fig. 4a."}
+
+  - id: int-deuterated-polystyrene-005
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300Å, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 47}, {solvent: acetonitrile, percent: 53}]
+    temperature_C: 41
+    regime: critical
+    observation: >-
+      At 41 C in THF/acetonitrile 47:53 the d-PS standards elute at critical conditions
+      (instrument 2, Fig. 7a).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012comprehensive, locator: "Section 3.7 and Fig. 7a."}
+
+  - id: int-deuterated-polystyrene-006
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300Å, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 47}, {solvent: acetonitrile, percent: 53}]
+    temperature_C: 45
+    regime: exclusion
+    observation: >-
+      At 45 C d-PS shows size exclusion behaviour while h-PS is in adsorption mode, which gives
+      the best separation of the two (Fig. 7c).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012comprehensive, locator: "Section 3.7 and Fig. 7c."}
+
+  - id: int-deuterated-polystyrene-007
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18 300Å, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 47}, {solvent: acetonitrile, percent: 53}]
+    temperature_C: 54
+    regime: exclusion
+    observation: >-
+      At 54 C the deuterated standards elute in size exclusion order while h-PS is critical
+      (Fig. 7b).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: sinha2012comprehensive, locator: "Section 3.7 and Fig. 7b."}

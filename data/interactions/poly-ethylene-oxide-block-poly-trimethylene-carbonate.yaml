@@ -1,0 +1,41 @@
+polymer: poly-ethylene-oxide-block-poly-trimethylene-carbonate
+records:
+  - id: int-poly-ethylene-oxide-block-poly-trimethylene-carbonate-001
+    stationary_phase: bare-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 120, product: PhenoSphere-Next 5u Sil, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 98.7, solvent: tetrahydrofuran}, {percent: 1.3, solvent: n-n-dimethylformamide}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      At the critical point of the poly(ethylene oxide) block both the diblock (from methoxy
+      poly(ethylene glycol) 5000) and the triblock (from poly(ethylene glycol) 4000) elute
+      before their macro-initiators, in size exclusion order of the carbonate block, and earlier
+      the higher the carbonate feed. No peak of free macro-initiator was found. Carbonate
+      homopolymer coelutes with the block copolymer under these conditions.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: abdulkarim2024determination, locator: "Fig. 4 and the Results text on the block copolymers at the critical point of PEG. Section 2.3.2 for column and temperature."}
+
+  - id: int-poly-ethylene-oxide-block-poly-trimethylene-carbonate-002
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 70, product: ZORBAX ODS, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 64, solvent: tetrahydrofuran}, {percent: 35, solvent: water}, {percent: 1, solvent: triethylamine}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      At the critical point of the carbonate block the di- and triblock copolymers elute before
+      the carbonate homopolymer, governed by the size of the poly(ethylene oxide) block. Samples
+      made with a higher carbonate feed show a second, smaller peak at 2.3 mL, which is free
+      carbonate homopolymer. The amine additive is entered as triethylamine, see the record of
+      the critical point.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: abdulkarim2024determination, locator: "Fig. 7 and the Results text on the block copolymers at the critical point of PTMC. Section 2.3.2 for column and temperature."}

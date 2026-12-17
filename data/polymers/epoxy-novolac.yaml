@@ -1,0 +1,19 @@
+id: epoxy-novolac
+name: Epoxy novolac
+abbreviations: []
+synonyms: []
+class: other
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*Cc1cccc(*)c1OCC1CO1"
+repeat_units: [glycidyl-phenol-formaldehyde]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Oligomeric epoxy novolac resin; the paper labels oligomers n = 0, 1, ... with ortho and para isomers.
+curation_status: draft

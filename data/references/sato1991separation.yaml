@@ -1,0 +1,19 @@
+id: sato1991separation
+type: journal_article
+title: Separation of styrene‐methacrylate copolymers by composition using normal and reversed‐phase high‐performance
+  liquid chromatography
+authors:
+- Sato, H.
+- Ogino, K.
+- Maruo, S.
+- Sasaki, M.
+year: 1991
+container: 'Journal of Polymer Science Part B: Polymer Physics'
+volume: '29'
+pages: 1073-1080
+doi: 10.1002/polb.1991.090290905
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0445, MTH-0446, MTH-0447. Not entered: No behaviour records because every experiment is a solvent gradient; the paper does not state an isocratic regime. The ODMA gel and MMA gel runs are only described qualitatively."

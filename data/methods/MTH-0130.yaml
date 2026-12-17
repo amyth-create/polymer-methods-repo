@@ -1,0 +1,110 @@
+id: MTH-0130
+title: Chemical composition distribution of polyolefins by HT-TGIC on graphene-coated silica in o-dichlorobenzene,
+  150 to 30 to 160 C
+summary: Polyethylene, ethylene-octene and ethylene-hexene copolymers, an EPDM terpolymer and a polyethylene/polypropylene/eicosane
+  blend are separated by comonomer content. The chains are adsorbed on a graphene-coated nonporous silica
+  column during slow cooling from 150 to 30 C and desorbed by a linear heating ramp to 160 C in o-dichlorobenzene.
+  The optimised programme takes 88 min per sample, against 120 min on a graphite column.
+analytes:
+- polymer: polyethylene
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolymer PE (Mw 115 kg/mol) has the strongest interaction and elutes at the highest temperature,
+    about 145 to 147 C. Elution temperature falls as comonomer content rises.
+- polymer: poly-ethylene-co-1-octene
+  molar_mass_range_kg_mol: null
+  behaviour: LLDPE (2.36 mol% octene) and the single-site ethylene-octene copolymer EO-1 (13.88 mol% octene)
+    are separated by octene content; EO-1 peak near 93 C.
+- polymer: poly-ethylene-co-1-hexene
+  molar_mass_range_kg_mol: null
+  behaviour: EH-1 (13.2 mol% hexene) shows a soluble fraction near 30 C and a main peak near 91 C. Its
+    Mw is given as 17,800 in Table 1 and as about 19,000 in the text.
+- polymer: poly-ethylene-co-propylene-co-enb
+  molar_mass_range_kg_mol: null
+  behaviour: EPDM-1 (Mw 177 kg/mol, bimodal) elutes in several fractions up to a last peak near 100 C.
+- polymer: isotactic-polypropylene
+  molar_mass_range_kg_mol: null
+  behaviour: Component of an eicosane/iPP/homo-PE blend used for temperature calibration and to mimic
+    recycled plastics; eicosane is set at 30 C and homo-PE at 150 C.
+goals:
+- chemical_composition_distribution
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: graphene-silica
+    product: Graphene coated silica, in-house
+    vendor: null
+    length_mm: 250
+    id_mm: 6.35
+    particle_um: 13
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: 1-2-dichlorobenzene
+    elution: temperature_gradient
+    isocratic:
+      A: 100
+  flow_mL_min: 0.5
+  temperature_C: null
+  temperature_program:
+  - time_min: 0
+    temperature_C: 150
+  - time_min: 26.67
+    temperature_C: 30
+  - time_min: 34.67
+    temperature_C: 30
+  - time_min: 78
+    temperature_C: 160
+  - time_min: 88
+    temperature_C: 160
+  dwell_volume_mL: null
+  notes: 'Method string of the paper: 150C_30C_4.5C/min cooling_0.04 mL/min_3C/min_0.5 mL/min_160C_10
+    min. Cooling from 150 to 30 C at 4.5 C/min with a dynamic cooling flow of 0.04 mL/min, then a soluble-fraction
+    (SF) period of 8 min at 30 C, then heating at 3 C/min to 160 C at the elution flow of 0.5 mL/min,
+    then 10 min isothermal at 160 C. The time points are calculated by the extractor from the stated rates
+    (120 / 4.5 = 26.67 min; 130 / 3 = 43.33 min) and add up to the stated 88 min total; the SF period
+    is taken as isothermal at 30 C, which the paper implies but does not spell out. The flow of 0.5 mL/min
+    applies to elution; the cooling flow is 0.04 mL/min. The column is 1/4 inch x 25 cm; 1/4 inch is the
+    stated ID of the stainless tubing and is entered as 6.35 mm. The 13 um is the average particle diameter
+    of the nonporous silica. Elution temperature was calibrated with an eicosane/iPP/homo-PE blend. Concentration
+    study used a 15 cm column and 300 uL loop.'
+sample:
+  solvent: 1-2-dichlorobenzene
+  concentration_mg_mL: 2.0
+  injection_volume_uL: 200
+  dissolution: 120 min in o-dichlorobenzene at 150 C. The ODCB was dried over silica. 200 uL loop unless
+    stated; 4.0 mg/mL overloaded the column.
+detection:
+- type: ir
+  settings: PolymerChar IR-5; data processed with GPCOne
+- type: lals
+  settings: two-angle light scattering detector (Agilent); a viscometer is mentioned for triple detection
+    but its use here is not stated
+results:
+  elution_order: Soluble fraction at about 30 C first, then chains of decreasing comonomer content at
+    rising temperature, homopolymer PE last.
+  observations: Concentrations from 0.7 to 2.0 mg/mL gave the same profile; at 3.5 and 4.0 mg/mL the main
+    peak broadened and a small extra peak appeared near 116 C. Faster thermal rates gave similar profiles
+    with slightly shallower valleys between peaks. Twelve graphene columns made by four people gave peak
+    temperatures with relative standard deviation below 1 percent for EO-1 and EH-1, and results equivalent
+    to the graphite column in 88 min instead of 120 min.
+pitfalls: Column overloading above about 2 mg/mL because the nonporous packing has a small surface area.
+  A graphite column shows more material at low elution temperature, which the authors attribute to pore
+  effects. EPDM-1 is less reproducible, possibly from sample inhomogeneity.
+references:
+- key: cong2023use
+  locator: Section 2.3 and Section 3.1 to 3.3; Figs. 5 to 7 captions; Tables 1 to 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.id_mm
+  - dimensions.0.temperature_program

@@ -1,0 +1,76 @@
+id: MTH-0012
+title: Functionality separation of bisphenol A epoxy resins at critical conditions, tetrahydrofuran and n-hexane on bare silica
+summary: >-
+  Technical bisphenol A epoxy resins are separated by end group at the critical point of
+  adsorption of the fully epoxidised chains, on bare silica in tetrahydrofuran and n-hexane 74:26
+  by volume. Molar mass does not contribute to retention at this composition, so the resin elutes
+  as three regions: fully epoxidised chains, chains with one hydrolysed (diol) end, and chains
+  with two. Fractions were identified by MALDI-TOF mass spectrometry.
+analytes:
+  - polymer: bisphenol-a-epoxy-resin
+    molar_mass_range_kg_mol: [0.86, 5.02]
+    behaviour: >-
+      Fully epoxidised (bisglycidyl) oligomers elute first in one narrow peak, glycidyl-diol
+      oligomers second and bisdiol oligomers last. Within a functionality fraction, doubly
+      branched chains elute before singly branched and linear ones. The range is the
+      number-average molar mass of the eight resins by size exclusion chromatography.
+goals: [end_group_functionality, branching_topology]
+mode: critical
+dimensions:
+  - mode: critical
+    columns:
+      - stationary_phase: bare-silica
+        product: Nucleosil 50-5
+        vendor: Macherey-Nagel
+        length_mm: 200
+        id_mm: 4
+        particle_um: null
+        pore_A: null
+    mobile_phase:
+      basis: v/v
+      components:
+        - {label: A, solvent: tetrahydrofuran}
+        - {label: B, solvent: n-hexane}
+      elution: isocratic
+      isocratic: {A: 74, B: 26}
+    flow_mL_min: null
+    temperature_C: null
+    dwell_volume_mL: null
+    notes: >-
+      The paper states neither the flow rate nor the column temperature of this separation. The
+      2 mL/min it gives belongs to the size exclusion measurements. Particle and pore size are
+      not stated apart from the product name.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+  - type: uv
+    settings: 280 nm, Waters Model 486. The published chromatograms use this detector.
+  - type: elsd
+    settings: Alltech Model 500, part of the system. No settings given.
+results:
+  elution_order: Fully epoxidised oligomers, then glycidyl-diol oligomers, then bisdiol oligomers.
+  observations: >-
+    In pure tetrahydrofuran the resin elutes in size exclusion order with resolved oligomers.
+    With more n-hexane the oligomer peaks merge into one narrow peak and a part of the sample
+    moves to high elution volume. Mass spectra of the collected fractions also showed singly and
+    doubly branched chains, recognised by a mass difference of 57 Da.
+pitfalls: >-
+  The critical composition was set on the main (bisglycidyl) peak of technical resins, not with
+  calibration standards. The two later regions are broad, which the authors read as either
+  non-critical behaviour or remaining heterogeneity. The authors note that an earlier
+  critical-conditions system from another group did not elute oligomers with diol end groups.
+references:
+  - {key: adrian1999analytical, locator: "Experimental, LC-CC, p. 75 for the system. Figs. 3 to 5 and pp. 77 to 78 for the critical conditions. Table 1 for the samples, Table 2 and pp. 80 to 81 for the fractions."}
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: "2026-11-19"
+  extractor: Claude, from the full text (publisher PDF through the Wiley text-mining interface)
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

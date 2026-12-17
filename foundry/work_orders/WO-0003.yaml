@@ -1,0 +1,24 @@
+id: WO-0003
+type: replicate
+title: Replicate MTH-0001, the high-temperature gradient separation of polyethylene and polypropylenes on porous carbon
+status: blocked
+priority: 2
+targets:
+  methods: [MTH-0001]
+  records:
+    - int-polyethylene-001
+    - int-isotactic-polypropylene-001
+    - int-syndiotactic-polypropylene-001
+    - int-atactic-polypropylene-001
+acceptance: >-
+  One run on a porous graphitic carbon column at 160 C with the published eluents. The run file
+  states the column lot, the samples and the tolerance. MTH-0001 and each of the four records
+  carry a validation entry with an outcome. Any shift in conditions needed to reproduce the
+  separation is stated in the validation note.
+depends_on: [WO-0002]
+blocked_by: Waits for the reviewed method. Also needs a high-temperature HPLC instrument.
+assigned_to: null
+created_on: "2026-11-18"
+closed_on: null
+outputs: {runs: [], methods: [], records: [], references: []}
+notes: This is the first test of the replicate path through the foundry.

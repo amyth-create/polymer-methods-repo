@@ -1,0 +1,73 @@
+id: MTH-0027
+title: EO-PO diblock copolymers by PO block length at the critical point of PEO, acetonitrile and water
+  on octadecyl silica 100 Å
+summary: EO-PO diblock copolymers are run isocratically at the water-rich critical point of PEO on a narrow-pore
+  octadecyl column. PEO does not contribute to retention and the PO block is adsorbed, so the copolymer
+  is resolved into oligomers by number of PO units.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes after the void volume as a series of peaks, one per PO unit. EO12-PO9 is baseline
+    resolved at 33 % acetonitrile on the 100 Å column. Longer PO blocks need more acetonitrile or a wider
+    pore.
+goals:
+- block_copolymer_analysis
+- oligomer_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Prodigy ODS3
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 33
+      B: 67
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Composition from the text and the caption of Fig. 4A. The caption of Fig. 3A gives 38:62 for
+    the same kind of run, so one of the two values may be a misprint or a column-specific setting. On
+    the same column 40 and 45 % acetonitrile give earlier, overlapping peaks for EO12-PO9, 53 % resolves
+    EO22-PO17 and 59 % resolves it less well. With the eluent of Fig. 3A, EO22-PO17 is resolved on a 300
+    Å column and EO44-PO34 on the 4000 Å column (Nucleosil 4000-7 C18, 250 x 4 mm, 7 µm).
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Sample solvent not stated. Concentrations were in the range 3.0 to 10 mg/mL.
+detection:
+- type: elsd
+  settings: Agilent 1200 series ELSD, nitrogen 50 psi, 40 °C. A PL-ELS 2100 or a SEDEX 45 was used for
+    some experiments.
+results:
+  elution_order: Increasing number of PO units.
+  observations: Elution volume rises steeply with each PO unit, so a given column and composition resolves
+    only a limited range of PO block lengths.
+pitfalls: Higher PO oligomers can be retained irreversibly on a narrow-pore column. Coupling columns of
+  different pore size is not useful here for the same reason.
+references:
+- key: malik2020critical
+  locator: Sections 3.2.1 and 3.2.2, Fig. 3A and Fig. 4A, Section 2.2 for system and column.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

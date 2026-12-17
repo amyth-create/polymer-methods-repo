@@ -1,0 +1,91 @@
+id: MTH-0507
+title: Two-dimensional LCCC by SEC of PPO/P(POPA) copolymers, PS-DVB critical conditions in THF and acetonitrile,
+  SEC in THF
+summary: Copolymers are first separated at the critical point of the polyester part on PS-DVB at a low
+  flow rate, then each fraction goes to a fast SEC column in THF. The contour plots show that the low
+  molar mass species seen in LCCC are real and have lower relative molar mass than the main peak.
+analytes:
+- polymer: poly-propylene-phthalate-co-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: G1 and G2 give asymmetric spots, G3 and B give two spots of different intensity.
+goals:
+- block_copolymer_analysis
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: ps-dvb
+    product: PLRP-S
+    vendor: Agilent Technologies
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: isocratic
+    isocratic:
+      A: 15.6
+      B: 84.4
+  flow_mL_min: 0.04
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Injected mass about 20 ug of copolymer in the first dimension.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: SDV-linear M high-speed
+    vendor: Polymer Standards Service
+    length_mm: null
+    id_mm: null
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 3
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The text prints the size as "20 mm x 50 mm I.D." so length and diameter cannot be told apart,
+    and both are left null. Calibrated with eight narrow polystyrene standards. The second-dimension temperature
+    is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Dissolved in the critical THF/acetonitrile mixture as for LCCC.
+detection:
+- type: elsd
+  settings: Relative intensity shown as colour scale in the contour plots
+results:
+  elution_order: null
+  observations: The early eluting low molar mass species in the first dimension show lower relative molar
+    mass in the second dimension (Table S5, not in cached text).
+pitfalls: The paper gives no modulation time, loop volume or comprehensive/heart-cut statement, so the
+  modulation is left null.
+references:
+- key: zdovc2022influence
+  locator: Experimental, Two-Dimensional Liquid Chromatography (LCCC x SEC 2D-LC); Fig. 3 caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.1.columns.0.length_mm
+  - dimensions.1.columns.0.id_mm

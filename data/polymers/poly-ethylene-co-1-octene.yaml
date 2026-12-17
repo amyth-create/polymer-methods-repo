@@ -1,0 +1,20 @@
+id: poly-ethylene-co-1-octene
+name: Poly(ethylene-co-1-octene)
+abbreviations: []
+synonyms: []
+class: polyolefin
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [ethylene, 1-octene]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Statistical ethylene/1-octene copolymers from The Dow Chemical Company, 0 to 100 mol % 1-octene
+  in this paper.
+curation_status: draft

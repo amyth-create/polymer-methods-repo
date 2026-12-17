@@ -1,0 +1,19 @@
+id: polyethylene
+name: Polyethylene
+abbreviations: [PE]
+synonyms: [polyethene]
+class: polyolefin
+architecture: homopolymer
+cas: 9002-88-4
+repeat_unit_smiles: "*CC*"
+repeat_units: [ethylene]
+bigsmiles: "{[$]CC[$]}"
+crystallinity: semicrystalline
+hansen: null
+detection:
+  uv_chromophore: false
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: null
+curation_status: draft

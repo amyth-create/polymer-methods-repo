@@ -1,0 +1,20 @@
+id: poly-ethylene-oxide-block-poly-butylene-oxide
+name: Poly(ethylene oxide)-block-poly(butylene oxide)
+abbreviations: []
+synonyms: []
+class: polyether
+architecture: block_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [ethylene-oxide, butylene-oxide]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Alkyl alcohol-initiated (mixed C16 and C18 alcohol) PEO-PBO diblock copolymer with a hydrophobic
+  long-chain alkyl end group; samples made in-house, Mn about 1.3 kg/mol by SEC against PEO standards.
+curation_status: draft

@@ -1,0 +1,112 @@
+id: MTH-0484
+title: Gradient polymer elution chromatography of PMMA, polystyrene and polybutadiene, methanol to THF
+  step gradient on a C8 column (vendor note)
+summary: 'A vendor application note. The three polymers are injected into methanol, where the note says
+  they precipitate on the column or its frit, and are released as the share of tetrahydrofuran rises.
+  A step gradient is used because a linear one gave poorly reproducible peak areas. The run takes under
+  10 minutes on a low-dispersion system.'
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Eluted within the gradient. Position not stated in the text (figure only).
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Eluted within the gradient. Position not stated in the text (figure only).
+- polymer: polybutadiene
+  molar_mass_range_kg_mol: null
+  behaviour: Eluted with the step gradient. Did not elute with the linear gradient tried first.
+goals:
+- blend_separation
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: c8-silica
+    product: XBridge BEH C8 XP (part number 186006047)
+    vendor: Waters
+    length_mm: 100
+    id_mm: 3
+    particle_um: 2.5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: methanol
+    - label: C
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        C: 0
+    - time_min: 1
+      percent:
+        A: 60
+        C: 40
+    - time_min: 2
+      percent:
+        A: 35
+        C: 65
+    - time_min: 3
+      percent:
+        A: 15
+        C: 85
+    - time_min: 4
+      percent:
+        A: 15
+        C: 85
+    - time_min: 5
+      percent:
+        A: 0
+        C: 100
+    - time_min: 6
+      percent:
+        A: 100
+        C: 0
+    - time_min: 7
+      percent:
+        A: 100
+        C: 0
+  flow_mL_min: 0.7
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Labels A and C follow the note, which lists methanol on lines A/B and tetrahydrofuran on lines
+    C/D of a quaternary pump. The table rows are not joined by straight lines. Each row carries a curve
+    number of the vendor's pump software, 11 for the rows at 1, 2, 3, 4 and 7 min and 6 for the rows at
+    5 and 6 min. The note calls 11 a steep curve used in the insoluble regions and 6 a less steep curve.
+    The pore size of the column is not stated. The instrument is an ACQUITY APC system with a quaternary
+    solvent manager.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 1
+  dissolution: PMMA 1 mg/mL, polystyrene 0.12 mg/mL, polybutadiene 0.5 mg/mL. The sample solvent is not
+    stated.
+detection:
+- type: elsd
+  settings: null
+results:
+  elution_order: null
+  observations: With a linear gradient the peak areas of polystyrene and PMMA were poorly reproducible
+    and polybutadiene did not elute. The note says the same separation takes 30 minutes on a conventional
+    HPLC system. The molar masses of the three polymers are in a table printed as an image and were not
+    read.
+pitfalls: Peak areas depend on how long the polymers stay in the insoluble region of the gradient, which
+  is why the note moves from a linear to a step gradient.
+references:
+- key: gough2019using
+  locator: Experimental (conditions and gradient table), and the paragraph on the step gradient.
+evidence: vendor_note
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-24'
+  extractor: Claude, from the text of the vendor's web page and PDF, read without the quote-checking
+    script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.stationary_phase

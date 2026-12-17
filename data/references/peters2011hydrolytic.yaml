@@ -1,0 +1,20 @@
+id: peters2011hydrolytic
+type: journal_article
+title: Hydrolytic degradation of poly(d,l-lactide-co-glycolide 50/50)-di-acrylate network as studied by
+  liquid chromatography–mass spectrometry
+authors:
+- Peters, R.
+- Lebouille, J.
+- Plum, B.
+- Schoenmakers, P.
+- van der Wal, S.
+year: 2011
+container: Polymer Degradation and Stability
+volume: '96'
+pages: 1589-1601
+doi: 10.1016/j.polymdegradstab.2011.05.022
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0228. Not entered: A second reversed-phase C18 method for lactic and glycolic acid (Prevail-C18, aqueous sulfonic acid to acetonitrile, small molecules) and the aqueous SEC of poly(acrylic acid) are not staged because they are outside the scope. No behaviour records, since no elution regime is stated."

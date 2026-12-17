@@ -1,0 +1,18 @@
+id: hoppe2018oligomers
+type: journal_article
+title: Oligomers in polyethylene furanoate - identification and quantification approach via LC-UV LC-MS
+  response ratio
+authors:
+- Hoppe, M.
+- De Voogt, P.
+- Franz, R.
+year: 2018
+container: 'Food Additives &amp; Contaminants: Part A'
+volume: '35'
+pages: 2244-2255
+doi: 10.1080/19440049.2018.1523576
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0537, MTH-0538, MTH-0539. Not entered: Retention times of the 20 oligomers are in figures only. The paper is food-contact migration work, but it does contain oligomer separations, so those are staged. Injection volumes are not stated."

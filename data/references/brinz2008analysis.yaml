@@ -1,0 +1,17 @@
+id: brinz2008analysis
+type: journal_article
+title: Analysis of the molecular size distribution of polyethylene glycols by CE‐UV versus HPLC with evaporative
+  light scattering detection
+authors:
+- Brinz, D.
+- Holzgrabe, U.
+year: 2008
+container: ELECTROPHORESIS
+volume: '29'
+pages: 3605-3611
+doi: 10.1002/elps.200800066
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0455. Not entered: The same paper's electrophoresis method (CZE of derivatised PEGs) is outside scope, and the acetonitrile gradient column screening is described only as a comparison."

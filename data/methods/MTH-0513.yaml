@@ -1,0 +1,119 @@
+id: MTH-0513
+title: PS-b-PMMA block copolymers from parent homopolymers by LC LCDG, THF and toluene gradient conditioning
+  on bare silica
+summary: The silica column is conditioned with a THF/toluene gradient from adsorption-promoting (90 %
+  toluene) to 50:50, then the sample dissolved in 50:50 THF/toluene is injected under isocratic conditions.
+  PS and the PS macroinitiator elute first by size exclusion, the block copolymers between about 12 and
+  16 min, and PMMA late at about 16 to 17 min independent of molar mass above about 3 kg/mol.
+analytes:
+- polymer: polystyrene-block-poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 48.9
+  - 110.2
+  behaviour: The four block copolymers elute together at about 12 to 16 min (about 13 min for COPO3 and
+    COPO4), regardless of composition and block length, between PS and PMMA.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 0.58
+  - 538
+  behaviour: Elutes by size exclusion at about 8 min for above about 30 kg/mol (excluded), later between
+    8 and 14 min for smaller chains. PS below about 3 kg/mol co-elutes with the block copolymers.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 0.855
+  - 520
+  behaviour: Above about 3 kg/mol elutes at about 16 to 17 min independent of molar mass, as a broad peak
+    with shoulders. Below that it elutes earlier, and below about 2 kg/mol it co-elutes with the block
+    copolymers.
+goals:
+- block_copolymer_analysis
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Uptisphere Strategy SI Prep-LC
+    vendor: Interchim
+    length_mm: 250
+    id_mm: 10
+    particle_um: 10
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: toluene
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 10
+        B: 90
+    - time_min: 10
+      percent:
+        A: 10
+        B: 90
+    - time_min: 10.5
+      percent:
+        A: 30
+        B: 70
+    - time_min: 13.5
+      percent:
+        A: 40
+        B: 60
+    - time_min: 14.5
+      percent:
+        A: 40
+        B: 60
+    - time_min: 15
+      percent:
+        A: 50
+        B: 50
+    - time_min: 37
+      percent:
+        A: 50
+        B: 50
+  flow_mL_min: 1
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: This is Gradient 4 of Table 1, the optimised one. The sample is injected at 15 min, at the end
+    of the gradient, and the run continues isocratically at 50:50 for 22 min, which is the last point
+    listed (calculated as 15 + 22). The table is read from the text layout and the description of the
+    gradient steps agrees with it. The gradient develops over 5 mL, and the column volume is about 14
+    mL. Gradients 1 to 3 of the same table (development steps that left breakthrough or co-elution with
+    PMMA) are not staged.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: Dissolved in THF/toluene 50:50 (v/v), the final eluent composition, and filtered through
+    0.2 um PTFE filters. Concentration not stated.
+detection:
+- type: ri
+  settings: Waters 2414
+- type: elsd
+  settings: SEDERE ELSD 80, 50 C, gas pressure 3.5 bar
+results:
+  elution_order: PS macroinitiator and PS (about 8 min), then PS-b-PMMA (about 12 to 16 min, about 13
+    min for COPO3), then PMMA (about 16 to 17 min).
+  observations: COPO3 showed no PS macroinitiator and possibly traces of PMMA. COPO4 contained some residual
+    PS macroinitiator and no PMMA. Lower molar mass PS (below about 3 kg/mol) and PMMA (below about 2
+    kg/mol) co-elute with the block copolymers, a limit of the method. No upper molar mass limit was found.
+pitfalls: 'Pure THF as the isocratic eluent after the gradient did not separate the three species, so
+  the toluene-containing eluent (SEC-ADA for PMMA) is needed. Gradient shape matters: earlier gradients
+  let block copolymer break through at the PS position or co-elute with PMMA.'
+references:
+- key: rollet2025characterization
+  locator: Experimental, LC LCDG and Table 1 (Gradient 4); Results and Discussion, Figs. 2 and 6 to 11.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

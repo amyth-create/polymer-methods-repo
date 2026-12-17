@@ -1,0 +1,72 @@
+id: MTH-0176
+title: Polystyrene by normal-phase TGIC on bare silica with isooctane/THF 55:45 eluent
+summary: Seven to eight polystyrene standards are separated in order of molar mass by a rising column
+  temperature at constant isooctane/THF 55/45 on bare silica. Mw values are in agreement with SEC and
+  with reversed-phase TGIC. A run takes 1 to 2 h.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 10.3
+  - 1530
+  behaviour: Elute in order of increasing molar mass as temperature rises; adsorption is exothermic, with
+    van 't Hoff plots linear between 3 and 44 C.
+goals:
+- molar_mass_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil
+    vendor: null
+    length_mm: 250
+    id_mm: 2.1
+    particle_um: null
+    pore_A: 100
+    count: 1
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: 2-2-4-trimethylpentane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: temperature_gradient
+    isocratic:
+      A: 55
+      B: 45
+  flow_mL_min: 0.1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The temperature programme is shown in Fig. 2 and is not given as numbers in the text, so no temperature_program
+    is entered. The van 't Hoff analysis covers 3 to 44 C, which is a range for a different purpose and
+    not a programme. Run time 1 to 2 h in Fig. 2. Column temperature by circulating bath through a laboratory-made
+    jacket. Isooctane is read as 2,2,4-trimethylpentane.
+sample:
+  solvent: null
+  concentration_mg_mL: 1.0
+  injection_volume_uL: null
+  dissolution: Samples dissolved in the mobile phase at 1.0 mg/mL.
+detection:
+- type: uv
+  settings: variable-wavelength UV-Vis detector (TSP, SC-100); wavelength not stated
+results:
+  elution_order: Increasing molar mass.
+  observations: Mw and Mw/Mn of five standards from NP-TGIC agree with those from RP-TGIC (Table 2). The
+    enthalpy of adsorption is negative and its magnitude grows with molar mass but the relation is not
+    linear.
+pitfalls: Long analysis time because of slow heat transfer in the packed column. The deviation from Martin's
+  rule may come from THF adsorbed on the silica changing with temperature and from the pore exclusion.
+references:
+- key: lee2001characterization
+  locator: Section 3.2; Fig. 2a with caption; Tables 1 and 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

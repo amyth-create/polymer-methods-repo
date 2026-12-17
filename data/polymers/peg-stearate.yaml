@@ -1,0 +1,21 @@
+id: peg-stearate
+name: Polyethylene glycol stearate
+abbreviations: []
+synonyms: []
+class: polyether
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: "*CCO*"
+repeat_units: [ethylene-oxide]
+structure_note: "Only the repeating unit is drawn. The end groups that make up the rest of this product (the hydrophobe or the core) are described by the name, not drawn."
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Stearic acid monoester of poly(ethylene oxide), commercial PEG-25, PEG-40 and PEG-55 stearates,
+  with C16 and C18 acyl homologues.
+curation_status: draft

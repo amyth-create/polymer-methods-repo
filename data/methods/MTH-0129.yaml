@@ -1,0 +1,83 @@
+id: MTH-0129
+title: PS from PMMA of similar molar mass by LC LCD on a small Silpearl bare silica column, THF/toluene
+  50/50 eluent with a toluene barrier
+summary: A 250 x 4 mm column of narrow-pore Silpearl bare silica, a THF/toluene 50/50 eluent and a 100
+  uL zone of toluene injected just before the sample separate PS (17.0 kg/mol) from PMMA (16.0 kg/mol)
+  in under four minutes, although the column efficiency is low. Unadsorbed PS elutes near V0, whereas
+  PMMA is held back by the toluene barrier and elutes near the total mobile phase volume plus the barrier
+  volume.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: 17.0 kg/mol PS is not adsorbed and elutes near V0.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: 16.0 kg/mol PMMA is retained by the adsorli barrier and elutes near VM plus the barrier volume,
+    independent of molar mass.
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Silpearl, column No. 2
+    vendor: Glasswork Votice
+    length_mm: 250
+    id_mm: 4
+    particle_um: 7
+    pore_A: 60
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: toluene
+    elution: isocratic
+    isocratic:
+      A: 50
+      B: 50
+  flow_mL_min: 1.0
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Tandem injection: a zone of neat toluene (barrier) of 100 uL, then the sample dissolved in the
+    eluent; the paper shows no time delay between barrier and sample. Columns in an air oven or a water-jacketed
+    oven at 30 C. Column efficiency 11 800 plates per metre, VM 2.92 mL (Table 1). For molar mass determination
+    the effluent can be passed on-line to a Linear AM gel SEC column (7.8 x 305 mm) with THF at 0.5 mL/min
+    and RI plus MALS detection, with the later PMMA zone held in the LC LCD column by stopping the flow.
+    Barrier and sample volumes are printed with a lost micro sign (as ml).'
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 50
+  dissolution: Samples dissolved in the eluent; mixtures prepared by mixing the original polymer solutions.
+detection:
+- type: elsd
+  settings: Polymer Laboratories PL 1000, used for retention volumes only; a density detector monitored
+    the barrier zones
+results:
+  elution_order: PS first, near V0; PMMA last, near VM plus the barrier volume.
+  observations: Separation in less than four minutes. Retention of PMMA is molar-mass independent and
+    changes only slightly between 10 and 50 C, and is little affected by injected volume or concentration.
+    Stopped flow for up to 5 h in the LC LCD column did not materially change the PMMA zone width.
+pitfalls: The toluene zone must be large enough or the sample breaks through (the 100 uL barrier is stated
+  to be sufficient for analytical use). Without a delay, the barrier zone volume reduces the maximum sample
+  volume.
+references:
+- key: snauko2005liquidd
+  locator: Experimental Part (Chromatography, Polymers, Stationary and Mobile Phases); Table 1 column
+    No. 2; Practical Application of LC LCD and Fig. 5 caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.injection_volume_uL
+  - sample.concentration_mg_mL
+  - dimensions.0.notes

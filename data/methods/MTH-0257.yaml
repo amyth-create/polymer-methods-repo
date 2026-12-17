@@ -1,0 +1,94 @@
+id: MTH-0257
+title: LC x SEC of polystyrene and hydroxyl-terminated polystyrene at near-critical conditions, bare silica
+  in THF and n-hexane at 25 degC
+summary: Same coupling as the 55 degC method but with THF/n-hexane 40/60 at 25 degC in the first dimension
+  and a shorter Mixed-E SEC column. Plain and hydroxyl-terminated polystyrene standards are separated.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 1.06
+  - 100
+  behaviour: Plain standards (Mw 1060, 5050, 22 000) and mono-hydroxyl standards (Mw 10 000 and 100 000)
+    are separated at these near-critical conditions; large standards are strongly adsorbed.
+goals:
+- end_group_functionality
+mode: two_dimensional
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Hypersil "bare" silica (home-packed)
+    vendor: ThermoQuest
+    length_mm: 250
+    id_mm: 1.0
+    particle_um: 3
+    pore_A: 120
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-hexane
+    elution: isocratic
+    isocratic:
+      A: 40
+      B: 60
+  flow_mL_min: 0.003
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Flow is 3 uL/min (Fig. 9 caption).
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: Mixed-E
+    vendor: Polymer Laboratories
+    length_mm: 50
+    id_mm: 7.5
+    particle_um: 3
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 0.4
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The experimental section gives 0.4 mL/min for the SEC columns; the Fig. 9 caption gives 0.8 mL/min.
+    The experimental value is entered.
+modulation:
+  type: comprehensive
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: Symmetrical 10-way valve with two equal loops (4 to 40 uL used); no cycle time given for this
+    run.
+sample:
+  solvent: null
+  concentration_mg_mL: 2
+  injection_volume_uL: 1
+  dissolution: null
+detection:
+- type: uv
+  settings: 254 nm on the SEC dimension.
+results:
+  elution_order: null
+  observations: The paper only states that the standards of both types are separated; no elution order
+    is described for this figure.
+pitfalls: null
+references:
+- key: vanderhorst2003comprehensive
+  locator: Section 2.2 and Fig. 9 caption; Section 3.2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,81 @@
+id: MTH-0391
+title: PVP-block-PVAc copolymers by HFIP and acetonitrile solvent gradient on a cyanopropyl column with
+  offline FT-IR and MALDI
+summary: A four-step gradient starting from HFIP/acetonitrile 1/99 by volume, raising HFIP linearly, washing
+  with 50/50 and re-equilibrating, separates the products into a VAc-rich fraction near 3 mL and a PVP-rich
+  fraction near 12 mL. Fractions were analysed offline by FT-IR and MALDI-TOF MS, showing blends of PVP-rich
+  and PVAc-rich chains.
+analytes:
+- polymer: poly-vinylpyrrolidone-block-poly-vinyl-acetate
+  molar_mass_range_kg_mol: null
+  behaviour: VAc-rich chains elute early by a size exclusion like mechanism at about 3 mL, PVP-rich chains
+    at about 12 mL; a minor peak near 10 mL is attributed to very high molar mass chains with strong PVP
+    adsorption.
+goals:
+- block_copolymer_analysis
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: cyano-silica
+    product: Discovery-Cyano
+    vendor: Supelco
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 180
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: hexafluoroisopropanol
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+  flow_mL_min: 0.5
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Step I starts at HFIP/AcN 1/99 (v/v); step II is a linear increase of HFIP; step III washes with
+    HFIP/AcN 50/50 for 2.5 column dead volumes; step IV re-equilibrates at the step I composition for
+    3 dead volumes. The end composition and times of the ramp are only in Fig. 4, so no gradient steps
+    are entered. The paper does not say outright which column was used for the gradient runs, only that
+    the cyanopropyl phase was chosen for method development because PVP adsorbed irreversibly on silica.
+sample:
+  solvent: null
+  concentration_mg_mL: 4
+  injection_volume_uL: 20
+  dissolution: Solutions and solvents filtered through PTFE filters of 0.2 µm pore size.
+detection:
+- type: elsd
+  settings: PL-ELS 1000, nebulizer 70 °C, evaporator 110 °C for HFIP/AcN
+- type: ir
+  settings: Offline FT-IR after spraying fractions through an LC-Transform interface
+- type: ms
+  settings: Offline MALDI-TOF MS of sprayed fractions
+results:
+  elution_order: VAc-rich copolymer near 3 mL, PVP-rich material near 12 mL, a minor high molar mass peak
+    near 10 mL.
+  observations: A VP/VAc 98/2 sample gave one peak at 12.82 mL, near where the gradient reaches the critical
+    composition. MALDI of the 3 mL fraction showed masses falling with retention volume, and the 12 to
+    14 mL fractions were PVP homopolymer.
+pitfalls: The ramp end point and times are not in the text, so the gradient cannot be reproduced without
+  Fig. 4.
+references:
+- key: fandrich2010characterization
+  locator: Results, Analysis at Critical Conditions and Development of a Gradient Elution Method; Fig.
+    4 and Fig. 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_C
+  - sample.injection_volume_uL
+  - dimensions.0.columns.0.particle_um
+  - dimensions.0.columns.0.pore_A

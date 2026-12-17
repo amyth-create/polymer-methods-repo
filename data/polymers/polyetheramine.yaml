@@ -1,0 +1,23 @@
+id: polyetheramine
+name: Polyetheramine (amine-terminated polyether)
+abbreviations: []
+synonyms: []
+class: polyether
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [propylene-oxide, ethylene-oxide]
+structure_note: "Only the repeating unit is drawn. The end groups that make up the rest of this product (the hydrophobe or the core) are described by the name, not drawn. Products differ in which of the two units they hold."
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: The vendor note it was entered from says polyetheramines respond poorly in UV for lack of strong
+    chromophores.
+solubility: []
+notes: Family entry, no single repeat unit. The vendor note it was entered from describes commercial
+  products made by amination of polyols, mixtures of chain lengths with amine and hydroxyl end groups,
+  with propylene oxide or ethylene oxide / propylene oxide backbones.
+curation_status: draft

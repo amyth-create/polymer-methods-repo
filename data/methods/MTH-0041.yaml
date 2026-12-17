@@ -1,0 +1,76 @@
+id: MTH-0041
+title: Separation of linear and cyclic polyamide-6 at critical conditions, formic acid and 1-propanol
+  on Nucleosil 50-5 with ELSD
+summary: Linear and cyclic polyamide-6 are separated by end-group type at the critical point of adsorption
+  on two Nucleosil 50-5 columns in formic acid and 1-propanol 81.6:18.4 by weight. The peaks were identified
+  by LC-ESI-MS and by off-line MALDI-TOF-MS of collected fractions and quantified by ELSD with a peak-width
+  corrected universal calibration.
+analytes:
+- polymer: polyamide-6
+  molar_mass_range_kg_mol: null
+  behaviour: Linear chains elute first as one peak with a slight molar mass dependence, cyclic oligomers
+    second. The cyclic monomer behaves differently from the cyclic oligomers (high dipole moment, no ELSD
+    response).
+goals:
+- end_group_functionality
+- branching_topology
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 50-5
+    vendor: Macherey-Nagel
+    length_mm: 200
+    id_mm: 4
+    particle_um: null
+    pore_A: null
+    count: 2
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: formic-acid
+    - label: B
+      solvent: 1-propanol
+    elution: isocratic
+    isocratic:
+      A: 81.6
+      B: 18.4
+  flow_mL_min: 0.65
+  temperature_C: 38
+  dwell_volume_mL: null
+  notes: Mobile phase premixed. About 6 m of 0.25 mm i.d. capillary in the oven preheats the eluent. The
+    paper gives the column as Nucleosil 50-5 without naming the surface chemistry.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 55
+  dissolution: Samples dissolved in the mobile phase, polyamides with ultrasonic assistance. Cyclic oligomer
+    standards about 0.1 mg/ml for the ESI-MS runs (Fig. 4).
+detection:
+- type: elsd
+  settings: Sedex 55, drift tube 55 C, 1.9 bar nebulisation air
+- type: ms
+  settings: LC-ESI(+)-MS online; MALDI-TOF-MS off-line on collected fractions
+results:
+  elution_order: Linear polyamide-6 first, cyclic oligomers second.
+  observations: Cyclic oligomers up to the cyclic pentacontamer were identified by MALDI-TOF-MS. After
+    peak-width correction no molar mass dependence of ELSD response was seen. All four polyamide samples
+    contained under 7 % cyclic oligomers, with recoveries of 84 to 101 %.
+pitfalls: ELSD response is non-linear and depends on peak width, so areas need a peak-width correction.
+  True critical conditions are hard to obtain; the authors recommend working at slight exclusion for recovery.
+  ESI-MS of high molar mass polyamide gives unreadable multiply charged spectra.
+references:
+- key: mengerink2001separation
+  locator: Section 3 (Experimental), Section 4.1, Fig. 3 and Fig. 4 captions, Section 4.4, Table 4.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

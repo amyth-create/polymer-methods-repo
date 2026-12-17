@@ -1,0 +1,107 @@
+id: MTH-0188
+title: RP x RP of PMA and PSSA, polyester fiber column then polypropylene fiber column with shift gradient,
+  water and acetonitrile with TFA
+summary: The order of the two fiber columns is reversed so that the more hydrophobic polypropylene fiber
+  is in the second dimension. This retains species that are unretained on polyester in the first dimension
+  and shows three PSSA populations, with PSSA, an apparent PSSA-PMA complex and PMA regions.
+analytes:
+- polymer: poly-methacrylic-acid
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes with little polydispersity as the latest of three regions.
+- polymer: poly-styrene-sulfonic-acid
+  molar_mass_range_kg_mol: null
+  behaviour: Several populations with different hydrophobicity; some species that looked unretained in
+    the first dimension are retained on polypropylene.
+goals:
+- chemical_composition_distribution
+- blend_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: pet-cp-fiber
+    product: null
+    vendor: null
+    length_mm: 300
+    id_mm: 0.76
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: trifluoroacetic acid
+      amount: 0.1%
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 40
+      percent:
+        A: 50
+        B: 50
+  flow_mL_min: 0.1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: First-dimension flow of 0.1 mL/min and 0 to 50% B gradient are given in the Fig. 8 caption; the
+    40 min duration is stated for the PP x PET order and the text says the PET 1D gradient was the same.
+    Temperature is not stated.
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: pp-cp-fiber
+    product: null
+    vendor: null
+    length_mm: 300
+    id_mm: 0.76
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    additives:
+    - name: trifluoroacetic acid
+      amount: 0.1%
+      in: null
+    elution: solvent_gradient
+  flow_mL_min: 0.6
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Shift gradient from 0 to 50% B, step values not given in the text so no gradient table is entered.
+    Flow 0.5 to 0.7 mL/min was tested; the paper names 0.6 mL/min optimal for the RP x RP work. Temperature
+    is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: PMA 0.595 mg/mL and PSSA 0.05 mg/mL; the sample solvent is not stated.
+detection:
+- type: uv
+  settings: 224 nm for the whole study
+results:
+  elution_order: 'Three regions in the first dimension: PSSA, an apparent PSSA-PMA complex, and PMA.'
+  observations: An intermediate gradient time of 36 s gave the best definition of three PSSA populations.
+pitfalls: null
+references:
+- key: wysor2023two
+  locator: Section 2.4.2 (RP x RP), Section 3.2.2, Fig. 8.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

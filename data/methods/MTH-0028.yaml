@@ -1,0 +1,71 @@
+id: MTH-0028
+title: Poloxamer EO-PO-EO by PO block length at the critical point of PEO, methanol and water on octadecyl
+  silica 300 Å
+summary: A commercial poloxamer, EO11-PO16-EO11, is run isocratically in methanol and water 80:20, the
+  lower critical point of PEO, on a 300 Å octadecyl column. The triblock is baseline resolved by number
+  of PO units.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: EO11-PO16-EO11 elutes as a baseline resolved series, one peak per PO unit. The EO blocks
+    do not contribute to retention.
+goals:
+- block_copolymer_analysis
+- oligomer_separation
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: Jupiter RP-C18
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 80
+      B: 20
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Conditions of Fig. 3B. The product name is assigned from the 300 Å pore size. Flow rate and temperature
+    are the general settings of the Experimental part. On the 500 Å column (Nucleosil 500-7 C18) the same
+    eluent resolves the lower oligomers less well, and 78 % methanol is the composition that gives full
+    resolution there (Fig. 4B).
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Sample solvent not stated. Concentrations were in the range 3.0 to 10 mg/mL.
+detection:
+- type: elsd
+  settings: Agilent 1200 series ELSD, nitrogen 50 psi, 40 °C. A PL-ELS 2100 or a SEDEX 45 was used for
+    some experiments.
+results:
+  elution_order: Increasing number of PO units.
+  observations: At 87 % methanol, the upper critical point of PEO, the PO block is retained much less.
+    The resolution is poorer on the 300 Å column and lost on the 500 Å column.
+pitfalls: Pore size and composition must be chosen for the length of the PO block. Peaks broaden at 78
+  % methanol on the 500 Å column, which the authors put down to weak interaction of PEO.
+references:
+- key: malik2020critical
+  locator: Section 3.2.1 and Fig. 3B, Section 3.2.2 and Fig. 4B, Section 2.2 for system and column.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

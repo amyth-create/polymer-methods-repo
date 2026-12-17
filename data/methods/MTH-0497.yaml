@@ -1,0 +1,109 @@
+id: MTH-0497
+title: Gradient HILIC of cyclic polyamide 6 oligomers, water/acetonitrile with ammonium formate on Kromasil
+  HILIC silica
+summary: Epsilon-caprolactam and the cyclic dimer to hexamer of polyamide 6 are resolved on a HILIC column
+  with a ternary gradient of acetonitrile and two aqueous ammonium formate eluents. The oligomers were
+  extracted from polyolefin model recyclates and detected by tandem MS. A small share of the stronger
+  salt eluent improves the separation of cyclic pentamer and hexamer.
+analytes:
+- polymer: polyamide-6
+  molar_mass_range_kg_mol: null
+  behaviour: Monomer and cyclic oligomers elute in order of ring size (monomer, dimer, trimer, tetramer,
+    pentamer, hexamer), retention times of about 2.5 to 9.1 min in the MRM table.
+goals:
+- oligomer_separation
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: hilic-silica-unspecified
+    product: Kromasil 60-5-HILIC-D
+    vendor: Nouryon
+    length_mm: 150
+    id_mm: 2.1
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    - label: C
+      solvent: water
+    additives:
+    - name: ammonium formate
+      amount: 5 mM
+      in: A
+    - name: ammonium formate
+      amount: 100 mM
+      in: C
+    - name: formic acid
+      amount: 0.1%
+      in: null
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 4
+        B: 96
+        C: 0
+    - time_min: 2
+      percent:
+        A: 4
+        B: 96
+        C: 0
+    - time_min: 8
+      percent:
+        A: 43
+        B: 55
+        C: 2
+    - time_min: 12
+      percent:
+        A: 43
+        B: 55
+        C: 2
+    - time_min: 12.5
+      percent:
+        A: 4
+        B: 96
+        C: 0
+  flow_mL_min: 0.3
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Times after 8 min are calculated from the text: the 43/55/2 composition is held for 4 min (to
+    12 min), then the gradient returns to the start within 0.5 min (12.5 min) and is held 7.5 min for
+    re-equilibration. Component C is the 100 mM ammonium formate eluent, so its solvent is water; its
+    percentage rises only to 2 %. A 2 x 10 mm guard column of the same phase was used. Basis of the percentages
+    is not stated.'
+sample:
+  solvent: acetonitrile
+  concentration_mg_mL: null
+  injection_volume_uL: 2
+  dissolution: Microwave-assisted extraction of 100 mg polyolefin with 2 mL methanol/toluene 50/50 (v/v)
+    at 160 °C for 20 min, filtered, 500 µL evaporated to dryness and reconstituted in 500 µL acetonitrile.
+detection:
+- type: ms
+  settings: ESI positive mode; QTOF for identification, triple quadrupole in MRM mode for quantification
+results:
+  elution_order: Epsilon-caprolactam, cyclic dimer, trimer, tetramer, pentamer, hexamer.
+  observations: Reversed-phase columns gave caprolactam in the void volume and poor resolution of cyclic
+    pentamer and hexamer. On the HILIC column all six compounds are separated. The cyclic trimer and tetramer
+    gave the lowest quantification limits.
+pitfalls: Salt in the starting eluent shortens retention of the monomer, so the gradient starts without
+  eluent C. More than 2 % eluent C shortens retention and brings back co-elution of cyclic pentamer and
+  hexamer.
+references:
+- key: schweighuber2020development
+  locator: Materials and methods, Instrumentation, p. 1092; Optimization of HPLC conditions, Fig. 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,20 @@
+id: andersen2001separation
+type: journal_article
+title: Separation of polyethylene glycol oligomers using inverse temperature programming in packed capillary
+  liquid chromatography
+authors:
+- Andersen, T.
+- Molander, P.
+- Trones, R.
+- Hegna, D. R.
+- Greibrokk, T.
+year: 2001
+container: Journal of Chromatography A
+volume: '918'
+pages: 221-226
+doi: 10.1016/s0021-9673(01)00761-0
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0457, int-poly-ethylene-oxide-100, int-poly-ethylene-oxide-101."

@@ -1,0 +1,23 @@
+id: liu2010strategy
+type: application_note
+title: The Strategy of Surfactant Analysis by HPLC
+authors:
+- Liu, X.
+- Tracy, M.
+- Pohl, C.
+year: 2010
+container: Dionex Corporation, poster LPN 2525-01
+volume: null
+pages: null
+doi: null
+url: https://documents.thermofisher.com/TFS-Assets/CMD/posters/87422-PO-HPLC-Surfactant-Analysis-08July10-LPN2525-1.pdf
+open_access: true
+doi_verified: false
+mining_status: background_only
+notes: >-
+  Vendor poster, not peer reviewed, printed with the date 7/10. Read on 24 November 2026 as text
+  of the PDF, retrieved through a search service. No method cites it. Its Figure 3 (Brij 35 in two
+  modes on one column) was entered as two methods and removed the same day at the user's request,
+  because the journal paper the poster cites, Liu and Pohl, J. Chromatogr. A 2008, 1191, 83
+  (liu2008hydrophilic), gives the same separation with more detail (MTH-0494 and MTH-0495, at
+  1 mg/mL where the poster prints 3 mg/mL). The other figures concern small-molecule surfactants.

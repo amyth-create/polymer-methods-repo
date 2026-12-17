@@ -1,0 +1,25 @@
+id: lee2013acquity
+type: application_note
+title: 'ACQUITY UPLC with ELS and MS Detection: Polyetheramines'
+authors:
+- Lee, P. J.
+- Yang, J.
+- Di Gioia, A. J.
+year: 2013
+container: Waters Corporation, application note 720001751EN, read in the Polymer Analysis Application
+  Notebook 720004752
+volume: null
+pages: null
+doi: null
+url: https://www.waters.com/content/dam/waters/zh/library/application-notebooks/2015/waters-applicationnotebook-PolymerAnalysisApplicationNotebook-720004752%EF%BB%BF.pdf
+open_access: true
+doi_verified: false
+mining_status: mined
+notes: >-
+  Vendor application note, not peer reviewed, printed with the date July 2013. Read on 24 November
+  2026 as text of the vendor's application notebook, retrieved through a search service. The link
+  is to the notebook, a collection of notes of which this is one. Table 1 (samples, molar masses,
+  concentrations) and all figures are images and were not read. Gives MTH-0486. The same notebook
+  holds a supercritical fluid chromatography note on oligomers (720004759EN) that states neither
+  the column nor the gradient, and notes on polymer additives, size exclusion and mass
+  spectrometry, none of which were entered.

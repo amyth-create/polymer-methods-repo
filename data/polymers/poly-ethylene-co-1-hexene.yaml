@@ -1,0 +1,19 @@
+id: poly-ethylene-co-1-hexene
+name: Poly(ethylene-co-1-hexene)
+abbreviations: []
+synonyms: []
+class: polyolefin
+architecture: statistical_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [ethylene, 1-hexene]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Ethylene 1-hexene random copolymer EH-1 (13.2 mol% hexene) of the HT-TGIC repeatability study.
+curation_status: draft

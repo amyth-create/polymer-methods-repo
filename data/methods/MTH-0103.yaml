@@ -1,0 +1,75 @@
+id: MTH-0103
+title: Minor polystyrene in a PMMA matrix on bare silica by LC under limiting conditions of adsorption,
+  THF/toluene 30/70 eluent with samples in THF
+summary: 'The comparison procedure of the paper: the eluent THF/toluene 30/70 itself holds back PMMA on
+  bare silica, samples are injected in neat THF, and PS standards elute in exclusion mode ahead of the
+  PMMA. The paper reports that recovery of the PMMA matrix is lower than in LC LCD.'
+analytes:
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Broad PMMA matrix, 40 mg/mL, fully held in the eluent and moves slowly in the THF zone.
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 0.26
+  - 20600
+  behaviour: Standards injected separately; elute in exclusion mode, with low molar mass material broadened
+    by pore permeation.
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil 60
+    vendor: Eka Chemicals
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: 10
+    pore_A: 60
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: toluene
+    elution: isocratic
+    isocratic:
+      A: 30
+      B: 70
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The eluent is the continuous barrier. Binary blends of PMMA 40 mg/mL (about 99 percent) with
+    PS 0.15 to 0.30 mg/mL, each PS injected separately (Fig. 1). The PS molar masses in the caption are
+    20 600, 100.5, 9.1 and 0.26 kg/mol; the Materials section gives the narrow PS standards as 2.6 to
+    20 600 kg/mol, which does not match 0.26; the curator should check. Flow rate and temperature are
+    the general settings of the paper.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: 100
+  dissolution: Injected in neat THF (desorli), 100 uL. PMMA at 40 mg/mL in the blend.
+detection:
+- type: elsd
+  settings: Polymer Laboratories ELSD, evaporator 180 C (Method 6), gas flow 1.5 mL/min.
+results:
+  elution_order: PS in exclusion order (high molar mass first), PMMA retained in the THF zone.
+  observations: 'Recovery of the PMMA matrix is low: DMF injected afterwards displaced large, ill shaped
+    zones of retained PMMA. Column packing becomes saturated after about 5 to 10 experiments.'
+pitfalls: Matrix recovery is poor and the column is saturated after about five to ten injections of large
+  matrix amounts. Low molar mass PS peaks are shifted and broadened by pore permeation.
+references:
+- key: berek2009separation
+  locator: Fig. 1 and caption; Sections 3.1, 3.3, 3.4 and 4.1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

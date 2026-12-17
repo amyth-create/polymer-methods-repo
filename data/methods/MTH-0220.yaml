@@ -1,0 +1,83 @@
+id: MTH-0220
+title: Oligomer separation of 3-hexylthiophene oligomers by gradient RP-HPLC, THF-water on Nova-Pak C18
+summary: Oligomers of regioregular poly(3-hexylthiophene) with bromine end groups are resolved by chain
+  length and by end groups in a THF-water gradient on a Nova-Pak C18 column, using THF as the strong solvent
+  because of low solubility. Water as non-solvent gave much higher selectivity than acetonitrile or methanol,
+  and the column type had only a small effect. Collected peaks were identified by MALDI-TOF mass spectrometry.
+analytes:
+- polymer: poly-3-hexylthiophene
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers of about 3 to 30 units elute in order of increasing chain length; two oligomer
+    series (one bromine end group, and two bromine end groups) are separated.
+goals:
+- oligomer_separation
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Nova-Pak C18
+    vendor: Waters
+    length_mm: 150
+    id_mm: 3.9
+    particle_um: 4
+    pore_A: 60
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 60
+        B: 40
+    - time_min: 80
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: null
+  temperature_C: 30
+  dwell_volume_mL: 0.95
+  notes: The 80 min gradient from THF-water 60:40 to 100:0 is the one given for the Nova-Pak C18 column
+    in the caption of Fig. 5, and matches the 0.5 %/min stated for Fig. 3. The chromatogram in Fig. 8
+    used a 1 %/min gradient from 60:40, with no end point stated. The flow rate is not given; on other
+    columns flow and gradient time were adjusted to keep linear velocity and gradient steepness equal.
+    Pore size 6 nm is entered as 60 A. The paper also ran THF-methanol and THF-acetonitrile gradients
+    (0:100 to 80:20 in 80 min) on this column, which gave poorer selectivity, and isocratic THF-water
+    67:33 runs at 10 to 60 C on model compounds; these are not staged separately.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Samples dissolved in THF, typically less than 5 uL injected. The column was re-equilibrated
+    with 20 column volumes after each gradient.
+detection:
+- type: dad
+  settings: 400 nm; HP 1100 with diode-array detector
+results:
+  elution_order: Smaller oligomers first; isomers and end-group series separate in the THF-water gradient,
+    and peaks merge for the longest chains.
+  observations: Across seven C8 and C18 columns, the column type changed the selectivity only slightly,
+    while the non-solvent changed it strongly. Peaks collected from RP-HPLC were identified by MALDI-TOF
+    as regioregular chains with one bromine end group and, in smaller amounts, regioirregular chains with
+    two bromine end groups.
+pitfalls: THF must be the strong solvent because of the low solubility of the oligomers. Larger oligomers
+  are partly excluded from small pores, and the longest chains are not resolved individually.
+references:
+- key: vonk2001separation
+  locator: Sections 2.3 and 2.4, Section 3.1 and 3.2, Figs. 3, 5 and 8.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

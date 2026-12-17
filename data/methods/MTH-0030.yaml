@@ -1,0 +1,96 @@
+id: MTH-0030
+title: PPGs and poloxamers with about sixteen PO units by a gradient between two critical eluents of PEO
+  on octadecyl silica (gradient G-1)
+summary: Two eluents that are both critical for PEO, acetone and water 37:63 and methanol and water 87:13,
+  are used as the weak and the strong component of a gradient. PEO stays close to critical throughout
+  while the strength for PPO rises, which resolves PPG mixtures and the PO oligomers of EO-PO-EO and PO-EO-PO
+  triblocks.
+analytes:
+- polymer: poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: A mixture of PPG 425, 725 and 1 K (nominal names) is resolved into oligomers.
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: EO11-PO16-EO11 and PO8-EO22-PO8 are baseline resolved by number of PO units. The triblock
+    with the EO block in the centre elutes earlier than the one with the PO block in the centre.
+goals:
+- oligomer_separation
+- block_copolymer_analysis
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: null
+    vendor: null
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: methanol
+    - label: C
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 18.5
+        B: 43.5
+        C: 38
+    - time_min: 15
+      percent:
+        A: 9.25
+        B: 65.25
+        C: 25.5
+    - time_min: 60
+      percent:
+        A: 0
+        B: 87
+        C: 13
+    - time_min: 70
+      percent:
+        A: 0
+        B: 87
+        C: 13
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'The paper runs the gradient with two premixed eluents: solvent A is acetone and water 37:63,
+    solvent B is methanol and water 87:13, both by volume. The programme as published is 50 % B at the
+    start, 75 % B at 15 min, 100 % B at 60 min, held to 70 min. The three-solvent percentages entered
+    here were calculated from that programme and are not in the paper. The paper does not say which octadecyl
+    column was used. Flow rate and temperature are the general settings of the Experimental part.'
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Sample solvent not stated. Concentrations were in the range 3.0 to 10 mg/mL.
+detection:
+- type: elsd
+  settings: Agilent 1200 series ELSD, nitrogen 50 psi, 40 °C. A PL-ELS 2100 or a SEDEX 45 was used for
+    some experiments.
+results:
+  elution_order: Increasing number of PO units. PO8-EO22-PO8 before EO11-PO16-EO11.
+  observations: 'Isocratic runs in either premixed eluent fail: in acetone and water only the lowest PPO
+    oligomers elute, and in methanol and water 87:13 the poloxamer is poorly resolved.'
+pitfalls: A gradient between two critical eluents is only close to critical, not strictly critical. Products
+  with more than about twenty PO units are incompletely resolved by this programme.
+references:
+- key: malik2020critical
+  locator: Section 3.2.4 and Fig. 6, Section 2.2 for the system.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

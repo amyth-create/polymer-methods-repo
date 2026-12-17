@@ -1,0 +1,19 @@
+polymer: poly-propylene-co-1-tetradecene
+records:
+  - id: int-poly-propylene-co-1-tetradecene-001
+    stationary_phase: porous-graphitic-carbon
+    column: {product: Hypercarb, vendor: Thermo Scientific, length_mm: 100, id_mm: 4.6, particle_um: 5, pore_A: 250}
+    mobile_phase:
+      basis: null
+      components: [{solvent: 1-decanol, percent: 100}]
+    temperature_C: 160
+    regime: full_retention
+    observation: >-
+      Copolymers with 0.26 to 2.76 mol% 1-tetradecene are adsorbed and elute mainly in the
+      gradient. Elution volume rises with the comonomer content, so the long side chains carry
+      the retention.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: macko2009separationb, locator: "Section 3, Fig. 3a and Fig. 6; Table 2."}

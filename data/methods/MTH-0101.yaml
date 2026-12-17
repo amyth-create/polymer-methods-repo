@@ -1,0 +1,82 @@
+id: MTH-0101
+title: Minor PMMA and PVAC in a polystyrene matrix on bare silica by LC under limiting conditions of desorption
+  with two barriers, THF/toluene 70/30
+summary: Two barriers of different toluene content are injected one after the other so that PVAC (needs
+  less toluene to be held) and PMMA are held back to different extents while the polystyrene matrix elutes
+  in exclusion mode. Both minor constituents are discriminated in one run.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Matrix at 30 mg/mL, elutes in size exclusion mode, unaffected by the barriers.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol:
+  - 294
+  - 294
+  behaviour: Passes the 40/60 THF/toluene barrier and is held by the neat toluene barrier; peak position
+    set by the time delays.
+- polymer: poly-vinyl-acetate
+  molar_mass_range_kg_mol:
+  - 275
+  - 275
+  behaviour: Held back already by the barrier with 40 wt.% toluene.
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Kromasil 60
+    vendor: Eka Chemicals
+    length_mm: 300
+    id_mm: 7.5
+    particle_um: 10
+    pore_A: 60
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: toluene
+    elution: isocratic
+    isocratic:
+      A: 70
+      B: 30
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Two barriers of 1000 uL each. Per Sections 3.1.1 and 3.3 the first barrier (B#1) is neat toluene
+    and the second (B#2) is 40/60 THF/toluene; the Fig. 6 caption prints them the other way round (B#1
+    40/60 THF/toluene, B#2 neat toluene). The text version is followed here and the contradiction needs
+    checking. Injection time delays in the Fig. 6 code are (0-2-3), (0-2.5-3.5) and (0-3-4) min, meaning
+    barrier 2 at 2, 2.5 or 3 min after barrier 1 and the sample at 3, 3.5 or 4 min.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 50
+  dissolution: 'Dissolved and injected in the mobile phase. Fig. 6: PMMA 0.35 mg/mL, PVAC 0.15 mg/mL,
+    PS matrix 30 mg/mL.'
+detection:
+- type: elsd
+  settings: Polymer Laboratories ELSD, evaporator 180 C (Method 6), gas flow 1.5 mL/min.
+results:
+  elution_order: PS first, then the second held-back polymer and the first held-back polymer, with positions
+    set by the time delays; the paper says PVAC is stopped by the weaker barrier and PMMA by neat toluene.
+  observations: PVAC is adsorbed more strongly than PMMA on bare silica; the time delay between sample
+    and barrier 2 adjusts the retention volume of the second peak.
+pitfalls: The caption and text disagree on barrier order. The delays shown leave no room for separating
+  low molar mass additives.
+references:
+- key: berek2009separation
+  locator: Sections 3.1.1, 3.3, 3.4 and 4.1; Fig. 6 and caption.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

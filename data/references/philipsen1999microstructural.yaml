@@ -1,0 +1,19 @@
+id: philipsen1999microstructural
+type: journal_article
+title: Microstructural characterization of aromatic copolyesters made by step reactions, by gradient polymer
+  elution chromatography
+authors:
+- Philipsen, H. J. A.
+- Wubbe, F. P. C.
+- Klumperman, B.
+- German, A. L.
+year: 1999
+container: Journal of Applied Polymer Science
+volume: '72'
+pages: 183-201
+doi: 10.1002/(sici)1097-4628(19990411)72:2<183::aid-app4>3.0.co;2-j
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0242, MTH-0243, MTH-0244. Not entered: No behaviour records, because the paper states no isocratic regime. The SEC fractionation step (Shodex KF columns, THF with 1 percent acetic acid) is not a separate method, and the NP-GPEC fractions were characterised by NMR and SEC offline."

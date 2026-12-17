@@ -1,0 +1,20 @@
+id: poly-ethylene-co-vinyl-acetate
+name: Poly(ethylene-co-vinyl acetate)
+abbreviations: [EVA]
+synonyms: []
+class: vinyl
+architecture: statistical_copolymer
+components: [polyethylene, poly-vinyl-acetate]
+cas: null
+repeat_unit_smiles: null
+repeat_units: [ethylene, vinyl-acetate]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Crystallinity falls as the vinyl acetate content rises.
+curation_status: draft

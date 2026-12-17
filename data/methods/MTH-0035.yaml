@@ -1,0 +1,86 @@
+id: MTH-0035
+title: Poly(ethylene oxide)-block-poly(trimethylene carbonate) at the critical conditions of poly(trimethylene
+  carbonate), tetrahydrofuran and water with amine on C18 silica
+summary: The same block copolymers are run isocratically on C18 silica in tetrahydrofuran, water and an
+  amine additive 64:35:1 by volume, the critical point of adsorption of poly(trimethylene carbonate).
+  The poly(ethylene oxide) block is excluded, so the copolymer elutes ahead of free carbonate homopolymer,
+  which appears as a separate peak at 2.3 mL and is quantified with an evaporative light scattering calibration.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-trimethylene-carbonate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes before the carbonate homopolymer, governed by the size of the poly(ethylene oxide)
+    block, which is the same for all samples from one macro-initiator.
+- polymer: poly-trimethylene-carbonate
+  molar_mass_range_kg_mol: null
+  behaviour: Critical. Elutes at 2.3 mL independent of molar mass.
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Size exclusion order, before the carbonate peak. Used as the calibration for the poly(ethylene
+    oxide) block.
+goals:
+- block_copolymer_analysis
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: ZORBAX ODS
+    vendor: Phenomenex
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 70
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: water
+    - label: C
+      solvent: triethylamine
+    elution: isocratic
+    isocratic:
+      A: 64
+      B: 35
+      C: 1
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The amine is called TEA throughout and is spelled out once, as trimethylamine. It is entered
+    as triethylamine and has to be confirmed. It is not in the list of materials. The paper names Phenomenex
+    as the supplier of the ZORBAX ODS column. Solvents were mixed by volume and vacuum-degassed.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 100
+  dissolution: Concentration between 1 and 5 mg/mL. The sample solvent is not stated.
+detection:
+- type: elsd
+  settings: 40 °C, nitrogen carrier gas at 50 psi. Calibrated with carbonate homopolymers of different
+    molar mass against injected mass (Fig. 8).
+results:
+  elution_order: Block copolymer first, then poly(trimethylene carbonate) homopolymer at 2.3 mL.
+  observations: Samples with a low carbonate feed show no homopolymer peak. Table 1 gives the carbonate
+    homopolymer content from this method as 0, 8 and 14 % for the diblocks and 0, 10 and 17 % for the
+    triblocks at feed ratios of 3:1, 1:1 and 1:3, each with an uncertainty of 1 %. The homopolymer fractions
+    were collected and checked by proton NMR and size exclusion chromatography. The columns of the table
+    are read from flattened text.
+pitfalls: The response of the evaporative light scattering detector is not linear and depends on molar
+  mass, so the calibration curve has to be chosen for the molar mass of the collected homopolymer fraction.
+  Without the amine, poly(ethylene glycol) can interact with residual silanols of the C18 phase. Free
+  poly(ethylene glycol) is not separated from the block copolymer under these conditions.
+references:
+- key: abdulkarim2024determination
+  locator: Section 2.3.2 for the system. Figs. 5 to 8 and the Results text on the critical point of PTMC.
+    Table 1 for the homopolymer content.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

@@ -1,0 +1,103 @@
+id: MTH-0167
+title: Chemical composition distribution of PMMA-graft-PS by reversed-phase gradient HPLC on octadecyl
+  silica, THF/acetonitrile gradient
+summary: Graft copolymers of PMMA and polystyrene with methacryloyl end-group macromonomers are separated
+  by composition on an octadecyl silica column with a THF/acetonitrile gradient. Samples with less polystyrene
+  elute earlier, and the UV signal at 254 nm is turned into a composition distribution by an iterated
+  calibration.
+analytes:
+- polymer: poly-methyl-methacrylate-graft-polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Elute in order of increasing polystyrene content in reversed-phase mode; the lower the macromonomer
+    content the earlier the elution. A small part elutes with the solvent peak without selectivity.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: ODS-1251-K
+    vendor: Senshu Scientific
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 10
+        B: 90
+    - time_min: 5
+      percent:
+        A: 10
+        B: 90
+    - time_min: 6
+      percent:
+        A: 20
+        B: 80
+    - time_min: 21
+      percent:
+        A: 60
+        B: 40
+    - time_min: 26
+      percent:
+        A: 60
+        B: 40
+    - time_min: 27
+      percent:
+        A: 100
+        B: 0
+    - time_min: 37
+      percent:
+        A: 100
+        B: 0
+    - time_min: 52
+      percent:
+        A: 10
+        B: 90
+  flow_mL_min: 1.0
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: Programme No.1 of Table 6, read as THF vol% against time; acetonitrile is entered as the balance,
+    since the text names only the two solvents. Whether the steps are linear ramps is not stated. The
+    particle diameter is printed as 5 with a garbled unit and is left empty; the pore diameter is 10 nm.
+    The flow is printed as 1.0 cm3 per min. Columns were conditioned with blank gradients between samples.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Sample concentration, injection volume and sample solvent are not given in the text.
+detection:
+- type: uv
+  settings: 254 nm, Shimadzu SPD-6A
+results:
+  elution_order: Lower polystyrene (macromonomer) content elutes earlier.
+  observations: CCDs from the reversed-phase and normal-phase modes agree, so the molar mass distribution
+    has little effect on the CCD. The CCDs are very broad, broader at lower macromonomer content, longer
+    grafts and higher conversion.
+pitfalls: Subpeaks right after the solvent peak show incomplete retention, treated as non-selective. The
+  absolute CCD values are of limited certainty, and the average composition after iteration differs from
+  the true one by a few percent.
+references:
+- key: teramachi1996chemical
+  locator: Experimental Part, HPLC Measurements; Table 6 (programme No.1); Determination of CCDs.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um

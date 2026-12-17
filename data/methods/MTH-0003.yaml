@@ -1,0 +1,97 @@
+id: MTH-0003
+title: Reversed-phase gradient HPLC of styrene-methyl methacrylate random and block copolymers by composition, acetonitrile to tetrahydrofuran on C18
+summary: >-
+  Styrene-methyl methacrylate copolymers are injected into 100 % acetonitrile, a poor solvent, and
+  eluted by a linear gradient to tetrahydrofuran, a good solvent. Poly(methyl methacrylate) elutes
+  first, the copolymers follow in order of rising styrene content, and polystyrene elutes last.
+  Block copolymers elute later than random copolymers of the same styrene content, so the two
+  can be told apart. The author assigns the eluent composition at elution to the critical
+  adsorption point of each copolymer.
+analytes:
+  - polymer: poly-styrene-co-methyl-methacrylate
+    molar_mass_range_kg_mol: [77, 110]
+    behaviour: >-
+      Five random copolymers with 12 to 91 mol% styrene elute in order of rising styrene content.
+      The range is the weight-average molar mass of the samples.
+  - polymer: polystyrene-block-poly-methyl-methacrylate
+    molar_mass_range_kg_mol: [79, 86]
+    behaviour: >-
+      Six block copolymers with 13 to 91 mol% styrene elute in order of rising styrene content,
+      each later than a random copolymer of the same composition.
+  - polymer: poly-methyl-methacrylate
+    molar_mass_range_kg_mol: null
+    behaviour: Elutes first. One sample with a weight-average molar mass of 330 kg/mol.
+  - polymer: polystyrene
+    molar_mass_range_kg_mol: null
+    behaviour: Elutes last. One broad sample with a weight-average molar mass of 260 kg/mol.
+goals: [chemical_composition_distribution, block_copolymer_analysis]
+mode: gradient_adsorption
+dimensions:
+  - mode: gradient_adsorption
+    columns:
+      - stationary_phase: c18-silica
+        product: TSKgel ODS-100V
+        vendor: Tosoh
+        length_mm: 150
+        id_mm: 4.6
+        particle_um: null
+        pore_A: null
+        count: 1
+    mobile_phase:
+      basis: v/v
+      components:
+        - {label: A, solvent: acetonitrile}
+        - {label: B, solvent: tetrahydrofuran}
+      elution: solvent_gradient
+      gradient:
+        - {time_min: 0, percent: {A: 100, B: 0}}
+        - {time_min: 10, percent: {A: 0, B: 100}}
+        - {time_min: 15, percent: {A: 0, B: 100}}
+    flow_mL_min: 1.0
+    temperature_C: 40
+    dwell_volume_mL: null
+    notes: >-
+      The tetrahydrofuran must be free of the stabiliser butylated hydroxytoluene, because it is
+      not volatile and the method uses an evaporative light scattering detector. The actual eluent
+      composition at the detector was calculated from the rise of the tetrahydrofuran background
+      absorbance at 220 nm. Particle size and pore size of the column are not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: >-
+    The paper says only that the sample is dissolved in a good solvent. Solvent and concentration
+    of the gradient runs are not stated.
+detection:
+  - type: uv
+    settings: 220 nm. Used to follow the tetrahydrofuran background and so the eluent composition.
+  - type: elsd
+    settings: Varian 380-LC, in series after the UV detector. Nebuliser 40 C, evaporator 70 C, nitrogen 1.0 L/min.
+results:
+  elution_order: >-
+    Poly(methyl methacrylate), then copolymers in order of rising styrene content, then polystyrene.
+    At equal styrene content a block copolymer elutes after the random copolymer.
+  observations: >-
+    Retention volume against styrene content is a slightly curved line for the random copolymers
+    and a more strongly curved line for the block copolymers (Fig. 3). The random copolymer with
+    12 mol% styrene elutes at 18.3 % tetrahydrofuran and the block copolymer with 13 mol% styrene
+    at 30.8 % tetrahydrofuran. With a calibration of retention volume against composition from
+    samples of known composition, a composition distribution curve was calculated. The detector
+    response was converted to concentration with a power-law calibration.
+pitfalls: >-
+  The calibration differs for random and block copolymers, so the chain architecture must be
+  known before a retention volume is converted to a composition. The author suspects that the
+  random samples contain some blocky structure, which would bend their calibration line. The
+  author rates the resolution as lower than that of critical-condition or temperature-gradient
+  methods.
+references:
+  - {key: kagawa2013characterization, locator: "Section 2.2 for conditions, Table 1 for samples, Sections 3.1 and 3.2 and Figs. 2 to 6 for results. Paper is in Japanese."}
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: "2026-11-18"
+  extractor: Claude, from the full text (J-STAGE PDF), read in Japanese
+  reviewed_by: null
+  reviewed_on: null
+  unverified_fields: []

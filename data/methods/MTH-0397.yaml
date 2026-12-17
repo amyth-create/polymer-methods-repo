@@ -1,0 +1,75 @@
+id: MTH-0397
+title: End group separation of fatty alcohol ethoxylates by methanol-water gradient from the PEG critical
+  point on C18 silica
+summary: Fatty alcohol ethoxylates are separated by the hydrophobicity of the end group in about 8.5 min.
+  The gradient starts at the PEG critical composition, methanol/water 80/20, so chain length does not
+  contribute, and rises to pure methanol.
+analytes:
+- polymer: fatty-alcohol-ethoxylate
+  molar_mass_range_kg_mol: null
+  behaviour: Functionality fractions (PEO, C10, C12, C13, C14, C15, C16, C18, nonylphenyl) elute baseline
+    separated in order of end group hydrophobicity.
+goals:
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: X-Terra RP-18
+    vendor: Waters
+    length_mm: 30
+    id_mm: 4.6
+    particle_um: 2.5
+    pore_A: 127
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: water
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 80
+        B: 20
+    - time_min: 4
+      percent:
+        A: 100
+        B: 0
+  flow_mL_min: 1
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: Column was re-equilibrated with 10 mL methanol/water 80/20. The column temperature is printed
+    garbled in the cached text. Particle size printed as 2.5 mm, read as micrometres.
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 20
+  dissolution: Dissolved in methanol/water 80/20 v/v. Injection volume printed as 20 mL, read as microlitres.
+detection:
+- type: elsd
+  settings: ELSD 1000, Polymer Laboratories; no settings given.
+results:
+  elution_order: PEO first, then C10, C12, C13, C14, C15, C16, C18 and nonylphenyl end groups.
+  observations: No oligomer distribution is visible; the separation is independent of the number of ethylene
+    oxide units.
+pitfalls: null
+references:
+- key: raust2010two
+  locator: Section 2.2, Section 3.1, Fig. 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um
+  - sample.injection_volume_uL
+  - dimensions.0.temperature_C

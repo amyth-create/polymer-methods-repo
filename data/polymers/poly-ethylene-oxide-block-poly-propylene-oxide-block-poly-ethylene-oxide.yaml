@@ -1,0 +1,20 @@
+id: poly-ethylene-oxide-block-poly-propylene-oxide-block-poly-ethylene-oxide
+name: Poly(ethylene oxide)-block-poly(propylene oxide)-block-poly(ethylene oxide) (Slovanik)
+abbreviations: []
+synonyms: []
+class: polyether
+architecture: block_copolymer
+cas: null
+repeat_unit_smiles: null
+repeat_units: [ethylene-oxide, propylene-oxide]
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Nonionic surfactant (EO)n(PO)m(EO)n with 10-20 PO and 2-4 EO units per paper; also contains residual
+  PEG and PPG.
+curation_status: draft

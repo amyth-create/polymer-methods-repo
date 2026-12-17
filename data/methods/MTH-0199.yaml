@@ -1,0 +1,86 @@
+id: MTH-0199
+title: Gradient separation of PO-EO-PO block oligomers by PO unit number, C18 silica, acetonitrile and
+  water
+summary: A technical (PO)m-(EO)n-(PO)m block oligomer sample (Novanik) is separated by the number of oxypropylene
+  units in a linear acetonitrile gradient in water on a C18 silica column. The authors say the retention
+  selectivity for the inner EO block is low enough in this system for the gradient to work near critical
+  elution conditions for that block.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers with 5 to 14 PO units are resolved as peaks, each peak holding species with the
+    same number of PO units and different numbers of EO units. The sample is the (PO)m-(EO)n-(PO)m type
+    (Novanik); the repository id does not distinguish block sequence.
+goals:
+- oligomer_separation
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Separon SGX C18
+    vendor: Tessek
+    length_mm: 150
+    id_mm: 3
+    particle_um: 7
+    pore_A: 80
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: acetonitrile
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 85
+        B: 15
+    - time_min: 25
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 1
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: Conflicts inside the paper. The experimental section gives 1 ml/min for all experiments and a
+    150x3 mm column, while the Fig. 11 caption gives 0.5 ml/min and 150x3.3 mm; the experimental values
+    are entered. The gradient is given only as 15-100% acetonitrile in water in 25 min, so the composition
+    basis is not stated and the end point is taken as pure acetonitrile at 25 min. Pore size is the stated
+    average of 8 nm.
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: null
+  dissolution: Samples were dissolved in the mobile phase at about 1 mg/mL; 10 or 20 uL were injected
+    in the experiments.
+detection:
+- type: elsd
+  settings: Polymer Labs PL-EMD 950. No settings given.
+- type: ms
+  settings: APCI positive mode, quadrupole, cone voltage 10 V, used to assign individual oligomers (Fig.
+    1).
+results:
+  elution_order: Oligomer groups elute in the order of increasing number of PO units.
+  observations: Retention rises linearly in log k with the number of PO units in acetonitrile-water, while
+    the selectivity for EO units is close to zero. In isocratic runs the Novanik oligomers could be separated
+    by PO number only at 60 percent acetonitrile or less, which is why a gradient is used here.
+pitfalls: The opposite block sequence, (EO)n-(PO)m-(EO)n (Slovanik), has a high selectivity for PO units
+  in this system and cannot be run near critical conditions for the PO block. In 90 percent acetonitrile
+  the order of Novanik oligomers by PO number reverses.
+references:
+- key: jandera2000retention
+  locator: Section 3.1 and 3.3 for column and conditions, Fig. 11 caption for the gradient, Section 4.2
+    and 4.4 for the behaviour.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

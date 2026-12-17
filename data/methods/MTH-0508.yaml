@@ -1,0 +1,76 @@
+id: MTH-0508
+title: Gradient adsorption chromatography of PPO/P(POPA) copolymers on a C18 column, THF in acetonitrile
+  0 to 65 percent in 25 min
+summary: Homopolymers, block and gradient copolymers are eluted from a C18 column with a linear gradient
+  of THF in acetonitrile. Copolymers elute between the two homopolymers in the same order as in LCCC,
+  with poorer resolution of G1 from G2 and of G3 from B.
+analytes:
+- polymer: poly-propylene-phthalate-co-poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Elute between P(POPA) homopolymers (early) and PPO homopolymers (late) in order of gradient
+    strength.
+goals:
+- chemical_composition_distribution
+- block_copolymer_analysis
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: Zorbax Eclipse Plus C18
+    vendor: Agilent Technologies
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 95
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 100
+        B: 0
+    - time_min: 25
+      percent:
+        A: 35
+        B: 65
+  flow_mL_min: 1
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: The paper gives no basis for the percentages and no re-equilibration programme.
+sample:
+  solvent: acetonitrile
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Dissolved in pure acetonitrile and stirred overnight. Injected mass 10 to 25 ug.
+detection:
+- type: uv
+  settings: 283 nm
+- type: elsd
+  settings: null
+results:
+  elution_order: P(POPA) homopolymers, then copolymers (G1, G2, B and G3, resolution poor between G3 and
+    B), then PPO homopolymers.
+  observations: On C18 the molar mass dependence of homopolymer retention is almost negligible, and desorption
+    needed a weaker eluent (25 % THF in ACN at elution) than on PS-DVB.
+pitfalls: Low molar mass species co-elute with the main peak in gradient mode, so no extra peaks show
+  for G3 and B.
+references:
+- key: zdovc2022influence
+  locator: Experimental, Gradient Liquid Adsorption Chromatography; Fig. 4b.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

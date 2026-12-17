@@ -1,0 +1,80 @@
+polymer: poly-styrene-co-ethyl-acrylate
+records:
+  - id: int-poly-styrene-co-ethyl-acrylate-001
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.0, particle_um: 7, pore_A: 1000}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 75}, {solvent: tetrahydrofuran, percent: 25}]
+      percent_is_approximate: true
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      Copolymer PSEA 1 with 40 mol% styrene. The composition is the one at elution in a 10 min
+      linear gradient from acetonitrile to THF, used by the authors as an estimate of the
+      critical composition of this copolymer. Isocratic elution there was at or near the dead
+      volume. Compositions with less THF gave adsorption and incomplete elution, those with more
+      THF gave size exclusion order. The isocratic run next to it was 74/26 (Table 2).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bashir2012predicting, locator: "Section 3.2, Section 4, Fig. 2 and Table 2 (column a)."}
+
+  - id: int-poly-styrene-co-ethyl-acrylate-002
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.0, particle_um: 7, pore_A: 1000}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 70}, {solvent: tetrahydrofuran, percent: 30}]
+      percent_is_approximate: true
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      Copolymer PSEA 2 with 54 mol% styrene. Composition at elution in a 10 min linear gradient
+      from acetonitrile to THF, taken by the authors as an estimate of its critical composition.
+      The isocratic run next to it was 69/31 (Table 2).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bashir2012predicting, locator: "Section 3.2, Section 4, Fig. 2 and Table 2 (column a)."}
+
+  - id: int-poly-styrene-co-ethyl-acrylate-003
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.0, particle_um: 7, pore_A: 1000}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 65}, {solvent: tetrahydrofuran, percent: 35}]
+      percent_is_approximate: true
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      Copolymer PSEA 3 with 66 mol% styrene, the sample shown in Fig. 3. The gradient gave
+      65.1/34.9 and the peak was narrowest at 65/35, with broader peaks at 64/36, 66/34 and
+      67/33, which the authors read as the molar mass dependence vanishing close to this
+      composition.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bashir2012predicting, locator: "Section 4, Fig. 3 and its caption, Table 2 (column a)."}
+
+  - id: int-poly-styrene-co-ethyl-acrylate-004
+    stationary_phase: c18-silica
+    column: {product: Nucleosil C18, vendor: Macherey-Nagel, length_mm: 250, id_mm: 4.0, particle_um: 7, pore_A: 1000}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 59.5}, {solvent: tetrahydrofuran, percent: 40.5}]
+      percent_is_approximate: true
+    temperature_C: 35
+    regime: critical
+    observation: >-
+      Copolymer PSEA 4 with 78 mol% styrene. Composition at elution in a 10 min linear gradient
+      from acetonitrile to THF, taken as an estimate of its critical composition. The isocratic
+      run next to it was 59/41 (Table 2).
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bashir2012predicting, locator: "Section 4, Fig. 2 and Table 2 (column a)."}

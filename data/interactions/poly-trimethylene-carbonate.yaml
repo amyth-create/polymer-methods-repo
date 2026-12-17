@@ -1,0 +1,118 @@
+polymer: poly-trimethylene-carbonate
+records:
+  - id: int-poly-trimethylene-carbonate-001
+    stationary_phase: bare-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 120, product: PhenoSphere-Next 5u Sil, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 98.7, solvent: tetrahydrofuran}, {percent: 1.3, solvent: n-n-dimethylformamide}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      At the critical point of poly(ethylene glycol) the less polar poly(trimethylene carbonate)
+      homopolymers elute in size exclusion order, before the poly(ethylene glycol) peak. The
+      authors use their elution volumes as a calibration for the length of the carbonate block
+      (Fig. 3B). The homopolymer series was made for 1000 to 24000 g/mol. The paper does not say
+      which of them were injected here.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: abdulkarim2024determination, locator: "Fig. 2G, Fig. 3 and the Results text after the critical point of PEG. Section 2.3.2 for column and temperature."}
+
+  - id: int-poly-trimethylene-carbonate-002
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 70, product: ZORBAX ODS, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 64, solvent: tetrahydrofuran}, {percent: 35, solvent: water}, {percent: 1, solvent: triethylamine}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Critical point of adsorption of poly(trimethylene carbonate), stated by the authors to be
+      the first reported. The homopolymers elute at 2.3 mL at 0.5 mL/min whatever their molar
+      mass. The series was made for 1000 to 24000 g/mol. The paper does not say which of them
+      were injected. The 1 % amine is called TEA throughout and is spelled out once, as
+      trimethylamine. It is entered here as triethylamine, which the curator must confirm. The
+      amine is not in the list of materials. The paper names Phenomenex as the supplier of the
+      ZORBAX ODS column.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: abdulkarim2024determination, locator: "Section 2.3.2 for column, temperature and flow. Fig. 5E, Fig. 6A and the Results text on the critical point of PTMC for the composition and elution volume."}
+
+  - id: int-poly-trimethylene-carbonate-003
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 70, product: ZORBAX ODS, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 94, solvent: tetrahydrofuran}, {percent: 5, solvent: water}, {percent: 1, solvent: triethylamine}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      With 5 % water the carbonate homopolymers elute in size exclusion order. Tetrahydrofuran
+      is the desorption-promoting component on the C18 phase. The amine additive is entered as
+      triethylamine, see the record of the critical point.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: abdulkarim2024determination, locator: "Fig. 5A and the Results text on the critical point of PTMC. Section 2.3.2 for column and temperature."}
+
+  - id: int-poly-trimethylene-carbonate-004
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 70, product: ZORBAX ODS, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 69, solvent: tetrahydrofuran}, {percent: 30, solvent: water}, {percent: 1, solvent: triethylamine}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      With 30 % water the elution order is still that of size exclusion, at somewhat higher
+      elution volumes than with 5 % water. The amine additive is entered as triethylamine, see
+      the record of the critical point.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: abdulkarim2024determination, locator: "Fig. 5B and the Results text on the critical point of PTMC. Section 2.3.2 for column and temperature."}
+
+  - id: int-poly-trimethylene-carbonate-005
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 70, product: ZORBAX ODS, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 60, solvent: tetrahydrofuran}, {percent: 39, solvent: water}, {percent: 1, solvent: triethylamine}]
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      The elution order of the carbonate homopolymers is reversed, low molar mass first, and the
+      peaks move to higher elution volume. The composition entered is that of the caption of
+      Fig. 5C, 60/1/39. The running text describes the same experiment as 40 % water in
+      tetrahydrofuran. The amine additive is entered as triethylamine, see the record of the
+      critical point.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: abdulkarim2024determination, locator: "Fig. 5C and the Results text on the critical point of PTMC. Section 2.3.2 for column and temperature."}
+
+  - id: int-poly-trimethylene-carbonate-006
+    stationary_phase: c18-silica
+    column: {id_mm: 4.6, length_mm: 250, particle_um: 5, pore_A: 70, product: ZORBAX ODS, vendor: Phenomenex}
+    mobile_phase:
+      basis: v/v
+      components: [{percent: 50, solvent: tetrahydrofuran}, {percent: 49, solvent: water}, {percent: 1, solvent: triethylamine}]
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      Adsorption order with a further shift to higher elution volume. The composition entered is
+      that of the caption of Fig. 5D, 50/1/49. The running text describes the same experiment as
+      50 % water and 50 % tetrahydrofuran. The amine additive is entered as triethylamine, see
+      the record of the critical point.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: abdulkarim2024determination, locator: "Fig. 5D and the Results text on the critical point of PTMC. Section 2.3.2 for column and temperature."}

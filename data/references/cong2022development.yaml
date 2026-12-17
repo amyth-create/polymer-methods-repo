@@ -1,0 +1,24 @@
+id: cong2022development
+type: journal_article
+title: Development of a robust calibration method for improving the long-term precision of polyethylene
+  comonomer content distribution using crystallization elution fractionation
+authors:
+- Cong, R.
+- Bailey, K.
+- Hollis, C.
+- Tyler, P.
+- Mekap, D.
+- Balding, P.
+- O'Brien, J.
+- Fan, J.
+- Glad, B.
+year: 2022
+container: Journal of Chromatography A
+volume: '1662'
+pages: '462724'
+doi: 10.1016/j.chroma.2021.462724
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives no records. Not entered: The paper describes crystallization-based fractionation (CEF) on packed glass beads, not interaction-based HPLC with a retaining stationary phase, so it is outside the repository scope and no conditions were staged."

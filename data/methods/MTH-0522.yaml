@@ -1,0 +1,113 @@
+id: MTH-0522
+title: GPEC x SEC heart-cut analysis of an EVA-80 copolymer, water/methanol/THF gradient on ODS-100V then
+  SuperAWM-H
+summary: EVA-80 (56.7 mol percent VAc) is analysed on an Agilent 1290 Infinity II 2D-LC with a water/methanol/THF
+  gradient in the first dimension and one SEC column with THF in the second. The average VAc composition
+  is nearly constant over molar mass.
+analytes:
+- polymer: poly-ethylene-co-vinyl-acetate
+  molar_mass_range_kg_mol: null
+  behaviour: Average VAc composition roughly constant over the molar mass range, from the thick line in
+    Fig. 9.
+goals:
+- chemical_composition_distribution
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: c18-silica
+    product: TSKgel ODS-100V
+    vendor: Tosoh
+    length_mm: 75
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: water
+    - label: B
+      solvent: methanol
+    - label: C
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 40
+        B: 10
+        C: 50
+    - time_min: 60
+      percent:
+        A: 20
+        B: 5
+        C: 75
+    - time_min: 75
+      percent:
+        A: 16
+        B: 4
+        C: 80
+  flow_mL_min: 0.05
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: 'Table 3 reads A = water/methanol 80/20 and B = THF, with A/B going 50/50, 25/75 over 60 min,
+    20/80 over 15 min. The three-solvent percentages here are calculated from that reading (A as 80/20
+    water/methanol), and the layout of the table is ambiguous. The mode label is a choice: the paper does
+    not say whether precipitation or adsorption governs this water-rich gradient.'
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: TSKgel SuperAWM-H
+    vendor: Tosoh
+    length_mm: 75
+    id_mm: 4.6
+    particle_um: null
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    elution: isocratic
+    isocratic:
+      A: 100
+  flow_mL_min: 0.7
+  temperature_C: 40
+  dwell_volume_mL: null
+  notes: ELSD in the second dimension. Intensity corrected for the non-linear ELSD response before calculating
+    the average composition.
+modulation:
+  type: heart_cut
+  loop_volume_uL: null
+  cycle_time_min: null
+  notes: Multi heart-cutting is stated for the 2D-HPLC work in general; the Agilent switching valve has
+    12 sample loops. Loop volume is not stated.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: null
+detection:
+- type: elsd
+  settings: Agilent 1290 Infinity II 2D-LC system
+results:
+  elution_order: null
+  observations: The average VAc content found is nearly constant over molar mass.
+pitfalls: null
+references:
+- key: kagawa2022characterization
+  locator: Section 3.2 and 4.2, Table 3 (second column), Fig. 9 (Ref. 22 in the paper).
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-03'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient
+  - dimensions.0.mode

@@ -1,0 +1,85 @@
+id: MTH-0403
+title: Composition gradient of poly(styrene-co-methyl acrylate) on silica, n-heptane to dichloromethane
+  with 4% methanol
+summary: Styrene-methyl acrylate copolymers of 12 to 83 percent styrene are separated by composition on
+  a silica cartridge column with a linear gradient from n-heptane to dichloromethane containing a few
+  percent methanol. Higher styrene content elutes earlier. Under the optimised conditions the molar mass
+  has little influence on retention, and the authors conclude that precipitation and adsorption both contribute.
+analytes:
+- polymer: poly-styrene-co-methyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Retention time rises as the styrene fraction falls; PMA homopolymer elutes last and polystyrene
+    first. Peak width grows below about 10 kg/mol.
+goals:
+- chemical_composition_distribution
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Chromspher silica
+    vendor: Chrompack
+    length_mm: 100
+    id_mm: 3
+    particle_um: 5
+    pore_A: null
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: n-heptane
+    - label: B
+      solvent: dichloromethane
+    additives:
+    - name: methanol
+      amount: 4% in dichloromethane
+      in: B
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 90
+        B: 10
+    - time_min: 18
+      percent:
+        A: 0
+        B: 100
+  flow_mL_min: 0.4
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The gradient runs linearly from 10 to 100 percent of the strong solvent in n-heptane over 0 to
+    18 min. Temperature is ambient in most figures, 30 C in Fig. 5 and was varied from 20 to 45 C in the
+    optimisation (Fig. 1); retention times depend on it, so no single value is entered. The 5 micrometre
+    particle size is read from the cartridge column description in the text, which gives the unit as "5-/~m".
+    The percentages are not stated as v/v or w/w. Other columns of 100 x 4 mm were run at 0.8 mL/min with
+    5% methanol in dichloromethane.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: uv
+  settings: 235 and 260 nm
+results:
+  elution_order: Polystyrene and styrene-rich copolymers elute first, then copolymers of decreasing styrene
+    content, poly(methyl acrylate) last.
+  observations: A mixture of six copolymers plus both homopolymers was separated. UV response at 235 nm
+    was not linear with composition, so quantitation was not possible for low-styrene copolymers.
+pitfalls: Retention depends on column temperature and on the methanol content of the strong solvent; the
+  methanol level must suit the most strongly adsorbing component. Low-styrene copolymers are poorly detected
+  by UV.
+references:
+- key: sparidans1990analysis
+  locator: Experimental, Gradient HPLC; Results and Discussion, Figs. 1, 2, 3 and 5.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.particle_um

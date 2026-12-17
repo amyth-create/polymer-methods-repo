@@ -1,0 +1,75 @@
+id: MTH-0154
+title: Polystyrene oligomers by TGIC on C18 silica, THF/methanol 5:95 with a temperature ramp of 0.77
+  degrees C per min from minus 5 to 95 degrees C
+summary: A mixture of PS 520 and PS 1700 is resolved into individual oligomers using a methanol-rich eluent
+  adjusted with a little THF. The temperature ramp is 100 degrees C over about 130 min.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol:
+  - 0.52
+  - 1.7
+  behaviour: All oligomeric species in both standards identified, confirming that their molar mass distributions
+    overlap.
+goals:
+- oligomer_separation
+mode: temperature_gradient
+dimensions:
+- mode: temperature_gradient
+  columns:
+  - stationary_phase: c18-silica
+    product: Nucleosil
+    vendor: Alltech
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: methanol
+    - label: B
+      solvent: tetrahydrofuran
+    elution: temperature_gradient
+    isocratic:
+      A: 95
+      B: 5
+  flow_mL_min: 0.5
+  temperature_C: null
+  temperature_program:
+  - time_min: 0
+    temperature_C: -5
+  - time_min: 129.87
+    temperature_C: 95
+  dwell_volume_mL: null
+  notes: End time computed by the extractor as 100 degrees C divided by the stated ramp speed 0.77 degrees
+    C/min (129.87 min). The ramp is assumed to start at injection; the paper does not say whether there
+    was an initial hold. The temperatures are jacket fluid temperatures.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: Mixture of PS 1 (Mp 520) and PS 4 (Mp 1700), dissolved in a small portion of the eluent;
+    50 µL sample loop; concentration not stated.
+detection:
+- type: uv
+  settings: 260 nm
+results:
+  elution_order: Individual oligomers in order of degree of polymerisation.
+  observations: Fine-resolution chromatogram identifying all oligomeric species of both standards.
+pitfalls: Adding acetonitrile instead of methanol would separate tacticity isomers of each oligomer and
+  complicate peak identification.
+references:
+- key: lee1999temperature
+  locator: Section 3, paragraph on Fig. 5; Fig. 5 caption; Table 1.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.temperature_program

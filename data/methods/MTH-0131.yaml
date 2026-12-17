@@ -1,0 +1,83 @@
+id: MTH-0131
+title: Polystyrene and PMMA by LC LCI on silica monoliths, toluene/methanol 85:15 eluent with a toluene/methanol
+  20:80 barrier
+summary: A broad polystyrene and a PMMA of similar molar mass are separated on a tandem of three silica
+  monoliths. A 100 uL pulse of toluene/methanol with 20 wt% toluene is injected just before the sample;
+  it holds back the PS and lets the PMMA break through. The PMMA elutes in exclusion mode ahead of the
+  PS.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Broad PS (Mw 180, Mn 67 kg/mol) is held behind the barrier, with some break-through of low
+    molar mass chains.
+- polymer: poly-methyl-methacrylate
+  molar_mass_range_kg_mol: null
+  behaviour: PMMA of 103 kg/mol passes the weaker barrier and elutes by exclusion, ahead of the PS.
+goals:
+- blend_separation
+mode: limiting_conditions
+dimensions:
+- mode: limiting_conditions
+  columns:
+  - stationary_phase: bare-silica
+    product: Chromolith Performance SI / Chromolith SI
+    vendor: Merck
+    length_mm: null
+    id_mm: null
+    particle_um: null
+    pore_A: null
+    count: 3
+  mobile_phase:
+    basis: w/w
+    components:
+    - label: A
+      solvent: toluene
+    - label: B
+      solvent: methanol
+    elution: isocratic
+    isocratic:
+      A: 85
+      B: 15
+  flow_mL_min: 1
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: 'Eluent is toluene/methanol with 85 wt% toluene; the 15 wt% methanol is the balance of a binary
+    mixture. Barrier: 100 uL of toluene/methanol containing 20 wt% toluene, injected first; the sample
+    valve followed within one second. The volumes are printed as mL in the cached text with the micro
+    sign lost. The caption gives flow rates of 1, 2 and 3 mL/min (Fig. 7 a to c); 1 mL/min is the paper''s
+    default. Only one of the monoliths is stated as 100 x 4.6 mm, so the column size is left empty. Fig.
+    8 uses a mixture of 0.1 g PS and 1 mg PMMA in 1 mL (PMMA as minor component) and did not reach baseline
+    separation.'
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 50
+  dissolution: 'Fig. 7: PS and PMMA at 1 mg/mL each. The sample solvent is not stated for these runs.'
+detection:
+- type: ri
+  settings: Erma ERC 7515A differential refractometer, or
+- type: elsd
+  settings: Eurosep DDL-21; the paper does not say which detector was used for these figures
+results:
+  elution_order: PMMA first (exclusion), then PS behind the barrier.
+  observations: Efficient separation of PS and PMMA of similar molar mass (Fig. 7). Four or five monoliths
+    would be needed for a high-speed baseline separation.
+pitfalls: Break-through of low molar mass PS and of very high molar mass PS through the barrier, and a
+  large mesopore size that limits use below about 50 kg/mol. Baseline separation of 1 percent PMMA from
+  99 percent PS was not reached.
+references:
+- key: berek2007liquid
+  locator: Section LC LCI, Figs. 6 to 8 and captions; Experimental Part for columns, temperature and injection
+    order.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - sample.injection_volume_uL
+  - dimensions.0.notes

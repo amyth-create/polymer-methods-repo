@@ -1,0 +1,86 @@
+id: MTH-0078
+title: Styrene-ethyl acrylate copolymers by precipitation-redissolution gradient, hexane to THF 70/30
+  to 35/65 on bare silica
+summary: Samples in THF are injected into a nonsolvent eluent rich in hexane, precipitate on the silica,
+  and are redissolved by a THF gradient; elution order follows ethyl acrylate content. This first gradient
+  was used with UV and ELSD detection.
+analytes:
+- polymer: polystyrene
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes first.
+- polymer: poly-styrene-co-ethyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes later with rising ethyl acrylate content.
+- polymer: poly-ethyl-acrylate
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes last.
+goals:
+- chemical_composition_distribution
+mode: gradient_precipitation
+dimensions:
+- mode: gradient_precipitation
+  columns:
+  - stationary_phase: bare-silica
+    product: Hibar LiChrosorb SI 60
+    vendor: Merck
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: null
+    count: 1
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: n-hexane
+    - label: B
+      solvent: tetrahydrofuran
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 70
+        B: 30
+    - time_min: 1
+      percent:
+        A: 60
+        B: 40
+    - time_min: 20
+      percent:
+        A: 35
+        B: 65
+  flow_mL_min: null
+  temperature_C: null
+  dwell_volume_mL: 5
+  notes: Gradient is written as 'to 60/40 in 1 min, and to 35/65 in 19 min' in the paper, read here as
+    cumulative times. Composition basis not stated. Flow rate and temperature not stated. Delay volume
+    about 5 cm3 for the silica column system.
+sample:
+  solvent: tetrahydrofuran
+  concentration_mg_mL: null
+  injection_volume_uL: 10
+  dissolution: Concentration is damaged in the OCR text (reads 0.1 and a garbled suffix, w/v).
+detection:
+- type: uv
+  settings: 230 nm, to see acrylate units; severe baseline drift from THF absorption, so ELSD was preferred.
+- type: elsd
+  settings: Cunow DDL21; nebulisation chamber 40 degrees C, photomultiplier gain 500 V.
+results:
+  elution_order: Polystyrene, then copolymers by increasing ethyl acrylate content, then poly(ethyl acrylate).
+  observations: Narrow copolymer peaks. All copolymers elute within about 10 minutes (Fig. 2). Small peak
+    near 2.6 min is hexane-soluble impurity not retained.
+pitfalls: UV baseline drifts with the THF gradient. Retention-time reproducibility 1 to 3 percent.
+references:
+- key: chiantore1999precipitation
+  locator: Experimental section, Results and Discussion, Figs. 1 and 2.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-11-19'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.mobile_phase.gradient

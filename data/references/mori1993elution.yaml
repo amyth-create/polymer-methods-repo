@@ -1,0 +1,17 @@
+id: mori1993elution
+type: journal_article
+title: Elution behaviour of styrene—acrylonitrile copolymers in high-performance liquid chromatography
+  with mixtures of chloroform and n-hexane as mobile phases
+authors:
+- Mori, S.
+- Naito, M.
+year: 1993
+container: Journal of Chromatography A
+volume: '655'
+pages: 185-190
+doi: 10.1016/0021-9673(93)83222-e
+url: null
+open_access: null
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0441, int-poly-styrene-co-acrylonitrile-001, int-poly-styrene-co-acrylonitrile-002. Not entered: Isocratic elution at intermediate compositions of the other copolymers (27, 20 and 15 % AN) was not staged one record per composition; the paper's cloud-point titrations are not column conditions. Curator: dropped a not-retained record for a pre-precipitation state that fits no regime of the vocabulary."
