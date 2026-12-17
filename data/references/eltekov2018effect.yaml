@@ -8,8 +8,8 @@ container: Сорбционные и хроматографические про
 volume: '18'
 pages: 810-815
 doi: 10.17308/sorpchrom.2018.18/608
-url: null
-open_access: null
+url: https://doi.org/10.17308/sorpchrom.2018.18/608
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives no records. Not entered: No analytical method: the paper studies adsorption and Kd for polystyrene and gives no complete column, eluent and temperature set for a separation. Kd values in methylethylketone on macroporous glass (Fig. 2) and on trimethylsilylated Silochrom (Table 2) were not entered as records because the authors name no regime for them. Temperatures 388 K converted to 114.85 C. The Silochrom pore size of 60 nm is given for the adsorbent in general. Curator: The record called the regime adsorption on the authors' sentence, but the distribution coefficients it reports fall with molar mass (1.2, 0.47, 0.34), which does not fit that regime. Dropped by the curator."

@@ -10,7 +10,7 @@ volume: '871'
 pages: 243-258
 doi: 10.1016/s0021-9673(99)00882-1
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0319, MTH-0320, MTH-0321. Not entered: The sudden transition gradient experiment (10 to 30 percent THF added after injection) is described only in words and is not staged; no behaviour record is made because the regime is not stated for a fixed eluent."

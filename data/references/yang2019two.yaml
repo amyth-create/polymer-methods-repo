@@ -17,7 +17,7 @@ volume: '42'
 pages: 2805-2815
 doi: 10.1002/jssc.201900283
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0305. Not entered: No behaviour records; the paper reports 2D elution of polymers but does not state a regime on a defined column and eluent."

@@ -12,7 +12,7 @@ volume: '33'
 pages: 3494-3500
 doi: 10.1002/jssc.201000486
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0459, MTH-0460, int-polystyrene-174, int-polyisoprene-019, int-polyisoprene-020, int-polystyrene-175. Not entered: The NMR detection could not be entered as a detector type because the vocabulary has no NMR term; it is described in the notes."

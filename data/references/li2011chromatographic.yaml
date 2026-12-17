@@ -13,7 +13,7 @@ volume: '52'
 pages: 40-45
 doi: 10.1016/j.polymer.2010.10.056
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0388. Not entered: No behaviour records, since regimes are not stated. Gradient times and percentages are shown only in Fig. 3."

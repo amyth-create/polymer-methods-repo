@@ -1,4 +1,4 @@
-"""Draw the repeat units of data/repeat_units.yaml as SVG files for the site.
+"""Draw the repeat units of data/repeat_units.yaml and the solvents as SVG files for the site.
 
 Usage:
   python scripts/build_structures.py [--check]
@@ -42,6 +42,35 @@ def draw(mol) -> str:
     return drawer.GetDrawingText()
 
 
+def solvents(check_only: bool, problems: list) -> int:
+    """Draw every solvent that has a SMILES into docs/assets/structures/solvents/."""
+    folder, count = OUT / "solvents", 0
+    if not check_only:
+        folder.mkdir(parents=True, exist_ok=True)
+    for sid, solvent in load_repo().solvents.items():
+        if not solvent.get("smiles"):
+            continue
+        mol = Chem.MolFromSmiles(solvent["smiles"])
+        if mol is None:
+            problems.append(f"solvent {sid}: the SMILES cannot be parsed")
+            continue
+        formula = CalcMolFormula(mol)
+        if solvent.get("formula") and formula != solvent["formula"]:
+            problems.append(f"solvent {sid}: formula in the table is {solvent['formula']}, the SMILES gives {formula}")
+        drawer = rdMolDraw2D.MolDraw2DSVG(160, 110)
+        drawer.drawOptions().padding = 0.14
+        rdMolDraw2D.PrepareAndDrawMolecule(drawer, mol)
+        drawer.FinishDrawing()
+        target = folder / f"{sid}.svg"
+        if check_only:
+            if not target.exists():
+                problems.append(f"solvent {sid}: no drawing on disk")
+        else:
+            target.write_text(drawer.GetDrawingText(), encoding="utf-8", newline="\n")
+        count += 1
+    return count
+
+
 def main() -> None:
     check_only = "--check" in sys.argv
     units = load_repo().repeat_units
@@ -66,8 +95,9 @@ def main() -> None:
             if not target.exists():
                 problems.append(f"{uid}: no drawing on disk")
         elif not target.exists() or target.read_text(encoding="utf-8") != svg:
-            target.write_text(svg, encoding="utf-8")
+            target.write_text(svg, encoding="utf-8", newline="\n")
             written += 1
+    drawn_solvents = solvents(check_only, problems)
     if not check_only:
         for stale in sorted(OUT.glob("*.svg")):
             if stale.stem not in units:
@@ -75,7 +105,8 @@ def main() -> None:
                 print(f"removed {stale.relative_to(ROOT)}")
     for problem in problems:
         print("ERROR", problem)
-    print(f"{len(units)} repeat units, {written} drawings written, {len(problems)} problem(s)")
+    print(f"{len(units)} repeat units and {drawn_solvents} solvents, {written} repeat-unit drawings written, "
+          f"{len(problems)} problem(s)")
     sys.exit(1 if problems else 0)
 
 

@@ -12,7 +12,7 @@ volume: '216'
 pages: 2179-2189
 doi: 10.1002/macp.201500303
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0351, MTH-0352, int-isotactic-polypropylene-009, int-isotactic-polypropylene-010, int-isotactic-polypropylene-011, int-isotactic-polypropylene-012, int-syndiotactic-polypropylene-007, int-isotactic-polypropylene-013, int-isotactic-polypropylene-014, int-poly-ethylene-co-propylene-011. Not entered: The high-temperature 2D-LC (LCCC x SEC) method for the model hiPP is not staged: the gradient program in Table 2 is garbled in the cached text and the second-dimension eluent is not named. The temperature dependence of the iPP critical composition (140 to 180 C) is only in Fig. 6."

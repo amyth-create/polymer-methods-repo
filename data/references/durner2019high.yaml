@@ -12,7 +12,7 @@ volume: '1587'
 pages: 88-100
 doi: 10.1016/j.chroma.2018.11.075
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0207. Not entered: The saw tooth gradient itself (PVC, PS, PMMA, PDMS, PPG on C18 and HILIC columns) has no complete gradient table in the main text (generated in supplementary file S1), and no polymer regime is stated, so no records or further methods were staged."

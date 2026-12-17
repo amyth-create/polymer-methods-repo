@@ -12,7 +12,7 @@ volume: '986'
 pages: 191-198
 doi: 10.1016/s0021-9673(02)01953-2
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0363, int-poly-ethylene-oxide-089. Not entered: The PEO 2300 oligomer separations in acetonitrile/water 35:65 on C18 and 90:10 on amino silica at several temperatures were not staged as records because no regime is named; the amino-phase compensation temperature (about 288 K) is an extrapolation, not an observed critical point."

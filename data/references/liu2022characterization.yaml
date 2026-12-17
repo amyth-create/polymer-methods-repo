@@ -17,8 +17,8 @@ container: Journal of Pharmaceutical Sciences
 volume: '111'
 pages: 323-334
 doi: 10.1016/j.xphs.2021.08.017
-url: null
-open_access: null
+url: https://doi.org/10.1016/j.xphs.2021.08.017
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0504. Not entered: No behaviour records, since the paper never runs isocratic experiments. The C4 column comparison has no stated conditions. Degradation and SPE sample preparation are outside scope."

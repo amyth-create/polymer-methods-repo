@@ -30,7 +30,7 @@ Goal: the tables every later record depends on are complete and cited.
 - [ ] Polymer list of the 50 most common homopolymers with identity and class, and solubility
       entries each cited.
 - [ ] Decide how to represent copolymers: composition range, comonomer entries, tacticity.
-- [ ] Choose licence and publish the repository.
+- [x] Choose licence and publish the repository. CC BY 4.0, public on GitHub since 17 December 2026.
 
 ## Phase 2. Mining wave 1: compilations and monographs
 
@@ -77,7 +77,7 @@ Goal: a first sourced critical point and gradient system for every common polyme
 
 ## Decisions to take early
 
-1. Licence for data and code.
+1. Licence for data and code. Decided on 17 December 2026: CC BY 4.0 for the whole repository.
 2. Who reviews. A draft only becomes useful once a second person has checked it.
 3. How to get full texts. Most sources are behind a paywall, and abstracts rarely give
    column, gradient and detection details.

@@ -12,7 +12,7 @@ volume: '191'
 pages: 415-428
 doi: 10.1002/macp.1990.021910216
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0386, MTH-0387. Not entered: No behaviour records, since regimes are described only within gradient runs. Sample concentration and injection entered for the SEC dimension (2 g/L, 0.2 mL) are the stated fractionation values."

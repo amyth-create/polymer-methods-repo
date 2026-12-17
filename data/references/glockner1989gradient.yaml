@@ -11,7 +11,7 @@ volume: '38'
 pages: 1761-1774
 doi: 10.1002/app.1989.070380914
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0416, MTH-0417, MTH-0418. Not entered: Gradient no. 3 (isooctane with 2 % methanol, Fig. 2 curve) and the SEC fraction runs (Fig. 5) are not staged."

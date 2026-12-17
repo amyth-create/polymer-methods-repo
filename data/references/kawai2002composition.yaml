@@ -12,8 +12,8 @@ container: NIPPON GOMU KYOKAISHI
 volume: '75'
 pages: 465-468
 doi: 10.2324/gomu.75.465
-url: null
-open_access: null
+url: https://doi.org/10.2324/gomu.75.465
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0527, MTH-0528. Not entered: Table 1 (sample compositions and molar masses), Table 2 (experimental conditions) and Table 3 (resolutions) are images and are not in the cached text, so injection volume, sample concentration and the numbers for the other good solvents (chloroform, dichloromethane, THF, ethyl acetate) are missing. No behaviour records, since no isocratic regime is stated."

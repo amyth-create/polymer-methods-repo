@@ -9,7 +9,7 @@ volume: null
 pages: null
 doi: 10.1007/978-3-642-75799-0
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: not_started
 notes: Gradient systems for copolymers, with solvent and non-solvent pairs.

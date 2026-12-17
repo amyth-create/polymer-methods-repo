@@ -12,7 +12,7 @@ volume: '231'
 pages: '124131'
 doi: 10.1016/j.polymer.2021.124131
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0032, MTH-0033. Not entered: No behaviour records were entered. The critical compositions the paper names (1-decanol/TCB 47/53 v/v for polyethylene and 2-ethyl-1-hexanol/TCB 83/17 v/v for isotactic polypropylene, both at 160 C) and the statements that isotactic polypropylene is unretained from all 1-decanol/TCB mixtures and fully retained from 2-ethyl-1-hexanol are quoted from two earlier papers, not measured here. The statement that the polymers are adsorbed at 80 C in the two near-critical eluents was not turned into records either, because the hold at 80 C ran at 0.02 mL/min, the lowest molar mass samples elute right at the start of heating, and the paper does not say how each polymer would elute isocratically at 80 C. Elution volumes and elution temperatures of the individual samples are only in Figs. 3 to 7."

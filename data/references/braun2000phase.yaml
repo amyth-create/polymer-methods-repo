@@ -13,7 +13,7 @@ volume: '201'
 pages: 1048-1057
 doi: 10.1002/1521-3935(20000601)201:10<1048::aid-macp1048>3.0.co;2-#
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0407, MTH-0408. Not entered: The later pages on glass transition and composition-distribution calculations were not used."

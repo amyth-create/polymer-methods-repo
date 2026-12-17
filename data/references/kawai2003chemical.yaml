@@ -13,7 +13,7 @@ volume: '991'
 pages: 197-203
 doi: 10.1016/s0021-9673(03)00243-7
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0414, MTH-0415. Not entered: The hexane/chloroform comparison (Fig. 4) and the temperature series (Figs. 6 and 7) are described in the notes only."

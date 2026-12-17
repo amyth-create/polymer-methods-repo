@@ -12,7 +12,7 @@ volume: '679'
 pages: 105-114
 doi: 10.1016/0021-9673(94)80316-1
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0389, int-polystyrene-164. Not entered: Isocratic retention times (Tables 3 and 4) were not turned into per-composition records because the regime is not stated for them. Table 1 (column data) is garbled. Curator: dropped an adsorption record at 58:42 that the paper implies through capacity factors but does not state."

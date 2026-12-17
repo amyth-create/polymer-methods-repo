@@ -16,8 +16,8 @@ container: Journal of Chromatography A
 volume: '1569'
 pages: 128-138
 doi: 10.1016/j.chroma.2018.07.054
-url: null
-open_access: null
+url: https://doi.org/10.1016/j.chroma.2018.07.054
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0208, MTH-0209, MTH-0210. Not entered: The one-dimensional HILIC and RPLC development methods (Table 1) and the LC-MS/MS conditions are not staged. No behaviour records: retention is described in gradients only, and \"pseudocritical conditions\" for the COE second dimension is a gradient observation, not an isocratic composition."

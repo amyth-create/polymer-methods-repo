@@ -12,8 +12,8 @@ container: Journal of Chromatography A
 volume: '1653'
 pages: '462429'
 doi: 10.1016/j.chroma.2021.462429
-url: null
-open_access: null
+url: https://doi.org/10.1016/j.chroma.2021.462429
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0501. Not entered: The RPLC x SEC separations of Styrolux 693D and of polystyrene standards are not staged: the first-dimension gradient is given only as a slope (0.09 and 0.25 %/min \"in most cases\") with no start, end or flow rate, and the second-dimension eluent is not named. No isocratic regime is stated, so no behaviour records."

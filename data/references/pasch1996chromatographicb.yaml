@@ -11,7 +11,7 @@ volume: '197'
 pages: 2691-2701
 doi: 10.1002/macp.1996.021970908
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0051, int-poly-methyl-methacrylate-036, int-poly-methyl-methacrylate-037, int-poly-n-butyl-methacrylate-006, int-poly-tert-butyl-methacrylate-011, int-poly-ethyl-methacrylate-001, int-poly-decyl-methacrylate-006. Not entered: Table 3 (PtBMA/PMMA blend molar masses) and Table 1 compositions are garbled in the cached text and Mark-Houwink exponents of Table 4 cannot be reliably assigned, so none were entered. Flow rate and temperature are not stated."

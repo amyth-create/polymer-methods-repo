@@ -53,6 +53,14 @@ Every record names its source and carries a **curation status**. `draft` means n
 checked it line by line against the source. `reviewed` means a second person has. `replicated`
 means a contributor reproduced it in the laboratory. See the [vocabulary](reference/vocabulary.md).
 
+## Licence
+
+The library is licensed under the [Creative Commons Attribution 4.0 International
+licence](https://creativecommons.org/licenses/by/4.0/). You may copy, change and redistribute it,
+also commercially, if you give credit: *Polymer HPLC Methods Library,
+<https://github.com/amyth-create/polymer-methods-repo>, CC BY 4.0*. When you use a value, cite
+the original publication named on the entry as well.
+
 ## Inspiration
 
 This library is modelled on the **Wiki of Open Polymer Data**, an open reference for polymer

@@ -13,7 +13,7 @@ volume: '200'
 pages: 949-954
 doi: 10.1002/(sici)1521-3935(19990501)200:5<949::aid-macp949>3.0.co;2-1
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0453, int-polystyrene-170, int-poly-ethyl-acrylate-002. Not entered: Peak retention times against composition (Fig. 4 calibration) and the cloud point data are shown only in figures and are not entered. No regime is stated for the copolymers themselves."

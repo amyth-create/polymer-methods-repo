@@ -10,7 +10,7 @@ volume: '237'
 pages: 18-27
 doi: 10.1002/masy.200650503
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0448, int-poly-propylene-oxide-012, int-poly-ethylene-oxide-095, int-poly-ethylene-oxide-096, int-poly-ethylene-oxide-097, int-poly-ethylene-oxide-098, int-poly-propylene-oxide-013. Not entered: The first and second critical points of PEG on Novapak in acetone-water (given only as about 25 to 30 and about 90 wt-% acetone) and the Fig. 6 and Fig. 8 chromatogram details are not entered as separate records or methods."

@@ -14,8 +14,8 @@ container: Analytical and Bioanalytical Chemistry
 volume: '413'
 pages: 1091-1098
 doi: 10.1007/s00216-020-03071-z
-url: null
-open_access: null
+url: https://doi.org/10.1007/s00216-020-03071-z
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0497. Not entered: The paper's focus is quantification of PA 6 in polyolefins by LC-MS; no behaviour records are possible because it states no isocratic regime. The MRM and calibration data were not entered."

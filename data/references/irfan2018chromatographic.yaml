@@ -13,7 +13,7 @@ volume: '41'
 pages: 3352-3359
 doi: 10.1002/jssc.201800465
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0238, MTH-0239, int-poly-caprolactone-005, int-poly-caprolactone-006, int-poly-caprolactone-007, int-poly-ethylene-oxide-055, int-poly-ethylene-oxide-056, int-poly-ethylene-oxide-057, int-poly-ethylene-oxide-058. Not entered: Flow rates, sample preparation and vendors are only in the Supporting Information, which is not available."

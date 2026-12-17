@@ -11,7 +11,7 @@ volume: '216'
 pages: 38-48
 doi: 10.1002/macp.201400367
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0346, MTH-0347. Not entered: No behaviour records: the paper describes adsorption on cooling and desorption on heating but states no isocratic regime. Chloronaphthalene profiles, the CEF comparison and the 60:40 solvent mixture are mentioned only in notes. Heating-ramp end temperatures are not given for the main figures."

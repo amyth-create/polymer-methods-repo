@@ -9,7 +9,7 @@ volume: '1335'
 pages: 62-79
 doi: 10.1016/j.chroma.2013.12.010
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: background_only
 notes: null

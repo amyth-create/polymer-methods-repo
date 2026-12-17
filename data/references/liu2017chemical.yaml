@@ -13,7 +13,7 @@ volume: '1522'
 pages: 23-29
 doi: 10.1016/j.chroma.2017.09.042
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0119, MTH-0120, int-polyethylene-010, int-poly-ethylene-co-propylene-007. Not entered: No record for isotactic PP, whose chains are partly unretained and partly retained from 1-decanol without a stated regime. Retention volumes of individual TREF fractions (Fig. 4, Fig. 5) are partly given in the text only for some fractions."

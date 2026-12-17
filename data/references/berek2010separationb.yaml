@@ -10,7 +10,7 @@ volume: '51'
 pages: 587-596
 doi: 10.1016/j.polymer.2009.11.068
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0125, MTH-0126, MTH-0127, int-polystyrene-051, int-poly-methyl-methacrylate-056, int-polystyrene-block-poly-methyl-methacrylate-002, int-polystyrene-052, int-polyisoprene-003, int-polystyrene-block-polyisoprene-002, int-polystyrene-053, int-polyisoprene-004, int-polystyrene-block-polyisoprene-003, int-polystyrene-054, int-polyisoprene-005, int-polystyrene-block-polyisoprene-004. Not entered: Other pore-size and purity experiments (Develosil, Silpearl, Biospher, Separon SGX, SG-7, SG-10, Kromasil 100 with 16 and 25 um particles) differ from the three entered methods only in column or barrier; not entered separately. Retention volumes and peak positions are only in figures. Neat THF size exclusion calibrations with PS standards (Figs. 2 and 3) are plain SEC and not recorded."

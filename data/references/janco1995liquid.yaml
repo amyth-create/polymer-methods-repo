@@ -13,7 +13,7 @@ volume: '55'
 pages: 393-397
 doi: 10.1002/app.1995.070550303
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0184, int-polystyrene-079. Not entered: Toluene-eluent statements for PS in other columns are not entered. Table I gives molar mass averages of a broad PS, not interaction behaviour. No temperature number is given, only ambient."

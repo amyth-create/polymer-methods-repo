@@ -12,7 +12,7 @@ volume: '1130'
 pages: 43-53
 doi: 10.1016/j.chroma.2006.07.050
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0349, MTH-0350, int-poly-vinyl-acetate-008, int-poly-ethylene-oxide-083, int-poly-vinyl-acetate-009, int-poly-ethylene-oxide-084, int-poly-vinyl-acetate-010, int-poly-ethylene-oxide-085. Not entered: Second-dimension loop volumes are garbled in the cached text. Modulation type is not stated (no comprehensive or heart-cut wording), so it is left null. NMR fraction compositions (Table 4) are not chromatographic conditions."

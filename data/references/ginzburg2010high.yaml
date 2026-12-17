@@ -12,7 +12,7 @@ volume: '1217'
 pages: 6867-6874
 doi: 10.1016/j.chroma.2010.08.045
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0343, int-polystyrene-160. Not entered: The gradient profile of the HPLC dimension and the TREF x SEC conditions are not given in the text. Curator: dropped a full-retention record that rests on a statement recalling earlier work."

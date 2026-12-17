@@ -13,7 +13,7 @@ volume: '204'
 pages: 141-151
 doi: 10.1016/s0927-7757(02)00007-9
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives no records. Not entered: The paper is a thermodynamic study of discrete ethoxylated surfactants plus a polydisperse series, with no polymer elution regime or separation method stated, so nothing was entered."

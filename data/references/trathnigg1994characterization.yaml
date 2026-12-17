@@ -15,7 +15,7 @@ volume: '665'
 pages: 47-53
 doi: 10.1016/0021-9673(94)87030-6
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0015, int-poly-ethylene-oxide-004. Not entered: Fig. 1 plots the elution volumes of poly(ethylene glycol)s in other methanol and water mixtures (30:70 and 55:45 are legible in the legend), but the text states no regime for them, so no records were made. The response factors and the quantification equations were skipped. The size exclusion step is described in more detail in Part I of the series, which was not read."

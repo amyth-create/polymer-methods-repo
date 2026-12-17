@@ -13,7 +13,7 @@ volume: '731'
 pages: 161-169
 doi: 10.1016/0021-9673(95)01221-4
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0405, MTH-0406. Not entered: Gradient programmes for the other Synperonic products (NP6, NP10 to NP40 and the NP6+NP15 mixture) are in Table 1 but are not staged as separate methods."

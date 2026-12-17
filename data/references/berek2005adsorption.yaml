@@ -10,7 +10,7 @@ volume: '206'
 pages: 1915-1927
 doi: 10.1002/macp.200500234
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives int-polystyrene-136, int-polystyrene-137, int-polystyrene-138. Not entered: The paper is a mechanistic study of polystyrene retention on alkane-bonded silica. Near-critical THF/DMF (about 20 wt.-% THF), THF/water and toluene/methanol behaviour is described only qualitatively or as plots without a stated regime at a single composition, and size exclusion runs in single solvents are not recorded, so no further records or methods were entered."

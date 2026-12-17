@@ -10,8 +10,8 @@ container: European Polymer Journal
 volume: '49'
 pages: 2769-2784
 doi: 10.1016/j.eurpolymj.2013.06.021
-url: null
-open_access: null
+url: https://durham-repository.worktribe.com/output/1474724
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0073. Not entered: No behaviour records: no regime at a fixed temperature is stated. SEC conditions (THF, 1.0 mL/min, 35 degrees C, PLgel mixed C) are not entered."

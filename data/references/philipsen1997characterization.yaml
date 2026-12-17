@@ -12,7 +12,7 @@ volume: '775'
 pages: 157-177
 doi: 10.1016/s0021-9673(97)00208-2
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0109, MTH-0110, int-poly-butylene-dodecanedioate-001. Not entered: No isocratic or critical-condition behaviour is given. The retention in the gradient runs on the CN and bare silica columns is shown only in Fig. 4, and the effect-size values in Table 2 (% solvent at peak end) are gradient peak ends, not regimes, so no further records were made. The 30:70 precipitation record rests on an off-line precipitation at room temperature plus the column explanation; the curator should confirm it is acceptable as a precipitation regime."

@@ -14,8 +14,8 @@ container: Analytical Chemistry
 volume: '94'
 pages: 5599-5607
 doi: 10.1021/acs.analchem.1c05336
-url: null
-open_access: null
+url: https://doi.org/10.1021/acs.analchem.1c05336
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0505. Not entered: No behaviour records, since no isocratic regime is stated. The mass remainder analysis and series assignments are data processing and not entered."

@@ -9,8 +9,8 @@ container: Journal of Separation Science
 volume: '32'
 pages: 1390-1400
 doi: 10.1002/jssc.200900014
-url: null
-open_access: null
+url: https://doi.org/10.1002/jssc.200900014
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0365, int-poly-ethylene-oxide-090, int-poly-ethylene-oxide-block-poly-caprolactone-003. Not entered: The critical point of caprolactone in THF/water 80:20 is cited from an earlier communication and not staged. Gradient LEAC conditions are ambiguous and not staged."

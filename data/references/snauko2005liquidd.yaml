@@ -10,7 +10,7 @@ volume: '206'
 pages: 938-944
 doi: 10.1002/macp.200400484
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0129, int-polystyrene-058, int-polystyrene-059. Not entered: PMMA behaviour on bare silica in toluene (complete retention) and in THF (weak adsorption) is stated only with reference to earlier work, so it is not entered. The temperature series (10 to 50 C, Fig. 4), sample volume and concentration series (Figs. 2 and 3) and the MALS molar mass table (Table 2) are results of the barrier method on PMMA and not separate behaviour records. Fig. 5 does not state concentration or injection volume; the general values (1 mg/mL, 50 uL) are used and flagged. Retention volumes are in figures only."

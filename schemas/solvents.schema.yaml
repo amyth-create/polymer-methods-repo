@@ -17,6 +17,14 @@ properties:
         name: {type: string}
         abbreviations: {type: array, items: {type: string}}
         cas: {type: ["string", "null"], pattern: "^[0-9]{2,7}-[0-9]{2}-[0-9]$", description: "Null until taken from a checked source."}
+        pubchem_cid: {type: ["integer", "null"], description: "PubChem compound id the identity fields were read from."}
+        formula: {type: ["string", "null"]}
+        molar_mass_g_mol: {type: ["number", "null"]}
+        smiles: {type: ["string", "null"]}
+        inchikey: {type: ["string", "null"], pattern: "^[A-Z]{14}-[A-Z]{10}-[A-Z]$"}
+        xlogp:
+          description: XLogP3, an octanol-water partition coefficient computed by PubChem. A rough measure of polarity, not a measured value.
+          type: ["number", "null"]
         hansen:
           type: ["object", "null"]
           additionalProperties: false

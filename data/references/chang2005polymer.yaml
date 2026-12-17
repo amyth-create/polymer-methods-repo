@@ -9,7 +9,7 @@ volume: '43'
 pages: 1591-1607
 doi: 10.1002/polb.20440
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: not_started
 notes: Entry point for temperature gradient interaction chromatography.

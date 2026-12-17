@@ -12,7 +12,7 @@ volume: '635'
 pages: 89-101
 doi: 10.1016/0021-9673(93)83118-c
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives no records. Not entered: The gradient programmes are given only in Table I, whose cached text is garbled (time and percentage values run together), so no gradient steps could be read with certainty and no gradient method was staged. The text states no elution regime (exclusion, critical, adsorption) for any polymer on a column; it reports only incomplete elution of high-molar-mass polybutylene glycol from C18 with acetonitrile, which is not a regime record."

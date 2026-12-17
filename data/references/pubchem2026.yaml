@@ -1,0 +1,20 @@
+id: pubchem2026
+type: dataset
+title: PubChem
+authors:
+- National Center for Biotechnology Information
+year: 2026
+container: U.S. National Library of Medicine
+volume: null
+pages: null
+doi: null
+url: https://pubchem.ncbi.nlm.nih.gov
+open_access: true
+doi_verified: false
+mining_status: background_only
+notes: >-
+  Public chemical database, read through its programming interface in December 2026. Source of
+  the identity of the solvents (compound id, CAS number where it was missing, formula, molar
+  mass, SMILES, InChIKey) and of the computed XLogP3 values in data/solvents.yaml, each cited with
+  its compound id. Also the source of the formulas against which the repeat units in
+  data/repeat_units.yaml were checked. No behaviour record or method comes from it.

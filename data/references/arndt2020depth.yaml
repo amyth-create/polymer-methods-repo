@@ -14,7 +14,7 @@ volume: '1621'
 pages: '461081'
 doi: 10.1016/j.chroma.2020.461081
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0189, MTH-0190. Not entered: No behaviour records were staged because the paper does not state a regime for any single polymer, stationary phase and eluent. The bulk-sample 1H NMR and ATR-FTIR work is outside scope."

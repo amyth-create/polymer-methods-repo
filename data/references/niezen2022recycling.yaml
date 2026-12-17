@@ -15,8 +15,8 @@ container: Journal of Chromatography A
 volume: '1679'
 pages: '463386'
 doi: 10.1016/j.chroma.2022.463386
-url: null
-open_access: null
+url: https://doi.org/10.1016/j.chroma.2022.463386
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0195, MTH-0196, MTH-0197, MTH-0198. Not entered: No behaviour records were staged. The paper gives no single critical composition with a column for a polymer (phi_crit values for PMMA, PBMA and MB5 are used without the column named), and on bare silica it reports only that no critical conditions were observed in THF/ACN gradients, so no regime record was made. The 4000 A C18 and bare-silica PS runs (0-100 percent THF, Fig. 3C) and the first Fig. 2 gradient-deformation tests were not staged as separate methods."

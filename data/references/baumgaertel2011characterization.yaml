@@ -17,7 +17,7 @@ volume: '1218'
 pages: 8370-8378
 doi: 10.1016/j.chroma.2011.09.044
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0264, MTH-0265, int-poly-2-ethyl-2-oxazoline-001, int-poly-2-ethyl-2-oxazoline-002, int-poly-2-ethyl-2-oxazoline-003. Not entered: Fig. 5(B) flow-rate comparison and recoveries are only in figures or supporting information; SEC dimension particle size etc. are as stated, loop transfer mode not named so modulation is left null. Curator: dropped an insolubility record that rests on the authors' reasoning, not on an experiment."

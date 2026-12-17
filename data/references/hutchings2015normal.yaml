@@ -12,8 +12,8 @@ container: European Polymer Journal
 volume: '73'
 pages: 105-115
 doi: 10.1016/j.eurpolymj.2015.10.010
-url: null
-open_access: null
+url: https://durham-repository.worktribe.com/output/1396213
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0156, MTH-0157, MTH-0158, int-polystyrene-066, int-polybutadiene-004, int-polybutadiene-005. Not entered: The 38 degree retention of PBd140-OH and the polystyrene run at 10 degrees are not entered (supporting figure, no stated regime). The PS gradient attempt and the starting temperature of the TGIC runs are not given in the text."

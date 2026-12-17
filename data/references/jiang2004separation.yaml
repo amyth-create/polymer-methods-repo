@@ -14,7 +14,7 @@ volume: '1055'
 pages: 123-133
 doi: 10.1016/j.chroma.2004.08.136
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0240, MTH-0241, int-poly-n-butyl-acrylate-003, int-poly-n-butyl-acrylate-004, int-poly-n-butyl-acrylate-005, int-poly-n-butyl-acrylate-006, int-poly-n-butyl-acrylate-007, int-poly-n-butyl-acrylate-008, int-poly-n-butyl-acrylate-009. Not entered: Table 3 and Table 4 give near-critical compositions at 25, 40 and 50 C and other acid levels, and formic acid variants; the cached table text is run together, so only values restated in the running text were entered."

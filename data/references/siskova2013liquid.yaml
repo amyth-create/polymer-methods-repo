@@ -13,7 +13,7 @@ volume: '36'
 pages: 2979-2985
 doi: 10.1002/jssc.201300545
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives int-poly-methyl-methacrylate-090, int-poly-methyl-methacrylate-091. Not entered: The online LC CC x SEC recovery procedure is not staged as a method because flow rate (printed garbled) and detector settings for a reusable separation are incomplete; a polystyrene check at THF/toluene 49:51 w/w is mentioned without column or temperature of its own."

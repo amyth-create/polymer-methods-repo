@@ -12,7 +12,7 @@ volume: '264'
 pages: 339-356
 doi: 10.1016/s0021-9673(01)95042-3
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0310, MTH-0311, MTH-0312. Not entered: No behaviour records were entered, because the paper reports oligomer isomer resolution and not an exclusion, critical or adsorption regime. The other solvents of Table III, the C8, phenyl and fluorinated phases and the temperature study are not staged as methods."

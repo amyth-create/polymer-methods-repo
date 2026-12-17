@@ -13,8 +13,8 @@ container: Analytical Chemistry
 volume: '97'
 pages: 983-993
 doi: 10.1021/acs.analchem.4c05957
-url: null
-open_access: null
+url: https://hal.science/hal-05357272
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0513, int-polystyrene-177, int-poly-methyl-methacrylate-100. Not entered: Gradients 1 to 3 are not staged as separate methods (development steps). No record for the PMMA adsorption threshold (41 wt % THF), which is quoted from earlier work, and none for the gradient elution zones, since the regimes are not stated under isocratic conditions."

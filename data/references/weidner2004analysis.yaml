@@ -14,7 +14,7 @@ volume: '238'
 pages: 235-244
 doi: 10.1016/j.ijms.2004.08.013
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives no records. Not entered: The paper names HFIP with added polar and non-polar solvents on RP-18 polymer or Bondagel columns at 0.5 mL/min, but gives no eluent composition, temperature or column dimensions, and says the critical conditions were taken from polyamide 6; series B and I are described as eluting near critical conditions, so no record or method can be entered without inventing values."

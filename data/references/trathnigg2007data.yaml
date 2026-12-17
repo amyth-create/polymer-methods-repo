@@ -12,7 +12,7 @@ volume: '604'
 pages: 39-44
 doi: 10.1016/j.aca.2007.06.043
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives int-poly-propylene-oxide-010, int-poly-ethylene-oxide-091, int-poly-propylene-oxide-011. Not entered: Interaction-parameter data for PEG, PPG and fatty alcohols on the other columns (Novapak, Spherisorb, Nucleosil 4000, Jordi Gel DVB) are given only in figures, not as stated compositions with regimes, and the paper describes a prediction approach rather than a separation method."

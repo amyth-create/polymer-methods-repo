@@ -10,7 +10,7 @@ volume: '966'
 pages: 25-40
 doi: 10.1016/s0021-9673(02)00705-7
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0018, MTH-0019, MTH-0020, MTH-0021, MTH-0022, MTH-0023, int-polystyrene-010, int-polystyrene-011, int-polystyrene-012, int-polystyrene-013, int-polystyrene-014, int-poly-methyl-methacrylate-024. Not entered: The critical compositions of the other polymers (the poly(alkyl methacrylate)s and poly(alkyl acrylate)s, the styrene-butadiene copolymers) are not given as numbers, only as eluent composition traces in Figs. 8, 11, 12 and 14 to 16. The isocratic calibration curves of polystyrene at tetrahydrofuran fractions of 0.8, 0.7 and 0.5 (Fig. 4) have no regime stated in the text. Standards were also run in pure tetrahydrofuran on the C8 and silica columns to measure exclusion and pore volumes, but the paper does not describe those runs. The theory sections were skipped."

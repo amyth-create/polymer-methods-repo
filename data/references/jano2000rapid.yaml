@@ -15,7 +15,7 @@ volume: '38'
 pages: 2767-2778
 doi: 10.1002/1099-0518(20000801)38:15<2767::aid-pola170>3.0.co;2-b
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0143, MTH-0144, MTH-0145, MTH-0146, MTH-0147, MTH-0148. Not entered: No behaviour records: the paper describes precipitation and redissolution in general terms and gives cloud points only in Fig. 5 (a plot), so no polymer, eluent and temperature combination has a stated regime in the text. Fig. 11(b) and (c) polybutadiene variants and the PS runs of Fig. 8 (sample load study, 5 min nonlinear gradient with 2.5 to 50 mg/mL) are not staged separately. Column temperature is not stated for any HPLC run. Note that the task described this paper as a barrier method; the cached text is a precipitation/redissolution gradient paper and matches the manifest title."

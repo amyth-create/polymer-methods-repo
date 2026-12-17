@@ -71,7 +71,7 @@ def check_percent_sum(values, where: str) -> None:
 
 
 SOLVENT_PROPERTIES = ["hansen", "boiling_point_C",
-                      "viscosity_mPas_25C", "refractive_index_20C", "uv_cutoff_nm"]
+                      "viscosity_mPas_25C", "refractive_index_20C", "uv_cutoff_nm", "pubchem_cid", "formula", "molar_mass_g_mol", "smiles", "inchikey", "xlogp"]
 
 
 def incomplete(record: dict, where: str, message: str) -> None:

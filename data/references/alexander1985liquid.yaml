@@ -11,7 +11,7 @@ volume: '318'
 pages: 289-298
 doi: 10.1016/s0021-9673(01)90689-2
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0431, int-oligoethylene-glycol-nonylphenyl-ether-001. Not entered: The C18 silica columns (carbon loads 3.09, 15.49 and 22.72 percent) with acetonitrile-water and sodium iodide are described in the paper but no regime is stated for them, so no records were entered. Curator: dropped an adsorption record in methanol that the paper supports only by calling the separations similar to those in acetonitrile."

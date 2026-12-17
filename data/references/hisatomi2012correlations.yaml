@@ -14,8 +14,8 @@ container: Mass Spectrometry
 volume: '1'
 pages: A0012-A0012
 doi: 10.5702/massspectrometry.a0012
-url: null
-open_access: null
+url: https://doi.org/10.5702/massspectrometry.a0012
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0532. Not entered: No behaviour records, because the separation is a gradient. Retention times of the 26 samples (Table 1) are not entered."

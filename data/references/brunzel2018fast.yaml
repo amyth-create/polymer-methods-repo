@@ -13,8 +13,8 @@ container: Polymers
 volume: '10'
 pages: '1395'
 doi: 10.3390/polym10121395
-url: null
-open_access: null
+url: http://dx.doi.org/10.3390/polym10121395
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0530, int-poly-ethylene-oxide-104, int-poly-ethylene-oxide-105, int-poly-ethylene-oxide-106. Not entered: Chromatographic details (temperature, injection volume, ELSD settings, gradient programme of Fig. S3) are in the Supporting Information, which is not in the cached text. No gradient method staged for that reason. Curator: The critical record at acetonitrile/water 42/58 was the reader's reading: the authors say the PEGs elute at similar times there but do not call it a critical point. Dropped by the curator."

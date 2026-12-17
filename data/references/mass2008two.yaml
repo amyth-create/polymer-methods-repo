@@ -12,7 +12,7 @@ volume: '209'
 pages: 2026-2039
 doi: 10.1002/macp.200800255
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0337, MTH-0338, int-polystyrene-158, int-polyisoprene-008, int-polyisoprene-009, int-polystyrene-159. Not entered: Temperature, 2D flow rates and sample concentration are not stated. SEC solvent peaks and the NMR microstructure analysis were not entered."

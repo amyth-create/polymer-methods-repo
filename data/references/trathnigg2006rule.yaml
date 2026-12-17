@@ -12,7 +12,7 @@ volume: '1128'
 pages: 39-44
 doi: 10.1016/j.chroma.2006.06.027
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0112, int-poly-ethylene-oxide-040, int-poly-ethylene-oxide-041, int-poly-ethylene-oxide-042, int-poly-ethylene-oxide-043. Not entered: Theoretical calculations (Figs. 1 to 4) were skipped as theory. Elution volumes, interaction parameters and pore surfaces for the four columns are only in the figures (Figs. 5 to 10). Sample concentration is not stated."

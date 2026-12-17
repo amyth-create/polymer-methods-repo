@@ -18,7 +18,7 @@ volume: '1218'
 pages: 7173-7179
 doi: 10.1016/j.chroma.2011.08.036
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0301, int-polyethylene-013."

@@ -15,7 +15,7 @@ volume: '657'
 pages: 365-375
 doi: 10.1016/0021-9673(93)80292-g
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives no records. Not entered: The paper is mainly about size exclusion quantification; the reversed-phase critical-condition separation names only Spherisorb ODS-2 columns with methanol and methanol-water mixtures at 0.5 or 2 mL/min and gives no eluent composition or temperature."

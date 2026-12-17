@@ -13,7 +13,7 @@ volume: '301'
 pages: 485-491
 doi: 10.1016/s0021-9673(01)89225-6
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0464. Not entered: No behaviour regimes are stated."

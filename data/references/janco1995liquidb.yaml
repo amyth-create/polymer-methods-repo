@@ -10,7 +10,7 @@ volume: '36'
 pages: 3295-3299
 doi: 10.1016/0032-3861(95)99428-w
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives int-poly-methyl-methacrylate-061, int-poly-methyl-methacrylate-062, int-poly-methyl-methacrylate-063, int-poly-methyl-methacrylate-064, int-polystyrene-060, int-polystyrene-061. Not entered: No method staged. The paper gives flow (1 mL/min), injection (10 uL loop, 0.5 mg/mL), ELSD, columns and the valve switching sequence, but no temperature, and the vocabulary has no mode for a full adsorption/desorption step coupled to SEC; the curator may decide to enter it as a two-dimensional method. Molar mass tables are results of the SEC analysis. Statements about earlier work (PMMA fully retained on 50 nm silica at ambient temperature) are not used. PS in THF on the f.a.d. columns (both polymers eluted) is not entered."

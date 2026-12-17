@@ -13,7 +13,7 @@ volume: '29'
 pages: 1155-1165
 doi: 10.1002/jssc.200500440
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0381, MTH-0382, MTH-0383, MTH-0384, MTH-0385. Not entered: No behaviour records, since no exclusion, critical or adsorption regime is stated. Zr-carbon runs, isothermal gradients, acetonitrile runs and the other temperature or gradient variants are not entered as separate methods."

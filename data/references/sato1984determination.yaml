@@ -13,7 +13,7 @@ volume: '5'
 pages: 719-722
 doi: 10.1002/marc.1984.030051104
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0280, int-poly-styrene-co-butadiene-001. Not entered: The column inner diameter is garbled in the cached text, and the gradient time, flow rate and temperature are not given. Acetone/chloroform and methanol/chloroform eluents are only said to elute the samples at about the same volume, with no regime stated."

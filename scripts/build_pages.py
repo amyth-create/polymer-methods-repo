@@ -399,24 +399,35 @@ class Site:
 
     # -- reference tables ----------------------------------------------------------------------
     def solvent_page(self) -> str:
-        rows = []
         used = {}
         for record in self.records.values():
             for component in record["mobile_phase"]["components"]:
                 used[component["solvent"]] = used.get(component["solvent"], 0) + 1
+        headers = ["Structure", "Solvent", "Abbr.", "CAS", "Formula", "M (g/mol)", "XLogP3", "PubChem",
+                   "Behaviour records", "δD", "δP", "δH", "bp (°C)", "η 25 °C (mPa·s)", "n 20 °C", "UV cutoff (nm)",
+                   "Notes", "Source", "Status"]
+        rows = []
         for sid in sorted(self.solvents, key=lambda sid: self.solvents[sid]["name"].lower()):
             s = self.solvents[sid]
             hansen = s.get("hansen") or {}
-            rows.append([s["name"], s.get("abbreviations"), s["cas"], used.get(sid, 0),
-                         hansen.get("dD"), hansen.get("dP"), hansen.get("dH"),
+            picture = DOCS / "assets" / "structures" / "solvents" / f"{sid}.svg"
+            image = (f"![{s['name']}](../assets/structures/solvents/{sid}.svg)"
+                     '{ width="90" style="background:#fff;border-radius:4px" }') if picture.exists() else None
+            cid = s.get("pubchem_cid")
+            rows.append([image, s["name"], s.get("abbreviations"), s["cas"], s.get("formula"), s.get("molar_mass_g_mol"),
+                         s.get("xlogp"), f"[{cid}](https://pubchem.ncbi.nlm.nih.gov/compound/{cid})" if cid else None,
+                         used.get(sid, 0), hansen.get("dD"), hansen.get("dP"), hansen.get("dH"),
                          s.get("boiling_point_C"), s.get("viscosity_mPas_25C"), s.get("refractive_index_20C"),
                          s.get("uv_cutoff_nm"), s.get("notes"), self.cite(s.get("references"), "../"),
                          s["curation_status"]])
+        # A column that is empty for every solvent is left out.
+        keep = [i for i in range(len(headers)) if any(row[i] not in (None, "", []) for row in rows)]
         return ("# Solvents\n\n" + (self.repo.solvents_doc.get("notes") or "") + "\n\n"
                 "In alphabetical order. How a polymer behaves in each solvent is on the polymer's own page. "
-                "Hansen parameters in MPa^0.5.\n\n"
-                + table(["Solvent", "Abbr.", "CAS", "Behaviour records", "δD", "δP", "δH", "bp (°C)",
-                         "η 25 °C (mPa·s)", "n 20 °C", "UV cutoff (nm)", "Notes", "Source", "Status"], rows))
+                "Identity, formula, molar mass and structure are read from PubChem under the compound number shown. "
+                "XLogP3 is an octanol-water partition coefficient computed by PubChem, a rough measure of polarity "
+                "and not a measured value. Hansen parameters, where given, are in MPa^0.5.\n\n"
+                + table([headers[i] for i in keep], [[row[i] for i in keep] for row in rows]))
 
     def phase_page(self) -> str:
         return ("# Stationary phases\n\nGeneric surface chemistries. The specific commercial column is recorded on "
@@ -432,6 +443,8 @@ class Site:
             where = ", ".join(str(v) for v in (ref.get("container"), ref.get("volume"), ref.get("pages")) if v)
             doi = (f" [doi:{ref['doi']}](https://doi.org/{ref['doi']})" if ref.get("doi")
                    else f" [Source page]({ref['url']})" if ref.get("url") else "")
+            if ref.get("doi") and ref.get("open_access") and ref.get("url"):
+                doi += f" · [open copy]({ref['url']})"
             out.append(f'<a id="{rid}"></a>**{rid}** — {authors} ({ref["year"]}). *{ref["title"]}*. {where}.{doi}  \n'
                        f"Type: {ref['type']}. Mining status: {ref.get('mining_status', 'not_started')}."
                        + (f" {ref['notes']}" if ref.get("notes") else "") + "\n")

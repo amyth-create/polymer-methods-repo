@@ -16,7 +16,7 @@ volume: '54'
 pages: 5518-5524
 doi: 10.1016/j.polymer.2013.08.040
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0024, int-polyethylene-002, int-polyethylene-003, int-polyethylene-004, int-polyethylene-005, int-polyethylene-006, int-polyethylene-007, int-poly-ethylene-co-1-octene-001. Not entered: The solvent gradient used to check the critical compositions (adsorption promoting solvent for 3 min, linear gradient to 100 % desorption promoting solvent in 10 min, purge with the weak solvent for 23 min, 1 mL/min, 160 C, 2 to 3 mg/mL, shown for n-decane to 1,2-dichlorobenzene with the 145.5 kg/mol standard) was not entered as a method, because it is a procedure for finding a critical point and not a separation, and no goal term fits. No record was made for polyethylene in pure 1-decanol or n-decane, because the paper calls them adsorption promoting on the strength of earlier work and does not state how the polymer elutes in them isocratically. No record was made for the off-critical mixtures of Fig. 2 (1,2,4-trichlorobenzene/n-decane 48/52 and 1,2-dichlorobenzene/1-decanol 80/20), because the text does not name their regime."

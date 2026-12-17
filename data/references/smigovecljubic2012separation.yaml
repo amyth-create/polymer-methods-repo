@@ -12,8 +12,8 @@ container: The Scientific World Journal
 volume: '2012'
 pages: 1-9
 doi: 10.1100/2012/932609
-url: null
-open_access: null
+url: https://doi.org/10.1100/2012/932609
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0517, int-polystyrene-178. Not entered: Gradient LC on Nucleosil C18, Zorbax Eclipse XDB-C8 and Nucleosil-Si (ACN/THF and n-hexane/THF) and the 2D-LC with C18 or C8 first dimension and high-speed SDV SEC in THF are described, but the gradient programmes are given only in the figures (no times or compositions in the text), so no method was staged. Homopolymer elution order in the gradient runs is not a regime record."

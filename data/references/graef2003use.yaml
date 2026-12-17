@@ -14,7 +14,7 @@ volume: '88'
 pages: 2530-2538
 doi: 10.1002/app.12060
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0392, MTH-0393, MTH-0394, int-poly-methyl-methacrylate-089, int-epoxidized-natural-rubber-001. Not entered: The LCCC x SEC two-dimensional method is not staged: the first dimension is the critical method above, but the paper does not state the eluent of the SEC dimension (SDV column, 1.5 mL/min), and the first-dimension flow of 20 L/min and loop size of 100 L have lost the micro sign. Retention and elution orders in the gradient runs are described but yield no stated regime records."

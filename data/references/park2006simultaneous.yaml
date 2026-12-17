@@ -12,7 +12,7 @@ volume: '70'
 pages: 481-484
 doi: 10.1016/j.talanta.2006.01.029
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives no records. Not entered: The paper analyses small-molecule surfactants (quaternary ammonium salts, amine oxide, betaine, coconut diethanolamide) by quantitative RP-HPLC, not polymers, so no polymer conditions were staged."

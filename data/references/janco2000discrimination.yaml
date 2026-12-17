@@ -14,7 +14,7 @@ volume: '33'
 pages: 1710-1715
 doi: 10.1021/ma990518r
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: in_progress
 notes: Records so far are from the abstract only. Full text still to be mined.

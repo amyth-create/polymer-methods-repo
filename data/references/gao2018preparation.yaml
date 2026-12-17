@@ -13,7 +13,7 @@ volume: '135'
 pages: 279-284
 doi: 10.1016/j.polymer.2017.12.020
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0245, MTH-0246, MTH-0247, MTH-0248, int-polystyrene-105, int-polystyrene-106, int-polystyrene-107, int-polystyrene-108, int-polystyrene-109, int-polystyrene-110, int-polystyrene-111, int-polystyrene-112."

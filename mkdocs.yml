@@ -1,5 +1,9 @@
 site_name: Polymer HPLC Methods Library
 site_description: Open collection of HPLC separation methods and elution behaviour data for synthetic polymers.
+site_url: https://amyth-create.github.io/polymer-methods-repo/
+repo_url: https://github.com/amyth-create/polymer-methods-repo
+repo_name: amyth-create/polymer-methods-repo
+copyright: Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Every entry is a draft extracted from the cited source; check the source before relying on a value.
 docs_dir: docs
 site_dir: site
 

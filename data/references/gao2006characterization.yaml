@@ -12,7 +12,7 @@ volume: '207'
 pages: 1709-1717
 doi: 10.1002/macp.200600381
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0373, MTH-0374, int-poly-methyl-acrylate-001, int-poly-methyl-acrylate-002, int-poly-methyl-acrylate-003. Not entered: Retention volumes of copolymers are shown against polystyrene calibrations only for the polymers in the paper, no other isocratic regimes are stated. Block copolymer records were not made because the polymer behaviour is described relative to polyMA invisibility, not as a regime of its own."

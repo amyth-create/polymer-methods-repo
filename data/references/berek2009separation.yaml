@@ -10,7 +10,7 @@ volume: '45'
 pages: 1798-1810
 doi: 10.1016/j.eurpolymj.2009.02.016
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0099, MTH-0100, MTH-0101, MTH-0102, MTH-0103, int-polystyrene-045, int-poly-methyl-methacrylate-053, int-poly-vinyl-acetate-005, int-poly-methyl-methacrylate-054, int-poly-vinyl-acetate-006, int-polystyrene-046. Not entered: Other limiting-condition variants (partition LC LCP on C18 with THF/DMF 5/95, precipitation LC LCI) are described only in general terms and cite earlier work, so no conditions were entered. Chromatograms for the ternary and capacity experiments are figure-only."

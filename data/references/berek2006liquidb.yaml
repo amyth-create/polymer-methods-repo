@@ -9,7 +9,7 @@ volume: '207'
 pages: 893-902
 doi: 10.1002/macp.200600060
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0160, int-polystyrene-068, int-polystyrene-069, int-polystyrene-070, int-polystyrene-071, int-poly-methyl-methacrylate-065. Not entered: The paper is a study of experimental variables on polystyrene. Barrier-dependent retention (breakthrough of low molar mass polystyrene, effects of barrier volume, sample volume, concentration and temperature between 20 and 40 degrees) is described qualitatively and by log M against elution volume curves in figures, with volumes whose micro sign is lost in the cached text. No further records or methods are entered."

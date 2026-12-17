@@ -13,7 +13,7 @@ volume: '1387'
 pages: 69-74
 doi: 10.1016/j.chroma.2015.02.012
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0378, MTH-0379, int-poly-methyl-methacrylate-085, int-poly-methyl-methacrylate-086, int-poly-methyl-methacrylate-087, int-deuterated-poly-methyl-methacrylate-001, int-deuterated-poly-methyl-methacrylate-002, int-poly-methyl-methacrylate-088. Not entered: Fig. 3 and Fig. 5 show other compositions, but the text states no further compositions with a regime."

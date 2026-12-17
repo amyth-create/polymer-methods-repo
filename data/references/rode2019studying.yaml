@@ -16,7 +16,7 @@ volume: '174'
 pages: 77-85
 doi: 10.1016/j.polymer.2019.04.036
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0281, MTH-0282, int-poly-1-octene-001. Not entered: The LAC gradient profile and its flow rate are only in Fig. 2 and so are left null. 13C NMR tacticity data (Tables 2, 6, 8, 11) are not entered; the molar mass range of the samples is not given as a range for the LAC regime."

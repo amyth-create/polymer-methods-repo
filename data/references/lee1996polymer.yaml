@@ -10,7 +10,7 @@ volume: '37'
 pages: 5747-5749
 doi: 10.1016/s0032-3861(96)00510-1
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0072, int-polystyrene-027, int-polystyrene-028, int-polystyrene-029. Not entered: The size exclusion measurement (THF, four DVB gel columns, 40 degrees) is a plain SEC comparison and was not staged. The cached text also holds a second copy of the abstract and references."

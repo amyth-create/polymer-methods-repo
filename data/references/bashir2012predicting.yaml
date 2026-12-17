@@ -10,7 +10,7 @@ volume: '1225'
 pages: 107-112
 doi: 10.1016/j.chroma.2011.12.062
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0309, int-poly-ethyl-acrylate-001, int-poly-styrene-co-ethyl-acrylate-001, int-poly-styrene-co-ethyl-acrylate-002, int-poly-styrene-co-ethyl-acrylate-003, int-poly-styrene-co-ethyl-acrylate-004, int-polystyrene-146. Not entered: Adsorption-mode and size-exclusion-mode isocratic runs one percent either side of each composition at elution are only shown in Fig. 2 and described in the text, so they are not entered as separate records."

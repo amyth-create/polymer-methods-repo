@@ -11,7 +11,7 @@ volume: '33'
 pages: 3578-3583
 doi: 10.1002/jssc.201000462
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0138. Not entered: The paper is mainly theory (Eqs. 1 to 9, the model, fits of Tc and A). Only the conditions of its own experiments are staged. The data of Figs. 2 to 4 are literature data from Ryu and Chang and are not staged."

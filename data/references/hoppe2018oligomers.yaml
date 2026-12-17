@@ -11,8 +11,8 @@ container: 'Food Additives &amp; Contaminants: Part A'
 volume: '35'
 pages: 2244-2255
 doi: 10.1080/19440049.2018.1523576
-url: null
-open_access: null
+url: https://hdl.handle.net/11245.1/dece901b-80f9-4b89-849e-ac11d8d72c0d
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0537, MTH-0538, MTH-0539. Not entered: Retention times of the 20 oligomers are in figures only. The paper is food-contact migration work, but it does contain oligomer separations, so those are staged. Injection volumes are not stated."

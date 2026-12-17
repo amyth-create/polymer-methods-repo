@@ -9,7 +9,7 @@ volume: null
 pages: null
 doi: 10.1201/9781420006834
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: not_started
 notes: Solubility parameters for solvents and polymers.

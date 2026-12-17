@@ -13,7 +13,7 @@ volume: '1103'
 pages: 235-242
 doi: 10.1016/j.chroma.2005.11.050
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0335, MTH-0336, int-polystyrene-157. Not entered: The temperature programme of the RP-TGIC dimension is given only in a figure. Sample concentration and injection volume of the 2D runs are not stated."

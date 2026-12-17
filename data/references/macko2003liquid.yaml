@@ -11,7 +11,7 @@ volume: '163'
 pages: 62-136
 doi: 10.1007/b11053
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: not_started
 notes: Tabulated survey of critical and limiting conditions. Highest-priority source for the interaction

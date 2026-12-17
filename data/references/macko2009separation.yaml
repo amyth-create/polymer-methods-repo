@@ -11,7 +11,7 @@ volume: '42'
 pages: 6063-6067
 doi: 10.1021/ma900979n
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: in_progress
 notes: Source of MTH-0001. Full text still to be checked line by line.

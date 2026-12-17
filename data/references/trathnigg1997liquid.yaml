@@ -12,7 +12,7 @@ volume: '768'
 pages: 223-238
 doi: 10.1016/s0021-9673(97)00037-x
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0364. Not entered: No behaviour records; no regime is stated. The isocratic runs of PEG 250 dimethyl ether and tri- to hexa(ethylene glycol) were not staged as separate methods because they serve only detector tests."

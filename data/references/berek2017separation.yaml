@@ -10,7 +10,7 @@ volume: '218'
 pages: null
 doi: 10.1002/macp.201700137
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0124, int-polystyrene-050, int-polybutadiene-003, int-polyisoprene-002, int-polystyrene-block-polybutadiene-001, int-polystyrene-block-polyisoprene-001. Not entered: Retention volumes of the peaks are only in figures (axis 5 to 8 mL), so none is entered. Barrier volumes are not stated, only the 1000 uL loop used for barriers. The ELSD air flow of 1.0 mL/min is as printed in the paper."

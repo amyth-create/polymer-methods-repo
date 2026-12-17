@@ -11,7 +11,7 @@ volume: '252'
 pages: 325-334
 doi: 10.1016/s0021-9673(01)88427-2
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0288, MTH-0289, int-polystyrene-140, int-polystyrene-141. Not entered: Injection volume is garbled in the cached text (\"1.0/A\"), so it is null. Stopped-flow fluorescence spectra and excimer emission are not entered."

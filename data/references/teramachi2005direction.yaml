@@ -12,7 +12,7 @@ volume: '1100'
 pages: 40-44
 doi: 10.1016/j.chroma.2005.09.023
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0149, MTH-0150, MTH-0151, int-polystyrene-063, int-polystyrene-064, int-polystyrene-065. Not entered: Isothermal chromatograms at different temperatures (Figs. 3 and 5) and the eight CHCl3/n-hexane compositions of Fig. 2 are shown only in figures, so no exclusion or adsorption records were made for them. Temperature programmes of Figs. 4, 6 and 7 are only in the figures (text gives only direction, and for System I the range 40 to 0 °C)."

@@ -15,8 +15,8 @@ container: Journal of Chromatography A
 volume: '949'
 pages: 327-335
 doi: 10.1016/s0021-9673(01)01386-3
-url: null
-open_access: null
+url: https://hdl.handle.net/2066/13969
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0042, int-poly-methyl-methacrylate-028. Not entered: The NMR and titration procedures and the ELSD response curve constants are not entered as they are not HPLC conditions."

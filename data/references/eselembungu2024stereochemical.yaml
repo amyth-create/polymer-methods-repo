@@ -13,8 +13,8 @@ container: Analytical Chemistry
 volume: '96'
 pages: 4716-4725
 doi: 10.1021/acs.analchem.4c00336
-url: null
-open_access: null
+url: https://doi.org/10.1021/acs.analchem.4c00336
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0510, MTH-0511, MTH-0512, int-poly-l-lactide-003. Not entered: The paper's own NMR and MALDI-TOF results are not entered. The isocratic start of the first gradient (70:30 hexane/chloroform with ethanol) is not a stated regime for any polymer, so there is no record for it. The 2D-LC conditions beyond those in the Fig. 6 caption are in the supporting information."

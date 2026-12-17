@@ -11,7 +11,7 @@ volume: '38'
 pages: 543-549
 doi: 10.1002/jssc.201400992
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives int-polystyrene-040, int-poly-methyl-methacrylate-052, int-poly-ethylene-oxide-038, int-poly-2-vinylpyridine-003, int-poly-ethylene-oxide-039, int-poly-2-vinylpyridine-004. Not entered: Statements that polystyrene was not retained on Kromasil 60A by toluene, THF or DMF (barrier solvents, not eluents) were not made into records. Supporting Information Fig. S1 (SEC on a GRAM column, DMF/THF 50:50 w/w) is not available."

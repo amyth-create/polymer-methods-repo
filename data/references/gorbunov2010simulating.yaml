@@ -9,8 +9,8 @@ container: Procedia Chemistry
 volume: '2'
 pages: 140-151
 doi: 10.1016/j.proche.2009.12.021
-url: null
-open_access: null
+url: https://doi.org/10.1016/j.proche.2009.12.021
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives no records. Not entered: Simulation paper. All chromatograms of Figs. 5 to 9 are calculated. The only experimental material is Fig. 10 (star and theta poly(THF), Mw 9600, on TSK ODS-80TS, THF/acetonitrile 100/0, 52/48 and 48/52), replotted from a reference by other authors without flow, temperature or column size, with the 52/48 composition called only \"close to\" the critical point. It is therefore not entered; a curator may take it from the original paper (ref. 40 of this text)."

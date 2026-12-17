@@ -12,7 +12,7 @@ volume: '112'
 pages: 71-75
 doi: 10.1016/j.polymer.2017.01.070
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0134. Not entered: No behaviour records (the paper states no isocratic regime). The SEC part (two polystyrene gel columns, THF, 0.8 mL/min) is plain size exclusion and is not staged. The temperature programme of the TGIC run is only in Fig. 1c and 1d."

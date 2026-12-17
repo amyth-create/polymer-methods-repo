@@ -15,7 +15,7 @@ volume: '38'
 pages: 681-688
 doi: 10.1007/s002890050105
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: in_progress
 notes: Records so far are from the abstract only. Full text still to be mined.

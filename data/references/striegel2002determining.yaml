@@ -10,7 +10,7 @@ volume: '971'
 pages: 151-158
 doi: 10.1016/s0021-9673(02)00960-3
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0106. Not entered: Molar mass determination by SEC-MALS in DMAc with LiCl is not entered (size exclusion). No behaviour records: the paper gives no regime for single mobile phases, only that ethyl acetate leaves PVB insoluble or swollen depending on vinyl alcohol content."

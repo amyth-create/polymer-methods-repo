@@ -11,7 +11,7 @@ volume: '1191'
 pages: 83-89
 doi: 10.1016/j.chroma.2007.12.012
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-24 from the publisher's text-mining interface. Gives MTH-0492, MTH-0493, MTH-0494, MTH-0495. Not entered: Fig. 9 (NEODOL 25-7 and 25-12) and Fig. 10 (PEG 400 to 6000) captions give only acetonitrile/D.I. water with no composition, so no methods were made. Fig. 6 shows varying acetonitrile content with no stated compositions. The calibration of IGEPAL CO-630 (Section 2.5, 70/30 acetonitrile/water, 1 mL/min, 30 C, 225 nm) is a quantitation run with no matching goal term. The C8 and diol comparison columns are not staged as methods. Column characterisation with small-molecule probes and the phase synthesis were left out as out of scope."

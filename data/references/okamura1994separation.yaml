@@ -10,8 +10,8 @@ container: KOBUNSHI RONBUNSHU
 volume: '51'
 pages: 619-622
 doi: 10.1295/koron.51.619
-url: null
-open_access: null
+url: https://doi.org/10.1295/koron.51.619
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0518, int-poly-vinyl-chloride-002, int-poly-n-cyclohexylmaleimide-001. Not entered: The injection volume (\"100ml\" in the cached text, probably a lost unit) is left null. The CHMI contents and weight fractions of the twelve fractions are only in Fig. 2 and Table 1 (the table is not in the cached text). Gradient times are calculated from volumes."

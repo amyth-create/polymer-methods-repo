@@ -12,7 +12,7 @@ volume: '988'
 pages: 53-67
 doi: 10.1016/s0021-9673(02)02050-2
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0269, int-polystyrene-116, int-polystyrene-117, int-polystyrene-118. Not entered: The 10 to 60 percent THF simulation (Fig. 8) and the PS/PMMA copolymer predictions (Fig. 9, Table 3) are modelling output, so no records were made for them."

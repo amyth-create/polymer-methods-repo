@@ -12,8 +12,8 @@ container: Journal of Chromatography A
 volume: '752'
 pages: 59-66
 doi: 10.1016/s0021-9673(96)00510-9
-url: null
-open_access: null
+url: https://doi.org/10.1016/s0021-9673(96)00510-9
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0376. Not entered: No behaviour records: the isocratic observations on the rod (Fig. 6) are given as a range of THF contents (43 to 40 percent retained, below 40 percent fully retained, above 43 percent unretained) without a single composition, and the SEC calibration in THF is not an interaction regime."

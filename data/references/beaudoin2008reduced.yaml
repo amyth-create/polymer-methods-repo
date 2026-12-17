@@ -17,7 +17,7 @@ volume: '44'
 pages: 514-522
 doi: 10.1016/j.eurpolymj.2007.11.015
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0063, MTH-0064, MTH-0065, int-polystyrene-022, int-polystyrene-023, int-polystyrene-024, int-polystyrene-025, int-polystyrene-026. Not entered: SANS radii of gyration (Rg = 0.280 M^0.508, Table 3) are outside the scope. The PS5 standard (114.2 kg/mol) is partly recovered in THF/n-hexane but no recovery figure is given in the text, so it has no record of its own."

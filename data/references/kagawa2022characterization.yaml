@@ -8,8 +8,8 @@ container: BUNSEKI KAGAKU
 volume: '71'
 pages: 449-460
 doi: 10.2116/bunsekikagaku.71.449
-url: null
-open_access: null
+url: https://doi.org/10.2116/bunsekikagaku.71.449
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0519, MTH-0520, MTH-0521, MTH-0522, MTH-0523, MTH-0524, MTH-0525, MTH-0526. Not entered: No behaviour records: the critical (LCCC) compositions of EVA in chloroform/acetonitrile, and the THF compositions at the peak top for St-MMA copolymers, are given only in Figs. 8 and 13 without numbers in the text. The paper is a review of the author's earlier work (Refs. 18, 19, 20, 22, 30), and the methods here are taken from its Tables 2 and 3 only. The 8 mg/mL sample concentration is given for the acrylic blend only."

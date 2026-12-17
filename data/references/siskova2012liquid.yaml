@@ -12,7 +12,7 @@ volume: '48'
 pages: 155-162
 doi: 10.1016/j.eurpolymj.2011.10.016
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0090, MTH-0091, MTH-0092, MTH-0093, MTH-0094, int-poly-ethylene-terephthalate-001, int-poly-butylene-terephthalate-001, int-poly-butylene-adipate-001. Not entered: The attempt to separate PET from PBAd is mentioned as unsuccessful with no conditions (results not shown). Minor-constituent runs (Figs. 4, 5b,c, 8b,c) are covered inside the methods above. The cached text keeps the concentration values of the captions in a form with lost minus signs, so concentrations and delays were read from the plain-number captions."

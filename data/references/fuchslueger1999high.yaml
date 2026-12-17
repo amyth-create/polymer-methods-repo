@@ -13,7 +13,7 @@ volume: '72'
 pages: 913-925
 doi: 10.1002/(sici)1097-4628(19990516)72:7<913::aid-app7>3.0.co;2-9
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0465. Not entered: No behaviour records: the paper states no elution regime. The Araldite PT 910 methanol-water gradient has no stated column and concerns small molecules."

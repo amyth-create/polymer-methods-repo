@@ -11,8 +11,8 @@ container: Journal of Chromatography A
 volume: '746'
 pages: 211-224
 doi: 10.1016/0021-9673(96)00361-5
-url: null
-open_access: null
+url: https://research.tue.nl/en/publications/60a325d4-7626-4401-b411-29db54d9d752
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0221, MTH-0222. Not entered: The temperature, column length, gradient steepness and injection volume series, and the molar mass calibration through the percent solvent versus 1/sqrt(M) line, are not staged as separate methods. No behaviour records, because the paper states no regime."

@@ -12,7 +12,7 @@ volume: '288'
 pages: 15-24
 doi: 10.1016/s0021-9673(01)93678-7
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0411. Not entered: Isocratic transition-region capacity factors (Fig. 2, Fig. 3 with methylene chloride/methanol 50:50 to 44:56) are not staged as records because the column and temperature of those runs are not stated and no regime is named."

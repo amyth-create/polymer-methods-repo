@@ -13,8 +13,8 @@ container: Journal of Chromatography A
 volume: '736'
 pages: 125-130
 doi: 10.1016/0021-9673(95)01369-5
-url: null
-open_access: null
+url: https://research.tue.nl/en/publications/29b5bfd5-82fd-4732-ab73-183670de3a94
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0456. Not entered: The paper describes the precipitation-redissolution mechanism only as a definition of the technique and gives no regime for any single polymer, so no behaviour record was made."

@@ -12,7 +12,7 @@ volume: '593'
 pages: 233-241
 doi: 10.1016/0021-9673(92)80291-2
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0013, MTH-0014, int-poly-methyl-methacrylate-004, int-poly-methyl-methacrylate-005, int-poly-tert-butyl-methacrylate-001, int-poly-tert-butyl-methacrylate-002, int-poly-tert-butyl-methacrylate-003, int-poly-tert-butyl-methacrylate-004, int-polystyrene-003, int-poly-methyl-methacrylate-006, int-poly-tert-butyl-methacrylate-005, int-polystyrene-004, int-polystyrene-005, int-polystyrene-006, int-polystyrene-007, int-polystyrene-block-poly-tert-butyl-methacrylate-001, int-polystyrene-block-poly-tert-butyl-methacrylate-002. Not entered: The application to polystyrene-block-poly(methyl methacrylate) (Table II, polystyrene weight fractions of four copolymers of 14 to 107.8 kg/mol) is not staged as a method because the paper does not say which eluent and temperature were used for it. Critical conditions in the systems acetonitrile and chloroform, methanol and chloroform, and tetrahydrofuran, n-hexane and dichloromethane are mentioned without an explicit critical composition per polymer. The eluents of Fig. 2 are probably the critical ones for poly(methyl methacrylate), but the text does not say so. The temperature series for poly(methyl methacrylate) in chloroform and acetonitrile 1:1 (25 to 50.2 °C, Fig. 5), the zone splitting series of Fig. 4 and the peak asymmetry data with n-hexane (Fig. 7) are given only as figures without a stated regime per condition."

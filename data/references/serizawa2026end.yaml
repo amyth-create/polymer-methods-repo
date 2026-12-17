@@ -16,8 +16,8 @@ container: Journal of Chromatography A
 volume: '1789'
 pages: '467509'
 doi: 10.1016/j.chroma.2026.467509
-url: null
-open_access: null
+url: https://doi.org/10.1016/j.chroma.2026.467509
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0533, MTH-0534. Not entered: A third arrangement (TSKgel SuperSW3000, THF/EA 20/80, 0.05 mL/min, gradient 0-1-7-13-14-30 min with ELSD, Section 2.3.3) is not staged. The Fig. 2 caption gives a different gradient (0-1-7-8-9-10 min) for the same column and eluent, so the two statements conflict. Retention data and calibration are in figures and Supporting Information only."

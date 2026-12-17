@@ -13,8 +13,8 @@ container: Chromatographia
 volume: '88'
 pages: 563-581
 doi: 10.1007/s10337-025-04413-8
-url: null
-open_access: null
+url: https://doi.org/10.1007/s10337-025-04413-8
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-12-03 from the publisher's text-mining interface. Gives MTH-0498. Not entered: The sample table (Tables 1 and 2, Table S1) holds sample properties only. The first-dimension column temperature is not stated in the cached text. No isocratic behaviour regime is stated, so no behaviour records. The SEC-only experiments in TCB, TCB/1-decanol and 1-decanol are size exclusion runs and were not recorded."

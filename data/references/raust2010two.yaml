@@ -14,7 +14,7 @@ volume: '33'
 pages: 1375-1381
 doi: 10.1002/jssc.200900775
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0397, MTH-0398, MTH-0399, int-poly-ethylene-oxide-092, int-fatty-alcohol-ethoxylate-001."

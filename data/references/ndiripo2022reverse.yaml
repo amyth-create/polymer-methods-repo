@@ -14,8 +14,8 @@ container: Macromolecular Materials and Engineering
 volume: '307'
 pages: null
 doi: 10.1002/mame.202200149
-url: null
-open_access: null
+url: https://doi.org/10.1002/mame.202200149
+open_access: true
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0357, MTH-0358, MTH-0359, MTH-0360, MTH-0361. Not entered: No behaviour records are staged because the paper does not state an elution regime for a defined polymer, eluent and temperature. Supporting information is not available."

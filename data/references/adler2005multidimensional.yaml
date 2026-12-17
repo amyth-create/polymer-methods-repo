@@ -12,7 +12,7 @@ volume: '206'
 pages: 2269-2277
 doi: 10.1002/macp.200500344
 url: null
-open_access: null
+open_access: false
 doi_verified: true
 mining_status: mined
 notes: "Full text read on 2026-11-19 from the publisher's text-mining interface. Gives MTH-0402, int-poly-ethylene-oxide-093. Not entered: The 2D LC-CC x SEC experiments are not staged because their first-dimension eluent is not stated in this paper."
