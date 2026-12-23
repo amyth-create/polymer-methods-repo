@@ -57,6 +57,28 @@ Springer Nature's open-access interface for its own journals, then the address o
 (a journal, a preprint server or a university repository). Open Elsevier and Wiley papers come
 through `fetch_fulltext.py` as before.
 
+A third harvest starts from the full text instead of the title:
+
+```bash
+python scripts/harvest_epmc.py     # phrase search inside open-access full texts held by Europe PMC
+```
+
+Europe PMC holds open-access papers of publishers whose own sites refuse scripts (ACS, RSC, MDPI),
+so every hit of this harvest can be fetched by `fetch_open.py` without a key. The method need not
+be named in the title, which finds synthesis papers that characterise their product by
+chromatography at critical conditions. It also brings in off-topic papers, which the screen removes.
+
+The wider Crossref harvest can be pointed at other publishers to see what exists there, even
+where the full text cannot be fetched:
+
+```bash
+python scripts/harvest_wide.py references --prefixes other
+python scripts/harvest_wide.py queries --prefixes other
+```
+
+Crossref allows an anonymous client about one request per second, so these two runs take about
+half an hour together.
+
 Several publishers refuse scripts even for their open-access papers (ACS, RSC, De Gruyter, Taylor
 & Francis, and MDPI papers that are not in Europe PMC). The fetch records the refusal and moves
 on; it does not work around access checks. Those papers are read by hand or wait for another

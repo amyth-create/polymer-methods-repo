@@ -1,0 +1,107 @@
+id: MTH-0544
+title: Recycled poly(propylene oxide) polyols by adsorption chromatography on a hydrogen-bonding column
+  coupled to size exclusion chromatography
+summary: The isocratic end-group separation is coupled on-line to a fast size exclusion column that runs
+  in the same eluent. The contour plot relates end-group functionality to chain size and was used to assign
+  the peaks of the one-dimensional separation.
+analytes:
+- polymer: poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Fully hydroxyl-ended chains give one spot. Amine-ended chains elute later in the first dimension
+    at a similar size, and amine-ended oligomers at lower size.
+goals:
+- end_group_functionality
+- molar_mass_separation
+mode: two_dimensional
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: hydrogen-bonding-mixed-mode
+    product: SHARC 1
+    vendor: SiELC Technologies
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: methanol
+    elution: isocratic
+    isocratic:
+      A: 75
+      B: 25
+    additives:
+    - name: formic acid
+      amount: 3.00 vol % in the acetonitrile part
+    - name: water
+      amount: 0.048 vol % in the acetonitrile part
+    - name: ammonium formate
+      amount: 0.1 mg/mL in the methanol part
+  flow_mL_min: 0.025
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: Same column and eluent as the one-dimensional method. About 20 µg of sample is injected.
+- mode: sec
+  columns:
+  - stationary_phase: sec-packing-unspecified
+    product: GRAM high-speed
+    vendor: Polymer Standards Service
+    length_mm: 50
+    id_mm: 20
+    particle_um: 10
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: methanol
+    elution: isocratic
+    isocratic:
+      A: 75
+      B: 25
+    additives:
+    - name: formic acid
+      amount: 3.00 vol % in the acetonitrile part
+    - name: water
+      amount: 0.048 vol % in the acetonitrile part
+    - name: ammonium formate
+      amount: 0.1 mg/mL in the methanol part
+  flow_mL_min: 3
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: The paper gives the separation range of the column as 300 to 60 000 g/mol.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: null
+  dissolution: null
+detection:
+- type: elsd
+  settings: null
+- type: uv
+  settings: 283 nm
+results:
+  elution_order: null
+  observations: Antioxidant additives that coelute with the polyol in the first dimension are separated
+    from it in the size exclusion dimension.
+pitfalls: Minor components are diluted below the limit of the light scattering detector and appear only
+  in the UV contour plot.
+references:
+- key: zdovc2023determination
+  locator: Section 2.3 for the conditions, Fig. 3 for the separation.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-23'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

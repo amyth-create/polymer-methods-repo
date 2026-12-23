@@ -1,0 +1,71 @@
+id: MTH-0540
+title: Four-arm star poly(caprolactone)-block-poly(ethylene oxide) at the critical conditions of poly(ethylene
+  oxide), tetrahydrofuran and dimethylformamide on bare silica
+summary: Star block copolymers made by coupling carboxyl-ended methoxy poly(ethylene oxide) to a four-arm
+  star poly(caprolactone) are run at the critical point of the poly(ethylene oxide) block. The copolymer
+  then elutes by the size of its poly(caprolactone) core, and unattached poly(ethylene oxide) is separated
+  from it.
+analytes:
+- polymer: poly-ethylene-oxide-block-poly-caprolactone
+  molar_mass_range_kg_mol: null
+  behaviour: Four-arm star with a poly(caprolactone) core and methoxy poly(ethylene oxide) outer blocks.
+    Elutes in size exclusion order of the poly(caprolactone) core.
+- polymer: poly-ethylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Unattached methoxy poly(ethylene oxide) elutes at its critical point, independent of molar
+    mass.
+goals:
+- block_copolymer_analysis
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: bare-silica
+    product: PerfectSil
+    vendor: MZ Analysentechnik
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 300
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: tetrahydrofuran
+    - label: B
+      solvent: n-n-dimethylformamide
+    elution: isocratic
+    isocratic:
+      A: 97.5
+      B: 2.5
+  flow_mL_min: 0.5
+  temperature_C: null
+  dwell_volume_mL: null
+  notes: The system has a column oven, but the paper does not state its temperature.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: Dissolved in the mobile phase mixture at 3 to 10 mg/mL.
+detection:
+- type: elsd
+  settings: Nitrogen, 55 psi at the nebuliser, drift tube 60 °C
+results:
+  elution_order: Star block copolymer and star poly(caprolactone) in size exclusion order, then methoxy
+    poly(ethylene oxide).
+  observations: null
+pitfalls: The critical point was set with methoxy poly(ethylene oxide) standards and applied to carboxyl-ended
+  chains. The column temperature is not reported.
+references:
+- key: bhayo2018synthesis
+  locator: Section 3.3 for the system, section 4 and Figs. 5 and 6 for the separation.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-23'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

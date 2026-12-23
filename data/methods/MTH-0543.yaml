@@ -1,0 +1,82 @@
+id: MTH-0543
+title: End-group functionality of recycled poly(propylene oxide) polyols by isocratic adsorption chromatography,
+  acetonitrile and methanol on a hydrogen-bonding column
+summary: Trifunctional poly(propylene oxide) polyols recovered from flexible polyurethane foam contain
+  chains that end in an aromatic amine in place of a hydroxyl group. On a hydrogen-bonding column in acetonitrile
+  and methanol with formic acid and ammonium formate, the fully hydroxyl chains elute first as one peak
+  and the amine-ended chains and oligomers later, without derivatisation. The hydroxyl peak is used to
+  quantify the fully hydroxyl-functional polyol.
+analytes:
+- polymer: poly-propylene-oxide
+  molar_mass_range_kg_mol: null
+  behaviour: Trifunctional polyol with an average molar mass of 3.0 kg/mol. Fully hydroxyl-ended chains
+    elute at about 2.25 mL. Chains with one or more aromatic amino end groups elute later and are seen
+    by UV at 283 nm.
+goals:
+- end_group_functionality
+mode: isocratic_adsorption
+dimensions:
+- mode: isocratic_adsorption
+  columns:
+  - stationary_phase: hydrogen-bonding-mixed-mode
+    product: SHARC 1
+    vendor: SiELC Technologies
+    length_mm: 150
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: null
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: methanol
+    elution: isocratic
+    isocratic:
+      A: 75
+      B: 25
+    additives:
+    - name: formic acid
+      amount: 3.00 vol % in the acetonitrile part
+    - name: water
+      amount: 0.048 vol % in the acetonitrile part
+    - name: ammonium formate
+      amount: 0.1 mg/mL in the methanol part
+  flow_mL_min: 1
+  temperature_C: 25
+  dwell_volume_mL: null
+  notes: For polyols that are copolymers of propylene oxide and ethylene oxide the paper raises the formic
+    acid in the acetonitrile part to 6.00 vol % and keeps everything else. The paper does not say whether
+    75 and 25 % are by volume.
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: null
+  dissolution: Dissolved in the mobile phase and stirred overnight.
+detection:
+- type: elsd
+  settings: Agilent 1260 Infinity. No settings given.
+- type: uv
+  settings: 283 nm, in series with the light scattering detector
+results:
+  elution_order: Fully hydroxyl-functional chains, then chains with aromatic amino end groups and amine-ended
+    oligomers.
+  observations: The separation depends on the ratio of formic acid to ammonium formate. When ammonium
+    formate dominates, chains of different end-group functionality are not separated. Antioxidant additives
+    of the virgin polyol coelute with the hydroxyl peak and give its UV signal.
+pitfalls: Retention also depends on molar mass and on the ethylene oxide content, so peaks were assigned
+  with the two-dimensional separation and with NMR and mass spectrometry.
+references:
+- key: zdovc2023determination
+  locator: Section 2.2 for the conditions, section 3 and Fig. 2 for the separation.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-23'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

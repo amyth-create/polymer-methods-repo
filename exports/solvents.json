@@ -1,0 +1,1277 @@
+{
+ "notes": "The solvents that appear in the behaviour records and methods. Identity only for now. A property value (Hansen parameters, boiling point, viscosity, refractive index, UV cutoff) must be read from a cited source and listed under the solvent's `references` with a locator. The validator rejects a property value on a solvent without references.",
+ "solvents": [
+  {
+   "id": "n-hexane",
+   "name": "n-Hexane",
+   "abbreviations": [
+    "Hex"
+   ],
+   "cas": "110-54-3",
+   "pubchem_cid": 8058,
+   "formula": "C6H14",
+   "molar_mass_g_mol": 86.18,
+   "smiles": "CCCCCC",
+   "inchikey": "VLKZOEOYAKHREP-UHFFFAOYSA-N",
+   "xlogp": 3.9,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 8058, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "n-heptane",
+   "name": "n-Heptane",
+   "abbreviations": [
+    "Hep"
+   ],
+   "cas": "142-82-5",
+   "pubchem_cid": 8900,
+   "formula": "C7H16",
+   "molar_mass_g_mol": 100.2,
+   "smiles": "CCCCCCC",
+   "inchikey": "IMNFDUFMRHMDMM-UHFFFAOYSA-N",
+   "xlogp": 4.4,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 8900, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "cyclohexane",
+   "name": "Cyclohexane",
+   "abbreviations": [
+    "CHX"
+   ],
+   "cas": "110-82-7",
+   "pubchem_cid": 8078,
+   "formula": "C6H12",
+   "molar_mass_g_mol": 84.16,
+   "smiles": "C1CCCCC1",
+   "inchikey": "XDTMQSROBMDMFD-UHFFFAOYSA-N",
+   "xlogp": 3.4,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 8078, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "toluene",
+   "name": "Toluene",
+   "abbreviations": [
+    "Tol"
+   ],
+   "cas": "108-88-3",
+   "pubchem_cid": 1140,
+   "formula": "C7H8",
+   "molar_mass_g_mol": 92.14,
+   "smiles": "CC1=CC=CC=C1",
+   "inchikey": "YXFVVABEGXRONW-UHFFFAOYSA-N",
+   "xlogp": 2.7,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 1140, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "chloroform",
+   "name": "Chloroform",
+   "abbreviations": [
+    "CHCl3",
+    "TCM"
+   ],
+   "cas": "67-66-3",
+   "pubchem_cid": 6212,
+   "formula": "CHCl3",
+   "molar_mass_g_mol": 119.37,
+   "smiles": "C(Cl)(Cl)Cl",
+   "inchikey": "HEDRZPFGACZZDS-UHFFFAOYSA-N",
+   "xlogp": 2.3,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 6212, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "dichloromethane",
+   "name": "Dichloromethane",
+   "abbreviations": [
+    "DCM",
+    "CH2Cl2"
+   ],
+   "cas": "75-09-2",
+   "pubchem_cid": 6344,
+   "formula": "CH2Cl2",
+   "molar_mass_g_mol": 84.93,
+   "smiles": "C(Cl)Cl",
+   "inchikey": "YMWUJEATGCHHMB-UHFFFAOYSA-N",
+   "xlogp": 1.5,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 6344, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "tetrahydrofuran",
+   "name": "Tetrahydrofuran",
+   "abbreviations": [
+    "THF"
+   ],
+   "cas": "109-99-9",
+   "pubchem_cid": 8028,
+   "formula": "C4H8O",
+   "molar_mass_g_mol": 72.11,
+   "smiles": "C1CCOC1",
+   "inchikey": "WYURNTSHIVDZCO-UHFFFAOYSA-N",
+   "xlogp": 0.5,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 8028, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "ethyl-acetate",
+   "name": "Ethyl acetate",
+   "abbreviations": [
+    "EtOAc"
+   ],
+   "cas": "141-78-6",
+   "pubchem_cid": 8857,
+   "formula": "C4H8O2",
+   "molar_mass_g_mol": 88.11,
+   "smiles": "CCOC(=O)C",
+   "inchikey": "XEKOWRVHYACXOJ-UHFFFAOYSA-N",
+   "xlogp": 0.7,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 8857, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "2-butanone",
+   "name": "2-Butanone",
+   "abbreviations": [
+    "MEK"
+   ],
+   "cas": "78-93-3",
+   "pubchem_cid": 6569,
+   "formula": "C4H8O",
+   "molar_mass_g_mol": 72.11,
+   "smiles": "CCC(=O)C",
+   "inchikey": "ZWEHNKRNPOVVGH-UHFFFAOYSA-N",
+   "xlogp": 0.3,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 6569, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "acetone",
+   "name": "Acetone",
+   "abbreviations": [
+    "ACE"
+   ],
+   "cas": "67-64-1",
+   "pubchem_cid": 180,
+   "formula": "C3H6O",
+   "molar_mass_g_mol": 58.08,
+   "smiles": "CC(=O)C",
+   "inchikey": "CSCPPACGZOOCGX-UHFFFAOYSA-N",
+   "xlogp": -0.1,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 180, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "acetonitrile",
+   "name": "Acetonitrile",
+   "abbreviations": [
+    "ACN",
+    "MeCN"
+   ],
+   "cas": "75-05-8",
+   "pubchem_cid": 6342,
+   "formula": "C2H3N",
+   "molar_mass_g_mol": 41.05,
+   "smiles": "CC#N",
+   "inchikey": "WEVYAHXRMPXWCK-UHFFFAOYSA-N",
+   "xlogp": 0,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 6342, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "2-propanol",
+   "name": "2-Propanol",
+   "abbreviations": [
+    "IPA",
+    "iPrOH"
+   ],
+   "cas": "67-63-0",
+   "pubchem_cid": 3776,
+   "formula": "C3H8O",
+   "molar_mass_g_mol": 60.1,
+   "smiles": "CC(C)O",
+   "inchikey": "KFZMGEQAYNKOFK-UHFFFAOYSA-N",
+   "xlogp": 0.3,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 3776, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "methanol",
+   "name": "Methanol",
+   "abbreviations": [
+    "MeOH"
+   ],
+   "cas": "67-56-1",
+   "pubchem_cid": 887,
+   "formula": "CH4O",
+   "molar_mass_g_mol": 32.042,
+   "smiles": "CO",
+   "inchikey": "OKKJLVBELUTLKV-UHFFFAOYSA-N",
+   "xlogp": -0.5,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 887, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "water",
+   "name": "Water",
+   "abbreviations": [
+    "H2O"
+   ],
+   "cas": "7732-18-5",
+   "pubchem_cid": 962,
+   "formula": "H2O",
+   "molar_mass_g_mol": 18.015,
+   "smiles": "O",
+   "inchikey": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+   "xlogp": -0.5,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 962, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "n-n-dimethylformamide",
+   "name": "N,N-Dimethylformamide",
+   "abbreviations": [
+    "DMF"
+   ],
+   "cas": "68-12-2",
+   "pubchem_cid": 6228,
+   "formula": "C3H7NO",
+   "molar_mass_g_mol": 73.09,
+   "smiles": "CN(C)C=O",
+   "inchikey": "ZMXDDKWLCZADIW-UHFFFAOYSA-N",
+   "xlogp": -1,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 6228, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "n-n-dimethylacetamide",
+   "name": "N,N-Dimethylacetamide",
+   "abbreviations": [
+    "DMAc"
+   ],
+   "cas": "127-19-5",
+   "pubchem_cid": 31374,
+   "formula": "C4H9NO",
+   "molar_mass_g_mol": 87.12,
+   "smiles": "CC(=O)N(C)C",
+   "inchikey": "FXHOOIRPVKKKFG-UHFFFAOYSA-N",
+   "xlogp": -0.8,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 31374, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "hexafluoroisopropanol",
+   "name": "1,1,1,3,3,3-Hexafluoro-2-propanol",
+   "abbreviations": [
+    "HFIP"
+   ],
+   "cas": "920-66-1",
+   "pubchem_cid": 13529,
+   "formula": "C3H2F6O",
+   "molar_mass_g_mol": 168.04,
+   "smiles": "C(C(F)(F)F)(C(F)(F)F)O",
+   "inchikey": "BYEAHWXPCBROCE-UHFFFAOYSA-N",
+   "xlogp": 1.7,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 13529, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "1-2-4-trichlorobenzene",
+   "name": "1,2,4-Trichlorobenzene",
+   "abbreviations": [
+    "TCB"
+   ],
+   "cas": "120-82-1",
+   "pubchem_cid": 13,
+   "formula": "C6H3Cl3",
+   "molar_mass_g_mol": 181.4,
+   "smiles": "C1=CC(=C(C=C1Cl)Cl)Cl",
+   "inchikey": "PBKONEOXTCPAFI-UHFFFAOYSA-N",
+   "xlogp": 4,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 13, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "1-decanol",
+   "name": "1-Decanol",
+   "abbreviations": [
+    "DecOH"
+   ],
+   "cas": "112-30-1",
+   "pubchem_cid": 8174,
+   "formula": "C10H22O",
+   "molar_mass_g_mol": 158.28,
+   "smiles": "CCCCCCCCCCO",
+   "inchikey": "MWKFXSUHUHTGQN-UHFFFAOYSA-N",
+   "xlogp": 4.6,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 8174, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "2-2-4-trimethylpentane",
+   "name": "2,2,4-Trimethylpentane (isooctane)",
+   "abbreviations": [
+    "iOct"
+   ],
+   "cas": "540-84-1",
+   "pubchem_cid": 10907,
+   "formula": "C8H18",
+   "molar_mass_g_mol": 114.23,
+   "smiles": "CC(C)CC(C)(C)C",
+   "inchikey": "NHTMVDHEPJAVLT-UHFFFAOYSA-N",
+   "xlogp": 3.8,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 10907, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "1-4-dioxane",
+   "name": "1,4-Dioxane",
+   "abbreviations": [],
+   "cas": "123-91-1",
+   "pubchem_cid": 31275,
+   "formula": "C4H8O2",
+   "molar_mass_g_mol": 88.11,
+   "smiles": "C1COCCO1",
+   "inchikey": "RYHBNJHYFVUHQT-UHFFFAOYSA-N",
+   "xlogp": -0.3,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 31275, read on 2026-12-17: formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "1-2-dichlorobenzene",
+   "name": "1,2-Dichlorobenzene",
+   "abbreviations": [],
+   "cas": "95-50-1",
+   "pubchem_cid": 7239,
+   "formula": "C6H4Cl2",
+   "molar_mass_g_mol": 147,
+   "smiles": "C1=CC=C(C(=C1)Cl)Cl",
+   "inchikey": "RFFLAFLAYFXFSW-UHFFFAOYSA-N",
+   "xlogp": 3.4,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 7239, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "n-decane",
+   "name": "n-Decane",
+   "abbreviations": [],
+   "cas": "124-18-5",
+   "pubchem_cid": 15600,
+   "formula": "C10H22",
+   "molar_mass_g_mol": 142.28,
+   "smiles": "CCCCCCCCCC",
+   "inchikey": "DIOQZVSQGTUSAI-UHFFFAOYSA-N",
+   "xlogp": 5,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 15600, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "2-ethyl-1-hexanol",
+   "name": "2-Ethyl-1-hexanol",
+   "abbreviations": [],
+   "cas": "104-76-7",
+   "pubchem_cid": 7720,
+   "formula": "C8H18O",
+   "molar_mass_g_mol": 130.23,
+   "smiles": "CCCCC(CC)CO",
+   "inchikey": "YIWUKEYIRIRTPP-UHFFFAOYSA-N",
+   "xlogp": 3.1,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 7720, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "2-octanol",
+   "name": "2-Octanol",
+   "abbreviations": [],
+   "cas": "123-96-6",
+   "pubchem_cid": 20083,
+   "formula": "C8H18O",
+   "molar_mass_g_mol": 130.23,
+   "smiles": "CCCCCCC(C)O",
+   "inchikey": "SJWFXCIHNDVPSH-UHFFFAOYSA-N",
+   "xlogp": 2.9,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 20083, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "triethylamine",
+   "name": "Triethylamine",
+   "abbreviations": [],
+   "cas": "121-44-8",
+   "pubchem_cid": 8471,
+   "formula": "C6H15N",
+   "molar_mass_g_mol": 101.19,
+   "smiles": "CCN(CC)CC",
+   "inchikey": "ZMANZCXQSJIPKH-UHFFFAOYSA-N",
+   "xlogp": 1.4,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 8471, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "1-propanol",
+   "name": "1-Propanol",
+   "abbreviations": [],
+   "cas": "71-23-8",
+   "pubchem_cid": 1031,
+   "formula": "C3H8O",
+   "molar_mass_g_mol": 60.1,
+   "smiles": "CCCO",
+   "inchikey": "BDERNNFJNOPAEC-UHFFFAOYSA-N",
+   "xlogp": 0.3,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 1031, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "formic-acid",
+   "name": "Formic acid",
+   "abbreviations": [],
+   "cas": "64-18-6",
+   "pubchem_cid": 284,
+   "formula": "CH2O2",
+   "molar_mass_g_mol": 46.025,
+   "smiles": "C(=O)O",
+   "inchikey": "BDAGIHXWWSANSR-UHFFFAOYSA-N",
+   "xlogp": -0.2,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 284, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "diethyl-ether",
+   "name": "Diethyl ether",
+   "abbreviations": [],
+   "cas": "60-29-7",
+   "pubchem_cid": 3283,
+   "formula": "C4H10O",
+   "molar_mass_g_mol": 74.12,
+   "smiles": "CCOCC",
+   "inchikey": "RTZKZFJDLAIYFH-UHFFFAOYSA-N",
+   "xlogp": 0.9,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 3283, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "1-3-5-trimethylbenzene",
+   "name": "1,3,5-Trimethylbenzene",
+   "abbreviations": [],
+   "cas": "108-67-8",
+   "pubchem_cid": 7947,
+   "formula": "C9H12",
+   "molar_mass_g_mol": 120.19,
+   "smiles": "CC1=CC(=CC(=C1)C)C",
+   "inchikey": "AUHZEENZYGFFBQ-UHFFFAOYSA-N",
+   "xlogp": 3.4,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 7947, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "2-chlorotoluene",
+   "name": "2-Chlorotoluene",
+   "abbreviations": [],
+   "cas": "95-49-8",
+   "pubchem_cid": 7238,
+   "formula": "C7H7Cl",
+   "molar_mass_g_mol": 126.58,
+   "smiles": "CC1=CC=CC=C1Cl",
+   "inchikey": "IBSQPLPBRSHTTG-UHFFFAOYSA-N",
+   "xlogp": 3.4,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 7238, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "ethanol",
+   "name": "Ethanol",
+   "abbreviations": [],
+   "cas": "64-17-5",
+   "pubchem_cid": 702,
+   "formula": "C2H6O",
+   "molar_mass_g_mol": 46.07,
+   "smiles": "CCO",
+   "inchikey": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+   "xlogp": -0.1,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 702, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "light-petroleum",
+   "name": "Light petroleum",
+   "abbreviations": [],
+   "cas": null,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [],
+   "curation_status": "draft"
+  },
+  {
+   "id": "1-chlorobutane",
+   "name": "1-Chlorobutane",
+   "abbreviations": [],
+   "cas": "109-69-3",
+   "pubchem_cid": 8005,
+   "formula": "C4H9Cl",
+   "molar_mass_g_mol": 92.57,
+   "smiles": "CCCCCl",
+   "inchikey": "VFWCMGCRMGJXDK-UHFFFAOYSA-N",
+   "xlogp": 2.6,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 8005, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "decalin",
+   "name": "Decalin (cis and trans mixture)",
+   "abbreviations": [],
+   "cas": "91-17-8",
+   "pubchem_cid": 7044,
+   "formula": "C10H18",
+   "molar_mass_g_mol": 138.25,
+   "smiles": "C1CCC2CCCCC2C1",
+   "inchikey": "NNBZCPXTIHJBJL-UHFFFAOYSA-N",
+   "xlogp": 4.6,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 7044, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "dichloroethane",
+   "name": "Dichloroethane (isomer not stated; abbreviated DCE)",
+   "abbreviations": [],
+   "cas": null,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [],
+   "curation_status": "draft"
+  },
+  {
+   "id": "1-2-dimethoxyethane",
+   "name": "1,2-Dimethoxyethane (DME)",
+   "abbreviations": [],
+   "cas": "110-71-4",
+   "pubchem_cid": 8071,
+   "formula": "C4H10O2",
+   "molar_mass_g_mol": 90.12,
+   "smiles": "COCCOC",
+   "inchikey": "XTHFKEDIFFGKHM-UHFFFAOYSA-N",
+   "xlogp": -0.2,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 8071, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "1-1-2-trichlorotrifluoroethane",
+   "name": "1,1,2-Trichlorotrifluoroethane (Freon 113)",
+   "abbreviations": [],
+   "cas": "76-13-1",
+   "pubchem_cid": 6428,
+   "formula": "C2Cl3F3",
+   "molar_mass_g_mol": 187.37,
+   "smiles": "C(C(F)(Cl)Cl)(F)(F)Cl",
+   "inchikey": "AJDIZQLSFPQPEY-UHFFFAOYSA-N",
+   "xlogp": 3.2,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 6428, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "methyl-tert-butyl-ether",
+   "name": "Methyl tert-butyl ether",
+   "abbreviations": [],
+   "cas": "1634-04-4",
+   "pubchem_cid": 15413,
+   "formula": "C5H12O",
+   "molar_mass_g_mol": 88.15,
+   "smiles": "CC(C)(C)OC",
+   "inchikey": "BZLVMXJERCGZMT-UHFFFAOYSA-N",
+   "xlogp": 0.9,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 15413, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "cyclohexanone",
+   "name": "Cyclohexanone",
+   "abbreviations": [],
+   "cas": "108-94-1",
+   "pubchem_cid": 7967,
+   "formula": "C6H10O",
+   "molar_mass_g_mol": 98.14,
+   "smiles": "C1CCC(=O)CC1",
+   "inchikey": "JHIVVAPYMSGYDF-UHFFFAOYSA-N",
+   "xlogp": 0.8,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 7967, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "1-octanol",
+   "name": "1-Octanol",
+   "abbreviations": [],
+   "cas": "111-87-5",
+   "pubchem_cid": 957,
+   "formula": "C8H18O",
+   "molar_mass_g_mol": 130.23,
+   "smiles": "CCCCCCCCO",
+   "inchikey": "KBPLFHHGFOOTCA-UHFFFAOYSA-N",
+   "xlogp": 3,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 957, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "acetic-acid",
+   "name": "Acetic acid",
+   "abbreviations": [],
+   "cas": "64-19-7",
+   "pubchem_cid": 176,
+   "formula": "C2H4O2",
+   "molar_mass_g_mol": 60.05,
+   "smiles": "CC(=O)O",
+   "inchikey": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+   "xlogp": -0.2,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 176, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "1-dodecanol",
+   "name": "1-Dodecanol",
+   "abbreviations": [],
+   "cas": "112-53-8",
+   "pubchem_cid": 8193,
+   "formula": "C12H26O",
+   "molar_mass_g_mol": 186.33,
+   "smiles": "CCCCCCCCCCCCO",
+   "inchikey": "LQZZUXJYWNFBMV-UHFFFAOYSA-N",
+   "xlogp": 5.1,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 8193, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "tetralin",
+   "name": "Tetralin",
+   "abbreviations": [],
+   "cas": "119-64-2",
+   "pubchem_cid": 8404,
+   "formula": "C10H12",
+   "molar_mass_g_mol": 132.2,
+   "smiles": "C1CCC2=CC=CC=C2C1",
+   "inchikey": "CXWXQJXEFPUFDZ-UHFFFAOYSA-N",
+   "xlogp": 3.5,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 8404, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "ethylene-glycol-monobutyl-ether",
+   "name": "Ethylene glycol monobutyl ether (2-butoxyethanol)",
+   "abbreviations": [],
+   "cas": "111-76-2",
+   "pubchem_cid": 8133,
+   "formula": "C6H14O2",
+   "molar_mass_g_mol": 118.17,
+   "smiles": "CCCCOCCO",
+   "inchikey": "POAOYUHQDCAZBD-UHFFFAOYSA-N",
+   "xlogp": 0.8,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 8133, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "carbon-dioxide",
+   "name": "Carbon dioxide (liquefied)",
+   "abbreviations": [],
+   "cas": "124-38-9",
+   "pubchem_cid": 280,
+   "formula": "CO2",
+   "molar_mass_g_mol": 44.009,
+   "smiles": "C(=O)=O",
+   "inchikey": "CURLTUGMZLYLDI-UHFFFAOYSA-N",
+   "xlogp": 0.9,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 280, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "1-2-4-trimethylbenzene",
+   "name": "1,2,4-Trimethylbenzene",
+   "abbreviations": [],
+   "cas": "95-63-6",
+   "pubchem_cid": 7247,
+   "formula": "C9H12",
+   "molar_mass_g_mol": 120.19,
+   "smiles": "CC1=CC(=C(C=C1)C)C",
+   "inchikey": "GWHJZXXIDMPWGX-UHFFFAOYSA-N",
+   "xlogp": 3,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 7247, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "dibutoxymethane",
+   "name": "Dibutoxymethane (butylal)",
+   "abbreviations": [],
+   "cas": "2568-90-3",
+   "pubchem_cid": 17379,
+   "formula": "C9H20O2",
+   "molar_mass_g_mol": 160.25,
+   "smiles": "CCCCOCOCCCC",
+   "inchikey": "QLCJOAMJPCOIDI-UHFFFAOYSA-N",
+   "xlogp": 3.2,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 17379, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "n-tetradecane",
+   "name": "n-Tetradecane",
+   "abbreviations": [],
+   "cas": "629-59-4",
+   "pubchem_cid": 12389,
+   "formula": "C14H30",
+   "molar_mass_g_mol": 198.39,
+   "smiles": "CCCCCCCCCCCCCC",
+   "inchikey": "BGHCVCJVXZWKCC-UHFFFAOYSA-N",
+   "xlogp": 7.2,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 12389, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  },
+  {
+   "id": "chlorobenzene",
+   "name": "Chlorobenzene",
+   "abbreviations": [],
+   "cas": "108-90-7",
+   "pubchem_cid": 7964,
+   "formula": "C6H5Cl",
+   "molar_mass_g_mol": 112.55,
+   "smiles": "C1=CC=C(C=C1)Cl",
+   "inchikey": "MVPPADPHJFYWMZ-UHFFFAOYSA-N",
+   "xlogp": 2.9,
+   "hansen": null,
+   "boiling_point_C": null,
+   "viscosity_mPas_25C": null,
+   "refractive_index_20C": null,
+   "uv_cutoff_nm": null,
+   "notes": null,
+   "references": [
+    {
+     "key": "pubchem2026",
+     "locator": "Compound CID 7964, read on 2026-12-17: CAS number, formula, molar mass, SMILES, InChIKey and computed XLogP3."
+    }
+   ],
+   "curation_status": "draft"
+  }
+ ]
+}

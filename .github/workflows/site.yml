@@ -25,6 +25,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python scripts/validate.py --quiet
+      - run: python scripts/build_exports.py --check
       - run: python scripts/build_pages.py
       - run: mkdocs build --strict
       - uses: actions/upload-pages-artifact@v3
