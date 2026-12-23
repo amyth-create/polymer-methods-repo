@@ -373,7 +373,9 @@ def merge_one(stem: str, args, declared: dict) -> None:
     produced = ", ".join(method_ids + record_ids) or "no records"
     ref_path = DATA / "references" / f"{key}.yaml"
     ref_text = ref_path.read_text(encoding="utf-8")
-    note = f"Full text read on {args.date} from the publisher's text-mining interface. Gives {produced}."
+    route = {"europepmc": "the open copy in Europe PMC", "springer-oa": "Springer Nature's open-access interface",
+             "open": "an open copy"}.get(entry.get("service"), "the publisher's text-mining interface")
+    note = f"Full text read on {args.date} from {route}. Gives {produced}."
     if draft.get("not_extracted"):
         note += " Not entered: " + " ".join(str(draft["not_extracted"]).split())
     ref_text = re.sub(r"(?m)^mining_status: .*$", "mining_status: mined", ref_text)

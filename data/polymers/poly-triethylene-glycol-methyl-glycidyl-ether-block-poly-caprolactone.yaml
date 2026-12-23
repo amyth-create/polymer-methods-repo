@@ -1,0 +1,18 @@
+id: poly-triethylene-glycol-methyl-glycidyl-ether-block-poly-caprolactone
+name: Poly(triethylene glycol methyl glycidyl ether)-block-poly(caprolactone)
+abbreviations: []
+synonyms: []
+class: polyether
+architecture: block_copolymer
+cas: null
+repeat_unit_smiles: null
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: Called P(Ep-TEGMME)-b-PCL in the source.
+curation_status: draft

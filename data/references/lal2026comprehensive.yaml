@@ -1,0 +1,24 @@
+id: lal2026comprehensive
+type: journal_article
+title: Comprehensive Characterization of Oligolactide Architecture by Multidimensional Chromatography
+  and Liquid Chromatography–Mass Spectrometry
+authors:
+- Lal, A.
+- Eselem Bungu, P. S.
+- Luetzow, K.
+- Kirchhecker, S.
+- Apostel, R.
+- Lettau, O.
+- Hannemann, M.
+- Pasch, H.
+- Toma, F. M.
+year: 2026
+container: ACS Omega
+volume: '11'
+pages: 5295-5305
+doi: 10.1021/acsomega.5c08063
+url: https://doi.org/10.1021/acsomega.5c08063
+open_access: true
+doi_verified: true
+mining_status: mined
+notes: "Full text read on 2026-12-23 from the open copy in Europe PMC. Gives MTH-0545. Not entered: The coupled separation with size exclusion chromatography was not entered as a method, because its gradient is given only in the supporting information and the eluent of its second dimension is not stated. No behaviour record was made, because the text does not state an elution regime at a defined composition and temperature."

@@ -1,0 +1,138 @@
+{
+ "polymer_class": {
+  "styrenic": "Polystyrene and substituted styrene polymers.",
+  "acrylic": "Polyacrylates, polymethacrylates and related esters.",
+  "polyolefin": "Polyethylene, polypropylene and olefin copolymers. Usually need high-temperature HPLC.",
+  "polydiene": "Polybutadiene, polyisoprene and other diene elastomers.",
+  "polyether": "Poly(ethylene oxide), poly(propylene oxide), polyTHF and related.",
+  "polyester": "Aliphatic and aromatic polyesters, including PLA, PCL, PET, PBT.",
+  "polyamide": "Aliphatic and aromatic polyamides.",
+  "polycarbonate": "Bisphenol-A polycarbonate and related.",
+  "polyurethane": "Polyurethanes and polyureas.",
+  "polysiloxane": "PDMS and other silicones.",
+  "vinyl": "PVC, poly(vinyl acetate), poly(vinyl alcohol), poly(vinyl pyrrolidone) and related.",
+  "fluoropolymer": "PVDF and other fluorinated polymers.",
+  "polysaccharide": "Cellulose derivatives, starch, dextran and other polysaccharides.",
+  "other": "Anything that does not fit above. Propose a new class if several entries land here."
+ },
+ "architecture": {
+  "homopolymer": "One repeat unit.",
+  "statistical_copolymer": "Random or gradient copolymer of two or more monomers.",
+  "alternating_copolymer": "Strictly alternating comonomers.",
+  "block_copolymer": "Two or more blocks of different repeat units.",
+  "graft_copolymer": "Backbone with chemically different side chains.",
+  "blend": "Physical mixture of polymers, catalogued because it is a common separation target."
+ },
+ "crystallinity": {
+  "amorphous": "Dissolves at or near room temperature in a good solvent.",
+  "semicrystalline": "May need elevated temperature to dissolve and to stay in solution on column."
+ },
+ "solubility_quality": {
+  "good": "Dissolves readily at the stated temperature over the usual molar mass range.",
+  "theta": "Theta or near-theta solvent at the stated temperature. Solubility depends on molar mass.",
+  "poor": "Dissolves only low molar mass material, or only slowly or partially.",
+  "nonsolvent": "Does not dissolve. Usable as the weak solvent in precipitation-redissolution gradients."
+ },
+ "regime": {
+  "exclusion": "Elutes before the solvent peak with retention falling as molar mass rises (size exclusion order). The mobile phase acts as a desorption-promoting eluent on this stationary phase.",
+  "critical": "Retention independent of molar mass (critical point of adsorption). Record the exact composition, temperature and column, because the critical point is sensitive to all three.",
+  "adsorption": "Elutes after the solvent peak with retention rising with molar mass (adsorption order). The mobile phase acts as an adsorption-promoting eluent.",
+  "not_retained": "Fully eluted without adsorption, but the source does not establish whether the order is exclusion or critical. Use this instead of guessing between the two.",
+  "full_retention": "Polymer is not eluted isocratically. A stronger eluent is needed to recover it.",
+  "precipitation": "Polymer is soluble in the injection solvent but precipitates in this mobile phase.",
+  "insoluble": "Polymer cannot be dissolved in this mobile phase at the stated temperature."
+ },
+ "mode": {
+  "gradient_adsorption": "Solvent gradient interaction chromatography. Retention is governed by adsorption and desorption on the stationary phase (also SGIC, gradient LAC).",
+  "gradient_precipitation": "Gradient polymer elution chromatography in which retention is governed by precipitation and redissolution (also GPEC, high-performance precipitation liquid chromatography).",
+  "critical": "Isocratic liquid chromatography at critical conditions (LCCC, LC-CC, LCCAP).",
+  "isocratic_adsorption": "Isocratic liquid adsorption chromatography (LAC), typically for oligomers.",
+  "temperature_gradient": "Temperature gradient interaction chromatography (TGIC) at fixed eluent composition.",
+  "limiting_conditions": "Barrier methods, liquid chromatography under limiting conditions of desorption or adsorption (LC LCD, LC LCA).",
+  "sec": "Size exclusion. In scope only as a dimension of a two-dimensional method.",
+  "two_dimensional": "Two coupled separations (comprehensive or heart-cut). Used as the top-level mode of a method with two dimensions."
+ },
+ "elution": {
+  "isocratic": "Constant mobile phase composition and temperature.",
+  "solvent_gradient": "Mobile phase composition programmed over time.",
+  "temperature_gradient": "Column temperature programmed over time at constant composition."
+ },
+ "goal": {
+  "chemical_composition_distribution": "Separate copolymer chains by composition.",
+  "blend_separation": "Separate the homopolymer components of a blend.",
+  "block_copolymer_analysis": "Separate block copolymer from homopolymer precursors, or characterise one block.",
+  "end_group_functionality": "Separate by number or type of end groups (functionality type distribution).",
+  "oligomer_separation": "Resolve individual oligomers.",
+  "tacticity_microstructure": "Separate by tacticity, regio- or stereo-structure.",
+  "branching_topology": "Separate by branching or topology (linear, star, ring, comb).",
+  "molar_mass_separation": "Separate by molar mass using an interaction mechanism."
+ },
+ "stationary_phase_type": {
+  "normal_phase": "Polar surface, such as bare silica or polar bonded silica. Eluent strength rises with solvent polarity.",
+  "reversed_phase": "Non-polar bonded surface, such as C18. Eluent strength rises as polarity falls.",
+  "carbon": "Porous graphitic carbon. Retains planar and all-trans chain conformations, stable at high temperature.",
+  "polymeric": "Crosslinked organic polymer packing, such as PS-DVB.",
+  "size_exclusion": "Packing used only for a size exclusion dimension. The source may not state its chemistry."
+ },
+ "detector": {
+  "uv": "Single wavelength ultraviolet absorbance.",
+  "dad": "Diode array ultraviolet-visible detector.",
+  "elsd": "Evaporative light scattering detector.",
+  "cad": "Charged aerosol detector.",
+  "ri": "Differential refractive index detector. Isocratic methods only.",
+  "ir": "Infrared detector, including filter-based high-temperature detectors and FTIR interfaces.",
+  "ms": "Mass spectrometer (ESI, APCI or offline MALDI).",
+  "mals": "Multi-angle light scattering.",
+  "lals": "Low-angle or single-angle laser light scattering.",
+  "viscometer": "Online viscometer.",
+  "fluorescence": "Fluorescence detector.",
+  "density": "Density detector (oscillating tube). Used with a refractive index detector for composition along a chromatogram."
+ },
+ "composition_basis": {
+  "v/v": "Volume percent before mixing.",
+  "w/w": "Weight percent.",
+  "mol/mol": "Mole percent."
+ },
+ "evidence": {
+  "standard": "Published consensus standard (ISO, ASTM, DIN, Ph. Eur.).",
+  "peer_reviewed": "Reported in a peer-reviewed article.",
+  "book_or_review": "Reported in a monograph or review that cites the primary work.",
+  "vendor_note": "Instrument or column vendor application note.",
+  "thesis": "Thesis or dissertation.",
+  "in_house": "Measured in the data foundry. The record's source is one or more foundry runs, each with its raw data on file. A publication can be cited in addition once the results are published.",
+  "predicted": "Estimated by a published model. The publication describing the model is the record's reference."
+ },
+ "curation_status": {
+  "draft": "Entered or extracted but not yet checked line by line against the source.",
+  "reviewed": "A second person has checked every value against the cited source or the run's raw data.",
+  "replicated": "Reproduced in a foundry run. The record lists that run under `validations` with a confirming outcome."
+ },
+ "work_order_type": {
+  "extract": "Literature line. Read a source and enter its records and methods.",
+  "review": "Literature line. Second-person check of draft records against their source.",
+  "replicate": "Experimental line. Run a published method or behaviour record in the laboratory and report whether it reproduces.",
+  "develop": "Experimental line. Create a new behaviour record or method for a gap in the tables, following the scouting protocol."
+ },
+ "work_order_status": {
+  "open": "Ready to be picked up.",
+  "in_progress": "Someone is working on it.",
+  "blocked": "Cannot proceed. The reason is stated in `blocked_by`.",
+  "done": "Finished. Outputs are listed.",
+  "cancelled": "Dropped. The reason is stated in the notes."
+ },
+ "validation_outcome": {
+  "confirmed": "Reproduced as published, within the tolerance stated in the run.",
+  "confirmed_with_shift": "Same behaviour, but a numeric condition had to be moved to reproduce it, for example the critical composition on a different column lot. The shift is stated in the validation note.",
+  "not_reproduced": "Could not be reproduced. What was observed instead is stated in the validation note."
+ },
+ "reference_type": {
+  "journal_article": "Primary research article.",
+  "review": "Review article.",
+  "book": "Monograph or handbook.",
+  "book_chapter": "Chapter in an edited volume or series.",
+  "standard": "Consensus standard.",
+  "application_note": "Vendor application note.",
+  "thesis": "Thesis or dissertation.",
+  "dataset": "Published dataset."
+ }
+}

@@ -134,3 +134,77 @@ records:
     provenance: {extracted_by: llm_assisted, extracted_on: '2026-11-19', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
     references:
       - {key: irfan2018chromatographic, locator: "Results and discussion, p. 3355, Fig. 2B caption."}
+
+  - id: int-poly-caprolactone-008
+    stationary_phase: bare-silica
+    column: {product: PerfectSil, vendor: MZ Analysentechnik, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 97.5}, {solvent: n-n-dimethylformamide, percent: 2.5}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      Four-arm star poly(caprolactone) elutes in size exclusion order at the critical
+      composition of methoxy poly(ethylene oxide). The polymer is a star with a pentaerythritol
+      core, not a linear chain. Temperature is not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-23', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhayo2018synthesis, locator: "Section 4 and Fig. 5D."}
+
+  - id: int-poly-caprolactone-009
+    stationary_phase: c18-silica
+    column: {product: Jupiter RP-C18, vendor: Phenomenex, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 85}, {solvent: tetrahydrofuran, percent: 15}]
+      additives: [{name: triethylamine, amount: 1 part by volume to 85 parts acetonitrile and 15 parts tetrahydrofuran}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Four-arm star poly(caprolactone) of different molar mass elutes at one retention volume.
+      The paper prints the composition as 85 to 15 to 1 parts of acetonitrile, tetrahydrofuran
+      and triethylamine, which is entered as 85 to 15 with triethylamine as an additive. The
+      polymer is a star, not a linear chain. Temperature is not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-23', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhayo2018synthesis, locator: "Section 3.3 for the column, section 4 and Fig. 7C for the composition."}
+
+  - id: int-poly-caprolactone-010
+    stationary_phase: c18-silica
+    column: {product: ZORBAX ODS, vendor: null, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 70}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 82}, {solvent: tetrahydrofuran, percent: 17}, {solvent: triethylamine, percent: 1}]
+    temperature_C: 30
+    regime: critical
+    observation: >-
+      Poly(caprolactone) of different molar mass elutes as one sharp peak near the void volume.
+      Triethylamine is added to suppress interaction with residual silanols. The paper names
+      Phenomenex as the supplier of the column and prints the particle size with a garbled unit,
+      so vendor and particle size are left empty.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-23', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2023novel, locator: "Section 2.6 for the system, section 3 and Fig. 7 for the composition."}
+
+  - id: int-poly-caprolactone-011
+    stationary_phase: diol-silica
+    column: {product: Ultisil diol, vendor: Welch, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 120}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetone, percent: 68}, {solvent: water, percent: 32}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      At the critical composition of the polyether block, poly(caprolactone) elutes in size
+      exclusion order before the void volume.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-23', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2023novel, locator: "Section 3 and Fig. 9B."}

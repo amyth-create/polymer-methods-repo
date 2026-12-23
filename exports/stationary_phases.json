@@ -1,0 +1,404 @@
+{
+ "stationary_phases": [
+  {
+   "id": "bare-silica",
+   "name": "Bare silica",
+   "type": "normal_phase",
+   "base_material": "Porous silica",
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": "Adsorption of polar polymers (methacrylates, acrylates, polyesters, polyethers) from low-polarity eluents. Non-polar polymers such as polystyrene are weakly retained or excluded.",
+   "notes": "Retention is very sensitive to water content of the eluent and to solvent stabilisers."
+  },
+  {
+   "id": "c18-silica",
+   "name": "Octadecyl-bonded silica (C18)",
+   "type": "reversed_phase",
+   "base_material": "Porous silica",
+   "ligand": "Octadecylsilane",
+   "max_temperature_C": null,
+   "polymer_lc_use": "Retention of non-polar polymers and of hydrophobic end groups from polar eluents. The usual first choice for polyethers, polystyrene and end-group separations.",
+   "notes": "Bonding density, end-capping and pore size differ between brands and shift critical points."
+  },
+  {
+   "id": "c8-silica",
+   "name": "Octyl-bonded silica (C8)",
+   "type": "reversed_phase",
+   "base_material": "Porous silica",
+   "ligand": "Octylsilane",
+   "max_temperature_C": null,
+   "polymer_lc_use": "Weaker retention than C18 for the same eluent.",
+   "notes": null
+  },
+  {
+   "id": "phenyl-silica",
+   "name": "Phenyl-bonded silica",
+   "type": "reversed_phase",
+   "base_material": "Porous silica",
+   "ligand": "Phenyl or phenylhexyl",
+   "max_temperature_C": null,
+   "polymer_lc_use": "Alternative selectivity for aromatic polymers.",
+   "notes": null
+  },
+  {
+   "id": "cyano-silica",
+   "name": "Cyanopropyl-bonded silica (CN)",
+   "type": "normal_phase",
+   "base_material": "Porous silica",
+   "ligand": "Cyanopropylsilane",
+   "max_temperature_C": null,
+   "polymer_lc_use": "Moderately polar surface. Usable in both normal- and reversed-phase gradients for copolymers.",
+   "notes": null
+  },
+  {
+   "id": "diol-silica",
+   "name": "Diol-bonded silica",
+   "type": "normal_phase",
+   "base_material": "Porous silica",
+   "ligand": "Dihydroxypropyl",
+   "max_temperature_C": null,
+   "polymer_lc_use": "Milder and more reproducible than bare silica for polar polymers.",
+   "notes": null
+  },
+  {
+   "id": "amino-silica",
+   "name": "Aminopropyl-bonded silica (NH2)",
+   "type": "normal_phase",
+   "base_material": "Porous silica",
+   "ligand": "Aminopropylsilane",
+   "max_temperature_C": null,
+   "polymer_lc_use": "Polar surface with basic sites. Used for polyesters, polyethers and acidic end groups.",
+   "notes": "Reacts with ketone and aldehyde eluents."
+  },
+  {
+   "id": "porous-graphitic-carbon",
+   "name": "Porous graphitic carbon",
+   "type": "carbon",
+   "base_material": "Graphitised carbon",
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": "High-temperature interaction chromatography of polyolefins. Separates by ethylene sequence length, comonomer content and tacticity.",
+   "notes": "Chemically and thermally stable at the temperatures needed to keep polyolefins dissolved."
+  },
+  {
+   "id": "ps-dvb",
+   "name": "Poly(styrene-co-divinylbenzene)",
+   "type": "polymeric",
+   "base_material": "Crosslinked PS-DVB",
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": "Reversed-phase-like interaction packing, and the usual second-dimension SEC packing.",
+   "notes": "Swelling changes with solvent. Check vendor limits before running gradients."
+  },
+  {
+   "id": "c18-polymer",
+   "name": "Octadecyl-modified crosslinked polymer gel",
+   "type": "reversed_phase",
+   "base_material": "Crosslinked organic polymer gel",
+   "ligand": "Octadecyl",
+   "max_temperature_C": null,
+   "polymer_lc_use": "Reversed-phase gradient separation of copolymers by composition without the silanol interactions of silica-based C18.",
+   "notes": "Entered for the Asahipak ODP-50 column as described in kawai2003determination."
+  },
+  {
+   "id": "polyhydroxy-silica",
+   "name": "Polyhydroxy-bonded silica (HILIC polyol phase)",
+   "type": "normal_phase",
+   "base_material": "Silica",
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": "Normal-phase gradient separation of polyether polyols by number of hydroxyl end groups.",
+   "notes": "Entered for the Ascentis Express OH5 column used in groeneveld2021fast. The paper gives only the product name. The ligand chemistry is still to be taken from a citable source."
+  },
+  {
+   "id": "sec-packing-unspecified",
+   "name": "Size exclusion packing, chemistry not stated by the source",
+   "type": "size_exclusion",
+   "base_material": null,
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": "Second dimension of two-dimensional methods.",
+   "notes": "Use only for a size exclusion dimension when the source names the product but not its chemistry."
+  },
+  {
+   "id": "poly-divinylbenzene",
+   "name": "Poly(divinylbenzene)",
+   "type": "polymeric",
+   "base_material": "Crosslinked poly(divinylbenzene)",
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": "Critical conditions of the propylene oxide block of poloxamers in acetone-water.",
+   "notes": "Entered for the poly(divinylbenzene) column named in the abstract of trathnigg2005characterization. The product is still to be taken from the full text."
+  },
+  {
+   "id": "peg-silica",
+   "name": "Poly(ethylene glycol)-bonded silica",
+   "type": "normal_phase",
+   "base_material": "Silica",
+   "ligand": "Poly(ethylene glycol)",
+   "max_temperature_C": null,
+   "polymer_lc_use": "Critical conditions of the propylene oxide block of poloxamers in a water-rich eluent.",
+   "notes": "Entered for the silica-based poly(ethylene glycol) phase named in the abstract of trathnigg2005characterization. The product is still to be taken from the full text. The type is set to normal_phase because it is a polar bonded silica, although the source used it with a water-rich eluent."
+  },
+  {
+   "id": "amide-hilic",
+   "name": "Amide-bonded hybrid silica (HILIC)",
+   "type": "normal_phase",
+   "base_material": "Hybrid silica",
+   "ligand": "Amide",
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Waters XBridge Amide in this paper."
+  },
+  {
+   "id": "graphene-silica",
+   "name": "Graphene-coated nonporous silica",
+   "type": "carbon",
+   "base_material": "Nonporous silica particles (SC70-2, about 13 um), coated with graphene nanopowder",
+   "ligand": "graphene",
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Home-made packing described in the paper; used for high-temperature TGIC of polyolefins."
+  },
+  {
+   "id": "c4-bonded-phase",
+   "name": "C4 bonded phase, large pore",
+   "type": "reversed_phase",
+   "base_material": null,
+   "ligand": "C4",
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "HALO 1000 Å C4 from MAC-MOD, described as a large-pore C4 column with low carbon loading; the base material is not named in the paper."
+  },
+  {
+   "id": "c4-silica",
+   "name": "Butyl-bonded silica (C4)",
+   "type": "reversed_phase",
+   "base_material": "Porous silica",
+   "ligand": "Butyl",
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Waters Bondasphere C4 as far as the garbled cached text can be read; used for the p-vinylbenzyl series"
+  },
+  {
+   "id": "diol-hybrid-sec",
+   "name": "Diol-bonded ethylene bridged hybrid particles (SEC)",
+   "type": "size_exclusion",
+   "base_material": "ethylene bridged hybrid particles",
+   "ligand": "diol",
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Product named in the paper: XBridge BEH SEC, 200 A, 3.5 um."
+  },
+  {
+   "id": "pet-cp-fiber",
+   "name": "Capillary-channeled polymer fibers, polyethylene terephthalate",
+   "type": "reversed_phase",
+   "base_material": "polyethylene terephthalate fibers (8-channeled), packed in PEEK tubing",
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Unmodified fiber surface; Clemson University in-house columns. Retention also involves electrostatic and hydrogen-bonding interactions according to the authors."
+  },
+  {
+   "id": "pp-cp-fiber",
+   "name": "Capillary-channeled polymer fibers, polypropylene",
+   "type": "reversed_phase",
+   "base_material": "polypropylene fibers (trilobal), packed in PEEK tubing",
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Unmodified fiber surface; Clemson University in-house columns."
+  },
+  {
+   "id": "hilic-core-shell-unspecified",
+   "name": "HILIC core-shell column, chemistry not stated",
+   "type": "normal_phase",
+   "base_material": null,
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Phenomenex Kinetex HILIC 150 x 2.1 mm, 2.6 um. The paper does not state the surface chemistry."
+  },
+  {
+   "id": "dvb-polyamine",
+   "name": "Polyamine-bonded divinylbenzene polymer",
+   "type": "normal_phase",
+   "base_material": "divinylbenzene polymer",
+   "ligand": "polyamine",
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Jordi Gel DVB Polyamine, 500 A, 5 um (as read from the cached text)"
+  },
+  {
+   "id": "c6-silica",
+   "name": "Hexyl (C6) bonded silica",
+   "type": "reversed_phase",
+   "base_material": "silica",
+   "ligand": "hexyl",
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Sphereclone C6 and Spherisorb S5X C6 in the paper, both described as silica-based hexyl phases"
+  },
+  {
+   "id": "c1-silica",
+   "name": "Trimethylsilyl (C-1) bonded silica",
+   "type": "reversed_phase",
+   "base_material": "silica",
+   "ligand": "trimethylsilyl",
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Kromasil 100A, C-1 phase prepared in the laboratory of B. Buszewski (Torun), as stated in the paper."
+  },
+  {
+   "id": "acrylonitrile-ethylene-dimethacrylate-gel",
+   "name": "Crosslinked acrylonitrile-ethylene dimethacrylate copolymer beads",
+   "type": "polymeric",
+   "base_material": "acrylonitrile / ethylene dimethacrylate copolymer",
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Made by the authors by suspension polymerization (67 ml acrylonitrile, 33 ml ethylene dimethacrylate, 3-methyl-1-butanol diluent); beads 2.5 to 5.0 micrometres."
+  },
+  {
+   "id": "carbon-clad-zirconia",
+   "name": "Carbon-clad zirconia",
+   "type": "carbon",
+   "base_material": "zirconia",
+   "ligand": "carbon",
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "ZirChrom-CARB, ZirChrom Separations"
+  },
+  {
+   "id": "hilic-silica-unspecified",
+   "name": "HILIC silica, chemistry not stated",
+   "type": "normal_phase",
+   "base_material": "Silica",
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Luna HILIC 5 um, 200 A, carbon load 5.7 percent; bonded ligand not stated in the paper"
+  },
+  {
+   "id": "c12-silica",
+   "name": "Dodecyl (C12) bonded silica",
+   "type": "reversed_phase",
+   "base_material": "silica",
+   "ligand": "dodecyl",
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Synergi Fusion RP (Phenomenex), described in the paper as a silica-based dodecyl phase"
+  },
+  {
+   "id": "zirconia-carbon-c18",
+   "name": "Zirconia coated with graphitized carbon and octadecyl-modified",
+   "type": "reversed_phase",
+   "base_material": "zirconia",
+   "ligand": "octadecyl on graphitized carbon",
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Discovery Zr-carbon C18, Zirchrom/Supelco"
+  },
+  {
+   "id": "zirconia-polystyrene",
+   "name": "Zirconia coated with polystyrene",
+   "type": "polymeric",
+   "base_material": "zirconia",
+   "ligand": "polystyrene layer",
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Discovery Zr-PS, Zirchrom/Supelco"
+  },
+  {
+   "id": "silicalite",
+   "name": "Silicalite (MFI type zeolite)",
+   "type": "normal_phase",
+   "base_material": "zeolite, Si-Al ratio 400",
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Alsi-Penta Zeolithe GmbH; pores 5-6 A. normal_phase is a placeholder type."
+  },
+  {
+   "id": "zeolite-cbv-780",
+   "name": "Zeolite USY CBV-780 (faujasite)",
+   "type": "normal_phase",
+   "base_material": "ultra stable Y zeolite, Si-Al ratio 40",
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Zeolyst Int.; cavities 12 A, windows 7.3 A, mesopores 40-400 A. normal_phase is a placeholder type."
+  },
+  {
+   "id": "zeolite-sh-300",
+   "name": "Zeolite SH-300 (ZSM-5, MFI type)",
+   "type": "normal_phase",
+   "base_material": "zeolite, Si-Al ratio 150",
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Alsi-Penta product; pores 5-6 A. No vocabulary type fits a zeolite; normal_phase is a placeholder for the curator."
+  },
+  {
+   "id": "rp-silica-unspecified",
+   "name": "Reversed-phase silica, ligand not stated",
+   "type": "reversed_phase",
+   "base_material": "silica",
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "LiChrospher RP-Select B (Merck), 5 um, named in the paper as a reversed-phase column; the paper does not state the bonded ligand."
+  },
+  {
+   "id": "glass-beads-nonporous",
+   "name": "Non-porous glass beads",
+   "type": "normal_phase",
+   "base_material": "glass",
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "40 um non-porous glass beads packed in a 150 x 4.6 mm column. The paper says there is no adsorption and no size exclusion; retention comes from on-line precipitation and redissolution. Type normal_phase is a placeholder, curator may prefer another."
+  },
+  {
+   "id": "polyacrylamide-bisacrylamide-gel",
+   "name": "Crosslinked acrylamide/N,N-methylene-bis(acrylamide) gel",
+   "type": "polymeric",
+   "base_material": "acrylamide crosslinked with N,N-methylene-bis(acrylamide), 50/50 by volume",
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Home-made beads, called AA gel in the paper (Table 1)."
+  },
+  {
+   "id": "mixed-mode-hilic-rp",
+   "name": "Mixed-mode hydrophilic interaction / reversed-phase packing",
+   "type": "reversed_phase",
+   "base_material": "Porous spherical silica",
+   "ligand": "Alkyl diol (a decyl chain with a terminal glycol, bonded through a dimethylsilyl group)",
+   "max_temperature_C": null,
+   "polymer_lc_use": "Ethoxylated surfactants. With more than 90 % acetonitrile it separates ethylene oxide oligomers (HILIC mode); with less than 75 % acetonitrile the oligomers of one alkyl chain collapse into one peak and the separation is by alkyl chain (reversed-phase mode).",
+   "notes": "Acclaim Mixed-Mode HILIC-1 (Dionex). Chemistry from liu2008hydrophilic, which describes the phase before it was sold under that name, made from 1,2-epoxy-9-decene and dimethylethoxysilane on 5 um, 125 A, 300 m2/g silica, with the epoxide opened to a glycol; carbon load 8.5 %, about 2.3 umol/m2. Type reversed_phase is a placeholder, because the vocabulary has no mixed-mode type; curator may prefer another."
+  },
+  {
+   "id": "pentafluorophenyl-silica",
+   "name": "Pentafluorophenyl-bonded silica (PFP)",
+   "type": "reversed_phase",
+   "base_material": "Porous silica",
+   "ligand": "Pentafluorophenyl",
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Luna PFP(2) of this paper; the Acquity CSH Fluoro-Phenyl column is entered under the same id, though the paper only calls it fluoro-phenyl."
+  },
+  {
+   "id": "hydrogen-bonding-mixed-mode",
+   "name": "Hydrogen-bonding mixed-mode phase",
+   "type": "normal_phase",
+   "base_material": null,
+   "ligand": null,
+   "max_temperature_C": null,
+   "polymer_lc_use": null,
+   "notes": "Entered for the SiELC SHARC 1 column. The source describes it as a mixed-mode column that separates analytes by the strength of their hydrogen bonds to the stationary phase, used with acetonitrile as weak and methanol as strong solvent. It does not give the surface chemistry."
+  }
+ ]
+}

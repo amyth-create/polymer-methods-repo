@@ -89,3 +89,25 @@ per_polymer_suffixes:
   gradient: gradient HPLC
   critical: chromatography critical conditions
   interaction: interaction chromatography
+
+# Search strings for scripts/harvest_epmc.py. Europe PMC searches the full text of open-access
+# papers, so these are exact phrases of the field in its own query syntax.
+epmc_queries:
+  - {id: lccc, query: '"liquid chromatography at critical conditions" OR "liquid chromatography under critical conditions" OR "liquid chromatography at the critical condition"'}
+  - {id: lccc-abbrev, query: '(LCCC OR "LC-CC" OR LCCAP) AND polymer AND chromatography'}
+  - {id: critical-point, query: '("critical point of adsorption" OR "critical adsorption point" OR "critical conditions of adsorption") AND chromatography'}
+  - {id: gpec, query: '"gradient polymer elution chromatography" OR "gradient elution chromatography of polymers"'}
+  - {id: tgic, query: '"temperature gradient interaction chromatography" OR "thermal gradient interaction chromatography"'}
+  - {id: sgic, query: '"solvent gradient interaction chromatography" OR "high-temperature HPLC" AND polyolefin'}
+  - {id: lac, query: '("liquid adsorption chromatography" OR "interaction chromatography" OR "interaction polymer chromatography") AND (copolymer OR homopolymer OR polymer) AND (SEC OR "size exclusion")'}
+  - {id: limiting, query: '"limiting conditions of desorption" OR "limiting conditions of adsorption" OR "barrier method" AND polymer AND chromatography'}
+  - {id: ccd, query: '"chemical composition distribution" AND (HPLC OR "liquid chromatography") AND gradient AND copolymer'}
+  - {id: two-d, query: '("two-dimensional liquid chromatography" OR "2D-LC" OR "LC×LC" OR "LCxLC") AND (copolymer OR "synthetic polymer" OR polyolefin)'}
+  - {id: ftd, query: '("functionality type distribution" OR "end-group separation" OR "end group separation") AND chromatography AND polymer'}
+  - {id: gradient-block, query: '("gradient HPLC" OR "gradient elution" OR "gradient liquid chromatography") AND "block copolymer" AND homopolymer AND (ELSD OR "evaporative light scattering" OR "charged aerosol")'}
+  - {id: discrete, query: '("discrete oligomers" OR "discrete polymers" OR "monodisperse oligomers") AND chromatography AND (separation OR isolated) AND ("normal phase" OR "reversed phase" OR "recycling")'}
+  - {id: peg-rp, query: '("poly(ethylene glycol)" OR "polyethylene glycol" OR PEG) AND "reversed-phase" AND oligomers AND (ELSD OR "charged aerosol" OR "evaporative light scattering") AND "molar mass"'}
+  - {id: polysorbate, query: '(polysorbate OR poloxamer OR ethoxylate) AND ("liquid chromatography") AND ("charged aerosol" OR ELSD) AND gradient AND (heterogeneity OR oligomer OR "fatty acid ester")'}
+  - {id: polylactide, query: '(polylactide OR "poly(lactic acid)" OR "poly(lactide-co-glycolide)" OR polycaprolactone) AND ("gradient elution" OR "critical conditions" OR "interaction chromatography") AND "liquid chromatography" AND ("end group" OR "chemical composition")'}
+  - {id: polymer-lc-ms, query: '("synthetic polymer" OR copolymer) AND "gradient" AND ("LC-MS" OR "LC–MS") AND ("chemical composition" OR "end-group") AND "reversed-phase" AND "molar mass"'}
+  - {id: polyolefin, query: '(polyethylene OR polypropylene OR "ethylene copolymer") AND ("porous graphitic carbon" OR Hypercarb) AND chromatography'}

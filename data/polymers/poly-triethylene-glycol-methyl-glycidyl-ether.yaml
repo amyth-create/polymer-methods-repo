@@ -1,0 +1,20 @@
+id: poly-triethylene-glycol-methyl-glycidyl-ether
+name: Poly(triethylene glycol methyl glycidyl ether)
+abbreviations: []
+synonyms: []
+class: polyether
+architecture: homopolymer
+cas: null
+repeat_unit_smiles: null
+bigsmiles: null
+crystallinity: null
+hansen: null
+detection:
+  uv_chromophore: null
+  uv_wavelength_nm: null
+  notes: null
+solubility: []
+notes: 'Called P(Ep-TEGMME) in the source: the ring-opened polymer of the glycidyl ether of triethylene
+  glycol monomethyl ether, a polyether backbone with a short oligo(ethylene oxide) side chain on every
+  unit.'
+curation_status: draft

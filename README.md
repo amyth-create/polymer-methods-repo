@@ -9,6 +9,8 @@ critical point lies.
 - **Licence:** [CC BY 4.0](LICENSE). Use it for anything, with attribution.
 - **Status:** every entry is a draft extracted from the literature with a language model and
   not yet reviewed by a person. Check the cited source before relying on a value.
+- **For programs and AI agents:** start with [AGENTS.md](AGENTS.md) and the flat files in
+  [exports/](exports/). What is still missing is listed in [exports/STATUS.md](exports/STATUS.md).
 
 ## Contents
 
@@ -16,6 +18,7 @@ critical point lies.
 - [The rule](#the-rule)
 - [How the library was made](#how-the-library-was-made)
 - [Data services and interfaces used](#data-services-and-interfaces-used)
+- [Machine-readable exports](#machine-readable-exports)
 - [What is not in the repository](#what-is-not-in-the-repository)
 - [Known limits](#known-limits)
 - [Repository layout](#repository-layout)
@@ -26,16 +29,16 @@ critical point lies.
 
 ## What is in it
 
-Figures of 17 December 2026:
+Figures of 23 December 2026:
 
 | Kind of entry | Count | What one entry is |
 | --- | --- | --- |
-| Polymers | 176 | Identity, class, architecture and repeat-unit structure. 80 of them have behaviour records. |
-| Behaviour records | 694 | One fact: this polymer, on this stationary phase, in this eluent, at this temperature, elutes in this regime. 242 are critical points of adsorption, 242 exclusion, 93 adsorption, 66 full retention, 40 not retained, 10 precipitation, 1 insoluble. |
-| Methods | 536 | A complete set of conditions from one source: column, eluents, gradient or isocratic composition, flow, temperature, detection. 191 gradient adsorption, 96 critical conditions, 84 two-dimensional, 51 temperature gradient, 47 limiting conditions, 40 gradient precipitation, 27 isocratic adsorption. |
-| References | 345 | The sources, 1978 to 2026, each with a verified DOI or an address. 59 have an open copy, linked on the reference page. |
+| Polymers | 178 | Identity, class, architecture and repeat-unit structure. 81 of them have behaviour records. |
+| Behaviour records | 704 | One fact: this polymer, on this stationary phase, in this eluent, at this temperature, elutes in this regime. 246 are critical points of adsorption, 246 exclusion, 95 adsorption, 66 full retention, 40 not retained, 10 precipitation, 1 insoluble. |
+| Methods | 542 | A complete set of conditions from one source: column, eluents, gradient or isocratic composition, flow, temperature, detection. 192 gradient adsorption, 99 critical conditions, 85 two-dimensional, 51 temperature gradient, 47 limiting conditions, 40 gradient precipitation, 28 isocratic adsorption. |
+| References | 349 | The sources, 1978 to 2026, each with a verified DOI or an address. 63 have an open copy, linked on the reference page. |
 | Solvents | 50 | Identity, formula, molar mass and structure from PubChem. |
-| Stationary phases | 39 | Generic surface chemistries. The commercial column is named on each record and method. |
+| Stationary phases | 40 | Generic surface chemistries. The commercial column is named on each record and method. |
 | Repeat units | 84 | Structures of the polymers' building blocks as SMILES, with drawings. |
 
 The two layers of data serve different questions:
@@ -65,7 +68,8 @@ Two kinds of entry are not literature data and say so:
 
 ## How the library was made
 
-The library was filled by a literature pipeline run between 18 November and 17 December 2026.
+The library was filled by a literature pipeline run between 18 November and 17 December 2026,
+with a further round on 23 December 2026 that searched the journals of other publishers.
 The work was done by one person directing an AI assistant (Claude, by Anthropic): the assistant
 wrote the scripts, ran the searches, read the papers and drafted the entries, and the person set
 the scope and the rules and decided what to do next. No entry has been checked by a second person
@@ -79,6 +83,8 @@ yet. The steps, with the numbers each produced:
 | Wider harvest | The reference lists of every registered paper, and 32 more search strings, both limited to Elsevier and Wiley, the two publishers whose full text could be fetched (`scripts/harvest_wide.py`) | 1,088 |
 | Open-access harvest | The same 32 search strings run against OpenAlex, limited to articles with an open copy (`scripts/harvest_open.py`) | 199 |
 | Vendor notes | 18 search strings limited to the web sites of 17 column and instrument vendors (`scripts/harvest_vendor.py`) | 117 pages |
+| Other publishers, 23 December | The reference lists of every registered paper and the same 32 search strings, limited to publishers other than Elsevier and Wiley: ACS, Springer, Taylor & Francis, RSC, De Gruyter, MDPI, Oxford and others. Twenty DOI prefixes for the reference lists, the twelve largest for the search strings (`scripts/harvest_wide.py --prefixes other`) | 1,120 |
+| Europe PMC full-text search, 23 December | 18 phrase searches inside the full text of open-access papers that Europe PMC holds (`scripts/harvest_epmc.py`) | 68 |
 
 Search strings are in [literature/queries.yaml](literature/queries.yaml). A title filter (must
 look like polymer liquid chromatography, must not look like proteins, additives, food and so on)
@@ -87,9 +93,16 @@ ran before a candidate entered the queue.
 ### 2. Screening
 
 Every candidate got a decision with a one-line reason, recorded in
-[literature/queue.csv](literature/queue.csv): 1,730 papers, of which 1,210 were excluded and 520
+[literature/queue.csv](literature/queue.csv): 2,918 papers, of which 2,107 were excluded and 811
 kept. Screening was on the title and, where one could be fetched, on the abstract. Stand-alone
 size exclusion, additive analysis, biopolymers and stationary-phase development were excluded.
+
+The 1,188 candidates of 23 December came from 212 journals and were screened on the title alone,
+with written rules applied by script and the borderline lists read through: 291 were kept (252
+to extract, 18 reviews, 21 undecided). Most of the kept papers are in Macromolecules, Analytical
+Chemistry, Chromatographia, the Journal of Liquid Chromatography, the International Journal of
+Polymer Analysis and Characterization and the Journal of Chromatographic Science. A title screen
+lets some off-topic papers through, so each of these still needs its abstract checked.
 
 ### 3. Getting the full text
 
@@ -100,12 +113,18 @@ Extraction needs the full text, and most of this literature is behind a subscrip
 | Elsevier article interface | 231 |
 | Wiley text and data mining interface | 134 |
 | Open repository copies and J-STAGE | 14 |
-| Europe PMC | 12 |
+| Europe PMC | 16 |
 | Springer Nature open-access interface | 2 |
 
 Subscribed Elsevier and Wiley papers were fetched from the network of a subscribing institute
-under its text-mining terms. 327 kept papers have been read in full. The rest were kept on the
+under its text-mining terms. 331 kept papers have been read in full. The rest were kept on the
 abstract or title, mostly because their publisher offers no route a script may use.
+
+The round of 23 December ran from a cloud machine without publisher keys, so it could read only
+open copies in Europe PMC. Every unread candidate that was not excluded was looked up there, 536
+papers: 71 had a full text, most of them off topic, and four gave entries (10 behaviour records
+and 6 methods, from RSC Advances, Macromolecules and ACS Omega). 484 kept papers wait for a
+subscription route or a PDF. [exports/STATUS.md](exports/STATUS.md) lists them by publisher.
 
 ### 4. Extraction
 
@@ -127,8 +146,8 @@ Each draft was read before it was merged. Records were dropped where the stated 
 fit the data in the paper, where a critical point was the reader's reading and not the authors'
 statement, or where a paper turned out to be a duplicate. `scripts/staging.py merge` then
 registered the reference through Crossref, assigned ids and wrote the entries. Fields a reader
-could not confirm are listed on the entry under `unverified_fields` and shown on its page; 248 of
-the 536 methods carry at least one.
+could not confirm are listed on the entry under `unverified_fields` and shown on its page; 249 of
+the 542 methods carry at least one.
 
 ### 6. Vendor application notes
 
@@ -164,7 +183,7 @@ honestly, and where a site refused a script, the refusal was recorded and the pa
 | [Elsevier article interface](https://dev.elsevier.com) | Abstracts (`view=META_ABS`) and full text (`view=FULL`) of Elsevier papers | `GET api.elsevier.com/content/article/doi/{doi}`, header `X-ELS-APIKey` | `ELSEVIER_API_KEY` |
 | Wiley text and data mining | Full text of Wiley papers, as PDF | `GET api.wiley.com/onlinelibrary/tdm/v1/articles/{doi}`, header `Wiley-TDM-Client-Token` | `WILEY_TDM_TOKEN` |
 | [Springer Nature](https://dev.springernature.com) | Abstracts (Meta interface) and full text of open-access articles (Open Access interface) | `GET api.springernature.com/meta/v2/json` and `/openaccess/jats`, query `doi:{doi}` | `SPRINGER_API_KEY` |
-| [Europe PMC](https://europepmc.org/RestfulWebService) | Full text of open-access papers as XML | `GET …/europepmc/webservices/rest/search` and `/{PMCID}/fullTextXML` | None |
+| [Europe PMC](https://europepmc.org/RestfulWebService) | Full-text search for open-access papers; full text of open-access papers as XML | `GET …/europepmc/webservices/rest/search` with `OPEN_ACCESS:Y AND IN_EPMC:Y`, and `/{PMCID}/fullTextXML` | None |
 | [PubChem](https://pubchem.ncbi.nlm.nih.gov) | Solvent identity; formulas for the structure check | PUG REST `compound/name/{name}/property/…` and PUG View | None |
 | [Tavily](https://tavily.com) | Searching vendor web sites and reading the pages found | `POST api.tavily.com/search` with `include_domains`, and `/extract` | `TAVILY_API_KEY` |
 
@@ -186,6 +205,26 @@ What to know before reusing these:
 The full account is in
 [docs/methodology/literature-mining.md](docs/methodology/literature-mining.md).
 
+## Machine-readable exports
+
+The YAML under `data/` is the source of truth. `scripts/build_exports.py` writes the same content,
+joined and flattened, to [exports/](exports/), so that a program or a language model can load the
+library from a few files:
+
+| File | Content |
+| --- | --- |
+| `index.json` | Counts, the fields of each export, the gaps, and for every polymer its record ids, method ids and files |
+| `records.jsonl` | One behaviour record per line, with polymer, stationary phase, solvents and source DOI resolved |
+| `critical_points.csv` | The critical points of adsorption as a flat table |
+| `methods.jsonl` | One complete method per line |
+| `polymers.jsonl`, `references.jsonl` | One polymer or source per line, with the ids of its entries |
+| `solvents.json`, `stationary_phases.json`, `vocab.json` | The reference tables and the controlled terms |
+| `STATUS.md` | What is incomplete |
+
+The exports are committed, carry no date, and are checked on every push to be in step with the
+data. [AGENTS.md](AGENTS.md) tells an AI agent where things are, what the ids and units mean,
+and which rules apply when it changes data. `CLAUDE.md` points to the same file.
+
 ## What is not in the repository
 
 - **Publisher text.** Full texts, abstracts and the staged drafts with their verbatim quotes are
@@ -200,8 +239,10 @@ The full account is in
 - **Nothing is reviewed.** Extraction by a language model makes mistakes that a quote check does
   not catch: a quote can be real and still be read wrongly.
 - **Coverage is uneven.** Elsevier and Wiley journals are covered far better than ACS, Springer
-  and Taylor & Francis journals, for which only open-access papers could be read. Books are
-  mostly missing.
+  and Taylor & Francis journals, for which only open-access papers could be read. The queue now
+  names 484 kept papers that have not been read, 372 of them from publishers other than
+  Elsevier and Wiley. Books are mostly
+  missing.
 - **PDF text loses characters.** The micro sign and the degree sign often vanish from PDF text,
   so some volumes and particle sizes were left empty or flagged.
 - **Structures are drawings.** The formula check does not catch a wrong isomer. Each unit says
@@ -221,6 +262,8 @@ data/
   solvents.yaml            solvents: identity from PubChem, property fields
   stationary_phases.yaml   generic surface chemistries
   repeat_units.yaml        structures of the repeat units, with formula checks
+exports/                   generated: the library as a few JSON, JSON Lines and CSV files, and STATUS.md
+AGENTS.md                  guide for AI agents and other programs (CLAUDE.md points to it)
 schemas/                   a schema for each kind of file
 templates/                 blank entries to copy
 literature/
@@ -242,8 +285,9 @@ mkdocs.yml                 site configuration
 | --- | --- |
 | `validate.py` | Checks every file against its schema and every cross-reference. Run it before committing. |
 | `build_pages.py` | Generates the site pages from the data. |
+| `build_exports.py` | Writes `exports/`. With `--check` it fails when the exports are out of date. |
 | `build_structures.py` | Draws the repeat units and solvents. Needs RDKit. |
-| `harvest_crossref.py`, `harvest_wide.py`, `harvest_open.py`, `harvest_vendor.py` | The four harvests of step 1. |
+| `harvest_crossref.py`, `harvest_wide.py`, `harvest_open.py`, `harvest_vendor.py`, `harvest_epmc.py` | The harvests of step 1. `harvest_wide.py --prefixes other` searches publishers other than Elsevier and Wiley. |
 | `fetch_abstracts.py`, `fetch_fulltext.py`, `fetch_open.py` | Fetch abstracts and full text into the private cache. |
 | `staging.py` | Checks staged drafts against the cached text and merges them. |
 | `register_reference.py` | Registers one reference from its DOI through Crossref. |
@@ -264,6 +308,7 @@ Check the data, build the pages and serve the site at <http://127.0.0.1:8000>:
 
 ```bash
 python scripts/validate.py
+python scripts/build_exports.py
 python scripts/build_pages.py
 python -m mkdocs serve
 ```

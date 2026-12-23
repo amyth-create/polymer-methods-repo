@@ -2038,3 +2038,58 @@ records:
     provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-03', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
     references:
       - {key: brunzel2018fast, locator: "Section 3, paragraphs 1 to 3; Fig. 2 (pentagons) and Fig. 3 caption."}
+
+  - id: int-poly-ethylene-oxide-107
+    stationary_phase: bare-silica
+    column: {product: PerfectSil, vendor: MZ Analysentechnik, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 97.5}, {solvent: n-n-dimethylformamide, percent: 2.5}]
+    temperature_C: null
+    regime: critical
+    observation: >-
+      Methoxy poly(ethylene oxide) standards of different molar mass elute at one elution volume
+      at this composition. The standards carry one methoxy and one hydroxyl end. The paper names
+      standards of 550 and 2000 g/mol in the text and does not list the full set or the column
+      temperature.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-23', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhayo2018synthesis, locator: "Section 3.3 for the column, section 4 and Fig. 5C for the composition."}
+
+  - id: int-poly-ethylene-oxide-108
+    stationary_phase: bare-silica
+    column: {product: PerfectSil, vendor: MZ Analysentechnik, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 96}, {solvent: n-n-dimethylformamide, percent: 4}]
+    temperature_C: null
+    regime: exclusion
+    observation: >-
+      With 4 % dimethylformamide the methoxy poly(ethylene oxide) standards elute in size
+      exclusion order, the 2000 g/mol standard before the 550 g/mol standard. Temperature is not
+      stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-23', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhayo2018synthesis, locator: "Section 4 and Fig. 5A."}
+
+  - id: int-poly-ethylene-oxide-109
+    stationary_phase: bare-silica
+    column: {product: PerfectSil, vendor: MZ Analysentechnik, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 300}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: tetrahydrofuran, percent: 98}, {solvent: n-n-dimethylformamide, percent: 2}]
+    temperature_C: null
+    regime: adsorption
+    observation: >-
+      With 2 % dimethylformamide the elution order is reversed, the 550 g/mol standard before
+      the 2000 g/mol standard, which the authors assign to interaction with the silica.
+      Temperature is not stated.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-23', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: bhayo2018synthesis, locator: "Section 4 and Fig. 5B."}

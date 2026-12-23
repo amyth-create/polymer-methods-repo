@@ -1,0 +1,72 @@
+id: MTH-0541
+title: Polyether-block-poly(caprolactone) at the critical conditions of poly(caprolactone), acetonitrile,
+  tetrahydrofuran and triethylamine on C18
+summary: Block copolymers grown from a 2 kg/mol polyether macroinitiator are run at the critical point
+  of poly(caprolactone) on C18. The poly(caprolactone) block does not contribute to retention, so the
+  copolymer elutes by the length of its polyether block and is separated from poly(caprolactone) homopolymer.
+analytes:
+- polymer: poly-triethylene-glycol-methyl-glycidyl-ether-block-poly-caprolactone
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in size exclusion order of the polyether block. Three copolymers from the same macroinitiator
+    elute at a similar volume.
+- polymer: poly-caprolactone
+  molar_mass_range_kg_mol: null
+  behaviour: Homopolymer elutes at its critical point, separate from the copolymer.
+goals:
+- block_copolymer_analysis
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: c18-silica
+    product: ZORBAX ODS
+    vendor: null
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: null
+    pore_A: 70
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetonitrile
+    - label: B
+      solvent: tetrahydrofuran
+    - label: C
+      solvent: triethylamine
+    elution: isocratic
+    isocratic:
+      A: 82
+      B: 17
+      C: 1
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: The paper names Phenomenex as supplier of the ZORBAX column and prints the particle size with
+    a garbled unit. Both are left empty.
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: 3.0 to 10.0 mg/mL. The sample solvent is not stated.
+detection:
+- type: elsd
+  settings: 40 °C, nitrogen at 50 psi
+results:
+  elution_order: Block copolymer with free polyether macroinitiator, then poly(caprolactone) homopolymer.
+  observations: The amount of poly(caprolactone) homopolymer rises with the caprolactone content of the
+    feed.
+pitfalls: Free polyether macroinitiator coelutes with the block copolymer under these conditions.
+references:
+- key: malik2023novel
+  locator: Section 2.6 for the system, section 3 and Figs. 7 and 8 for the separation.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-23'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

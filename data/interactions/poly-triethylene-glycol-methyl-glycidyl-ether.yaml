@@ -1,0 +1,53 @@
+polymer: poly-triethylene-glycol-methyl-glycidyl-ether
+records:
+  - id: int-poly-triethylene-glycol-methyl-glycidyl-ether-001
+    stationary_phase: c18-silica
+    column: {product: ZORBAX ODS, vendor: null, length_mm: 250, id_mm: 4.6, particle_um: null, pore_A: 70}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetonitrile, percent: 82}, {solvent: tetrahydrofuran, percent: 17}, {solvent: triethylamine, percent: 1}]
+    temperature_C: 30
+    regime: exclusion
+    observation: >-
+      At the critical composition of poly(caprolactone) the polyether elutes before the void
+      volume in order of decreasing molar mass.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-23', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2023novel, locator: "Section 3 and Fig. 7B."}
+
+  - id: int-poly-triethylene-glycol-methyl-glycidyl-ether-002
+    stationary_phase: diol-silica
+    column: {product: Ultisil diol, vendor: Welch, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 120}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetone, percent: 68}, {solvent: water, percent: 32}]
+    temperature_C: 30
+    regime: critical
+    molar_mass_range_kg_mol: [0.5, 3]
+    observation: >-
+      Between 500 and 3000 g/mol the polymer elutes at one elution volume. With 70 and 75 %
+      acetone it elutes in order of increasing molar mass, with 65 % in size exclusion order.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-23', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2023novel, locator: "Section 2.6 for the system, section 3 and Fig. 9A for the composition."}
+
+  - id: int-poly-triethylene-glycol-methyl-glycidyl-ether-003
+    stationary_phase: diol-silica
+    column: {product: Ultisil diol, vendor: Welch, length_mm: 250, id_mm: 4.6, particle_um: 5, pore_A: 120}
+    mobile_phase:
+      basis: v/v
+      components: [{solvent: acetone, percent: 75}, {solvent: water, percent: 25}]
+    temperature_C: 30
+    regime: adsorption
+    observation: >-
+      With 75 % acetone the polymer elutes after the void volume in order of increasing molar
+      mass. The same order, with weaker retention, holds at 70 % acetone.
+    evidence: peer_reviewed
+    curation_status: draft
+    provenance: {extracted_by: llm_assisted, extracted_on: '2026-12-23', extractor: 'Claude, from the full text, quotes checked against the cached text by script'}
+    references:
+      - {key: malik2023novel, locator: "Section 3 and Fig. 9A."}

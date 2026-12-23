@@ -368,3 +368,12 @@ stationary_phases:
     max_temperature_C: null
     polymer_lc_use: null
     notes: Luna PFP(2) of this paper; the Acquity CSH Fluoro-Phenyl column is entered under the same id, though the paper only calls it fluoro-phenyl.
+
+  - id: hydrogen-bonding-mixed-mode
+    name: Hydrogen-bonding mixed-mode phase
+    type: normal_phase
+    base_material: null
+    ligand: null
+    max_temperature_C: null
+    polymer_lc_use: null
+    notes: Entered for the SiELC SHARC 1 column. The source describes it as a mixed-mode column that separates analytes by the strength of their hydrogen bonds to the stationary phase, used with acetonitrile as weak and methanol as strong solvent. It does not give the surface chemistry.

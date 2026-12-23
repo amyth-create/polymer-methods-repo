@@ -1,0 +1,70 @@
+id: MTH-0542
+title: Polyether-block-poly(caprolactone) at the critical conditions of the polyether block, acetone and
+  water on a diol phase
+summary: The same block copolymers are run at the critical point of the polyether block on a diol column
+  in acetone and water. The copolymer elutes by the size of its poly(caprolactone) block, and free polyether
+  macroinitiator is separated from it.
+analytes:
+- polymer: poly-triethylene-glycol-methyl-glycidyl-ether-block-poly-caprolactone
+  molar_mass_range_kg_mol: null
+  behaviour: Elutes in size exclusion order of the poly(caprolactone) block. Elution volume falls as the
+    caprolactone content of the feed rises.
+- polymer: poly-triethylene-glycol-methyl-glycidyl-ether
+  molar_mass_range_kg_mol:
+  - 0.5
+  - 3
+  behaviour: Free macroinitiator elutes at its critical point.
+goals:
+- block_copolymer_analysis
+mode: critical
+dimensions:
+- mode: critical
+  columns:
+  - stationary_phase: diol-silica
+    product: Ultisil diol
+    vendor: Welch
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 120
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: acetone
+    - label: B
+      solvent: water
+    elution: isocratic
+    isocratic:
+      A: 68
+      B: 32
+  flow_mL_min: 0.5
+  temperature_C: 30
+  dwell_volume_mL: null
+  notes: null
+sample:
+  solvent: null
+  concentration_mg_mL: null
+  injection_volume_uL: 20
+  dissolution: 3.0 to 10.0 mg/mL. The sample solvent is not stated.
+detection:
+- type: elsd
+  settings: 40 °C, nitrogen at 50 psi
+results:
+  elution_order: Block copolymer in size exclusion order of the poly(caprolactone) block, then free polyether.
+  observations: Little free macroinitiator was found. Elution volumes agree with a poly(caprolactone)
+    calibration under the same conditions.
+pitfalls: null
+references:
+- key: malik2023novel
+  locator: Section 2.6 for the system, section 3 and Figs. 9 and 10 for the separation.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-23'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields: []

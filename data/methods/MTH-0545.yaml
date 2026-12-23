@@ -1,0 +1,93 @@
+id: MTH-0545
+title: Oligo(L-lactide) by chain length with an ethanol gradient in chloroform on a normal-phase silica
+  column
+summary: Oligolactides from ring-opening polymerisation of L-lactide with tetradecanol, hexanol or benzyl
+  alcohol are separated on a polar column with a shallow gradient from 0.4 to 1.4 vol % ethanol in chloroform
+  at 45 °C. Chains elute in order of increasing degree of polymerisation. Coupling to size exclusion chromatography
+  and to mass spectrometry showed cyclic and acid-terminated species next to the initiator-bound chains.
+analytes:
+- polymer: poly-l-lactide
+  molar_mass_range_kg_mol: null
+  behaviour: Oligomers elute in order of increasing chain length. Samples of low molar mass are resolved
+    best. Cyclic species elute before the linear chains.
+goals:
+- oligomer_separation
+- end_group_functionality
+mode: gradient_adsorption
+dimensions:
+- mode: gradient_adsorption
+  columns:
+  - stationary_phase: bare-silica
+    product: Nucleosil 100 Å silica
+    vendor: Macherey-Nagel
+    length_mm: 250
+    id_mm: 4.6
+    particle_um: 5
+    pore_A: 100
+  mobile_phase:
+    basis: v/v
+    components:
+    - label: A
+      solvent: chloroform
+    - label: B
+      solvent: ethanol
+    elution: solvent_gradient
+    gradient:
+    - time_min: 0
+      percent:
+        A: 99.6
+        B: 0.4
+    - time_min: 25
+      percent:
+        A: 99.3
+        B: 0.7
+    - time_min: 40
+      percent:
+        A: 99.3
+        B: 0.7
+    - time_min: 55
+      percent:
+        A: 98.6
+        B: 1.4
+  flow_mL_min: null
+  temperature_C: 45
+  dwell_volume_mL: null
+  notes: 'The experimental section names a Nucleosil 100 Å silica column for this separation. The captions
+    of the chromatograms name a Nucleosil-OH stationary phase. The gradient is entered from one sentence
+    of the text: 0.4 to 1.4 vol % ethanol over 55 min with a hold at 0.7 vol % from 25 min for 15 min.
+    The text does not say that the two ramps are linear, and the profile itself is shown only in a figure.
+    The flow rate is not stated. Retention rose when the column was heated from 30 to 55 °C.'
+sample:
+  solvent: null
+  concentration_mg_mL: 1
+  injection_volume_uL: 30
+  dissolution: Dissolved in the mobile phase.
+detection:
+- type: elsd
+  settings: Agilent 1260 Infinity II. No settings given.
+- type: uv
+  settings: null
+results:
+  elution_order: Cyclic species first, then linear chains in order of increasing chain length.
+  observations: Pure chloroform retains the oligomers and chloroform with 4 vol % ethanol elutes them
+    completely. A change of 0.1 vol % ethanol shifts retention about as much as 10 °C does. In the coupled
+    separation the size exclusion volume falls as the gradient volume rises.
+pitfalls: Cyclic and acid-terminated oligomers often coelute with the initiator-bound chains, and baseline
+  separation is lost at higher molar mass. The size exclusion eluent of the paper is chloroform stabilised
+  with 0.6 to 1 vol % ethanol. The paper does not say whether the chloroform of this gradient carried
+  a stabiliser.
+references:
+- key: lal2026comprehensive
+  locator: Chromatographic Instrumentation for the system. Results and Fig. 2 for the gradient and temperature.
+evidence: peer_reviewed
+curation_status: draft
+provenance:
+  extracted_by: llm_assisted
+  extracted_on: '2026-12-23'
+  extractor: Claude, from the full text, quotes checked against the cached text by script
+  reviewed_by: null
+  reviewed_on: null
+  review_hash: null
+  unverified_fields:
+  - dimensions.0.columns.0.stationary_phase
+  - dimensions.0.mobile_phase.gradient
