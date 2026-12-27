@@ -106,8 +106,8 @@ lets some off-topic papers through, so each of these still needs its abstract ch
 
 On 27 December the abstracts of the 409 unread papers that had been kept on the title alone
 were looked up in OpenAlex, Crossref and Europe PMC. 265 had an abstract: 34 of these were
-excluded, 12 moved to the review list, 8 became undecided and 211 kept their decision. The other
-144 have no abstract in an open index and are still screened on the title only.
+excluded, 12 moved to the review list, 7 became undecided, 5 moved to the list to extract and 207
+kept their decision. The other 144 have no abstract in an open index and are still screened on the title only.
 
 ### 3. Getting the full text
 
