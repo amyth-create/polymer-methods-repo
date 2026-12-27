@@ -3363,36 +3363,36 @@
   "queue": {
    "candidates": 2918,
    "by_status": {
-    "exclude": 2107,
-    "include": 684,
-    "include_review": 77,
-    "maybe": 50
+    "exclude": 2141,
+    "include": 645,
+    "include_review": 87,
+    "maybe": 45
    },
-   "kept": 811,
+   "kept": 777,
    "kept_and_read": 327,
-   "kept_not_read": 484,
+   "kept_not_read": 450,
    "kept_not_read_by_status": {
-    "include": 370,
-    "include_review": 77,
-    "maybe": 37
+    "include": 331,
+    "include_review": 87,
+    "maybe": 32
    },
-   "kept_not_read_with_open_copy": 40,
+   "kept_not_read_with_open_copy": 36,
    "kept_not_read_by_publisher": {
-    "American Chemical Society": 145,
-    "Springer": 89,
-    "Elsevier": 61,
-    "Taylor & Francis": 57,
-    "Wiley": 51,
-    "Royal Society of Chemistry": 14,
-    "Oxford University Press": 14,
+    "American Chemical Society": 136,
+    "Springer": 88,
+    "Elsevier": 59,
+    "Taylor & Francis": 51,
+    "Wiley": 49,
     "De Gruyter": 13,
     "Other publishers": 10,
+    "Royal Society of Chemistry": 10,
+    "Oxford University Press": 9,
     "Society of Polymer Science, Japan": 8,
-    "Marcel Dekker (now Taylor & Francis)": 6,
-    "MDPI": 5,
+    "MDPI": 4,
+    "Marcel Dekker (now Taylor & Francis)": 3,
     "IUPAC": 3,
-    "Japan Society for Analytical Chemistry": 3,
     "Pleiades": 2,
+    "Japan Society for Analytical Chemistry": 2,
     "IM Publications": 2,
     "Hindawi": 1
    }
