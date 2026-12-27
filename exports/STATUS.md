@@ -10,26 +10,26 @@ by a second person. Everything else is a draft extracted with a language model.
 
 ## Papers kept by screening but not read
 
-The queue holds 2918 candidate papers. 811 were kept, and 327 of those have been mined
-into entries. 484 are kept but not mined, 40 of them with an open copy on record.
+The queue holds 2918 candidate papers. 777 were kept, and 327 of those have been mined
+into entries. 450 are kept but not mined, 36 of them with an open copy on record.
 
 | Publisher of the papers not mined | Papers |
 | --- | --- |
-| American Chemical Society | 145 |
-| Springer | 89 |
-| Elsevier | 61 |
-| Taylor & Francis | 57 |
-| Wiley | 51 |
-| Royal Society of Chemistry | 14 |
-| Oxford University Press | 14 |
+| American Chemical Society | 136 |
+| Springer | 88 |
+| Elsevier | 59 |
+| Taylor & Francis | 51 |
+| Wiley | 49 |
 | De Gruyter | 13 |
 | Other publishers | 10 |
+| Royal Society of Chemistry | 10 |
+| Oxford University Press | 9 |
 | Society of Polymer Science, Japan | 8 |
-| Marcel Dekker (now Taylor & Francis) | 6 |
-| MDPI | 5 |
+| MDPI | 4 |
+| Marcel Dekker (now Taylor & Francis) | 3 |
 | IUPAC | 3 |
-| Japan Society for Analytical Chemistry | 3 |
 | Pleiades | 2 |
+| Japan Society for Analytical Chemistry | 2 |
 | IM Publications | 2 |
 | Hindawi | 1 |
 
@@ -41,9 +41,9 @@ by hand.
 
 | Status of the papers not mined | Papers |
 | --- | --- |
-| include | 370 |
-| include_review | 77 |
-| maybe | 37 |
+| include | 331 |
+| include_review | 87 |
+| maybe | 32 |
 
 `to_screen` rows in the queue, if any, have no decision yet: 0.
 

@@ -93,7 +93,7 @@ ran before a candidate entered the queue.
 ### 2. Screening
 
 Every candidate got a decision with a one-line reason, recorded in
-[literature/queue.csv](literature/queue.csv): 2,918 papers, of which 2,107 were excluded and 811
+[literature/queue.csv](literature/queue.csv): 2,918 papers, of which 2,141 were excluded and 777
 kept. Screening was on the title and, where one could be fetched, on the abstract. Stand-alone
 size exclusion, additive analysis, biopolymers and stationary-phase development were excluded.
 
@@ -103,6 +103,11 @@ to extract, 18 reviews, 21 undecided). Most of the kept papers are in Macromolec
 Chemistry, Chromatographia, the Journal of Liquid Chromatography, the International Journal of
 Polymer Analysis and Characterization and the Journal of Chromatographic Science. A title screen
 lets some off-topic papers through, so each of these still needs its abstract checked.
+
+On 27 December the abstracts of the 409 unread papers that had been kept on the title alone
+were looked up in OpenAlex, Crossref and Europe PMC. 265 had an abstract: 34 of these were
+excluded, 12 moved to the review list, 7 became undecided, 5 moved to the list to extract and 207
+kept their decision. The other 144 have no abstract in an open index and are still screened on the title only.
 
 ### 3. Getting the full text
 
@@ -123,7 +128,7 @@ abstract or title, mostly because their publisher offers no route a script may u
 The round of 23 December ran from a cloud machine without publisher keys, so it could read only
 open copies in Europe PMC. Every unread candidate that was not excluded was looked up there, 536
 papers: 71 had a full text, most of them off topic, and four gave entries (10 behaviour records
-and 6 methods, from RSC Advances, Macromolecules and ACS Omega). 484 kept papers wait for a
+and 6 methods, from RSC Advances, Macromolecules and ACS Omega). 450 kept papers wait for a
 subscription route or a PDF. [exports/STATUS.md](exports/STATUS.md) lists them by publisher.
 
 ### 4. Extraction
@@ -240,7 +245,7 @@ and which rules apply when it changes data. `CLAUDE.md` points to the same file.
   not catch: a quote can be real and still be read wrongly.
 - **Coverage is uneven.** Elsevier and Wiley journals are covered far better than ACS, Springer
   and Taylor & Francis journals, for which only open-access papers could be read. The queue now
-  names 484 kept papers that have not been read, 372 of them from publishers other than
+  names 450 kept papers that have not been read, 342 of them from publishers other than
   Elsevier and Wiley. Books are mostly
   missing.
 - **PDF text loses characters.** The micro sign and the degree sign often vanish from PDF text,
